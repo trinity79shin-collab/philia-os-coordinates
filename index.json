@@ -6,7 +6,7 @@
     "definition": "a selected sentence bound to its source by three values: the sentence text, the printed page, and a hash",
     "hash": "first 16 hex digits of SHA-256 of the normalized sentence text as transcribed by the worker",
     "withheld_text": "for sources under copyright the sentence text is withheld: the coordinates file keeps only its first and last word (text_masked) and its word count (words); the hash is still of the full sentence, so a reader holding the source can find and check it",
-    "hash_normalization": "defined in philia_verify_v0_8 (tool_sha256_16 11e7a0f7980ce1f7); not yet published in this repository; unchanged in philia_verify_v0_9 (tool_sha256_16 1a3d730e81d613e6)",
+    "hash_normalization": "defined in philia_verify_v0_8 (tool_sha256_16 11e7a0f7980ce1f7); unchanged in philia_verify_v0_9 (tool_sha256_16 1a3d730e81d613e6) and philia_verify_v0_10 (tool_sha256_16 bf45b8b8c68a7e23); published byte-for-byte in tools/ of this repository; function normalize() then sha256, first 16 hex",
     "verdict": "presence of the sentence in the PDF text layer (FOUND, FOUND_OCR, TRUNCATED, PARTIAL, NOT_FOUND); it does not answer whether spelling matches the printed page"
   },
   "layers": {
