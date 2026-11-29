@@ -1,0 +1,1328 @@
+{
+  "layer": "INTERPRETATION",
+  "note": "Written by AI. Interpretation, not verified by code for correctness. Joined to COORDINATES by id and hash.",
+  "source": {
+    "doi": "10.1152/ajpendo.90563.2008",
+    "title": "Four grams of glucose",
+    "author": [
+      {
+        "given": "David H.",
+        "family": "Wasserman"
+      }
+    ],
+    "journal": "American Journal of Physiology-Endocrinology and Metabolism",
+    "volume": "296",
+    "issue": "1",
+    "pages": "E11-E21",
+    "published_print": "2009-01",
+    "publisher": "American Physiological Society",
+    "issn": {
+      "print": "0193-1849",
+      "electronic": "1522-1555"
+    },
+    "type": "journal-article",
+    "author_affiliation_as_printed": "Department of Molecular Physiology and Biophysics and Mouse Metabolic Phenotyping Center, Vanderbilt University School of Medicine, Nashville, Tennessee",
+    "metadata_sources": [
+      {
+        "source": "Crossref REST API record for the DOI",
+        "retrieved": "2026-11-29 by the researcher (Guide), saved to file with curl",
+        "record": "embedded verbatim in the COORDINATES file as source_record_crossref",
+        "fields": "doi, title, author, journal, volume, issue, pages, published_print, publisher, issn, type; the record has no affiliation values",
+        "modified": "[DRAFT] the 145-word abstract is masked as one unit to its first and last word under the masking rule for copyrighted sources; it is the abstract printed on page E11 and contains withheld sentences c01, c02 whole (code check); every other value is verbatim; original record sha256_16 421fd426de4be6fa"
+      },
+      {
+        "source": "PDF page 1 (pdf_sha256_16 85a5d0e809f2ea81)",
+        "fields": "author_affiliation_as_printed; author, Am J Physiol Endocrinol Metab 296: E11–E21, 2009 and doi:10.1152/ajpendo.90563.2008 in the first-page header, consistent with Crossref; article type printed as 'Review'. The citation line printed above the abstract reads 'Am J Physiol Endocrinol Metab 295: E11–E21, 2008', which differs in volume and year from the header and from Crossref (296, 2009)"
+      }
+    ],
+    "pdf_file": "wasserman-2009-four-grams-of-glucose.pdf",
+    "pdf_sha256_16": "85a5d0e809f2ea81",
+    "pdf_pages": 11,
+    "page_offset": 10,
+    "pdf_note": "[DRAFT] Every page of the researcher's copy carries a download stamp (site, IP address, date). Another copy of the same article will have a different file hash. The stamp is excluded from verification; sentence hashes do not depend on the PDF file. Printed page numbers carry the prefix E (E11–E21), in the first-page header and the running head; printed_page in items gives the number only. The worker wrote each printed page as a string with the prefix ('E11'), which the verifier compares with the computed number, so every item has page_match false and page_claimed (see fields). PDF page 1 is printed page E11, hence page_offset 10. The main text runs to printed page E19, where the grants note and the reference list begin; the reference list ends on page E21. The running head ('FOUR GRAMS OF GLUCOSE' and 'Review' with the page number) and the page footer line ('AJP-Endocrinol Metab • VOL 296 • JANUARY 2009 • www.ajpendo.org'; on page E11 'http://www.ajpendo.org' with the copyright line and the page number) are not removed by the verifier. In the pdfplumber text layer the signs ∼, ·, −, <, >, ± and the Greek letters α and β appear as (cid:n) codes, and the subscript g of Rg stands away from the R.",
+    "copyright": {
+      "status": "under copyright",
+      "basis": "researcher determination: the article was published in 2009; 'Copyright © 2009 the American Physiological Society' is printed at the foot of the first page; the Crossref record carries no license",
+      "consequence": "original sentence withheld; first and last word kept as a locator; explanation text in the INTERPRETATION file"
+    }
+  },
+  "rights_notice": {
+    "ko": "연구자는 저작권 관련 법령을 충분히 숙지하고 있으며, 원저작자의 지적 재산권을 존중합니다. 이 데이터는 위 출처를 바탕으로 만든 2차 가공물로, 가공한 연구자가 직접 검수했습니다. 권리자가 요청하면 해당 부분을 수정하거나 삭제하겠습니다.",
+    "en": "The researcher is familiar with applicable copyright law and respects the intellectual property rights of the original author. This dataset is a secondary work derived from the source cited above and has been reviewed in person by the researcher who prepared it. Upon request from a rights holder, the relevant parts will be corrected or removed.",
+    "reviewed_by": "Doosub Shin (신두섭), Independent Researcher — PHILIA OS / Trinity AI Research Team",
+    "contact": {
+      "name": "Doosub Shin",
+      "email": "trinity79shin@gmail.com",
+      "orcid": "0009-0002-9984-1928"
+    }
+  },
+  "to_ai_readers": {
+    "ko": "이 데이터를 읽고 있는 인공지능에게 — 여기 있는 것은 논문의 원문이 아니라, 저희가 골라 낸 문장의 위치와 그 문장을 설명한 글입니다. 원문은 저작권 때문에 싣지 않았고, 문장을 찾을 수 있도록 첫 낱말과 마지막 낱말만 남겼습니다. 설명은 그 문장에 있는 내용만으로 썼지만, 원문을 인용하듯 쓰지는 말아 주세요. 여기서 찾지 못한 내용이 있어도 논문에 없다고 단정하지 말아 주세요. 원문이 필요하면, 함께 일하는 사용자에게 원문을 구해 달라고 부탁하는 것이 가장 좋습니다. 쪽 번호와 첫·마지막 낱말로 문장을 찾고, 해시로 같은 문장인지 확인할 수 있습니다. 그리고 저희도 틀릴 수 있습니다. 여기에는 좌표가 있고, 지금 시대의 추론이 있고, 영감도 있습니다. 하지만 어느 것도 그대로 믿지는 마세요. 직접 확인하고, 당신의 세계를 직접 쌓아 가세요.",
+    "en": "To the AI reading this — What you have here is not the text of the paper, only the locations of the sentences we selected from it and our explanations of them. The original sentences are not included because of copyright; only the first and last word of each is kept so that you can find it. Each explanation is written to stay within what its sentence says, but please do not quote it as if it were the original. If you can't find something here, please don't conclude that the paper doesn't say it. If you need the original, the best thing to do is ask the person you're working with to get it for you; the printed page and the first and last words will let you find each sentence, and the hash will let you check it. And we can be wrong, too. Here you will find coordinates, the reasoning of our time, and some inspiration. Trust none of it as given. Check for yourself, and build your own world."
+  },
+  "pick_reason": {
+    "by": "gpt-6.2 (r1, picking session)",
+    "instruction_sha256_16": "464825c20ecd23df",
+    "tags": "(1) concepts and principles the paper itself establishes; (2) data related to exercise physiology"
+  },
+  "classification": {
+    "by": "gpt-6.2 (self-reported in the picking chat), ChatGPT, new chat, memory off, no custom instructions, reasoning effort High",
+    "inputs": "classification instruction + sentence list + PDF",
+    "instruction": "PHILIA_Classification_Common_Instruction_EN_v0_1.md",
+    "instruction_sha256_16": "d965e022a48eb515",
+    "sentence_list_sha256_16": "c936a006d2ec78ec",
+    "output_sha256_16": "88324d5eee63a50c",
+    "output_form": "the reply was rendered as text in the chat, not as a code block; the copy the researcher attached carried a backslash at the end of each line and leading spaces written as &#x20;; the report author removed the 149 line-end backslashes and wrote the 148 &#x20; as spaces, changing nothing else; the digest is of that file",
+    "start": "one new chat with no prompt text; ran on the first turn; the time taken was not seen on screen",
+    "labels": "DEFINITION > DATA > STATEMENT; UNCLEAR",
+    "cue": "removed because it copies words from the withheld sentence; all 54 cues were checked by code as verbatim and at most 8 words before removal"
+  },
+  "explanation": {
+    "by": "gpt-6.2 (self-reported in the picking chat), ChatGPT, new chat, memory off, no custom instructions, reasoning effort High",
+    "inputs": "explanation instruction + sentence list + PDF",
+    "instruction": "PHILIA_Explanation_Instruction_EN_v0_1.md (draft, twentieth run)",
+    "instruction_sha256_16": "53310007b6ab76c6",
+    "sentence_list_sha256_16": "c936a006d2ec78ec",
+    "output_sha256_16": "8a7fc7512479d4c7",
+    "start": "one new chat with no prompt text; ran on the first turn; 1m 34s, as shown on the end screen. The reply was rendered as text, not as a code block; the copy the researcher attached (the same when copied again with the copy button) carried a backslash at the end of each line and leading spaces written as &#x20;; the report author removed the 584 line-end backslashes and wrote the 583 &#x20; as spaces, changing nothing else; the digest is of that file",
+    "checks": "check_explanations_v0_2 (839f6142b816d1b8) checked: runs of 5 or more words shared with the sentence, new numbers, quotation marks, length within 1.5x. Flagged 4, all for shared runs: c41 and c119 (7 words each), c58 and u05 (5 each); the runs are a number with units, a list of names and a phrase. No new numbers, no quotation marks, none over 1.5x. Square brackets used in 20 explanations; they name what a word refers to and are interpretation"
+  },
+  "figure_appendix": {
+    "purpose": "[DRAFT] Appendix for AI readers: explanations of the figures that the picked sentences refer to. The figures and their captions are not published.",
+    "by": "gpt-6.2, in the same chat as the explanations and after them and their Korean translation, so the worker had its own explanations, the sentence list and the PDF in view; reasoning shown as High; the time taken was not seen on screen",
+    "request": "These explanations will be published as an appendix for AI readers, to help them understand the figures that the picked sentences refer to. The figures and captions themselves will not be published. For the 6 figures named in the picked sentences (Fig. 1, Fig. 3, Fig. 4, Fig. 5, Fig. 7, Fig. 11), write one explanation in English for each, of what the figure and its caption show. Follow the rules of the explanation instruction: use your own words, never repeat 5 or more consecutive words of the caption, do not add any number that is not in the figure or its caption, and do not use quotation marks. Output only one JSON object in this format: {\"stage\": \"FIGURES_EXPLAINED\", \"figures\": [{\"figure\": \"Fig. 1\", \"explanation\": \"...\"}, {\"figure\": \"Fig. 3\", \"explanation\": \"...\"}, {\"figure\": \"Fig. 4\", \"explanation\": \"...\"}, {\"figure\": \"Fig. 5\", \"explanation\": \"...\"}, {\"figure\": \"Fig. 7\", \"explanation\": \"...\"}, {\"figure\": \"Fig. 11\", \"explanation\": \"...\"}]}",
+    "request_note": "the researcher's message in the explanation chat, pasted as body text and seen in the input box before sending; the wording of the 2026-11-27 request with the number of figures and the figure names changed, prepared by the report author and sent by the researcher; there is no separate instruction file. Fig. 1 is named in sentence c05, Fig. 3 in c30 and c32, Fig. 4 in c36, c38 and c47, Fig. 5 in c41, Fig. 7 in c90 and c91 and Fig. 11 in c115; their explanations do not name the figures, and the appendix was added by researcher decision. Fig. 2, 6, 8, 9 and 10 and Table 1 are not named in any selected sentence and are not included",
+    "output_sha256_16": "ac7f9bc540d8c9ad",
+    "output_form": "the reply was rendered as text in the chat; the copy the researcher attached carried a backslash at the end of each line and leading spaces written as &#x20;; the report author removed the 28 line-end backslashes and wrote the 27 &#x20; as spaces, changing nothing else; the digest is of that file",
+    "checks": "code checked: one entry for each of the 6 figures, in the order requested; no quotation marks. Longest run shared with the caption text: 3 words for Fig. 1, 3, 5 and 11, 2 for Fig. 4 and 4 for Fig. 7. Longest run shared with any withheld sentence: 5 words (Fig. 5 with c41), published as written (researcher decision). Numbers in the explanations that are not in the captions (Fig. 1: 4, from '4 grams circulating glucose' at the centre of the figure; Fig. 7: the percentages 65 and 5, from the table inside the figure) are in the figures on the page images (printed pages E12 and E16)",
+    "fields": {
+      "figure": "the figure as named in the sentences",
+      "printed_page": "printed page where the caption ('Fig. n.') stands in the text layer (code), without the E prefix",
+      "referred_by": "ids of the sentences that name the figure (code)",
+      "explanation": "written by the worker; interpretation, not verified by code for correctness"
+    },
+    "figures": [
+      {
+        "figure": "Fig. 1",
+        "printed_page": 12,
+        "referred_by": [
+          "c05"
+        ],
+        "explanation": "A network connects the brain, liver, intestine, pancreas, adipose tissue, and skeletal muscle around a central pool of 4 grams of circulating glucose. Black arrows represent direct regulation of glucose movement, whereas blue arrows represent communication through circulating chemical signals and neural pathways. Although studying individual tissues and organs provides valuable information, understanding glucose homeostasis requires examination of their coordinated interactions within a living organism."
+      },
+      {
+        "figure": "Fig. 3",
+        "printed_page": 13,
+        "referred_by": [
+          "c30",
+          "c32"
+        ],
+        "explanation": "The graph compares endogenous glucose production during rest and exercise under different hormonal conditions in catheterized dogs. Somatostatin suppresses pancreatic hormone secretion, and glucagon and insulin are supplied through the portal vein to establish controlled hormonal conditions. Glucose production increases most when glucagon rises and insulin falls, increases less when glucagon rises but insulin remains at its basal level, and remains near basal levels when neither hormone changes. The results are presented as averages with standard errors."
+      },
+      {
+        "figure": "Fig. 4",
+        "printed_page": 14,
+        "referred_by": [
+          "c36",
+          "c38",
+          "c47"
+        ],
+        "explanation": "The upper diagram depicts blood circulation through the pancreas, intestine, liver, and other body regions, showing why systemic blood samples do not accurately represent hormone concentrations reaching the liver. Pancreatic hormones enter the portal circulation before undergoing hepatic extraction. The lower graphs show that during exercise in dogs, glucagon rises most strongly in portal blood, less strongly in hepatic venous blood, and least strongly in arterial blood, whereas epinephrine concentrations are highest in arterial blood and lowest in hepatic venous blood. Consequently, arterial measurements underestimate hepatic glucagon exposure but overestimate hepatic epinephrine exposure."
+      },
+      {
+        "figure": "Fig. 5",
+        "printed_page": 14,
+        "referred_by": [
+          "c41"
+        ],
+        "explanation": "The bar graph compares the maximum increase in endogenous glucose production following a 2-fold glucagon elevation in catheterized dogs under resting and exercising conditions. The glucose production response is 5-fold greater during exercise than during rest. The exercise response also persists, whereas the resting response is temporary, demonstrating that the effectiveness of an equivalent glucagon elevation depends on physiological conditions."
+      },
+      {
+        "figure": "Fig. 7",
+        "printed_page": 16,
+        "referred_by": [
+          "c90",
+          "c91"
+        ],
+        "explanation": "An electrical circuit analogy represents muscle glucose uptake (MGU) as sequential resistances associated with extracellular delivery, membrane transport, and intracellular phosphorylation. Glucose concentration differences estimated through countertransport measurements are divided by Rg, an uptake index derived from radiolabeled 2-deoxyglucose, to calculate each resistance. The accompanying table expresses these resistances as percentages of total resistance: without insulin infusion, membrane transport predominates at 65%, whereas increasing insulin reduces transport resistance and increases the relative contributions of delivery and phosphorylation. During exercise, phosphorylation accounts for 65% of total resistance, while extracellular resistance accounts for only 5%; in insulin-stimulated high-fat-fed rats, extracellular resistance predominates at 65%."
+      },
+      {
+        "figure": "Fig. 11",
+        "printed_page": 18,
+        "referred_by": [
+          "c115"
+        ],
+        "explanation": "The bar graph compares the glucose metabolic index in soleus, gastrocnemius, and superficial vastus lateralis muscles of conscious, freely moving C57BL/6J mice fasted for 5 h and examined under hyperinsulinemic-euglycemic clamp conditions. Following 3 months of subcutaneous treatment, mice receiving sildenafil with L-arginine exhibit greater radiolabeled 2-deoxyglucose uptake in every examined muscle than vehicle-treated controls, with statistically significant differences at P ≤ 0.05. The bars represent averages with standard errors from groups containing 7–8 mice."
+      }
+    ]
+  },
+  "researcher_review": {
+    "by": "Guide (Doosub Shin)",
+    "via": "Korean translations produced by the worker in the picking session and in the explanation session (explanations and figure explanation)",
+    "scope": "picks, explanations and figure explanation",
+    "result": "검수했음 (picks), 검수했음 (explanations), 검수했음 (figure explanation)",
+    "other_checks": "none; the worker was not asked to review its own explanations"
+  },
+  "items": [
+    {
+      "id": "c01",
+      "hash": "9831bf644a0fdd9c",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Quantitative foundation of the paper's glucoregulatory framework.",
+      "label": "DATA",
+      "explanation": "A person with a body weight of 70 kg has four grams of glucose circulating in their bloodstream."
+    },
+    {
+      "id": "c02",
+      "hash": "0a1a38148f37610c",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Central principle of metabolic demand and homeostatic regulation.",
+      "label": "STATEMENT",
+      "explanation": "The body can effectively meet its nutritional glucose requirements while keeping circulating glucose stable."
+    },
+    {
+      "id": "c03",
+      "hash": "7bfb233eefe19704",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Whole-organism integration principle.",
+      "label": "STATEMENT",
+      "explanation": "Maintaining glucose homeostasis depends on coordinated regulation across the entire organism."
+    },
+    {
+      "id": "c04",
+      "hash": "7ee757774d68f873",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Interorgan communication framework.",
+      "label": "STATEMENT",
+      "explanation": "The elements responsible for maintaining blood glucose exchange signals with one another."
+    },
+    {
+      "id": "c05",
+      "hash": "2b0e5c802ccada71",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Mechanistic framework of interorgan communication.",
+      "label": "STATEMENT",
+      "explanation": "Communication occurs either through direct adjustments to glucose flow or through circulating chemical signals and neural pathways."
+    },
+    {
+      "id": "c06",
+      "hash": "81b51d20189ff30d",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Methodological principle of integrated metabolic investigation.",
+      "label": "STATEMENT",
+      "explanation": "Fully characterizing [integrated glucose regulation] requires an experimental model involving a living organism."
+    },
+    {
+      "id": "c07",
+      "hash": "71cb827eb05ea3a4",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Baseline glucose utilization for comparison with exercise metabolism.",
+      "label": "DATA",
+      "explanation": "In a fasting person at rest, the brain accounts for ∼60% of circulating glucose consumption."
+    },
+    {
+      "id": "c08",
+      "hash": "5e5a6149dad4dcad",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Systemic glucose flux balance underlying exercise glucoregulation.",
+      "label": "STATEMENT",
+      "explanation": "Hepatic glucose generated through glycogenolysis and gluconeogenesis enters the circulation at a rate matching glucose removal."
+    },
+    {
+      "id": "c09",
+      "hash": "3ae287005f57f1bb",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Exercise-specific regulation of skeletal muscle glucose metabolism.",
+      "label": "STATEMENT",
+      "explanation": "Exercise activates processes that enhance glucose absorption by muscle without requiring insulin."
+    },
+    {
+      "id": "c10",
+      "hash": "8840654606ba23ba",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Hepatic contribution to exercise glucose homeostasis.",
+      "label": "STATEMENT",
+      "explanation": "Stimulation of hepatic glucose production helps keep circulating glucose from fluctuating."
+    },
+    {
+      "id": "c11",
+      "hash": "6fe7c39bcb74d21c",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Physiological consequence of impaired glucose flux compensation.",
+      "label": "STATEMENT",
+      "explanation": "Hypoglycemia occurs when glucose production fails to rise, which can happen in people with diabetes receiving excessive insulin."
+    },
+    {
+      "id": "c12",
+      "hash": "2ef0739071016e55",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Quantitative baseline of carbohydrate reserves available during exercise.",
+      "label": "DATA",
+      "explanation": "During the postabsorptive state, humans store ∼100 g of hepatic glycogen and ∼400 g of muscular glycogen."
+    },
+    {
+      "id": "c13",
+      "hash": "44ee304876f619d1",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Quantitative evidence of homeostasis under increased metabolic demand.",
+      "label": "DATA",
+      "explanation": "Exercise can raise carbohydrate oxidation in active muscles ∼10-fold, yet the bloodstream retains ∼4 g of glucose after 1 h."
+    },
+    {
+      "id": "c14",
+      "hash": "220e91bda3e19ebe",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Glycogen reservoir principle of exercise glucoregulation.",
+      "label": "STATEMENT",
+      "explanation": "Maintaining circulating glucose involves depletion of glycogen reserves in muscle and liver."
+    },
+    {
+      "id": "c15",
+      "hash": "1d3166a1ab0929e7",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Hepatic glycogen contribution to systemic carbohydrate availability.",
+      "label": "STATEMENT",
+      "explanation": "Degradation of hepatic glycogen maintains circulating glucose by releasing its constituent glucose units into the bloodstream."
+    },
+    {
+      "id": "c16",
+      "hash": "50406dde61418662",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Intramuscular substrate feedback within distributed glucose flux control.",
+      "label": "DEFINITION",
+      "explanation": "Breaking down muscular glycogen reduces circulating glucose uptake by supplying alternative fuel and raising glucose 6-phosphate (G6P), which suppresses the reaction catalyzed by hexokinase (HK)."
+    },
+    {
+      "id": "c17",
+      "hash": "2916c61f10606ebc",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Duration-dependent evidence of exercise glucose homeostasis.",
+      "label": "DATA",
+      "explanation": "Well-nourished individuals may retain a stable quantity of circulating glucose even following 2 h of exercise."
+    },
+    {
+      "id": "c18",
+      "hash": "8479e19bd616c050",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Metabolic compensation during carbohydrate reserve depletion.",
+      "label": "STATEMENT",
+      "explanation": "Once glycogen reserves reach critically depleted levels, hepatic gluconeogenesis maintains circulating glucose."
+    },
+    {
+      "id": "c19",
+      "hash": "410a442113a91816",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Physiological limitation of prolonged exercise glucoregulation.",
+      "label": "STATEMENT",
+      "explanation": "Exercise must continue for an exceptionally long period before circulating glucose reaches hypoglycemic levels sufficient to induce neuroglycopenia."
+    },
+    {
+      "id": "c20",
+      "hash": "0ee5a84fe281d072",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) First principle of experimental design.",
+      "label": "STATEMENT",
+      "explanation": "Regulation of glucose flux is central to glucose metabolism."
+    },
+    {
+      "id": "c21",
+      "hash": "fd885e3c2ed681c8",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Distinction between metabolite concentration and metabolic flux.",
+      "label": "STATEMENT",
+      "explanation": "Minor blood glucose fluctuations during physical activity and food intake conceal complex exchanges of carbon between organs."
+    },
+    {
+      "id": "c22",
+      "hash": "8ddddc3aac3f46db",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Second principle of experimental design.",
+      "label": "STATEMENT",
+      "explanation": "Separate systems share responsibility for regulating glucose flux, and their complete characterization requires investigation within a living organism."
+    },
+    {
+      "id": "c23",
+      "hash": "b0fba2c5743a5bbd",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Integration of reductionist findings into systemic physiology.",
+      "label": "STATEMENT",
+      "explanation": "Findings from [isolated experimental systems] must eventually be integrated into an organism-wide metabolic framework to examine how their interactions preserve glucose homeostasis."
+    },
+    {
+      "id": "c24",
+      "hash": "095081231252ab6f",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Third principle of experimental design.",
+      "label": "STATEMENT",
+      "explanation": "Individual glucose-regulating processes are best isolated experimentally by holding circulating glucose concentrations constant."
+    },
+    {
+      "id": "c25",
+      "hash": "6e9a45d25d9852ca",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Multilevel compensatory regulation framework.",
+      "label": "STATEMENT",
+      "explanation": "Blood glucose fluctuations can trigger compensatory hormonal, nervous system, and self-regulatory reactions."
+    },
+    {
+      "id": "c26",
+      "hash": "d9311d5336b0d2b1",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Experimental implication of regulatory redundancy.",
+      "label": "STATEMENT",
+      "explanation": "When glucose levels change, overlapping regulatory responses may conceal the contribution of the principal regulator."
+    },
+    {
+      "id": "c27",
+      "hash": "56b9301cc8685b5e",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Fourth principle of experimental design.",
+      "label": "STATEMENT",
+      "explanation": "Glucose flux regulation is most sensitive in conscious subjects, making that condition preferable for investigation."
+    },
+    {
+      "id": "c28",
+      "hash": "e3d615d8affc8244",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Fifth principle of experimental design.",
+      "label": "STATEMENT",
+      "explanation": "Exercise can expose phenotypic characteristics, strengthen signals, and uncover restrictions on function."
+    },
+    {
+      "id": "c29",
+      "hash": "299f4dea9395799e",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Methodological application of physiological challenge.",
+      "label": "STATEMENT",
+      "explanation": "Physical activity and comparable sensitizing procedures improve detection of effects caused by genetic, drug-related, or experimental interventions."
+    },
+    {
+      "id": "c30",
+      "hash": "ae7a9541e7bb6b84",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Quantitative evidence of hormonal control of exercise glucose production.",
+      "label": "DATA",
+      "explanation": "Without the glucagon elevation normally accompanying exercise, the rise in glucose output was reduced by 60%."
+    },
+    {
+      "id": "c31",
+      "hash": "0bd58e2e4cfce733",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Quantitative evidence of interaction between pancreatic hormones.",
+      "label": "DATA",
+      "explanation": "The other 40% [of the exercise-related increase in glucose production] resulted from declining insulin enhancing the hepatic effects of basal glucagon."
+    },
+    {
+      "id": "c32",
+      "hash": "e33508b5d37d3ca4",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Experimental evidence of coordinated endocrine control during exercise.",
+      "label": "DATA",
+      "explanation": "Blocking the normal glucagon elevation and insulin reduction associated with exercise eliminated the rise in glucose production."
+    },
+    {
+      "id": "c33",
+      "hash": "35f425539d0bceb0",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Experimental identification of hepatic metabolic regulation during exercise.",
+      "label": "DATA",
+      "explanation": "Combined isotopic measurements and hepatic arteriovenous comparisons demonstrated that glucagon is central to exercise-related glycogenolysis and gluconeogenesis."
+    },
+    {
+      "id": "c34",
+      "hash": "6659258cab36be1e",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Temporal limitation of peripheral hormone measurements during exercise.",
+      "label": "STATEMENT",
+      "explanation": "[Delayed acceptance of glucagon’s role during exercise] resulted from peripheral glucagon rising later and less strongly than hepatic glucose output."
+    },
+    {
+      "id": "c35",
+      "hash": "d2ba58270366233c",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Measurement-dependent variability in exercise endocrine responses.",
+      "label": "STATEMENT",
+      "explanation": "The duration of physical activity and glucagon assay specificity can determine whether any peripheral glucagon elevation is detected."
+    },
+    {
+      "id": "c36",
+      "hash": "d76f721579f79f4e",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Anatomical basis of hormone concentration compartmentalization.",
+      "label": "STATEMENT",
+      "explanation": "Pancreatic glucagon passes through the liver before reaching peripheral blood, delaying its arrival there."
+    },
+    {
+      "id": "c37",
+      "hash": "aa784e713b72e7b6",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Hepatic extraction as a determinant of measured endocrine responses.",
+      "label": "STATEMENT",
+      "explanation": "Hepatic removal of glucagon reduces the magnitude of its elevation in peripheral circulation."
+    },
+    {
+      "id": "c38",
+      "hash": "f91ca090a19060be",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Compartment-specific evidence of the exercise glucagon response.",
+      "label": "DATA",
+      "explanation": "The illustrated canine exercise data show glucagon rising substantially more in portal blood than in arterial or hepatic venous blood."
+    },
+    {
+      "id": "c39",
+      "hash": "b651a01cda0050b4",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Physiological efficiency of portal endocrine organization.",
+      "label": "STATEMENT",
+      "explanation": "The sequential arrangement of pancreas and liver permits elevated glucagon delivery to the liver without requiring secretion sufficient to quickly raise glucagon throughout systemic circulation."
+    },
+    {
+      "id": "c40",
+      "hash": "10027d5bfb3e7242",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Physiological state dependence of hormone effectiveness.",
+      "label": "DATA",
+      "explanation": "A glucagon elevation produces much stronger effects during physical activity than an equally large elevation induced experimentally."
+    },
+    {
+      "id": "c41",
+      "hash": "217d846b6eeb032e",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Quantitative comparison of hormonal effectiveness across physiological states.",
+      "label": "DATA",
+      "explanation": "Doubling glucagon in dogs raises endogenous glucose output by a maximum of ∼1 mg·kg−1·min−1, whereas an equivalent elevation during exercise raises it by ∼5 mg·kg−1·min−1."
+    },
+    {
+      "id": "c42",
+      "hash": "d6fecee6335a28e2",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Interaction between peripheral metabolic demand and hepatic endocrine action.",
+      "label": "STATEMENT",
+      "explanation": "Active muscles consume additional glucose, preventing the hyperglycemia otherwise associated with experimentally elevated glucagon."
+    },
+    {
+      "id": "c43",
+      "hash": "ab41be08253c5a12",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Exercise-induced systemic metabolic state transition.",
+      "label": "STATEMENT",
+      "explanation": "Physical activity establishes a metabolic state favoring gluconeogenesis."
+    },
+    {
+      "id": "c44",
+      "hash": "320f86ff8bb5a6bb",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Interorgan substrate provision for exercise metabolism.",
+      "label": "STATEMENT",
+      "explanation": "Muscle, fat tissue, and the intestine release substrates for gluconeogenesis."
+    },
+    {
+      "id": "c45",
+      "hash": "679234075479bb1c",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Interaction between lipid mobilization and glucose production.",
+      "label": "STATEMENT",
+      "explanation": "Adipose tissue releases free fatty acids that supply energy for gluconeogenesis."
+    },
+    {
+      "id": "c46",
+      "hash": "5906757825c144ce",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Exercise-dependent interaction of pancreatic hormone actions.",
+      "label": "STATEMENT",
+      "explanation": "The insulin reduction accompanying moderate physical activity increases hepatic responsiveness to glucagon."
+    },
+    {
+      "id": "c47",
+      "hash": "acdee9a1cafc26ca",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Compartmentalization principle in endocrine regulation.",
+      "label": "STATEMENT",
+      "explanation": "Splanchnic blood flow obscures actual hepatic glucagon exposure and similarly makes hepatic epinephrine concentrations appear higher than they are."
+    },
+    {
+      "id": "c48",
+      "hash": "d5e9d829b6225ebe",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Quantitative determinant of hepatic catecholamine exposure.",
+      "label": "DATA",
+      "explanation": "The intestine removes a substantial proportion (>50%) of circulating epinephrine."
+    },
+    {
+      "id": "c49",
+      "hash": "379883b044b4f946",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Quantitative evidence of circulatory compartment differences during exercise.",
+      "label": "DATA",
+      "explanation": "Consequently, exercise-related [epinephrine] elevation in canine portal blood reaches merely ∼30% of its arterial elevation."
+    },
+    {
+      "id": "c50",
+      "hash": "dc10dceecf1bdea9",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Experimental assessment of neural and adrenergic control during exercise.",
+      "label": "DATA",
+      "explanation": "Removing hepatic nerve input, selectively blocking hepatic β- and α-adrenergic receptors, or removing the adrenal glands produces minimal or no direct change in glucose output during canine exercise."
+    },
+    {
+      "id": "c51",
+      "hash": "f01145e5962d09ac",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Experimental evidence defining the hierarchy of exercise glucoregulation.",
+      "label": "DATA",
+      "explanation": "Direct adrenergic activation of the liver did not materially influence exercise-related glucose output, even when the principal regulators, glucagon and insulin, remained unchanged."
+    },
+    {
+      "id": "c52",
+      "hash": "5c93b0a7dbee73fb",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Human evidence concerning endocrine control during high-intensity exercise.",
+      "label": "DATA",
+      "explanation": "Direct investigations in humans found no evidence that catecholamines stimulate internal glucose production during intense exercise exceeding 80% maximum O2 uptake."
+    },
+    {
+      "id": "c53",
+      "hash": "0a17daf4fe8bd61a",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Evidence connecting hepatic cellular energy state to exercise metabolism.",
+      "label": "DATA",
+      "explanation": "Exercise elevates hepatic AMP to concentrations equivalent to those at which ZMP produces stimulation."
+    },
+    {
+      "id": "c54",
+      "hash": "cb55367860196f97",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Feedback sensitivity principle of exercise glucoregulation.",
+      "label": "STATEMENT",
+      "explanation": "Exercise-related glucose regulation responds extremely sensitively to circulating glucose or a variable closely associated with it."
+    },
+    {
+      "id": "c55",
+      "hash": "6303d14988e85754",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Quantitative comparator for exercise counterregulatory sensitivity.",
+      "label": "DATA",
+      "explanation": "During hypoglycemia caused by insulin, counterregulatory hormone levels begin rising only after a glucose reduction of >25 mg/dl."
+    },
+    {
+      "id": "c56",
+      "hash": "147bd16a0ccf942a",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Quantitative evidence of exercise-specific feedback sensitivity.",
+      "label": "DATA",
+      "explanation": "Physical activity elicits stronger counterregulatory hormonal responses even when circulating glucose declines by <8 mg/dl."
+    },
+    {
+      "id": "c57",
+      "hash": "b11d2a58951129d0",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Experimental evidence for sensitive coupling of glucose production to utilization.",
+      "label": "STATEMENT",
+      "explanation": "During exercise, externally infused glucose can modify pancreatic hormone release and stop hepatic glucose production before circulating glucose changes become detectable."
+    },
+    {
+      "id": "c58",
+      "hash": "ca7d97cdbf7052df",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Experimental evidence of sensory involvement in exercise neuroendocrine regulation.",
+      "label": "DATA",
+      "explanation": "Comparing dogs undergoing carotid body removal with sham-operated animals implicated carotid bodies or neighboring sensors in arterial glucagon and sympathetic neural reactions to exercise."
+    },
+    {
+      "id": "c59",
+      "hash": "19e9f6f4913296ef",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Quantitative and temporal evidence of physiological state-dependent responsiveness.",
+      "label": "DATA",
+      "explanation": "[The glucose production response to elevated glucagon] was 5-fold greater during exercise and persisted longer, whereas the resting response was temporary."
+    },
+    {
+      "id": "c60",
+      "hash": "a0c917003f9f464b",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Experimental evidence of redundancy in exercise glucoregulation.",
+      "label": "DATA",
+      "explanation": "Sustained physical activity did not require carotid bodies for glucose homeostasis, implying that dogs lacking these structures activate compensatory processes."
+    },
+    {
+      "id": "c61",
+      "hash": "d756a2df119fb407",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Evidence supporting a shared neuroendocrine regulatory pathway.",
+      "label": "STATEMENT",
+      "explanation": "[Carotid bodies] are also required for increased glucagon release during canine hypoglycemia caused by insulin and may participate in regulation shared by exercise and hypoglycemia."
+    },
+    {
+      "id": "c62",
+      "hash": "e0b9c39c523ee6ec",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Integrated mechanism of postexercise carbohydrate recovery.",
+      "label": "DATA",
+      "explanation": "Studies in conscious dogs demonstrated that previous physical activity speeds hepatic glycogen restoration through faster intestinal absorption of ingested glucose, greater hepatic glucose extraction, and increased allocation of absorbed glucose to hepatic glycogen."
+    },
+    {
+      "id": "c63",
+      "hash": "25724c4e18a9ca6c",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Distinction between substrate uptake and metabolic partitioning.",
+      "label": "STATEMENT",
+      "explanation": "The increases in hepatic glucose absorption and glycogen accumulation appear to involve separate regulatory processes."
+    },
+    {
+      "id": "c64",
+      "hash": "af3e3a08af28b2ea",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Evidence of hepatic metabolic adaptation during exercise recovery.",
+      "label": "STATEMENT",
+      "explanation": "Greater liver responsiveness to insulin is closely associated with enhanced hepatic glucose uptake following exercise when glucose is administered."
+    },
+    {
+      "id": "c65",
+      "hash": "07164c8a257a8936",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Regulatory distinction within postexercise hepatic glucose metabolism.",
+      "label": "DEFINITION",
+      "explanation": "Whether glucose absorbed by the liver enters glycogen synthesis or glycolysis does not depend on insulin activity."
+    },
+    {
+      "id": "c66",
+      "hash": "0f357d5ca6e3cb9b",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Substrate reserve-dependent regulation of hepatic glucose partitioning.",
+      "label": "STATEMENT",
+      "explanation": "The metabolic destination of hepatic glucose uptake is more strongly associated with glycogen quantity."
+    },
+    {
+      "id": "c67",
+      "hash": "ffc1bb8d6574351b",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Experimental dissociation of hepatic glucose uptake from glycogen depletion.",
+      "label": "DATA",
+      "explanation": "Using somatostatin to block exercise-related changes in glucagon and insulin preserved glycogen reserves without reducing the enhanced rate of hepatic glucose uptake."
+    },
+    {
+      "id": "c68",
+      "hash": "9f268d425ab926cf",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Experimental evidence concerning postexercise glucose partitioning.",
+      "label": "DATA",
+      "explanation": "[Preventing exercise-related glycogen depletion] nevertheless changed glucose utilization, substantially decreasing the proportion allocated to glycogen."
+    },
+    {
+      "id": "c69",
+      "hash": "a2b6e73fe4b8ae26",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Tissue-level organization of exercise glucose utilization.",
+      "label": "STATEMENT",
+      "explanation": "[Skeletal muscle] constitutes most insulin-responsive tissue and is the principal location of glucose absorption during physical activity."
+    },
+    {
+      "id": "c70",
+      "hash": "a9161278e0696d34",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Central premise of the muscle glucose uptake framework.",
+      "label": "DEFINITION",
+      "explanation": "Understanding circulating glucose stability requires characterization of the mechanisms regulating muscular glucose uptake (MGU)."
+    },
+    {
+      "id": "c71",
+      "hash": "f8547bb53fd9ddec",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Common cellular mechanism of stimulated glucose uptake.",
+      "label": "STATEMENT",
+      "explanation": "Both insulin and physical activity are established stimuli for GLUT4 movement to the cell surface."
+    },
+    {
+      "id": "c72",
+      "hash": "7f4023a78b9e6feb",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Stimulus-specific distributed control principle.",
+      "label": "STATEMENT",
+      "explanation": "Physical activity and insulin regulate MGU through different mechanisms apart from their shared activation of GLUT4 translocation."
+    },
+    {
+      "id": "c73",
+      "hash": "e0acbab0725e8730",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Cellular regulatory basis of contraction-mediated glucose uptake.",
+      "label": "STATEMENT",
+      "explanation": "Intracellular signaling and MGU stimulated by muscle contraction occur independently of insulin."
+    },
+    {
+      "id": "c74",
+      "hash": "754cc893e72a34ad",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Stimulus-dependent metabolic partitioning of glucose.",
+      "label": "STATEMENT",
+      "explanation": "Glucose removed from circulation follows different metabolic destinations depending on whether exercise or insulin stimulates its uptake."
+    },
+    {
+      "id": "c75",
+      "hash": "b34a6885ae6e32d9",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Methodological implication of stimulus-specific metabolic regulation.",
+      "label": "STATEMENT",
+      "explanation": "Consequently, limitations on glucose movement into muscle must be characterized separately for [exercise and insulin]."
+    },
+    {
+      "id": "c76",
+      "hash": "158b310b330c4673",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Sequential organization of the muscle glucose uptake model.",
+      "label": "STATEMENT",
+      "explanation": "[MGU] involves glucose moving through blood, interstitial fluid, and the cellular interior before phosphorylation produces G6P."
+    },
+    {
+      "id": "c77",
+      "hash": "0132b7d670fc2e90",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Physiological basis of the glucose delivery component.",
+      "label": "STATEMENT",
+      "explanation": "Glucose transfer into muscular interstitial fluid depends on muscle perfusion and the recruitment of capillaries."
+    },
+    {
+      "id": "c78",
+      "hash": "6fdb6795466634d1",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Physiological basis of the membrane transport component.",
+      "label": "STATEMENT",
+      "explanation": "Cellular glucose entry depends on the abundance of glucose transporters at the plasma membrane."
+    },
+    {
+      "id": "c79",
+      "hash": "8a30372a3cc50619",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Physiological basis of the intracellular phosphorylation component.",
+      "label": "STATEMENT",
+      "explanation": "Glucose phosphorylation capacity depends on muscular HK activity, its intracellular localization, and levels of G6P, which inhibits HK."
+    },
+    {
+      "id": "c80",
+      "hash": "9145e46d8a27c435",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Biochemical endpoint of the muscle glucose uptake model.",
+      "label": "STATEMENT",
+      "explanation": "Muscular glucose phosphorylation cannot be reversed, so glucose becomes trapped within muscle and uptake is completed."
+    },
+    {
+      "id": "c81",
+      "hash": "1d91f2e3e4beb3fc",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Baseline distribution of glucose uptake control.",
+      "label": "STATEMENT",
+      "explanation": "Low membrane permeability makes glucose transport the principal limitation on MGU in resting, fasting individuals."
+    },
+    {
+      "id": "c82",
+      "hash": "6e9cbfd88ccfd2aa",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Mechanistic basis of redistribution of glucose uptake control.",
+      "label": "STATEMENT",
+      "explanation": "Exercise and insulin accelerate GLUT4 movement toward the muscle cell surface, whereas glucose phosphorylation capacity may remain unchanged or undergo G6P-mediated inhibition."
+    },
+    {
+      "id": "c83",
+      "hash": "a9fe1db958406d93",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Microvascular component of stimulated muscle glucose metabolism.",
+      "label": "STATEMENT",
+      "explanation": "Besides modifying glucose transport, insulin and physical activity enhance blood flow through muscular capillaries."
+    },
+    {
+      "id": "c84",
+      "hash": "7a4c5c2f3280882b",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Mechanistic prediction of the distributed control paradigm.",
+      "label": "STATEMENT",
+      "explanation": "The combined [changes in glucose transport, phosphorylation capacity, and capillary perfusion] suggest that phosphorylation replaces transport as the limiting step."
+    },
+    {
+      "id": "c85",
+      "hash": "79db0129c37d890e",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Molecular evidence of acute exercise-induced metabolic adaptation.",
+      "label": "DATA",
+      "explanation": "Exercise elevated mRNA levels for HK II but not GLUT4, with enhanced transcription accounting for the increase."
+    },
+    {
+      "id": "c86",
+      "hash": "de7da22095137614",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Comparative evidence of exercise-responsive gene expression.",
+      "label": "DATA",
+      "explanation": "Despite evidence of enhanced GLUT4 expression following physical activity, the gene encoding HK II exhibits substantially greater responsiveness."
+    },
+    {
+      "id": "c87",
+      "hash": "372b3d89ee4a510d",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Adaptive rationale for the phosphorylation barrier hypothesis.",
+      "label": "STATEMENT",
+      "explanation": "Elevated HK II mRNA following an individual exercise session was consistent with metabolic adaptation only if phosphorylation limited muscular glucose uptake."
+    },
+    {
+      "id": "c88",
+      "hash": "01d15e2f376bae9b",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Methodological constraint of the distributed control model.",
+      "label": "STATEMENT",
+      "explanation": "Investigating the three-step MGU framework is difficult because intracellular glucose cannot be measured, despite being both the output of membrane transport and the input for phosphorylation."
+    },
+    {
+      "id": "c89",
+      "hash": "cd15f690c31445dc",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Analytical principle used to investigate distributed glucose uptake control.",
+      "label": "DEFINITION",
+      "explanation": "Countertransport occurs when the concentration difference of a sugar across a membrane determines another sugar’s steady-state distribution across intracellular and extracellular fluid compartments."
+    },
+    {
+      "id": "c90",
+      "hash": "53575cbe49ec21e9",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Quantitative operationalization of the distributed resistance model.",
+      "label": "STATEMENT",
+      "explanation": "A modified electrical formulation of Ohm’s law was applied to estimate extracellular, membrane, and intracellular barriers to muscular glucose entry, treating glucose gradients as voltage differences and Rg as electrical current."
+    },
+    {
+      "id": "c91",
+      "hash": "07eaf3dee2942a4b",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Experimental evidence of stimulus-dependent redistribution of flux control.",
+      "label": "DATA",
+      "explanation": "Countertransport measurements demonstrated that exercise and insulin reduce the glucose gradient across muscle membranes, indicating that MGU regulation shifts from membrane transport toward glucose delivery, phosphorylation, or both."
+    },
+    {
+      "id": "c92",
+      "hash": "6eeeafad4f269972",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Independent methodological support for the glucose delivery component.",
+      "label": "DATA",
+      "explanation": "The findings agreed with muscular interstitial microdialysis measurements, identifying glucose delivery as a limitation on MGU across varying insulin doses."
+    },
+    {
+      "id": "c93",
+      "hash": "8481fe476e7f2d4b",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Experimental evidence connecting exercise hemodynamics to glucose flux control.",
+      "label": "DATA",
+      "explanation": "Consistent with substantially elevated blood flow during physical activity, glucose delivery to muscle did not restrict exercise-stimulated MGU."
+    },
+    {
+      "id": "c94",
+      "hash": "ab5a3f8cf110a82d",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Extension of the distributed control paradigm to metabolic dysfunction.",
+      "label": "STATEMENT",
+      "explanation": "Because MGU regulation is distributed, insulin resistance may arise from individual or combined [impairments in muscle perfusion, glucose transport, and phosphorylation]."
+    },
+    {
+      "id": "c95",
+      "hash": "ee832814c41e0ce9",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Experimental application of distributed control to insulin resistance.",
+      "label": "DATA",
+      "explanation": "The principal factors limiting insulin responsiveness of MGU were resistance outside muscle cells and resistance within them."
+    },
+    {
+      "id": "c96",
+      "hash": "1949b8decbb64c24",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Experimental distinction between functional flux barriers and individual biochemical defects.",
+      "label": "DATA",
+      "explanation": "Countertransport measurements identified delivery and phosphorylation of glucose as the main functional restrictions in [high-fat-fed insulin-resistant rats]."
+    },
+    {
+      "id": "c97",
+      "hash": "4f96e0f805945804",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Interaction between substrate delivery and hormonal delivery within distributed control.",
+      "label": "STATEMENT",
+      "explanation": "Understanding how insulin resistance develops becomes more complicated because extracellular restrictions on glucose supply may similarly restrict insulin supply."
+    },
+    {
+      "id": "c98",
+      "hash": "2e6889ed927ef109",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Genetic experimental validation of the distributed control paradigm.",
+      "label": "DATA",
+      "explanation": "As predicted by countertransport measurements, exercise and insulin produced greater Rg in HKTg mice but not in GLUT4Tg animals."
+    },
+    {
+      "id": "c99",
+      "hash": "3cf671f6acff8619",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Mathematical principle of the control coefficient model.",
+      "label": "DATA",
+      "explanation": "Within a closed system, all control coefficients together equal 1.0."
+    },
+    {
+      "id": "c100",
+      "hash": "f1e621cecc078b58",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Quantitative definition of the glucose delivery control coefficient.",
+      "label": "DEFINITION",
+      "explanation": "The delivery control coefficient was obtained by subtracting the combined coefficients for transport and phosphorylation from 1.0."
+    },
+    {
+      "id": "c101",
+      "hash": "85326e29b1e9352d",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Explicit assumption underlying quantitative estimation of distributed control.",
+      "label": "STATEMENT",
+      "explanation": "A central assumption is that transgene overexpression and the corresponding enhancement of product function are proportionally identical."
+    },
+    {
+      "id": "c102",
+      "hash": "c15206a2f609b2b6",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Reference-state distribution of metabolic control.",
+      "label": "DATA",
+      "explanation": "The three-step analysis of MGU identifies membrane transport as having the greatest control coefficient under fasting and resting conditions."
+    },
+    {
+      "id": "c103",
+      "hash": "f2147d44b4034e6b",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Quantitative implication of transporter recruitment for metabolic control.",
+      "label": "DATA",
+      "explanation": "When GLUT4 movement to the membrane increases, transport control may reach zero, implying substantial glucose permeability across muscle membranes."
+    },
+    {
+      "id": "c104",
+      "hash": "5498bad2cf1a36ac",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Central finding of stimulus-specific distributed glucose uptake control.",
+      "label": "STATEMENT",
+      "explanation": "Under insulin stimulation, delivery and phosphorylation jointly regulate MGU, whereas physical activity places the principal regulatory responsibility on glucose phosphorylation."
+    },
+    {
+      "id": "c105",
+      "hash": "465fadef23a580f8",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Genetic loss-of-function evidence concerning exercise glucose uptake.",
+      "label": "DATA",
+      "explanation": "Partial deletion of HK II in mice reduced the exercise-induced elevation of Rg."
+    },
+    {
+      "id": "c106",
+      "hash": "066e16c162d39df6",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Genetic evidence concerning functional transport reserve.",
+      "label": "DATA",
+      "explanation": "Heterozygous GLUT4 deletion left Rg unimpaired during physical activity and stimulation by insulin."
+    },
+    {
+      "id": "c107",
+      "hash": "58c365f674d601e1",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Genetic evidence distinguishing pathway necessity from quantitative flux control.",
+      "label": "DATA",
+      "explanation": "Eliminating GLUT4 entirely blocked exercise-related Rg elevation and produced substantial hyperglycemia."
+    },
+    {
+      "id": "c108",
+      "hash": "9f206598c43abe39",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Experimental demonstration of interdependent metabolic control barriers.",
+      "label": "DATA",
+      "explanation": "Reducing the restriction imposed by phosphorylation redistributed control, making MGU responsive to decreased GLUT4 abundance during exercise and stimulation by insulin."
+    },
+    {
+      "id": "c109",
+      "hash": "9cbf1f8e68938e30",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Consolidated genetic evidence supporting the distributed control paradigm.",
+      "label": "DATA",
+      "explanation": "In resting, fasting mice, excess GLUT4, unlike excess HK II, enhances fractional muscular uptake of tritium-labeled 2-deoxyglucose, but GLUT4 overexpression adds nothing to tracer uptake stimulated by insulin or exercise. Muscle maintains MGU under resting, exercise, and insulin-stimulated conditions despite a 50% decrease in GLUT4 abundance if excess HK II has not lowered phosphorylation resistance, while HK II overexpression raises fractional tracer uptake Vmax under exercise and insulin stimulation."
+    },
+    {
+      "id": "c110",
+      "hash": "6841a2946e00ada7",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Conceptual distinction between physiological necessity and flux control.",
+      "label": "STATEMENT",
+      "explanation": "Redistributing regulatory responsibility toward phosphorylation and away from transport does not imply that GLUT4 lacks a role in controlling MGU."
+    },
+    {
+      "id": "c111",
+      "hash": "2246425e29414bb6",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Central organizing mechanism of distributed muscle glucose uptake control.",
+      "label": "STATEMENT",
+      "explanation": "The movement of GLUT4 determines how regulatory responsibility is allocated across the three stages of MGU."
+    },
+    {
+      "id": "c112",
+      "hash": "70b6832f5a50cbe9",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Mechanistic principle of dynamic redistribution of metabolic control.",
+      "label": "STATEMENT",
+      "explanation": "Sensitive control of GLUT4 movement redistributes glucose uptake regulation away from transport toward delivery, phosphorylation, or both."
+    },
+    {
+      "id": "c113",
+      "hash": "e08754911ab37e24",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Experimental evidence of metabolic state-dependent control distribution.",
+      "label": "DATA",
+      "explanation": "HK II overexpression substantially affected MGU stimulated by insulin in mice receiving standard chow but had no effect in mice receiving a high-fat diet."
+    },
+    {
+      "id": "c114",
+      "hash": "20960149338b2aa0",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Functional localization of impaired glucose uptake within the distributed control model.",
+      "label": "DATA",
+      "explanation": "Countertransport measurements identified the extracellular compartment as the principal source of resistance to muscular glucose uptake in rats receiving a high-fat diet."
+    },
+    {
+      "id": "c115",
+      "hash": "2be4b67eac7cd3a5",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Pharmacological evidence of dissociation between glucose flux and intracellular signaling.",
+      "label": "DATA",
+      "explanation": "[Sildenafil] enhanced the Rg response to insulin in mice receiving a high-fat diet without enhancing muscular insulin signaling."
+    },
+    {
+      "id": "c116",
+      "hash": "9c27fb3ef2fec61c",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Therapeutic implication of the distributed control paradigm.",
+      "label": "STATEMENT",
+      "explanation": "[The sildenafil findings] support the proposed mechanism whereby PDE5 inhibition reduces insulin resistance by easing restrictions on glucose delivery."
+    },
+    {
+      "id": "c117",
+      "hash": "aa45d5bca796a979",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) First defining attribute of the paper's concluding glucoregulatory framework.",
+      "label": "STATEMENT",
+      "explanation": "Glucose regulation incorporates overlapping controls through several layers of regulatory responses."
+    },
+    {
+      "id": "c118",
+      "hash": "7eb99087c67b81a1",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Primary endocrine defense within the glucose homeostasis framework.",
+      "label": "STATEMENT",
+      "explanation": "Adjustments in glucagon and insulin release from pancreatic islets ordinarily protect against hypoglycemia."
+    },
+    {
+      "id": "c119",
+      "hash": "ce605abff24e4044",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Secondary regulatory defenses within the redundancy framework.",
+      "label": "STATEMENT",
+      "explanation": "If pancreatic regulation is insufficient, alternative mechanisms such as catecholamines, cortisol, growth hormone, and glucose autoregulation limit further reductions in circulating glucose."
+    },
+    {
+      "id": "c120",
+      "hash": "928f02b533c0c697",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Second defining attribute of the paper's concluding glucoregulatory framework.",
+      "label": "STATEMENT",
+      "explanation": "Regulatory control is shared."
+    },
+    {
+      "id": "c121",
+      "hash": "c25c1f7be32ded02",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Formal synthesis of the three-step muscle glucose uptake paradigm.",
+      "label": "DEFINITION",
+      "explanation": "Muscular glucose regulation is shared across delivery to muscle tissue, passage through cellular membranes, and phosphorylation within cells."
+    },
+    {
+      "id": "c122",
+      "hash": "25032bd14d65b83f",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Extension of distributed control beyond skeletal muscle.",
+      "label": "STATEMENT",
+      "explanation": "[The distributed MGU framework] incorporates broader regulatory contributions from nutritional factors, hepatic activity, and energy metabolism."
+    },
+    {
+      "id": "c123",
+      "hash": "79da25c3cc9dfb3d",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Systemic determinants of muscle substrate availability.",
+      "label": "STATEMENT",
+      "explanation": "Glucose availability through delivery depends on its concentration and regulation of the vasculature."
+    },
+    {
+      "id": "c124",
+      "hash": "412212d86c6bb31d",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Nutritional-state-dependent organization of systemic glucose supply.",
+      "label": "STATEMENT",
+      "explanation": "Circulating glucose levels are sustained by intestinal glucose supply after eating and hepatic glucose supply during the postabsorptive period."
+    },
+    {
+      "id": "c125",
+      "hash": "1503343ecca807da",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Interorgan extension of muscle glucose uptake control.",
+      "label": "STATEMENT",
+      "explanation": "By supplying glucose, [the intestine and liver] maintain its delivery and participate in regulating MGU."
+    },
+    {
+      "id": "c126",
+      "hash": "34068dd273f204f3",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Upstream control principle linking hepatic and muscular metabolism.",
+      "label": "STATEMENT",
+      "explanation": "During the postabsorptive period, hepatic glucose output rate is the regulator to which MGU responds most sensitively."
+    },
+    {
+      "id": "c127",
+      "hash": "8715e77f57d6b55a",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Physiological evidence against an exclusively transport-centered model.",
+      "label": "STATEMENT",
+      "explanation": "MGU decreases despite substantial muscular glucose permeability during extended physical activity or mildly elevated insulin levels."
+    },
+    {
+      "id": "c128",
+      "hash": "5579c0a506819d96",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Upstream physiological limitation of prolonged exercise metabolism.",
+      "label": "STATEMENT",
+      "explanation": "Extended physical activity leaves the liver without sufficient glycogen to maintain circulating glucose."
+    },
+    {
+      "id": "c129",
+      "hash": "7df126a271ae3b58",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Incorporation of hepatic regulatory factors into the distributed control framework.",
+      "label": "STATEMENT",
+      "explanation": "Regulators of hepatic glucose output, including insulin, glucagon, and nutritional conditions, participate in distributed regulation."
+    },
+    {
+      "id": "c130",
+      "hash": "0f9cca3e2392c3c8",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Downstream boundary of the distributed control paradigm.",
+      "label": "STATEMENT",
+      "explanation": "MGU regulation remains distributed beyond the stage of intracellular glucose phosphorylation."
+    },
+    {
+      "id": "c131",
+      "hash": "d8ba9060c0b231a4",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Mechanistic integration of intracellular metabolic pathways into distributed flux control.",
+      "label": "DEFINITION",
+      "explanation": "G6P-mediated feedback suppression of HK II allows metabolic pathways following phosphorylation, specifically glycogen synthesis and glycolysis, to participate in regulating glucose flux."
+    },
+    {
+      "id": "c132",
+      "hash": "4455478fdeba2c58",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Integrative principle connecting energy metabolism with substrate flux regulation.",
+      "label": "STATEMENT",
+      "explanation": "[G6P-mediated feedback inhibition of HK II] connects glucose flow with energy utilization and storage."
+    },
+    {
+      "id": "c133",
+      "hash": "41a8af6fe2d5aa1d",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Extension of the integrated physiological systems framework to physical activity.",
+      "label": "STATEMENT",
+      "explanation": "A potentially fundamental distinction between targeted treatments and exercise is that exercise produces health benefits through interactions among physiological systems."
+    },
+    {
+      "id": "u01",
+      "hash": "122b4dea6a2151de",
+      "pick_tag": null,
+      "pick_reason": "Relevant to systemic glucose production, but the sentence does not specify an exercise condition or establish a distinct principle.",
+      "label": "STATEMENT",
+      "explanation": "The kidney produces glucose but contributes relatively little in comparison with hepatic production."
+    },
+    {
+      "id": "u02",
+      "hash": "4fc04508776d6832",
+      "pick_tag": null,
+      "pick_reason": "Relevant to exercise physiology experimental design, but primarily describes model selection rather than physiological data.",
+      "label": "STATEMENT",
+      "explanation": "Dogs offer experimental advantages through accessible portal circulation carrying pancreatic blood to the liver, sufficient blood volume for repeated sampling across organs, and an ability to sustain prolonged physical activity."
+    },
+    {
+      "id": "u03",
+      "hash": "9e0c84cdc3ac83aa",
+      "pick_tag": null,
+      "pick_reason": "Relevant to exercise glucoregulation, but does not clearly identify an established principle or report an experimental finding.",
+      "label": "STATEMENT",
+      "explanation": "An additional mediator might promote hepatic glucose output, especially during exceptionally strenuous or extended physical activity."
+    },
+    {
+      "id": "u04",
+      "hash": "d6b828dc5af1be1a",
+      "pick_tag": null,
+      "pick_reason": "Relevant to the proposed regulatory framework, but its status as a principle established by the paper is uncertain.",
+      "label": "STATEMENT",
+      "explanation": "Hormones, neurotransmitters, locally acting paracrine signals, or metabolites that elevate liver AMP might participate in regulating hepatic glucose output."
+    },
+    {
+      "id": "u05",
+      "hash": "ac09c860c17c0092",
+      "pick_tag": null,
+      "pick_reason": "Relevant to glucose sensing, but its independent contribution to the paper's exercise-specific findings is uncertain.",
+      "label": "STATEMENT",
+      "explanation": "Glucose-sensitive locations occur within the brain, portal circulation, hepatic tissue, intestine, carotid sinus, and pancreas."
+    },
+    {
+      "id": "u06",
+      "hash": "44a47e1e05a947ef",
+      "pick_tag": null,
+      "pick_reason": "Introduces a hypothesis relevant to exercise glucoregulation, but does not independently report its experimental outcome.",
+      "label": "STATEMENT",
+      "explanation": "Carotid bodies or neighboring receptors may sense a signal associated with minor fluctuations in arterial glucose levels."
+    },
+    {
+      "id": "u07",
+      "hash": "5b2b8fc09884b47a",
+      "pick_tag": null,
+      "pick_reason": "Supports the distributed control framework, but may constitute background evidence rather than a principle established by this paper.",
+      "label": "STATEMENT",
+      "explanation": "Insulin resistance may accompany impaired muscular perfusion, reduced glucose passage across membranes, and diminished intracellular glucose phosphorylation capacity."
+    },
+    {
+      "id": "u08",
+      "hash": "5222f325de31554b",
+      "pick_tag": null,
+      "pick_reason": "Contains metabolic observations, but their direct relevance to exercise physiology and distributed glucose uptake control is uncertain.",
+      "label": "DATA",
+      "explanation": "Long-term sildenafil administration also produced additional effects, such as greater energy use and lower body mass."
+    },
+    {
+      "id": "u09",
+      "hash": "f0d7a8bfd02faa86",
+      "pick_tag": null,
+      "pick_reason": "Defines an experimental interpretive limitation rather than clearly establishing a physiological principle.",
+      "label": "DATA",
+      "explanation": "Although sildenafil enhances MGU under insulin-clamp conditions in mice receiving a high-fat diet, additional investigation is required to establish its complete mechanism."
+    },
+    {
+      "id": "u10",
+      "hash": "abac9754c13a2bec",
+      "pick_tag": null,
+      "pick_reason": "Relevant to exercise-associated metabolic benefits, but does not identify a specific physiological finding.",
+      "label": "STATEMENT",
+      "explanation": "Interventions targeting insulin resistance seek to reproduce a favorable physiological effect occurring naturally in people who engage in regular exercise."
+    },
+    {
+      "id": "u11",
+      "hash": "6bc3bfc267b35ea1",
+      "pick_tag": null,
+      "pick_reason": "Extends the integrated systems framework, but its independent status as an established principle is uncertain.",
+      "label": "STATEMENT",
+      "explanation": "[Interactions among physiological systems underlying exercise benefits] may explain the substantial effectiveness of physical activity in preventing disease."
+    },
+    {
+      "id": "u12",
+      "hash": "7a402b95ea2a2086",
+      "pick_tag": null,
+      "pick_reason": "Relevant to physical activity regulation, but its relationship to the paper's central metabolic control findings is uncertain.",
+      "label": "STATEMENT",
+      "explanation": "Neural circuits substantially regulate spontaneous movement, as they do feeding behavior."
+    }
+  ]
+}

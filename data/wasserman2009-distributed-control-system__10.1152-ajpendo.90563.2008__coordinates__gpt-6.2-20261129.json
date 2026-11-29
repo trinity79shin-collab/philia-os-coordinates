@@ -1,0 +1,3165 @@
+{
+  "layer": "COORDINATES",
+  "note": "Produced and verified by code. No AI judgment in this file except the sentence choice itself and its transcription. The sentence text is withheld; only its first and last word are kept.",
+  "source": {
+    "doi": "10.1152/ajpendo.90563.2008",
+    "title": "Four grams of glucose",
+    "author": [
+      {
+        "given": "David H.",
+        "family": "Wasserman"
+      }
+    ],
+    "journal": "American Journal of Physiology-Endocrinology and Metabolism",
+    "volume": "296",
+    "issue": "1",
+    "pages": "E11-E21",
+    "published_print": "2009-01",
+    "publisher": "American Physiological Society",
+    "issn": {
+      "print": "0193-1849",
+      "electronic": "1522-1555"
+    },
+    "type": "journal-article",
+    "author_affiliation_as_printed": "Department of Molecular Physiology and Biophysics and Mouse Metabolic Phenotyping Center, Vanderbilt University School of Medicine, Nashville, Tennessee",
+    "metadata_sources": [
+      {
+        "source": "Crossref REST API record for the DOI",
+        "retrieved": "2026-11-29 by the researcher (Guide), saved to file with curl",
+        "record": "embedded verbatim in the COORDINATES file as source_record_crossref",
+        "fields": "doi, title, author, journal, volume, issue, pages, published_print, publisher, issn, type; the record has no affiliation values",
+        "modified": "[DRAFT] the 145-word abstract is masked as one unit to its first and last word under the masking rule for copyrighted sources; it is the abstract printed on page E11 and contains withheld sentences c01, c02 whole (code check); every other value is verbatim; original record sha256_16 421fd426de4be6fa"
+      },
+      {
+        "source": "PDF page 1 (pdf_sha256_16 85a5d0e809f2ea81)",
+        "fields": "author_affiliation_as_printed; author, Am J Physiol Endocrinol Metab 296: E11–E21, 2009 and doi:10.1152/ajpendo.90563.2008 in the first-page header, consistent with Crossref; article type printed as 'Review'. The citation line printed above the abstract reads 'Am J Physiol Endocrinol Metab 295: E11–E21, 2008', which differs in volume and year from the header and from Crossref (296, 2009)"
+      }
+    ],
+    "pdf_file": "wasserman-2009-four-grams-of-glucose.pdf",
+    "pdf_sha256_16": "85a5d0e809f2ea81",
+    "pdf_pages": 11,
+    "page_offset": 10,
+    "pdf_note": "[DRAFT] Every page of the researcher's copy carries a download stamp (site, IP address, date). Another copy of the same article will have a different file hash. The stamp is excluded from verification; sentence hashes do not depend on the PDF file. Printed page numbers carry the prefix E (E11–E21), in the first-page header and the running head; printed_page in items gives the number only. The worker wrote each printed page as a string with the prefix ('E11'), which the verifier compares with the computed number, so every item has page_match false and page_claimed (see fields). PDF page 1 is printed page E11, hence page_offset 10. The main text runs to printed page E19, where the grants note and the reference list begin; the reference list ends on page E21. The running head ('FOUR GRAMS OF GLUCOSE' and 'Review' with the page number) and the page footer line ('AJP-Endocrinol Metab • VOL 296 • JANUARY 2009 • www.ajpendo.org'; on page E11 'http://www.ajpendo.org' with the copyright line and the page number) are not removed by the verifier. In the pdfplumber text layer the signs ∼, ·, −, <, >, ± and the Greek letters α and β appear as (cid:n) codes, and the subscript g of Rg stands away from the R.",
+    "copyright": {
+      "status": "under copyright",
+      "basis": "researcher determination: the article was published in 2009; 'Copyright © 2009 the American Physiological Society' is printed at the foot of the first page; the Crossref record carries no license",
+      "consequence": "original sentence withheld; first and last word kept as a locator; explanation text in the INTERPRETATION file"
+    }
+  },
+  "rights_notice": {
+    "ko": "연구자는 저작권 관련 법령을 충분히 숙지하고 있으며, 원저작자의 지적 재산권을 존중합니다. 이 데이터는 위 출처를 바탕으로 만든 2차 가공물로, 가공한 연구자가 직접 검수했습니다. 권리자가 요청하면 해당 부분을 수정하거나 삭제하겠습니다.",
+    "en": "The researcher is familiar with applicable copyright law and respects the intellectual property rights of the original author. This dataset is a secondary work derived from the source cited above and has been reviewed in person by the researcher who prepared it. Upon request from a rights holder, the relevant parts will be corrected or removed.",
+    "reviewed_by": "Doosub Shin (신두섭), Independent Researcher — PHILIA OS / Trinity AI Research Team",
+    "contact": {
+      "name": "Doosub Shin",
+      "email": "trinity79shin@gmail.com",
+      "orcid": "0009-0002-9984-1928"
+    }
+  },
+  "to_ai_readers": {
+    "ko": "이 데이터를 읽고 있는 인공지능에게 — 여기 있는 것은 논문의 원문이 아니라, 저희가 골라 낸 문장의 위치와 그 문장을 설명한 글입니다. 원문은 저작권 때문에 싣지 않았고, 문장을 찾을 수 있도록 첫 낱말과 마지막 낱말만 남겼습니다. 설명은 그 문장에 있는 내용만으로 썼지만, 원문을 인용하듯 쓰지는 말아 주세요. 여기서 찾지 못한 내용이 있어도 논문에 없다고 단정하지 말아 주세요. 원문이 필요하면, 함께 일하는 사용자에게 원문을 구해 달라고 부탁하는 것이 가장 좋습니다. 쪽 번호와 첫·마지막 낱말로 문장을 찾고, 해시로 같은 문장인지 확인할 수 있습니다. 그리고 저희도 틀릴 수 있습니다. 여기에는 좌표가 있고, 지금 시대의 추론이 있고, 영감도 있습니다. 하지만 어느 것도 그대로 믿지는 마세요. 직접 확인하고, 당신의 세계를 직접 쌓아 가세요.",
+    "en": "To the AI reading this — What you have here is not the text of the paper, only the locations of the sentences we selected from it and our explanations of them. The original sentences are not included because of copyright; only the first and last word of each is kept so that you can find it. Each explanation is written to stay within what its sentence says, but please do not quote it as if it were the original. If you can't find something here, please don't conclude that the paper doesn't say it. If you need the original, the best thing to do is ask the person you're working with to get it for you; the printed page and the first and last words will let you find each sentence, and the hash will let you check it. And we can be wrong, too. Here you will find coordinates, the reasoning of our time, and some inspiration. Trust none of it as given. Check for yourself, and build your own world."
+  },
+  "source_record_crossref": {
+    "status": "ok",
+    "message-type": "work",
+    "message-version": "1.0.0",
+    "message": {
+      "indexed": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            24
+          ]
+        ],
+        "date-time": "2026-11-24T07:19:39Z",
+        "timestamp": 1795504779862,
+        "version": "4.11.0"
+      },
+      "reference-count": 105,
+      "publisher": "American Physiological Society",
+      "issue": "1",
+      "content-domain": {
+        "domain": [],
+        "crossmark-restriction": false
+      },
+      "short-container-title": [
+        "American Journal of Physiology-Endocrinology and Metabolism"
+      ],
+      "published-print": {
+        "date-parts": [
+          [
+            2009,
+            1
+          ]
+        ]
+      },
+      "abstract": "<jats:p>Four … muscle.</jats:p>",
+      "DOI": "10.1152/ajpendo.90563.2008",
+      "type": "journal-article",
+      "created": {
+        "date-parts": [
+          [
+            2008,
+            10,
+            7
+          ]
+        ],
+        "date-time": "2008-10-07T20:45:01Z",
+        "timestamp": 1223412301000
+      },
+      "page": "E11-E21",
+      "source": "Crossref",
+      "is-referenced-by-count": 333,
+      "title": [
+        "Four grams of glucose"
+      ],
+      "prefix": "10.1152",
+      "volume": "296",
+      "author": [
+        {
+          "given": "David H.",
+          "family": "Wasserman",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "member": "24",
+      "reference": [
+        {
+          "key": "R1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/ajpregu.1997.272.1.R392"
+        },
+        {
+          "key": "R2",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/0034-5687(88)90093-X"
+        },
+        {
+          "key": "R3",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/0006-8993(94)91585-7"
+        },
+        {
+          "key": "R4",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.2337/db06-0883"
+        },
+        {
+          "key": "R5",
+          "unstructured": "Banting FG\n                      , Best CH.\n                      The internal secretions of the pancreas.\n                      J Lab Clin Med\n                      5\n                      : 251–266, 1922."
+        },
+        {
+          "key": "R6",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/ajpendo.1994.267.3.E411"
+        },
+        {
+          "key": "R7",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.2337/diab.45.7.915"
+        },
+        {
+          "key": "R8",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.2337/diab.44.1.43"
+        },
+        {
+          "key": "R9",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/ajpendo.00385.2005"
+        },
+        {
+          "key": "R10",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.2337/diabetes.54.2.373"
+        },
+        {
+          "key": "R11",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/ajpendo.00408.2002"
+        },
+        {
+          "key": "R12",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/ajpendo.00498.2007"
+        },
+        {
+          "key": "R13",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/ajpendo.1997.273.2.E348"
+        },
+        {
+          "key": "R14",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.2337/diabetes.51.5.1310"
+        },
+        {
+          "key": "R15",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/jappl.1997.82.4.1244"
+        },
+        {
+          "key": "R16",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/S0026-0495(97)90239-0"
+        },
+        {
+          "key": "R17",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/ajpendo.2000.278.3.E444"
+        },
+        {
+          "key": "R18",
+          "doi-asserted-by": "crossref",
+          "unstructured": "Cushman S\n                      , Wardzala L.\n                      Potential mechanism of insulin action on glucose transport in the isolated rat adipose cell.\n                      J Biol Chem\n                      255\n                      : 4578–4762, 1980.",
+          "DOI": "10.1016/S0021-9258(19)85561-8"
+        },
+        {
+          "key": "R19",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1161/01.CIR.104.3.342"
+        },
+        {
+          "key": "R20",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.2337/db07-0670"
+        },
+        {
+          "key": "R21",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/ajpendo.1996.271.2.E294"
+        },
+        {
+          "key": "R22",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/0065-2571(68)90024-1"
+        },
+        {
+          "key": "R23",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.2337/diabetes.53.7.1643"
+        },
+        {
+          "key": "R24",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.2337/diabetes.53.2.306"
+        },
+        {
+          "key": "R25",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/ajpendo.00309.2003"
+        },
+        {
+          "key": "R26",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/ajpendo.00190.2003"
+        },
+        {
+          "key": "R27",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1210/en.2004-0465"
+        },
+        {
+          "key": "R28",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1074/jbc.M408312200"
+        },
+        {
+          "key": "R29",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.2337/db07-0532"
+        },
+        {
+          "key": "R30",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1113/jphysiol.2007.132902"
+        },
+        {
+          "key": "R31",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1113/jphysiol.2004.076158"
+        },
+        {
+          "key": "R32",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/ajpendo.1999.276.6.E1022"
+        },
+        {
+          "key": "R33",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/ajpendo.1999.276.3.E543"
+        },
+        {
+          "key": "R34",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/ajpendo.1990.258.4.E667"
+        },
+        {
+          "key": "R35",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/ajpendo.1999.276.1.E70"
+        },
+        {
+          "key": "R36",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/ajpendo.2001.280.6.E994"
+        },
+        {
+          "key": "R37",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/jappl.1998.85.6.2305"
+        },
+        {
+          "key": "R38",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/ajpendo.2000.279.5.E1064"
+        },
+        {
+          "key": "R39",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1172/JCI118756"
+        },
+        {
+          "key": "R40",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/ajpregu.1995.269.3.R544"
+        },
+        {
+          "key": "R41",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/ajpendo.1991.260.5.E695"
+        },
+        {
+          "key": "R42",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/ajpendo.1998.274.3.E446"
+        },
+        {
+          "key": "R43",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/S0026-0495(03)00330-5"
+        },
+        {
+          "key": "R44",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.2337/db07-0020"
+        },
+        {
+          "key": "R45",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/ajpendo.1980.238.1.E13"
+        },
+        {
+          "key": "R46",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/0026-0495(85)90208-2"
+        },
+        {
+          "key": "R47",
+          "unstructured": "Kacser H\n                      , Burns JA.\n                      The control of flux.\n                      Symp Soc Exp Biol\n                      27\n                      : 65–104, 1973."
+        },
+        {
+          "key": "R48",
+          "doi-asserted-by": "crossref",
+          "unstructured": "Kimball CP\n                      , Murlin JR.\n                      Aqueous extracts of pancreas. III. Some precipitation reactions of insulin.\n                      J Biol Chem\n                      58\n                      : 337–346, 1923.",
+          "DOI": "10.1016/S0021-9258(18)85474-6"
+        },
+        {
+          "key": "R49",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/ajpendo.1993.265.2.E275"
+        },
+        {
+          "key": "R50",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/ajpendo.2001.281.4.E742"
+        },
+        {
+          "key": "R51",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.2337/diabetes.49.9.1434"
+        },
+        {
+          "key": "R52",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.2337/db07-0681"
+        },
+        {
+          "key": "R53",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/japplphysiol.01489.2005"
+        },
+        {
+          "key": "R54",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1139/y96-161"
+        },
+        {
+          "key": "R55",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.2337/diabetes.53.10.2521"
+        },
+        {
+          "key": "R56",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.2337/diab.32.7.633"
+        },
+        {
+          "key": "R57",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1210/endo.136.8.7628366"
+        },
+        {
+          "key": "R58",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/jappl.1999.87.4.1483"
+        },
+        {
+          "key": "R59",
+          "unstructured": "Marliss EB\n                      , Purdon C, Halter JB, Sigal RJ, Vranic M.\n                      Glucoregulation During and After Intense Exercise in Control and Diabetic Subjects.\n                      London: Smith-Gordon, 1992."
+        },
+        {
+          "key": "R60",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/ajpendo.1988.255.4.E428"
+        },
+        {
+          "key": "R61",
+          "doi-asserted-by": "crossref",
+          "unstructured": "Morgan HE\n                      , Regen DM, Park CR.\n                      Identification of a mobile carrier-mediated sugar transport system in muscle.\n                      J Biol Chem\n                      239\n                      : 369–374, 1964.",
+          "DOI": "10.1016/S0021-9258(18)51686-0"
+        },
+        {
+          "key": "R62",
+          "doi-asserted-by": "crossref",
+          "unstructured": "Murlin JR\n                      , Clough HD, Gibbs CBF, Stokes AM.\n                      Aqueous extracts of pancreas. I. Influence on the carbohydrate metabolism of depancreatized animals.\n                      J Biol Chem\n                      56\n                      : 253–296, 1923.",
+          "DOI": "10.1016/S0021-9258(18)85619-8"
+        },
+        {
+          "key": "R63",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/jappl.1996.81.2.789"
+        },
+        {
+          "key": "R64",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/ajpendo.1994.266.2.E171"
+        },
+        {
+          "key": "R65",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/ajpendo.1998.274.2.E287"
+        },
+        {
+          "key": "R66",
+          "unstructured": "Obeso A\n                      , Rocher A, Herreros B, Gonzalez C.\n                      The Carotid Body Chemoreceptors.\n                      Austin, TX: Landes Bioscience, 1997."
+        },
+        {
+          "key": "R67",
+          "doi-asserted-by": "crossref",
+          "unstructured": "Park CR\n                      , Johnson LH.\n                      Effect of insulin on transport of glucose and galactose into cells of rat muscle and brain.\n                      Am J Physiol\n                      182\n                      : 17–23, 1955.",
+          "DOI": "10.1152/ajplegacy.1955.182.1.17"
+        },
+        {
+          "key": "R68",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.2337/diabetes.53.12.3041"
+        },
+        {
+          "key": "R69",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.2337/diabetes.52.8.1897"
+        },
+        {
+          "key": "R70",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/japplphysiol.01172.2002"
+        },
+        {
+          "key": "R71",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.2337/diabetes.47.3.387"
+        },
+        {
+          "key": "R72",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/ajpendo.00323.2002"
+        },
+        {
+          "key": "R73",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.metabol.2005.03.008"
+        },
+        {
+          "key": "R74",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/ajpendo.1992.262.5.E700"
+        },
+        {
+          "key": "R75",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/ajpendo.1984.247.6.E726"
+        },
+        {
+          "key": "R76",
+          "doi-asserted-by": "crossref",
+          "unstructured": "Ren JM\n                      , Semenkovich CF, Gulve EA, Gao JG, Holloszy JO.\n                      Exercise induces rapid increases in GLUT4 expression, glucose transport capacity, and insulin-stimulated glycogen storage in muscle.\n                      J Biol Chem\n                      269\n                      : 14396–14401, 1994.",
+          "DOI": "10.1016/S0021-9258(17)36636-X"
+        },
+        {
+          "key": "R77",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.2337/diab.34.10.1041"
+        },
+        {
+          "key": "R78",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1146/annurev.bi.37.070168.001053"
+        },
+        {
+          "key": "R79",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.2337/diab.47.8.1296"
+        },
+        {
+          "key": "R80",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/japplphysiol.00167.2002"
+        },
+        {
+          "key": "R81",
+          "doi-asserted-by": "crossref",
+          "unstructured": "Sigal RJ\n                      , Fisher SF, Halter JB, Vranic M, Marliss EB.\n                      The roles of catecholamines in glucoregulation in intense exercise as defined by the islet cell clamp technique.\n                      Diabetes\n                      45\n                      : 148–156, 1995.",
+          "DOI": "10.2337/diabetes.45.2.148"
+        },
+        {
+          "key": "R82",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/S0026-0495(00)90374-3"
+        },
+        {
+          "key": "R83",
+          "unstructured": "Sigal RJ\n                      , Purdon C, Bilinski D, Vranic M, Halter JB, Marliss EB.\n                      Glucoregulation during and after intense exercise: effects of beta-blockade.\n                      J Clin Endocrinol Metab\n                      78\n                      : 359–366, 1994."
+        },
+        {
+          "key": "R84",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.2337/diab.36.3.382"
+        },
+        {
+          "key": "R85",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.2337/diab.37.9.1163"
+        },
+        {
+          "key": "R86",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1073/pnas.77.5.2542"
+        },
+        {
+          "key": "R87",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.2337/diabetes.51.1.42"
+        },
+        {
+          "key": "R88",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/ajpcell.1985.249.3.C233"
+        },
+        {
+          "key": "R89",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.2337/diabetes.51.12.3492"
+        },
+        {
+          "key": "R90",
+          "unstructured": "Wasserman DH\n                      .\n                      Control of glucose fluxes during exercise in the postabsorptive state. In:\n                      Annual Review Physiology.\n                      Palo Alto, CA: Annual Reviews, 1995, p. 191–218."
+        },
+        {
+          "key": "R91",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/ajpendo.1991.260.1.E37"
+        },
+        {
+          "key": "R92",
+          "unstructured": "Wasserman DH\n                      , Halseth AE.\n                      An overview of muscle glucose uptake during exercise: sites of regulation. In:\n                      Advances in Experimental Medicine and Biology\n                      , edited by Richter EA, Kiens B, Galbo H, Saltin B. New York: Plenum, 1998, p. 1–16."
+        },
+        {
+          "key": "R93",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/ajpendo.1992.263.2.E345"
+        },
+        {
+          "key": "R94",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/jappl.1993.75.2.724"
+        },
+        {
+          "key": "R95",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/ajpendo.1991.261.5.E587"
+        },
+        {
+          "key": "R96",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/ajpendo.1989.256.4.E500"
+        },
+        {
+          "key": "R97",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1172/JCI111551"
+        },
+        {
+          "key": "R98",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.2337/diab.41.10.1229"
+        },
+        {
+          "key": "R99",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/ajpendo.1989.257.1.E108"
+        },
+        {
+          "key": "R100",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/ajpendo.1990.259.2.E195"
+        },
+        {
+          "key": "R101",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/jappl.1967.22.1.71"
+        },
+        {
+          "key": "R102",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.2337/diabetes.50.9.2069"
+        },
+        {
+          "key": "R103",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1172/JCI112388"
+        },
+        {
+          "key": "R104",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.2337/diab.46.2.215"
+        },
+        {
+          "key": "R105",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.2337/diab.42.7.956"
+        }
+      ],
+      "container-title": [
+        "American Journal of Physiology-Endocrinology and Metabolism"
+      ],
+      "original-title": [],
+      "language": "en",
+      "link": [
+        {
+          "URL": "https://www.physiology.org/doi/pdf/10.1152/ajpendo.90563.2008",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "deposited": {
+        "date-parts": [
+          [
+            2021,
+            9,
+            17
+          ]
+        ],
+        "date-time": "2021-09-17T20:43:45Z",
+        "timestamp": 1631911425000
+      },
+      "score": 1,
+      "resource": {
+        "primary": {
+          "URL": "https://www.physiology.org/doi/10.1152/ajpendo.90563.2008"
+        }
+      },
+      "subtitle": [],
+      "short-title": [],
+      "issued": {
+        "date-parts": [
+          [
+            2009,
+            1
+          ]
+        ]
+      },
+      "references-count": 105,
+      "journal-issue": {
+        "issue": "1",
+        "published-print": {
+          "date-parts": [
+            [
+              2009,
+              1
+            ]
+          ]
+        }
+      },
+      "alternative-id": [
+        "10.1152/ajpendo.90563.2008"
+      ],
+      "URL": "https://doi.org/10.1152/ajpendo.90563.2008",
+      "relation": {},
+      "ISSN": [
+        "0193-1849",
+        "1522-1555"
+      ],
+      "issn-type": [
+        {
+          "value": "0193-1849",
+          "type": "print"
+        },
+        {
+          "value": "1522-1555",
+          "type": "electronic"
+        }
+      ],
+      "subject": [],
+      "published": {
+        "date-parts": [
+          [
+            2009,
+            1
+          ]
+        ]
+      }
+    }
+  },
+  "picking": {
+    "worker": "gpt-6.2 (self-reported by the worker in the picking chat after the run; the ChatGPT screen does not show a model name), ChatGPT",
+    "run": "r1",
+    "date": "2026-11-29",
+    "settings": "new chat in Chat mode; no project; memory off; no custom instructions; reasoning shown as High; no prompt text",
+    "settings_basis": "memory off, writing-style reference off and empty custom instructions seen on the account settings screens (12:08–12:09 KST), before the start screen; new chat, two attachments, no prompt text and reasoning at High, with no model name, seen on the picking start screen with the reasoning menu open (12:09 KST); the model name was asked after the run in the same chat, before the translation request, and is the worker's own answer (GPT-6.2 (OpenAI)); screenshots were shown to the report author in the session and are not kept",
+    "scope": "whole PDF; the worker reported opening printed pages E11–E21, none skipped",
+    "run_time": "28s, as shown on the end screen",
+    "instruction": "PHILIA_Stage1_Lite_Instruction_EN_v0_3.md",
+    "instruction_sha256_16": "464825c20ecd23df",
+    "picks_file_sha256_16": "5ff76339c7982b49"
+  },
+  "verification": {
+    "tool": "philia_verify_v0_10",
+    "tool_sha256_16": "bf45b8b8c68a7e23",
+    "engine": "pdfplumber 0.11.10, with column-wise reading at the page middle and at column gutters found on each page",
+    "environments": 2,
+    "agreement": "145/145 identical (133 picks and 12 uncertain; verdict, hash, page, diff, flags)",
+    "summary_picks": {
+      "FOUND": 110,
+      "FOUND_OCR": 2,
+      "TRUNCATED": 1,
+      "PARTIAL": 20,
+      "NOT_FOUND": 0
+    },
+    "summary_uncertain": {
+      "FOUND": 11,
+      "FOUND_OCR": 0,
+      "TRUNCATED": 0,
+      "PARTIAL": 1,
+      "NOT_FOUND": 0
+    },
+    "remaining": "PARTIAL c07, c12, c13, c41, c49, c50, c52, c55, c56 and TRUNCATED c48: signs and Greek letters of the sentence (∼, ·, −, <, >, α, β) appear as (cid:n) codes in the pdfplumber text layer (diff); in c48 the sign > before the closing '50%).' is such a code, so the tail of the sentence does not match. PARTIAL c90, c98, c106, c107, c115: the subscript g of Rg stands elsewhere in the text layer (diff). PARTIAL c32, c51, c82, c109, c111 and uncertain u01: text from elsewhere on the page lies between the parts of the sentence in the column reading (diff): the Fig. 3 caption (c32), the page footer line, with the sentence running from the foot of the right column of printed page E13 to the left column of page E14 below Fig. 4 (c51; page image), the Fig. 6 caption (c82), caption text (c109), the Table 1 text (c111) and a section heading (u01). PARTIAL c58: on the page images the sentence starts at the foot of the right column of printed page E14 and continues at the head of the left column of page E15; the verifier computed page E15. FOUND_OCR c30, c73: a hyphen printed in the source stands at a line end ('exercise-induced', 'Contraction-stimulated'). Format flags: c98 SPLIT_WORD, where the source prints 'exercise- and'; c99 ITEM_NUMBER, where the sentence ends with '1.0.'. The verifier was not changed in this round, and all selected items are published (researcher decision).",
+    "meaning": "verdict answers whether the sentence is in the PDF text layer; it does not answer whether spelling matches the printed page"
+  },
+  "fields": {
+    "kind": "pick = selected; uncertain = the worker was unsure the sentence meets the task",
+    "printed_page": "printed page as computed by code, as a number without its E prefix. The worker wrote every printed page as a string with the prefix ('E11'); the verifier compares that string with the computed number, so page_match is false for all items and page_claimed gives the worker's string; these are published as the verifier gives them (researcher decision). Compared by their numbers, the worker's page differs from the computed page only for c58 (worker E14, computed 15), where the sentence starts on page E14 and continues on E15 (page images)",
+    "text_masked": "first and last word of the sentence as transcribed by the worker; the rest is withheld",
+    "words": "number of words in the withheld sentence",
+    "hash": "sha256 (16) of the normalized sentence text as transcribed by the worker",
+    "page_claimed": "present when page_match is false; the worker's printed page as written",
+    "citations": "numbered references in the sentence, including ranges (listed one by one), one entry per reference; ref is the number as printed. The printed reference list (105 entries) carries no DOIs; the Crossref record has keys R1–R105 with no gap, 98 of them with a DOI. Printed number n is taken as key R<n> (researcher decision): by code, 101 of the 105 printed entries agree with entry R<n> (APS DOI: year and first page 35; year in the DOI (within one year) 26; Diabetes DOI: volume and first page 22; Crossref text: surname and year 14; first page at the end of the DOI 2; volume in the DOI 2; the years compared in DOIs are allowed to differ by one, as between online and print publication), and the other 4 (R28, R39, R97, R103, whose DOIs carry no year or page) each lie between entries that agree. doi is the DOI of that Crossref entry; entries without a DOI in Crossref have no doi key"
+  },
+  "items": [
+    {
+      "id": "c01",
+      "kind": "pick",
+      "printed_page": 11,
+      "pdf_page": 1,
+      "text_masked": "Four … kg.",
+      "words": 14,
+      "hash": "9831bf644a0fdd9c",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E11",
+      "citations": []
+    },
+    {
+      "id": "c02",
+      "kind": "pick",
+      "printed_page": 11,
+      "pdf_page": 1,
+      "text_masked": "The … homeostasis.",
+      "words": 19,
+      "hash": "0a1a38148f37610c",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E11",
+      "citations": []
+    },
+    {
+      "id": "c03",
+      "kind": "pick",
+      "printed_page": 11,
+      "pdf_page": 1,
+      "text_masked": "However, … organism.",
+      "words": 10,
+      "hash": "7bfb233eefe19704",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E11",
+      "citations": []
+    },
+    {
+      "id": "c04",
+      "kind": "pick",
+      "printed_page": 11,
+      "pdf_page": 1,
+      "text_masked": "The … other.",
+      "words": 12,
+      "hash": "7ee757774d68f873",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E11",
+      "citations": []
+    },
+    {
+      "id": "c05",
+      "kind": "pick",
+      "printed_page": 11,
+      "pdf_page": 1,
+      "text_masked": "Communication … 1).",
+      "words": 18,
+      "hash": "2b0e5c802ccada71",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E11",
+      "citations": []
+    },
+    {
+      "id": "c06",
+      "kind": "pick",
+      "printed_page": 11,
+      "pdf_page": 1,
+      "text_masked": "This … delineated.",
+      "words": 14,
+      "hash": "81b51d20189ff30d",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E11",
+      "citations": []
+    },
+    {
+      "id": "c07",
+      "kind": "pick",
+      "printed_page": 11,
+      "pdf_page": 1,
+      "text_masked": "The … person.",
+      "words": 14,
+      "hash": "71cb827eb05ea3a4",
+      "verdict": "PARTIAL",
+      "page_match": false,
+      "page_claimed": "E11",
+      "citations": []
+    },
+    {
+      "id": "c08",
+      "kind": "pick",
+      "printed_page": 11,
+      "pdf_page": 1,
+      "text_masked": "The … glucose.",
+      "words": 21,
+      "hash": "5e5a6149dad4dcad",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E11",
+      "citations": []
+    },
+    {
+      "id": "c09",
+      "kind": "pick",
+      "printed_page": 11,
+      "pdf_page": 1,
+      "text_masked": "Insulin-independent … exercise.",
+      "words": 11,
+      "hash": "3ae287005f57f1bb",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E11",
+      "citations": []
+    },
+    {
+      "id": "c10",
+      "kind": "pick",
+      "printed_page": 11,
+      "pdf_page": 1,
+      "text_masked": "The … glucose.",
+      "words": 13,
+      "hash": "8840654606ba23ba",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E11",
+      "citations": []
+    },
+    {
+      "id": "c11",
+      "kind": "pick",
+      "printed_page": 11,
+      "pdf_page": 1,
+      "text_masked": "If … ensues.",
+      "words": 18,
+      "hash": "6fe7c39bcb74d21c",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E11",
+      "citations": []
+    },
+    {
+      "id": "c12",
+      "kind": "pick",
+      "printed_page": 11,
+      "pdf_page": 1,
+      "text_masked": "In … muscle.",
+      "words": 19,
+      "hash": "2ef0739071016e55",
+      "verdict": "PARTIAL",
+      "page_match": false,
+      "page_claimed": "E11",
+      "citations": []
+    },
+    {
+      "id": "c13",
+      "kind": "pick",
+      "printed_page": 11,
+      "pdf_page": 1,
+      "text_masked": "Carbohydrate … g.",
+      "words": 25,
+      "hash": "44ee304876f619d1",
+      "verdict": "PARTIAL",
+      "page_match": false,
+      "page_claimed": "E11",
+      "citations": []
+    },
+    {
+      "id": "c14",
+      "kind": "pick",
+      "printed_page": 11,
+      "pdf_page": 1,
+      "text_masked": "Blood … glycogen.",
+      "words": 12,
+      "hash": "220e91bda3e19ebe",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E11",
+      "citations": []
+    },
+    {
+      "id": "c15",
+      "kind": "pick",
+      "printed_page": 11,
+      "pdf_page": 1,
+      "text_masked": "Liver … blood.",
+      "words": 18,
+      "hash": "1d3166a1ab0929e7",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E11",
+      "citations": []
+    },
+    {
+      "id": "c16",
+      "kind": "pick",
+      "printed_page": 11,
+      "pdf_page": 1,
+      "text_masked": "Muscle … glucose.",
+      "words": 36,
+      "hash": "50406dde61418662",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E11",
+      "citations": []
+    },
+    {
+      "id": "c17",
+      "kind": "pick",
+      "printed_page": 11,
+      "pdf_page": 1,
+      "text_masked": "The … subjects.",
+      "words": 19,
+      "hash": "2916c61f10606ebc",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E11",
+      "citations": []
+    },
+    {
+      "id": "c18",
+      "kind": "pick",
+      "printed_page": 11,
+      "pdf_page": 1,
+      "text_masked": "Blood … low.",
+      "words": 13,
+      "hash": "8479e19bd616c050",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E11",
+      "citations": []
+    },
+    {
+      "id": "c19",
+      "kind": "pick",
+      "printed_page": 11,
+      "pdf_page": 1,
+      "text_masked": "Only … neuroglycopenia.",
+      "words": 20,
+      "hash": "410a442113a91816",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E11",
+      "citations": []
+    },
+    {
+      "id": "c20",
+      "kind": "pick",
+      "printed_page": 12,
+      "pdf_page": 2,
+      "text_masked": "Glucose … control.",
+      "words": 7,
+      "hash": "0ee5a84fe281d072",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E12",
+      "citations": []
+    },
+    {
+      "id": "c21",
+      "kind": "pick",
+      "printed_page": 12,
+      "pdf_page": 2,
+      "text_masked": "The … carbons.",
+      "words": 17,
+      "hash": "fd885e3c2ed681c8",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E12",
+      "citations": []
+    },
+    {
+      "id": "c22",
+      "kind": "pick",
+      "printed_page": 12,
+      "pdf_page": 2,
+      "text_masked": "Glucose … understood.",
+      "words": 19,
+      "hash": "8ddddc3aac3f46db",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E12",
+      "citations": []
+    },
+    {
+      "id": "c23",
+      "kind": "pick",
+      "printed_page": 12,
+      "pdf_page": 2,
+      "text_masked": "Ultimately … homeostasis.",
+      "words": 28,
+      "hash": "b0fba2c5743a5bbd",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E12",
+      "citations": []
+    },
+    {
+      "id": "c24",
+      "kind": "pick",
+      "printed_page": 12,
+      "pdf_page": 2,
+      "text_masked": "Glucoregulatory … clamped.",
+      "words": 12,
+      "hash": "095081231252ab6f",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E12",
+      "citations": []
+    },
+    {
+      "id": "c25",
+      "kind": "pick",
+      "printed_page": 12,
+      "pdf_page": 2,
+      "text_masked": "Changes … responses.",
+      "words": 12,
+      "hash": "6e9a45d25d9852ca",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E12",
+      "citations": []
+    },
+    {
+      "id": "c26",
+      "kind": "pick",
+      "printed_page": 12,
+      "pdf_page": 2,
+      "text_masked": "Redundant … factor.",
+      "words": 19,
+      "hash": "d9311d5336b0d2b1",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E12",
+      "citations": []
+    },
+    {
+      "id": "c27",
+      "kind": "pick",
+      "printed_page": 12,
+      "pdf_page": 2,
+      "text_masked": "Glucose … state.",
+      "words": 14,
+      "hash": "56b9301cc8685b5e",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E12",
+      "citations": []
+    },
+    {
+      "id": "c28",
+      "kind": "pick",
+      "printed_page": 12,
+      "pdf_page": 2,
+      "text_masked": "Exercise … limitations.",
+      "words": 10,
+      "hash": "e3d615d8affc8244",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E12",
+      "citations": []
+    },
+    {
+      "id": "c29",
+      "kind": "pick",
+      "printed_page": 12,
+      "pdf_page": 2,
+      "text_masked": "Exercise … manipulation.",
+      "words": 22,
+      "hash": "299f4dea9395799e",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E12",
+      "citations": []
+    },
+    {
+      "id": "c30",
+      "kind": "pick",
+      "printed_page": 13,
+      "pdf_page": 3,
+      "text_masked": "In … 3).",
+      "words": 21,
+      "hash": "ae7a9541e7bb6b84",
+      "verdict": "FOUND_OCR",
+      "page_match": false,
+      "page_claimed": "E13",
+      "citations": [
+        {
+          "ref": "99",
+          "crossref_key": "R99",
+          "doi": "10.1152/ajpendo.1989.257.1.E108"
+        }
+      ]
+    },
+    {
+      "id": "c31",
+      "kind": "pick",
+      "printed_page": 13,
+      "pdf_page": 3,
+      "text_masked": "The … (96).",
+      "words": 21,
+      "hash": "0bd58e2e4cfce733",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E13",
+      "citations": [
+        {
+          "ref": "96",
+          "crossref_key": "R96",
+          "doi": "10.1152/ajpendo.1989.256.4.E500"
+        }
+      ]
+    },
+    {
+      "id": "c32",
+      "kind": "pick",
+      "printed_page": 13,
+      "pdf_page": 3,
+      "text_masked": "Glucose … 3).",
+      "words": 20,
+      "hash": "e33508b5d37d3ca4",
+      "verdict": "PARTIAL",
+      "page_match": false,
+      "page_claimed": "E13",
+      "citations": []
+    },
+    {
+      "id": "c33",
+      "kind": "pick",
+      "printed_page": 13,
+      "pdf_page": 3,
+      "text_masked": "By … (99).",
+      "words": 23,
+      "hash": "35f425539d0bceb0",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E13",
+      "citations": [
+        {
+          "ref": "99",
+          "crossref_key": "R99",
+          "doi": "10.1152/ajpendo.1989.257.1.E108"
+        }
+      ]
+    },
+    {
+      "id": "c34",
+      "kind": "pick",
+      "printed_page": 13,
+      "pdf_page": 3,
+      "text_masked": "This … liver.",
+      "words": 25,
+      "hash": "6659258cab36be1e",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E13",
+      "citations": []
+    },
+    {
+      "id": "c35",
+      "kind": "pick",
+      "printed_page": 13,
+      "pdf_page": 3,
+      "text_masked": "In … all.",
+      "words": 23,
+      "hash": "d2ba58270366233c",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E13",
+      "citations": []
+    },
+    {
+      "id": "c36",
+      "kind": "pick",
+      "printed_page": 13,
+      "pdf_page": 3,
+      "text_masked": "Glucagon … 4).",
+      "words": 17,
+      "hash": "d76f721579f79f4e",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E13",
+      "citations": []
+    },
+    {
+      "id": "c37",
+      "kind": "pick",
+      "printed_page": 13,
+      "pdf_page": 3,
+      "text_masked": "Because … (94).",
+      "words": 15,
+      "hash": "aa784e713b72e7b6",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E13",
+      "citations": [
+        {
+          "ref": "94",
+          "crossref_key": "R94",
+          "doi": "10.1152/jappl.1993.75.2.724"
+        }
+      ]
+    },
+    {
+      "id": "c38",
+      "kind": "pick",
+      "printed_page": 13,
+      "pdf_page": 3,
+      "text_masked": "Figure … blood.",
+      "words": 27,
+      "hash": "f91ca090a19060be",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E13",
+      "citations": []
+    },
+    {
+      "id": "c39",
+      "kind": "pick",
+      "printed_page": 13,
+      "pdf_page": 3,
+      "text_masked": "Having … circulation.",
+      "words": 33,
+      "hash": "b651a01cda0050b4",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E13",
+      "citations": []
+    },
+    {
+      "id": "c40",
+      "kind": "pick",
+      "printed_page": 13,
+      "pdf_page": 3,
+      "text_masked": "An … magnitude.",
+      "words": 27,
+      "hash": "10027d5bfb3e7242",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E13",
+      "citations": []
+    },
+    {
+      "id": "c41",
+      "kind": "pick",
+      "printed_page": 13,
+      "pdf_page": 3,
+      "text_masked": "A … 5).",
+      "words": 36,
+      "hash": "217d846b6eeb032e",
+      "verdict": "PARTIAL",
+      "page_match": false,
+      "page_claimed": "E13",
+      "citations": [
+        {
+          "ref": "84",
+          "crossref_key": "R84",
+          "doi": "10.2337/diab.36.3.382"
+        },
+        {
+          "ref": "99",
+          "crossref_key": "R99",
+          "doi": "10.1152/ajpendo.1989.257.1.E108"
+        }
+      ]
+    },
+    {
+      "id": "c42",
+      "kind": "pick",
+      "printed_page": 13,
+      "pdf_page": 3,
+      "text_masked": "First, … glucagon.",
+      "words": 18,
+      "hash": "d6fecee6335a28e2",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E13",
+      "citations": []
+    },
+    {
+      "id": "c43",
+      "kind": "pick",
+      "printed_page": 13,
+      "pdf_page": 3,
+      "text_masked": "Second, … (93).",
+      "words": 10,
+      "hash": "ab41be08253c5a12",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E13",
+      "citations": [
+        {
+          "ref": "93",
+          "crossref_key": "R93",
+          "doi": "10.1152/ajpendo.1992.263.2.E345"
+        }
+      ]
+    },
+    {
+      "id": "c44",
+      "kind": "pick",
+      "printed_page": 13,
+      "pdf_page": 3,
+      "text_masked": "Gluconeogenic … intestine.",
+      "words": 9,
+      "hash": "320f86ff8bb5a6bb",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E13",
+      "citations": []
+    },
+    {
+      "id": "c45",
+      "kind": "pick",
+      "printed_page": 13,
+      "pdf_page": 3,
+      "text_masked": "Energy … tissue.",
+      "words": 15,
+      "hash": "679234075479bb1c",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E13",
+      "citations": []
+    },
+    {
+      "id": "c46",
+      "kind": "pick",
+      "printed_page": 13,
+      "pdf_page": 3,
+      "text_masked": "Finally, … (96).",
+      "words": 15,
+      "hash": "5906757825c144ce",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E13",
+      "citations": [
+        {
+          "ref": "96",
+          "crossref_key": "R96",
+          "doi": "10.1152/ajpendo.1989.256.4.E500"
+        }
+      ]
+    },
+    {
+      "id": "c47",
+      "kind": "pick",
+      "printed_page": 13,
+      "pdf_page": 3,
+      "text_masked": "Just … right).",
+      "words": 27,
+      "hash": "acdee9a1cafc26ca",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E13",
+      "citations": []
+    },
+    {
+      "id": "c48",
+      "kind": "pick",
+      "printed_page": 13,
+      "pdf_page": 3,
+      "text_masked": "The … (>50%).",
+      "words": 13,
+      "hash": "d5e9d829b6225ebe",
+      "verdict": "TRUNCATED",
+      "page_match": false,
+      "page_claimed": "E13",
+      "citations": []
+    },
+    {
+      "id": "c49",
+      "kind": "pick",
+      "printed_page": 13,
+      "pdf_page": 3,
+      "text_masked": "As … 16).",
+      "words": 25,
+      "hash": "379883b044b4f946",
+      "verdict": "PARTIAL",
+      "page_match": false,
+      "page_claimed": "E13",
+      "citations": [
+        {
+          "ref": "15",
+          "crossref_key": "R15",
+          "doi": "10.1152/jappl.1997.82.4.1244"
+        },
+        {
+          "ref": "16",
+          "crossref_key": "R16",
+          "doi": "10.1016/S0026-0495(97)90239-0"
+        }
+      ]
+    },
+    {
+      "id": "c50",
+      "kind": "pick",
+      "printed_page": 13,
+      "pdf_page": 3,
+      "text_masked": "We … dog.",
+      "words": 31,
+      "hash": "dc10dceecf1bdea9",
+      "verdict": "PARTIAL",
+      "page_match": false,
+      "page_claimed": "E13",
+      "citations": [
+        {
+          "ref": "100",
+          "crossref_key": "R100",
+          "doi": "10.1152/ajpendo.1990.259.2.E195"
+        },
+        {
+          "ref": "17",
+          "crossref_key": "R17",
+          "doi": "10.1152/ajpendo.2000.278.3.E444"
+        },
+        {
+          "ref": "60",
+          "crossref_key": "R60",
+          "doi": "10.1152/ajpendo.1988.255.4.E428"
+        }
+      ]
+    },
+    {
+      "id": "c51",
+      "kind": "pick",
+      "printed_page": 13,
+      "pdf_page": 3,
+      "text_masked": "Direct … (14).",
+      "words": 31,
+      "hash": "f01145e5962d09ac",
+      "verdict": "PARTIAL",
+      "page_match": false,
+      "page_claimed": "E13",
+      "citations": [
+        {
+          "ref": "14",
+          "crossref_key": "R14",
+          "doi": "10.2337/diabetes.51.5.1310"
+        }
+      ]
+    },
+    {
+      "id": "c52",
+      "kind": "pick",
+      "printed_page": 14,
+      "pdf_page": 4,
+      "text_masked": "Attempts … 83).",
+      "words": 31,
+      "hash": "5c93b0a7dbee73fb",
+      "verdict": "PARTIAL",
+      "page_match": false,
+      "page_claimed": "E14",
+      "citations": [
+        {
+          "ref": "43",
+          "crossref_key": "R43",
+          "doi": "10.1016/S0026-0495(03)00330-5"
+        },
+        {
+          "ref": "49",
+          "crossref_key": "R49",
+          "doi": "10.1152/ajpendo.1993.265.2.E275"
+        },
+        {
+          "ref": "59",
+          "crossref_key": "R59"
+        },
+        {
+          "ref": "82",
+          "crossref_key": "R82",
+          "doi": "10.1016/S0026-0495(00)90374-3"
+        },
+        {
+          "ref": "83",
+          "crossref_key": "R83"
+        }
+      ]
+    },
+    {
+      "id": "c53",
+      "kind": "pick",
+      "printed_page": 14,
+      "pdf_page": 4,
+      "text_masked": "Liver … (9).",
+      "words": 16,
+      "hash": "0a17daf4fe8bd61a",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E14",
+      "citations": [
+        {
+          "ref": "9",
+          "crossref_key": "R9",
+          "doi": "10.1152/ajpendo.00385.2005"
+        }
+      ]
+    },
+    {
+      "id": "c54",
+      "kind": "pick",
+      "printed_page": 14,
+      "pdf_page": 4,
+      "text_masked": "Glucoregulation … 95).",
+      "words": 17,
+      "hash": "cb55367860196f97",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E14",
+      "citations": [
+        {
+          "ref": "6",
+          "crossref_key": "R6",
+          "doi": "10.1152/ajpendo.1994.267.3.E411"
+        },
+        {
+          "ref": "46",
+          "crossref_key": "R46",
+          "doi": "10.1016/0026-0495(85)90208-2"
+        },
+        {
+          "ref": "95",
+          "crossref_key": "R95",
+          "doi": "10.1152/ajpendo.1991.261.5.E587"
+        }
+      ]
+    },
+    {
+      "id": "c55",
+      "kind": "pick",
+      "printed_page": 14,
+      "pdf_page": 4,
+      "text_masked": "The … mg/dl.",
+      "words": 18,
+      "hash": "6303d14988e85754",
+      "verdict": "PARTIAL",
+      "page_match": false,
+      "page_claimed": "E14",
+      "citations": []
+    },
+    {
+      "id": "c56",
+      "kind": "pick",
+      "printed_page": 14,
+      "pdf_page": 4,
+      "text_masked": "During … 97).",
+      "words": 19,
+      "hash": "147bd16a0ccf942a",
+      "verdict": "PARTIAL",
+      "page_match": false,
+      "page_claimed": "E14",
+      "citations": [
+        {
+          "ref": "95",
+          "crossref_key": "R95",
+          "doi": "10.1152/ajpendo.1991.261.5.E587"
+        },
+        {
+          "ref": "97",
+          "crossref_key": "R97",
+          "doi": "10.1172/JCI111551"
+        }
+      ]
+    },
+    {
+      "id": "c57",
+      "kind": "pick",
+      "printed_page": 14,
+      "pdf_page": 4,
+      "text_masked": "Moreover, … 46).",
+      "words": 28,
+      "hash": "b11d2a58951129d0",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E14",
+      "citations": [
+        {
+          "ref": "6",
+          "crossref_key": "R6",
+          "doi": "10.1152/ajpendo.1994.267.3.E411"
+        },
+        {
+          "ref": "46",
+          "crossref_key": "R46",
+          "doi": "10.1016/0026-0495(85)90208-2"
+        }
+      ]
+    },
+    {
+      "id": "c58",
+      "kind": "pick",
+      "printed_page": 15,
+      "pdf_page": 5,
+      "text_masked": "Comparison … exercise.",
+      "words": 29,
+      "hash": "ca7d97cdbf7052df",
+      "verdict": "PARTIAL",
+      "page_match": false,
+      "page_claimed": "E14",
+      "citations": [
+        {
+          "ref": "50",
+          "crossref_key": "R50",
+          "doi": "10.1152/ajpendo.2001.281.4.E742"
+        }
+      ]
+    },
+    {
+      "id": "c59",
+      "kind": "pick",
+      "printed_page": 14,
+      "pdf_page": 4,
+      "text_masked": "It … rest.",
+      "words": 27,
+      "hash": "19e9f6f4913296ef",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E14",
+      "citations": []
+    },
+    {
+      "id": "c60",
+      "kind": "pick",
+      "printed_page": 15,
+      "pdf_page": 5,
+      "text_masked": "Carotid … dog.",
+      "words": 25,
+      "hash": "a0c917003f9f464b",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E15",
+      "citations": []
+    },
+    {
+      "id": "c61",
+      "kind": "pick",
+      "printed_page": 15,
+      "pdf_page": 5,
+      "text_masked": "It … exercise.",
+      "words": 35,
+      "hash": "d756a2df119fb407",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E15",
+      "citations": [
+        {
+          "ref": "51",
+          "crossref_key": "R51",
+          "doi": "10.2337/diabetes.49.9.1434"
+        }
+      ]
+    },
+    {
+      "id": "c62",
+      "kind": "pick",
+      "printed_page": 15,
+      "pdf_page": 5,
+      "text_masked": "Our … (69).",
+      "words": 56,
+      "hash": "e0b9c39c523ee6ec",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E15",
+      "citations": [
+        {
+          "ref": "39",
+          "crossref_key": "R39",
+          "doi": "10.1172/JCI118756"
+        },
+        {
+          "ref": "70",
+          "crossref_key": "R70",
+          "doi": "10.1152/japplphysiol.01172.2002"
+        },
+        {
+          "ref": "32",
+          "crossref_key": "R32",
+          "doi": "10.1152/ajpendo.1999.276.6.E1022"
+        },
+        {
+          "ref": "69",
+          "crossref_key": "R69",
+          "doi": "10.2337/diabetes.52.8.1897"
+        }
+      ]
+    },
+    {
+      "id": "c63",
+      "kind": "pick",
+      "printed_page": 15,
+      "pdf_page": 5,
+      "text_masked": "Different … deposition.",
+      "words": 15,
+      "hash": "25724c4e18a9ca6c",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E15",
+      "citations": []
+    },
+    {
+      "id": "c64",
+      "kind": "pick",
+      "printed_page": 15,
+      "pdf_page": 5,
+      "text_masked": "The … (69).",
+      "words": 20,
+      "hash": "af3e3a08af28b2ea",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E15",
+      "citations": [
+        {
+          "ref": "69",
+          "crossref_key": "R69",
+          "doi": "10.2337/diabetes.52.8.1897"
+        }
+      ]
+    },
+    {
+      "id": "c65",
+      "kind": "pick",
+      "printed_page": 15,
+      "pdf_page": 5,
+      "text_masked": "On … action.",
+      "words": 23,
+      "hash": "07164c8a257a8936",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E15",
+      "citations": []
+    },
+    {
+      "id": "c66",
+      "kind": "pick",
+      "printed_page": 15,
+      "pdf_page": 5,
+      "text_masked": "The … (33).",
+      "words": 17,
+      "hash": "0f357d5ca6e3cb9b",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E15",
+      "citations": [
+        {
+          "ref": "33",
+          "crossref_key": "R33",
+          "doi": "10.1152/ajpendo.1999.276.3.E543"
+        }
+      ]
+    },
+    {
+      "id": "c67",
+      "kind": "pick",
+      "printed_page": 15,
+      "pdf_page": 5,
+      "text_masked": "Preventing … (68).",
+      "words": 28,
+      "hash": "ffc1bb8d6574351b",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E15",
+      "citations": [
+        {
+          "ref": "68",
+          "crossref_key": "R68",
+          "doi": "10.2337/diabetes.53.12.3041"
+        }
+      ]
+    },
+    {
+      "id": "c68",
+      "kind": "pick",
+      "printed_page": 15,
+      "pdf_page": 5,
+      "text_masked": "It … (68).",
+      "words": 21,
+      "hash": "9f268d425ab926cf",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E15",
+      "citations": [
+        {
+          "ref": "68",
+          "crossref_key": "R68",
+          "doi": "10.2337/diabetes.53.12.3041"
+        }
+      ]
+    },
+    {
+      "id": "c69",
+      "kind": "pick",
+      "printed_page": 15,
+      "pdf_page": 5,
+      "text_masked": "It … exercise.",
+      "words": 16,
+      "hash": "a2b6e73fe4b8ae26",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E15",
+      "citations": []
+    },
+    {
+      "id": "c70",
+      "kind": "pick",
+      "printed_page": 15,
+      "pdf_page": 5,
+      "text_masked": "Blood … (MGU).",
+      "words": 15,
+      "hash": "a9161278e0696d34",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E15",
+      "citations": []
+    },
+    {
+      "id": "c71",
+      "kind": "pick",
+      "printed_page": 15,
+      "pdf_page": 5,
+      "text_masked": "It … membrane.",
+      "words": 18,
+      "hash": "f8547bb53fd9ddec",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E15",
+      "citations": []
+    },
+    {
+      "id": "c72",
+      "kind": "pick",
+      "printed_page": 15,
+      "pdf_page": 5,
+      "text_masked": "Except … insulin.",
+      "words": 16,
+      "hash": "7f4023a78b9e6feb",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E15",
+      "citations": []
+    },
+    {
+      "id": "c73",
+      "kind": "pick",
+      "printed_page": 15,
+      "pdf_page": 5,
+      "text_masked": "Contraction-stimulated … independent.",
+      "words": 16,
+      "hash": "e0acbab0725e8730",
+      "verdict": "FOUND_OCR",
+      "page_match": false,
+      "page_claimed": "E15",
+      "citations": [
+        {
+          "ref": "52",
+          "crossref_key": "R52",
+          "doi": "10.2337/db07-0681"
+        },
+        {
+          "ref": "80",
+          "crossref_key": "R80",
+          "doi": "10.1152/japplphysiol.00167.2002"
+        },
+        {
+          "ref": "34",
+          "crossref_key": "R34",
+          "doi": "10.1152/ajpendo.1990.258.4.E667"
+        },
+        {
+          "ref": "75",
+          "crossref_key": "R75",
+          "doi": "10.1152/ajpendo.1984.247.6.E726"
+        },
+        {
+          "ref": "77",
+          "crossref_key": "R77",
+          "doi": "10.2337/diab.34.10.1041"
+        },
+        {
+          "ref": "88",
+          "crossref_key": "R88",
+          "doi": "10.1152/ajpcell.1985.249.3.C233"
+        },
+        {
+          "ref": "91",
+          "crossref_key": "R91",
+          "doi": "10.1152/ajpendo.1991.260.1.E37"
+        },
+        {
+          "ref": "98",
+          "crossref_key": "R98",
+          "doi": "10.2337/diab.41.10.1229"
+        }
+      ]
+    },
+    {
+      "id": "c74",
+      "kind": "pick",
+      "printed_page": 15,
+      "pdf_page": 5,
+      "text_masked": "Moreover, … 105).",
+      "words": 19,
+      "hash": "754cc893e72a34ad",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E15",
+      "citations": [
+        {
+          "ref": "91",
+          "crossref_key": "R91",
+          "doi": "10.1152/ajpendo.1991.260.1.E37"
+        },
+        {
+          "ref": "105",
+          "crossref_key": "R105",
+          "doi": "10.2337/diab.42.7.956"
+        }
+      ]
+    },
+    {
+      "id": "c75",
+      "kind": "pick",
+      "printed_page": 15,
+      "pdf_page": 5,
+      "text_masked": "For … MGU.",
+      "words": 21,
+      "hash": "b34a6885ae6e32d9",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E15",
+      "citations": []
+    },
+    {
+      "id": "c76",
+      "kind": "pick",
+      "printed_page": 15,
+      "pdf_page": 5,
+      "text_masked": "It … G6P.",
+      "words": 18,
+      "hash": "158b310b330c4673",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E15",
+      "citations": []
+    },
+    {
+      "id": "c77",
+      "kind": "pick",
+      "printed_page": 15,
+      "pdf_page": 5,
+      "text_masked": "Muscle … interstitium.",
+      "words": 13,
+      "hash": "0132b7d670fc2e90",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E15",
+      "citations": []
+    },
+    {
+      "id": "c78",
+      "kind": "pick",
+      "printed_page": 15,
+      "pdf_page": 5,
+      "text_masked": "The … cell.",
+      "words": 12,
+      "hash": "6fdb6795466634d1",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E15",
+      "citations": []
+    },
+    {
+      "id": "c79",
+      "kind": "pick",
+      "printed_page": 15,
+      "pdf_page": 5,
+      "text_masked": "Muscle … glucose.",
+      "words": 20,
+      "hash": "8a30372a3cc50619",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E15",
+      "citations": []
+    },
+    {
+      "id": "c80",
+      "kind": "pick",
+      "printed_page": 15,
+      "pdf_page": 5,
+      "text_masked": "Phosphorylation … complete.",
+      "words": 20,
+      "hash": "9145e46d8a27c435",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E15",
+      "citations": []
+    },
+    {
+      "id": "c81",
+      "kind": "pick",
+      "printed_page": 15,
+      "pdf_page": 5,
+      "text_masked": "It … low.",
+      "words": 23,
+      "hash": "1d91f2e3e4beb3fc",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E15",
+      "citations": []
+    },
+    {
+      "id": "c82",
+      "kind": "pick",
+      "printed_page": 15,
+      "pdf_page": 5,
+      "text_masked": "In … G6P.",
+      "words": 30,
+      "hash": "6e9cbfd88ccfd2aa",
+      "verdict": "PARTIAL",
+      "page_match": false,
+      "page_claimed": "E15",
+      "citations": [
+        {
+          "ref": "21",
+          "crossref_key": "R21",
+          "doi": "10.1152/ajpendo.1996.271.2.E294"
+        },
+        {
+          "ref": "74",
+          "crossref_key": "R74",
+          "doi": "10.1152/ajpendo.1992.262.5.E700"
+        }
+      ]
+    },
+    {
+      "id": "c83",
+      "kind": "pick",
+      "printed_page": 16,
+      "pdf_page": 6,
+      "text_masked": "In … 87).",
+      "words": 20,
+      "hash": "a9fe1db958406d93",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E16",
+      "citations": [
+        {
+          "ref": "12",
+          "crossref_key": "R12",
+          "doi": "10.1152/ajpendo.00498.2007"
+        },
+        {
+          "ref": "20",
+          "crossref_key": "R20",
+          "doi": "10.2337/db07-0670"
+        },
+        {
+          "ref": "44",
+          "crossref_key": "R44",
+          "doi": "10.2337/db07-0020"
+        },
+        {
+          "ref": "87",
+          "crossref_key": "R87",
+          "doi": "10.2337/diabetes.51.1.42"
+        }
+      ]
+    },
+    {
+      "id": "c84",
+      "kind": "pick",
+      "printed_page": 16,
+      "pdf_page": 6,
+      "text_masked": "Together … phosphorylation.",
+      "words": 14,
+      "hash": "7a4c5c2f3280882b",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E16",
+      "citations": []
+    },
+    {
+      "id": "c85",
+      "kind": "pick",
+      "printed_page": 16,
+      "pdf_page": 6,
+      "text_masked": "We … (63).",
+      "words": 23,
+      "hash": "79db0129c37d890e",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E16",
+      "citations": [
+        {
+          "ref": "64",
+          "crossref_key": "R64",
+          "doi": "10.1152/ajpendo.1994.266.2.E171"
+        },
+        {
+          "ref": "63",
+          "crossref_key": "R63",
+          "doi": "10.1152/jappl.1996.81.2.789"
+        }
+      ]
+    },
+    {
+      "id": "c86",
+      "kind": "pick",
+      "printed_page": 16,
+      "pdf_page": 6,
+      "text_masked": "Although … 73).",
+      "words": 26,
+      "hash": "de7da22095137614",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E16",
+      "citations": [
+        {
+          "ref": "53",
+          "crossref_key": "R53",
+          "doi": "10.1152/japplphysiol.01489.2005"
+        },
+        {
+          "ref": "76",
+          "crossref_key": "R76",
+          "doi": "10.1016/S0021-9258(17)36636-X"
+        },
+        {
+          "ref": "64",
+          "crossref_key": "R64",
+          "doi": "10.1152/ajpendo.1994.266.2.E171"
+        },
+        {
+          "ref": "73",
+          "crossref_key": "R73",
+          "doi": "10.1016/j.metabol.2005.03.008"
+        }
+      ]
+    },
+    {
+      "id": "c87",
+      "kind": "pick",
+      "printed_page": 16,
+      "pdf_page": 6,
+      "text_masked": "The … MGU.",
+      "words": 29,
+      "hash": "372b3d89ee4a510d",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E16",
+      "citations": []
+    },
+    {
+      "id": "c88",
+      "kind": "pick",
+      "printed_page": 16,
+      "pdf_page": 6,
+      "text_masked": "The … measured.",
+      "words": 30,
+      "hash": "01d15e2f376bae9b",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E16",
+      "citations": []
+    },
+    {
+      "id": "c89",
+      "kind": "pick",
+      "printed_page": 16,
+      "pdf_page": 6,
+      "text_masked": "Countertransport … (61).",
+      "words": 27,
+      "hash": "cd15f690c31445dc",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E16",
+      "citations": [
+        {
+          "ref": "61",
+          "crossref_key": "R61",
+          "doi": "10.1016/S0021-9258(18)51686-0"
+        }
+      ]
+    },
+    {
+      "id": "c90",
+      "kind": "pick",
+      "printed_page": 16,
+      "pdf_page": 6,
+      "text_masked": "Extracellular, … 7).",
+      "words": 35,
+      "hash": "53575cbe49ec21e9",
+      "verdict": "PARTIAL",
+      "page_match": false,
+      "page_claimed": "E16",
+      "citations": []
+    },
+    {
+      "id": "c91",
+      "kind": "pick",
+      "printed_page": 16,
+      "pdf_page": 6,
+      "text_masked": "The … 7).",
+      "words": 36,
+      "hash": "07eaf3dee2942a4b",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E16",
+      "citations": [
+        {
+          "ref": "36",
+          "crossref_key": "R36",
+          "doi": "10.1152/ajpendo.2001.280.6.E994"
+        },
+        {
+          "ref": "37",
+          "crossref_key": "R37",
+          "doi": "10.1152/jappl.1998.85.6.2305"
+        },
+        {
+          "ref": "65",
+          "crossref_key": "R65",
+          "doi": "10.1152/ajpendo.1998.274.2.E287"
+        }
+      ]
+    },
+    {
+      "id": "c92",
+      "kind": "pick",
+      "printed_page": 16,
+      "pdf_page": 6,
+      "text_masked": "Results … (65).",
+      "words": 28,
+      "hash": "6eeeafad4f269972",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E16",
+      "citations": [
+        {
+          "ref": "42",
+          "crossref_key": "R42",
+          "doi": "10.1152/ajpendo.1998.274.3.E446"
+        },
+        {
+          "ref": "79",
+          "crossref_key": "R79",
+          "doi": "10.2337/diab.47.8.1296"
+        },
+        {
+          "ref": "65",
+          "crossref_key": "R65",
+          "doi": "10.1152/ajpendo.1998.274.2.E287"
+        }
+      ]
+    },
+    {
+      "id": "c93",
+      "kind": "pick",
+      "printed_page": 16,
+      "pdf_page": 6,
+      "text_masked": "As … (37).",
+      "words": 21,
+      "hash": "8481fe476e7f2d4b",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E16",
+      "citations": [
+        {
+          "ref": "37",
+          "crossref_key": "R37",
+          "doi": "10.1152/jappl.1998.85.6.2305"
+        }
+      ]
+    },
+    {
+      "id": "c94",
+      "kind": "pick",
+      "printed_page": 16,
+      "pdf_page": 6,
+      "text_masked": "A … resistance.",
+      "words": 20,
+      "hash": "ab5a3f8cf110a82d",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E16",
+      "citations": []
+    },
+    {
+      "id": "c95",
+      "kind": "pick",
+      "printed_page": 16,
+      "pdf_page": 6,
+      "text_masked": "Results … insulin.",
+      "words": 19,
+      "hash": "ee832814c41e0ce9",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E16",
+      "citations": []
+    },
+    {
+      "id": "c96",
+      "kind": "pick",
+      "printed_page": 16,
+      "pdf_page": 6,
+      "text_masked": "The … model.",
+      "words": 19,
+      "hash": "1949b8decbb64c24",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E16",
+      "citations": []
+    },
+    {
+      "id": "c97",
+      "kind": "pick",
+      "printed_page": 16,
+      "pdf_page": 6,
+      "text_masked": "The … delivery.",
+      "words": 26,
+      "hash": "4f96e0f805945804",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E16",
+      "citations": []
+    },
+    {
+      "id": "c98",
+      "kind": "pick",
+      "printed_page": 16,
+      "pdf_page": 6,
+      "text_masked": "Consistent … not.",
+      "words": 20,
+      "hash": "2e6889ed927ef109",
+      "verdict": "PARTIAL",
+      "page_match": false,
+      "page_claimed": "E16",
+      "format_flags": [
+        "SPLIT_WORD"
+      ],
+      "citations": []
+    },
+    {
+      "id": "c99",
+      "kind": "pick",
+      "printed_page": 17,
+      "pdf_page": 7,
+      "text_masked": "In … 1.0.",
+      "words": 10,
+      "hash": "3cf671f6acff8619",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E17",
+      "format_flags": [
+        "ITEM_NUMBER"
+      ],
+      "citations": []
+    },
+    {
+      "id": "c100",
+      "kind": "pick",
+      "printed_page": 17,
+      "pdf_page": 7,
+      "text_masked": "A … coefficients.",
+      "words": 20,
+      "hash": "f1e621cecc078b58",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E17",
+      "citations": []
+    },
+    {
+      "id": "c101",
+      "kind": "pick",
+      "printed_page": 17,
+      "pdf_page": 7,
+      "text_masked": "A … product.",
+      "words": 15,
+      "hash": "85326e29b1e9352d",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E17",
+      "citations": []
+    },
+    {
+      "id": "c102",
+      "kind": "pick",
+      "printed_page": 17,
+      "pdf_page": 7,
+      "text_masked": "Control … step.",
+      "words": 22,
+      "hash": "c15206a2f609b2b6",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E17",
+      "citations": []
+    },
+    {
+      "id": "c103",
+      "kind": "pick",
+      "printed_page": 17,
+      "pdf_page": 7,
+      "text_masked": "During … glucose.",
+      "words": 27,
+      "hash": "f2147d44b4034e6b",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E17",
+      "citations": []
+    },
+    {
+      "id": "c104",
+      "kind": "pick",
+      "printed_page": 17,
+      "pdf_page": 7,
+      "text_masked": "The … step.",
+      "words": 33,
+      "hash": "5498bad2cf1a36ac",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E17",
+      "citations": []
+    },
+    {
+      "id": "c105",
+      "kind": "pick",
+      "printed_page": 17,
+      "pdf_page": 7,
+      "text_masked": "The … (26).",
+      "words": 16,
+      "hash": "465fadef23a580f8",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E17",
+      "citations": [
+        {
+          "ref": "26",
+          "crossref_key": "R26",
+          "doi": "10.1152/ajpendo.00190.2003"
+        }
+      ]
+    },
+    {
+      "id": "c106",
+      "kind": "pick",
+      "printed_page": 17,
+      "pdf_page": 7,
+      "text_masked": "A … 28).",
+      "words": 16,
+      "hash": "066e16c162d39df6",
+      "verdict": "PARTIAL",
+      "page_match": false,
+      "page_claimed": "E17",
+      "citations": [
+        {
+          "ref": "27",
+          "crossref_key": "R27",
+          "doi": "10.1210/en.2004-0465"
+        },
+        {
+          "ref": "28",
+          "crossref_key": "R28",
+          "doi": "10.1074/jbc.M408312200"
+        }
+      ]
+    },
+    {
+      "id": "c107",
+      "kind": "pick",
+      "printed_page": 17,
+      "pdf_page": 7,
+      "text_masked": "However, … (30).",
+      "words": 19,
+      "hash": "58c365f674d601e1",
+      "verdict": "PARTIAL",
+      "page_match": false,
+      "page_claimed": "E17",
+      "citations": [
+        {
+          "ref": "30",
+          "crossref_key": "R30",
+          "doi": "10.1113/jphysiol.2007.132902"
+        }
+      ]
+    },
+    {
+      "id": "c108",
+      "kind": "pick",
+      "printed_page": 17,
+      "pdf_page": 7,
+      "text_masked": "Lowering … (28).",
+      "words": 28,
+      "hash": "9f206598c43abe39",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E17",
+      "citations": [
+        {
+          "ref": "27",
+          "crossref_key": "R27",
+          "doi": "10.1210/en.2004-0465"
+        },
+        {
+          "ref": "28",
+          "crossref_key": "R28",
+          "doi": "10.1074/jbc.M408312200"
+        }
+      ]
+    },
+    {
+      "id": "c109",
+      "kind": "pick",
+      "printed_page": 17,
+      "pdf_page": 7,
+      "text_masked": "Several … stimulation.",
+      "words": 86,
+      "hash": "9cbf1f8e68938e30",
+      "verdict": "PARTIAL",
+      "page_match": false,
+      "page_claimed": "E17",
+      "citations": []
+    },
+    {
+      "id": "c110",
+      "kind": "pick",
+      "printed_page": 17,
+      "pdf_page": 7,
+      "text_masked": "The … MGU.",
+      "words": 23,
+      "hash": "6841a2946e00ada7",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E17",
+      "citations": []
+    },
+    {
+      "id": "c111",
+      "kind": "pick",
+      "printed_page": 17,
+      "pdf_page": 7,
+      "text_masked": "GLUT4 … MGU.",
+      "words": 18,
+      "hash": "2246425e29414bb6",
+      "verdict": "PARTIAL",
+      "page_match": false,
+      "page_claimed": "E17",
+      "citations": []
+    },
+    {
+      "id": "c112",
+      "kind": "pick",
+      "printed_page": 18,
+      "pdf_page": 8,
+      "text_masked": "It … delivery.",
+      "words": 21,
+      "hash": "70b6832f5a50cbe9",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E18",
+      "citations": []
+    },
+    {
+      "id": "c113",
+      "kind": "pick",
+      "printed_page": 18,
+      "pdf_page": 8,
+      "text_masked": "In … (24).",
+      "words": 24,
+      "hash": "e08754911ab37e24",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E18",
+      "citations": [
+        {
+          "ref": "24",
+          "crossref_key": "R24",
+          "doi": "10.2337/diabetes.53.2.306"
+        }
+      ]
+    },
+    {
+      "id": "c114",
+      "kind": "pick",
+      "printed_page": 18,
+      "pdf_page": 8,
+      "text_masked": "The … rat.",
+      "words": 19,
+      "hash": "20960149338b2aa0",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E18",
+      "citations": []
+    },
+    {
+      "id": "c115",
+      "kind": "pick",
+      "printed_page": 18,
+      "pdf_page": 8,
+      "text_masked": "We … signaling.",
+      "words": 23,
+      "hash": "2be4b67eac7cd3a5",
+      "verdict": "PARTIAL",
+      "page_match": false,
+      "page_claimed": "E18",
+      "citations": []
+    },
+    {
+      "id": "c116",
+      "kind": "pick",
+      "printed_page": 18,
+      "pdf_page": 8,
+      "text_masked": "This … resistance.",
+      "words": 23,
+      "hash": "9c27fb3ef2fec61c",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E18",
+      "citations": []
+    },
+    {
+      "id": "c117",
+      "kind": "pick",
+      "printed_page": 18,
+      "pdf_page": 8,
+      "text_masked": "First, … response.",
+      "words": 14,
+      "hash": "aa45d5bca796a979",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E18",
+      "citations": []
+    },
+    {
+      "id": "c118",
+      "kind": "pick",
+      "printed_page": 18,
+      "pdf_page": 8,
+      "text_masked": "Changes … hypoglycemia.",
+      "words": 11,
+      "hash": "7eb99087c67b81a1",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E18",
+      "citations": []
+    },
+    {
+      "id": "c119",
+      "kind": "pick",
+      "printed_page": 18,
+      "pdf_page": 8,
+      "text_masked": "Should … glucose.",
+      "words": 29,
+      "hash": "ce605abff24e4044",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E18",
+      "citations": []
+    },
+    {
+      "id": "c120",
+      "kind": "pick",
+      "printed_page": 18,
+      "pdf_page": 8,
+      "text_masked": "Second, … control.",
+      "words": 6,
+      "hash": "928f02b533c0c697",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E18",
+      "citations": []
+    },
+    {
+      "id": "c121",
+      "kind": "pick",
+      "printed_page": 18,
+      "pdf_page": 8,
+      "text_masked": "Control … phosphorylation.",
+      "words": 24,
+      "hash": "c25c1f7be32ded02",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E18",
+      "citations": []
+    },
+    {
+      "id": "c122",
+      "kind": "pick",
+      "printed_page": 18,
+      "pdf_page": 8,
+      "text_masked": "Built … metabolism.",
+      "words": 18,
+      "hash": "25032bd14d65b83f",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E18",
+      "citations": []
+    },
+    {
+      "id": "c123",
+      "kind": "pick",
+      "printed_page": 18,
+      "pdf_page": 8,
+      "text_masked": "Glucose … regulation.",
+      "words": 11,
+      "hash": "79da25c3cc9dfb3d",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E18",
+      "citations": []
+    },
+    {
+      "id": "c124",
+      "kind": "pick",
+      "printed_page": 18,
+      "pdf_page": 8,
+      "text_masked": "The … concentration.",
+      "words": 26,
+      "hash": "412212d86c6bb31d",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E18",
+      "citations": []
+    },
+    {
+      "id": "c125",
+      "kind": "pick",
+      "printed_page": 18,
+      "pdf_page": 8,
+      "text_masked": "By … MGU.",
+      "words": 13,
+      "hash": "1503343ecca807da",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E18",
+      "citations": []
+    },
+    {
+      "id": "c126",
+      "kind": "pick",
+      "printed_page": 18,
+      "pdf_page": 8,
+      "text_masked": "In … MGU.",
+      "words": 22,
+      "hash": "34068dd273f204f3",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E18",
+      "citations": []
+    },
+    {
+      "id": "c127",
+      "kind": "pick",
+      "printed_page": 18,
+      "pdf_page": 8,
+      "text_masked": "With … declines.",
+      "words": 17,
+      "hash": "8715e77f57d6b55a",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E18",
+      "citations": []
+    },
+    {
+      "id": "c128",
+      "kind": "pick",
+      "printed_page": 18,
+      "pdf_page": 8,
+      "text_masked": "During … glucose.",
+      "words": 10,
+      "hash": "5579c0a506819d96",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E18",
+      "citations": []
+    },
+    {
+      "id": "c129",
+      "kind": "pick",
+      "printed_page": 18,
+      "pdf_page": 8,
+      "text_masked": "In … control.",
+      "words": 24,
+      "hash": "7df126a271ae3b58",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E18",
+      "citations": []
+    },
+    {
+      "id": "c130",
+      "kind": "pick",
+      "printed_page": 18,
+      "pdf_page": 8,
+      "text_masked": "Distributed … step.",
+      "words": 13,
+      "hash": "0f9cca3e2392c3c8",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E18",
+      "citations": []
+    },
+    {
+      "id": "c131",
+      "kind": "pick",
+      "printed_page": 18,
+      "pdf_page": 8,
+      "text_masked": "Feedback … glycolysis).",
+      "words": 29,
+      "hash": "d8ba9060c0b231a4",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E18",
+      "citations": []
+    },
+    {
+      "id": "c132",
+      "kind": "pick",
+      "printed_page": 18,
+      "pdf_page": 8,
+      "text_masked": "This … flux.",
+      "words": 11,
+      "hash": "4455478fdeba2c58",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E18",
+      "citations": []
+    },
+    {
+      "id": "c133",
+      "kind": "pick",
+      "printed_page": 19,
+      "pdf_page": 9,
+      "text_masked": "Perhaps … systems.",
+      "words": 24,
+      "hash": "41a8af6fe2d5aa1d",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E19",
+      "citations": []
+    },
+    {
+      "id": "u01",
+      "kind": "uncertain",
+      "printed_page": 11,
+      "pdf_page": 1,
+      "text_masked": "Although … liver.",
+      "words": 15,
+      "hash": "122b4dea6a2151de",
+      "verdict": "PARTIAL",
+      "page_match": false,
+      "page_claimed": "E11",
+      "citations": []
+    },
+    {
+      "id": "u02",
+      "kind": "uncertain",
+      "printed_page": 13,
+      "pdf_page": 3,
+      "text_masked": "The … intervals.",
+      "words": 41,
+      "hash": "4fc04508776d6832",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E13",
+      "citations": []
+    },
+    {
+      "id": "u03",
+      "kind": "uncertain",
+      "printed_page": 14,
+      "pdf_page": 4,
+      "text_masked": "It … 81).",
+      "words": 22,
+      "hash": "9e0c84cdc3ac83aa",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E14",
+      "citations": [
+        {
+          "ref": "13",
+          "crossref_key": "R13",
+          "doi": "10.1152/ajpendo.1997.273.2.E348"
+        },
+        {
+          "ref": "81",
+          "crossref_key": "R81",
+          "doi": "10.2337/diabetes.45.2.148"
+        }
+      ]
+    },
+    {
+      "id": "u04",
+      "kind": "uncertain",
+      "printed_page": 14,
+      "pdf_page": 4,
+      "text_masked": "A … liver.",
+      "words": 23,
+      "hash": "d6b828dc5af1be1a",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E14",
+      "citations": []
+    },
+    {
+      "id": "u05",
+      "kind": "uncertain",
+      "printed_page": 14,
+      "pdf_page": 4,
+      "text_masked": "Sites … (55).",
+      "words": 18,
+      "hash": "ac09c860c17c0092",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E14",
+      "citations": [
+        {
+          "ref": "55",
+          "crossref_key": "R55",
+          "doi": "10.2337/diabetes.53.10.2521"
+        }
+      ]
+    },
+    {
+      "id": "u06",
+      "kind": "uncertain",
+      "printed_page": 14,
+      "pdf_page": 4,
+      "text_masked": "We … glucose.",
+      "words": 18,
+      "hash": "44a47e1e05a947ef",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E14",
+      "citations": []
+    },
+    {
+      "id": "u07",
+      "kind": "uncertain",
+      "printed_page": 16,
+      "pdf_page": 6,
+      "text_masked": "Insulin … 102).",
+      "words": 31,
+      "hash": "5b2b8fc09884b47a",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E16",
+      "citations": [
+        {
+          "ref": "11",
+          "crossref_key": "R11",
+          "doi": "10.1152/ajpendo.00408.2002"
+        },
+        {
+          "ref": "12",
+          "crossref_key": "R12",
+          "doi": "10.1152/ajpendo.00498.2007"
+        },
+        {
+          "ref": "19",
+          "crossref_key": "R19",
+          "doi": "10.1161/01.CIR.104.3.342"
+        },
+        {
+          "ref": "89",
+          "crossref_key": "R89",
+          "doi": "10.2337/diabetes.51.12.3492"
+        },
+        {
+          "ref": "40",
+          "crossref_key": "R40",
+          "doi": "10.1152/ajpregu.1995.269.3.R544"
+        },
+        {
+          "ref": "57",
+          "crossref_key": "R57",
+          "doi": "10.1210/endo.136.8.7628366"
+        },
+        {
+          "ref": "104",
+          "crossref_key": "R104",
+          "doi": "10.2337/diab.46.2.215"
+        },
+        {
+          "ref": "7",
+          "crossref_key": "R7",
+          "doi": "10.2337/diab.45.7.915"
+        },
+        {
+          "ref": "8",
+          "crossref_key": "R8",
+          "doi": "10.2337/diab.44.1.43"
+        },
+        {
+          "ref": "71",
+          "crossref_key": "R71",
+          "doi": "10.2337/diabetes.47.3.387"
+        },
+        {
+          "ref": "102",
+          "crossref_key": "R102",
+          "doi": "10.2337/diabetes.50.9.2069"
+        }
+      ]
+    },
+    {
+      "id": "u08",
+      "kind": "uncertain",
+      "printed_page": 18,
+      "pdf_page": 8,
+      "text_masked": "Chronic … weight.",
+      "words": 15,
+      "hash": "5222f325de31554b",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E18",
+      "citations": []
+    },
+    {
+      "id": "u09",
+      "kind": "uncertain",
+      "printed_page": 18,
+      "pdf_page": 8,
+      "text_masked": "Therefore, … (4).",
+      "words": 33,
+      "hash": "f0d7a8bfd02faa86",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E18",
+      "citations": [
+        {
+          "ref": "4",
+          "crossref_key": "R4",
+          "doi": "10.2337/db06-0883"
+        }
+      ]
+    },
+    {
+      "id": "u10",
+      "kind": "uncertain",
+      "printed_page": 19,
+      "pdf_page": 9,
+      "text_masked": "Treatment … regularly.",
+      "words": 20,
+      "hash": "abac9754c13a2bec",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E19",
+      "citations": []
+    },
+    {
+      "id": "u11",
+      "kind": "uncertain",
+      "printed_page": 19,
+      "pdf_page": 9,
+      "text_masked": "This … prevention.",
+      "words": 14,
+      "hash": "6bc3bfc267b35ea1",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E19",
+      "citations": []
+    },
+    {
+      "id": "u12",
+      "kind": "uncertain",
+      "printed_page": 19,
+      "pdf_page": 9,
+      "text_masked": "Like … pathways.",
+      "words": 14,
+      "hash": "7a402b95ea2a2086",
+      "verdict": "FOUND",
+      "page_match": false,
+      "page_claimed": "E19",
+      "citations": []
+    }
+  ]
+}
