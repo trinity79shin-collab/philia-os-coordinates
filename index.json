@@ -540,6 +540,34 @@
           "bytes": 46298
         }
       }
+    },
+    {
+      "doi": "10.1152/ajpendo.90563.2008",
+      "title": "Four grams of glucose",
+      "author": "David H. Wasserman",
+      "published_print": "2009-01",
+      "worker": "gpt-6.2",
+      "run_date": "2026-11-29",
+      "items": 145,
+      "pdf_sha256_16": "85a5d0e809f2ea81",
+      "copyright": "under copyright: sentence text withheld (first and last word kept); explanations in the interpretation file",
+      "floor": 3,
+      "connects": [
+        "10.1152/advan.00107.2015",
+        "10.1152/ajpregu.00396.2018"
+      ],
+      "files": {
+        "coordinates": {
+          "path": "data/wasserman2009-distributed-control-system__10.1152-ajpendo.90563.2008__coordinates__gpt-6.2-20261129.json",
+          "sha256": "87e523c6f5570cecb82289c45d3616ea8d21f28ee7565a153aa71de0c08ffb9a",
+          "bytes": 88264
+        },
+        "interpretation": {
+          "path": "data/wasserman2009-distributed-control-system__10.1152-ajpendo.90563.2008__interpretation__gpt-6.2-20261129.json",
+          "sha256": "3becd359742e7dc8b4da31ef660a36340741aa946a983b04dc62f30e6cb375ae",
+          "bytes": 73097
+        }
+      }
     }
   ],
   "file_naming": "<author+year>-<keyword>__<DOI with / as ->__<layer>__<worker>-<run date>.json",
