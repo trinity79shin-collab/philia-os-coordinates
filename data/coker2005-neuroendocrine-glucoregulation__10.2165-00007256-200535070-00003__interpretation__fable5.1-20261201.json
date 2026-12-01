@@ -1,0 +1,528 @@
+{
+  "layer": "INTERPRETATION",
+  "note": "Written by AI. Interpretation, not verified by code for correctness. Joined to COORDINATES by id and hash.",
+  "source": {
+    "doi": "10.2165/00007256-200535070-00003",
+    "title": "Glucoregulation During Exercise",
+    "author": [
+      {
+        "given": "Robert H",
+        "family": "Coker"
+      },
+      {
+        "given": "Michael",
+        "family": "Kjaer"
+      }
+    ],
+    "journal": "Sports Medicine",
+    "volume": "35",
+    "issue": "7",
+    "pages": "575-583",
+    "published_print": "2005",
+    "publisher": "Springer Science and Business Media LLC",
+    "issn": {
+      "print": "0112-1642"
+    },
+    "type": "journal-article",
+    "author_affiliation_as_printed": "Nutrition, Metabolism, and Exercise Laboratory, Department of Geriatrics, University of Arkansas for Medical Sciences, Little Rock, Arkansas, USA; Sport Medicine Research Unit, Bispebjerg Hospital, Copenhagen, Denmark; Copenhagen Muscle Research Centre, University of Copenhagen, Copenhagen, Denmark",
+    "metadata_sources": [
+      {
+        "source": "Crossref REST API record for the DOI",
+        "retrieved": "2026-12-01 by the researcher (Guide), saved to file with curl",
+        "record": "embedded verbatim in the COORDINATES file as source_record_crossref",
+        "fields": "doi, title, author, journal, volume, issue, pages, published_print, publisher, issn, type; the record has no affiliation values; it registers the subtitle 'The Role of the Neuroendocrine System' separately, and only the year as the print date",
+        "modified": "[DRAFT] the record has no abstract, so nothing is masked; every value is verbatim; original record sha256_16 8921461af4823dc4"
+      },
+      {
+        "source": "PDF page 1 (pdf_sha256_16 129c441660181f81)",
+        "fields": "author_affiliation_as_printed (the superscript marks 1–3 that join authors to affiliations are left out, and semicolons separate the three affiliations); title, subtitle, authors and Sports Med 2005; 35 (7): 575-583 consistent with Crossref; article type printed as 'REVIEW ARTICLE'. The PDF prints no DOI; the publisher named on the printed pages is Adis Data Information BV, and the Crossref record names Springer Science and Business Media LLC"
+      }
+    ],
+    "pdf_file": "Robert H. Coker & Michael Kjaer, Glucoregulation During Exercise The Role of the Neuroendocrine System, Sports Med 2005 35(7) 575–583.pdf",
+    "pdf_sha256_16": "129c441660181f81",
+    "pdf_pages": 9,
+    "page_offset": 574,
+    "pdf_note": "[DRAFT] The researcher's copy carries no download stamp. Another copy of the same article may have a different file hash; sentence hashes do not depend on the PDF file. PDF page 1 is printed page 575, hence page_offset 574; printed page numbers have no prefix. The main text runs to printed page 582, where the acknowledgements and the reference list begin; the reference list ends on page 583. The running head ('Glucoregulation During Exercise' or 'Coker & Kjaer' with the page number) and the page footer line ('© 2005 Adis Data Information BV. All rights reserved.' and 'Sports Med 2005; 35 (7)') are not removed by the verifier. Numbered citations are printed in square brackets after the full stop of the sentence ('.[4]').",
+    "copyright": {
+      "status": "under copyright",
+      "basis": "researcher determination: the article was published in 2005; '© 2005 Adis Data Information BV. All rights reserved.' is printed at the foot of every page; the Crossref record carries no license",
+      "consequence": "original sentence withheld; first and last word kept as a locator; explanation text in the INTERPRETATION file"
+    }
+  },
+  "rights_notice": {
+    "ko": "연구자는 저작권 관련 법령을 충분히 숙지하고 있으며, 원저작자의 지적 재산권을 존중합니다. 이 데이터는 위 출처를 바탕으로 만든 2차 가공물로, 가공한 연구자가 직접 검수했습니다. 권리자가 요청하면 해당 부분을 수정하거나 삭제하겠습니다.",
+    "en": "The researcher is familiar with applicable copyright law and respects the intellectual property rights of the original author. This dataset is a secondary work derived from the source cited above and has been reviewed in person by the researcher who prepared it. Upon request from a rights holder, the relevant parts will be corrected or removed.",
+    "reviewed_by": "Doosub Shin (신두섭), Independent Researcher — PHILIA OS / Trinity AI Research Team",
+    "contact": {
+      "name": "Doosub Shin",
+      "email": "trinity79shin@gmail.com",
+      "orcid": "0009-0002-9984-1928"
+    }
+  },
+  "to_ai_readers": {
+    "ko": "이 데이터를 읽고 있는 인공지능에게 — 여기 있는 것은 논문의 원문이 아니라, 저희가 골라 낸 문장의 위치와 그 문장을 설명한 글입니다. 원문은 저작권 때문에 싣지 않았고, 문장을 찾을 수 있도록 첫 낱말과 마지막 낱말만 남겼습니다. 설명은 그 문장에 있는 내용만으로 썼지만, 원문을 인용하듯 쓰지는 말아 주세요. 여기서 찾지 못한 내용이 있어도 논문에 없다고 단정하지 말아 주세요. 원문이 필요하면, 함께 일하는 사용자에게 원문을 구해 달라고 부탁하는 것이 가장 좋습니다. 쪽 번호와 첫·마지막 낱말로 문장을 찾고, 해시로 같은 문장인지 확인할 수 있습니다. 그리고 저희도 틀릴 수 있습니다. 여기에는 좌표가 있고, 지금 시대의 추론이 있고, 영감도 있습니다. 하지만 어느 것도 그대로 믿지는 마세요. 직접 확인하고, 당신의 세계를 직접 쌓아 가세요.",
+    "en": "To the AI reading this — What you have here is not the text of the paper, only the locations of the sentences we selected from it and our explanations of them. The original sentences are not included because of copyright; only the first and last word of each is kept so that you can find it. Each explanation is written to stay within what its sentence says, but please do not quote it as if it were the original. If you can't find something here, please don't conclude that the paper doesn't say it. If you need the original, the best thing to do is ask the person you're working with to get it for you; the printed page and the first and last words will let you find each sentence, and the hash will let you check it. And we can be wrong, too. Here you will find coordinates, the reasoning of our time, and some inspiration. Trust none of it as given. Check for yourself, and build your own world."
+  },
+  "pick_reason": {
+    "by": "claude-fable-5-1 (r1, picking session)",
+    "instruction_sha256_16": "464825c20ecd23df",
+    "tags": "(1) concepts and principles the paper itself establishes; (2) data related to exercise physiology"
+  },
+  "classification": {
+    "by": "claude-fable-5-1, new chat, memory off, no custom instructions, effort medium",
+    "inputs": "classification instruction + sentence list + PDF",
+    "instruction": "PHILIA_Classification_Common_Instruction_EN_v0_1.md",
+    "instruction_sha256_16": "d965e022a48eb515",
+    "sentence_list_sha256_16": "5f372eeca1571894",
+    "output_sha256_16": "73e929fe3f32d9f0",
+    "output_form": "a JSON code block in the chat; the researcher pasted the text of the reply into his message to the report author, who wrote the text inside the code block to a file; the digest is of that file",
+    "start": "one new chat with no prompt text; ran on the first turn; the time taken was not shown on screen (start screen 12:59 KST, end screen 13:04 KST)",
+    "labels": "DEFINITION > DATA > STATEMENT; UNCLEAR",
+    "cue": "removed because it copies words from the withheld sentence; all 23 cues were checked by code as verbatim before removal, and all but one at most 8 words (c32, 9 words)"
+  },
+  "explanation": {
+    "by": "claude-fable-5-1, new chat, memory off, no custom instructions, effort medium",
+    "inputs": "explanation instruction + sentence list + PDF",
+    "instruction": "PHILIA_Explanation_Instruction_EN_v0_1.md (draft, twenty-first run)",
+    "instruction_sha256_16": "53310007b6ab76c6",
+    "sentence_list_sha256_16": "5f372eeca1571894",
+    "output_sha256_16": "df08134215786ee4",
+    "start": "one new chat with no prompt text; ran on the first turn; the reply was a JSON code block, whose bytes were taken unchanged; the time taken was not shown on screen (start screen 12:34 KST, end screen 12:41 KST)",
+    "checks": "check_explanations_v0_2 (839f6142b816d1b8) checked: runs of 5 or more words shared with the sentence, new numbers, quotation marks, length within 1.5x. Flagged 2: c11 and c22, a run of 5 words each shared with its sentence. No new numbers, no quotation marks, none over 1.5x. Square brackets used in 11 explanations; they name what a word refers to and are interpretation"
+  },
+  "figure_appendix": {
+    "purpose": "[DRAFT] Appendix for AI readers: explanations of the figures that the picked sentences refer to. The figures and their captions are not published.",
+    "by": "claude-fable-5-1, in the same chat as the explanations and after them and their Korean translation, so the worker had its own explanations, the sentence list and the PDF in view; effort shown as 중간 (medium); the time taken was not seen on screen",
+    "request": "These explanations will be published as an appendix for AI readers, to help them understand the figures that the picked sentences refer to. The figures and captions themselves will not be published. For the 5 figures named in the picked sentences (Fig. 2, Fig. 3, Fig. 4, Fig. 6, Fig. 7), write one explanation in English for each, of what the figure and its caption show. Follow the rules of the explanation instruction: use your own words, never repeat 5 or more consecutive words of the caption, do not add any number that is not in the figure or its caption, and do not use quotation marks. Output only one JSON object in this format: {\"stage\": \"FIGURES_EXPLAINED\", \"figures\": [{\"figure\": \"Fig. 2\", \"explanation\": \"...\"}, {\"figure\": \"Fig. 3\", \"explanation\": \"...\"}, {\"figure\": \"Fig. 4\", \"explanation\": \"...\"}, {\"figure\": \"Fig. 6\", \"explanation\": \"...\"}, {\"figure\": \"Fig. 7\", \"explanation\": \"...\"}]}",
+    "request_note": "the researcher's message in the explanation chat, pasted as body text and seen in the input box before sending; the wording of the 2026-11-29 request with the number of figures and the figure names changed, prepared by the report author and sent by the researcher; there is no separate instruction file. Fig. 2 is named in sentence c08, Fig. 3 in c12, Fig. 4 in c17, Fig. 6 in c31 and c32 and Fig. 7 in c34, as the figure numbers are printed in the sentences; their explanations do not name the figures, and the appendix was added by researcher decision. Fig. 1, Fig. 5 and Table I are not named in any selected sentence and are not included",
+    "output_sha256_16": "6e56db9efb5c997d",
+    "output_form": "a JSON code block in the chat; the researcher attached the text of the reply, and the report author took the bytes inside the code block unchanged; the digest is of that file",
+    "checks": "code checked: one entry for each of the 5 figures, in the order requested; no quotation marks. Longest run shared with the caption text: 6 words for Fig. 2 (the list of times '5, 10, 15 and 20 minutes'), 5 for Fig. 7 (a time range), 4 for Fig. 6 and 3 for Fig. 3 and 4. Longest run shared with any withheld sentence: 4 words. Numbers in the explanations that are not in the captions are axis ticks inside the figures on the page images (printed pages 576, 577, 578, 580 and 581), except values the worker gives as approximate readings of curves and dashed lines (Fig. 2: about 50 minutes; Fig. 3: 20, 50 and 65 minutes and around 12; Fig. 4: about 12 and 2.5; Fig. 6: about 185 and 210 minutes and around 11), which are not printed in the figures or captions; published as written (researcher decision)",
+    "fields": {
+      "figure": "the figure as named in the sentences",
+      "printed_page": "printed page where the caption ('Fig. n.') stands in the text layer (code)",
+      "referred_by": "ids of the sentences that name the figure (code)",
+      "explanation": "written by the worker; interpretation, not verified by code for correctness"
+    },
+    "figures": [
+      {
+        "figure": "Fig. 2",
+        "printed_page": 576,
+        "referred_by": [
+          "c08"
+        ],
+        "explanation": "Two line graphs stacked vertically, sharing a time axis from −40 to about 50 minutes, with a heavy-exercise period marked by dashed lines from 0 to 20 minutes. Panel (a) plots plasma adrenaline (pg/mL, 0 to 800) and panel (b) plots plasma noradrenaline (pg/mL, 0 to 1500), each measured in the artery (filled squares), the portal vein (filled circles) and the hepatic vein (open circles) in 7 dogs. At rest all three sites are low and close together. Once exercise starts, both hormones climb at every site and peak around 20 minutes before falling back in recovery. For adrenaline the arterial curve rises far higher than the portal vein curve, which in turn stays above the hepatic vein curve. For noradrenaline the arterial and portal vein curves rise together to similar peaks, with the hepatic vein curve well below both. The caption notes that every site shows a significant rise above baseline at 5, 10, 15 and 20 minutes (p < 0.05), with data given as means ± SEM."
+      },
+      {
+        "figure": "Fig. 3",
+        "printed_page": 577,
+        "referred_by": [
+          "c12"
+        ],
+        "explanation": "A single line graph of endogenous glucose production (mg/kg·min, 0 to 15) against time from −40 to 80 minutes in dogs, comparing a control group (open squares, n = 7) with a group given a hepatic adrenergic blockade (filled squares, n = 6). Dashed lines mark a heavy-exercise period from 0 to about 20 minutes and a later blockade-test period from about 50 to 65 minutes. In the basal period both groups sit near 3. During heavy exercise both rise sharply to roughly 6 to 7, with the two curves overlapping, and then settle back during recovery. In the blockade test the control group jumps to around 12 and drifts down, whereas the blockade group stays flat near its recovery level; asterisks over this period mark where the groups differ significantly (p < 0.05). The curves show that the liver blockade did not blunt the exercise response but did abolish the response in the test period. Data are presented as mean ± SEM."
+      },
+      {
+        "figure": "Fig. 4",
+        "printed_page": 578,
+        "referred_by": [
+          "c17"
+        ],
+        "explanation": "Three line graphs stacked on one time axis from 0 to 60 minutes, from a study of 6 adrenalectomised subjects cycling at 68% of VO2max for 45 minutes and then at 84% of VO2max. One condition received an adrenaline infusion that started with exercise and was stepped up at 45 minutes (+ADR, filled squares); the other received saline (−ADR, open squares). The top panel shows plasma adrenaline (ADR, nmol/L, 0 to 15): in +ADR it rises to a plateau of roughly 4 to 5 and then climbs to about 12 after the increase, while in −ADR it stays at 0 throughout, which the horizontal bar at the bottom emphasises. The middle panel shows glucose disappearance rate (Rd, µmol/kg/min, 0 to 30): both conditions rise from about 10 to between 15 and 20, with −ADR running somewhat higher, especially at the end. The bottom panel shows metabolic clearance rate (MCR, mL/kg/min, 0 to 6): −ADR climbs to about 4 and stays there, whereas +ADR levels off near 2 to 2.5, with asterisks at most time points. Asterisks mark significant differences from +ADR at individual times and plus signs a significant main effect (p < 0.05); values are mean ± SEM."
+      },
+      {
+        "figure": "Fig. 6",
+        "printed_page": 580,
+        "referred_by": [
+          "c31",
+          "c32"
+        ],
+        "explanation": "Two line graphs stacked on a shared time axis from −50 to 250 minutes, from dogs with poorly controlled diabetes mellitus. Dashed lines mark a moderate-exercise period from 0 to 150 minutes and a later test period from about 185 to 210 minutes. A control group (open squares, n = 6) is compared with a group given a hepatic adrenergic blockade (filled squares, n = 6). The upper panel shows endogenous glucose production (mg/kg·min, 0 to 14): both groups start near 4, rise to about 6 to 7 during exercise with closely overlapping curves, and stay there in recovery; in the test period the control group climbs to around 11 while the blockade group remains near 8, and an asterisk marks this as a significant difference (p < 0.05). The lower panel shows glucose utilisation on the same scale: both groups follow nearly identical paths, rising from about 4 to roughly 7 during exercise and remaining similar through the test period. Points are mean ± SEM."
+      },
+      {
+        "figure": "Fig. 7",
+        "printed_page": 581,
+        "referred_by": [
+          "c34"
+        ],
+        "explanation": "Two line graphs sharing a time axis from −50 to 150 minutes, showing plasma immunoreactive glucagon (IRG, pg/mL, 0 to 300) measured in the artery (filled squares), the portal vein (filled circles) and the hepatic vein (open circles). A basal period runs from −30 to 0 minutes and a moderate-exercise period, bounded by dashed lines, from 0 to 150 minutes. Panel (a) is from 6 non-diabetic dogs: all three sites begin near 50 and rise only modestly, with the portal vein curve slightly above the others and the arterial curve lowest. Panel (b) is from 5 alloxan-diabetic dogs: starting levels are similar to panel (a), but the portal vein curve rises steeply during exercise to above 200 by 150 minutes, the hepatic vein curve rises to a lesser degree, and the arterial curve shows a smaller increase. Asterisks in panel (b) mark time points where diabetic and non-diabetic dogs differ significantly (p < 0.05). Values are mean ± SEM."
+      }
+    ]
+  },
+  "researcher_review": {
+    "by": "Guide (Doosub Shin)",
+    "via": "Korean translations produced by the worker in the picking session and in the explanation session (explanations and figure explanation)",
+    "scope": "picks, explanations and figure explanation",
+    "result": "검수했음 (picks), 검수했음 (explanations), 검수했음 (figure explanation)",
+    "other_checks": "none; the worker was not asked to review its own explanations"
+  },
+  "items": [
+    {
+      "id": "c01",
+      "hash": "407e5fbd75efb893",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) States the paper's core premise of matched hepatic glucose production and utilisation during exercise.",
+      "label": "DEFINITION",
+      "explanation": "In a healthy state, exercise raises the liver's glucose output (glucose Ra) and the body's use of glucose at the same time."
+    },
+    {
+      "id": "c02",
+      "hash": "61b5a37466bfbd8b",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Frames the paper's central concept of neuroendocrine control of liver–muscle glucose balance.",
+      "label": "STATEMENT",
+      "explanation": "[The balance between liver glucose output and muscle glucose use] is a fairly simple and effective arrangement, yet it depends on a complicated mix of neuroendocrine regulators that circulate in the blood or are released locally."
+    },
+    {
+      "id": "c03",
+      "hash": "d6ce9f26344e02d1",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Principal thesis on which hormones drive glucose production during moderate exercise.",
+      "label": "STATEMENT",
+      "explanation": "During moderate exercise, the rise in glucose Ra is driven mainly by the shifts in glucagon and insulin release from the pancreas that exercise brings about."
+    },
+    {
+      "id": "c04",
+      "hash": "df82adb267479684",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Quantitative attribution of the exercise-induced glucose Ra increment to pancreatic hormones.",
+      "label": "DATA",
+      "explanation": "Pancreatic clamp experiments in dogs attribute ~60% of the exercise rise in glucose Ra to glucagon and ~55% of it to insulin."
+    },
+    {
+      "id": "c05",
+      "hash": "dfed9de078f67d26",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Quantitative data on hormonal control of glucose Ra during moderate exercise.",
+      "label": "DATA",
+      "explanation": "With [the pancreatic clamp technique], the separate contributions of glucagon and insulin add up to >100% of glucose Ra in moderate exercise, because the two hormones act through overlapping mechanisms."
+    },
+    {
+      "id": "c06",
+      "hash": "14d55b0691a8d650",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Magnitude of the catecholamine response to heavy exercise relative to pancreatic hormones.",
+      "label": "DATA",
+      "explanation": "In heavy exercise, catecholamine levels can rise 10- to 15-fold while arterial glucagon and insulin show little or no change during the opening minutes."
+    },
+    {
+      "id": "c07",
+      "hash": "471570f83f657b08",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Principle that hepatic delivery, not arterial level, determines catecholamine efficacy.",
+      "label": "STATEMENT",
+      "explanation": "Whether catecholamines can act directly on the liver to raise glucose Ra depends on how much of them actually reaches the liver."
+    },
+    {
+      "id": "c08",
+      "hash": "7721910981f40e37",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Splanchnic extraction data bearing on catecholamine delivery to the liver during exercise.",
+      "label": "DATA",
+      "explanation": "The gut takes up 50% of the catecholamines in plasma that flow through it."
+    },
+    {
+      "id": "c09",
+      "hash": "70d936b1832f61c6",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Portal versus arterial adrenaline data relevant to exercise glucoregulation.",
+      "label": "DATA",
+      "explanation": "Removal on this scale by [the gut] leaves portal vein adrenaline at ~50% of arterial adrenaline levels."
+    },
+    {
+      "id": "c10",
+      "hash": "0dad04b72b33bc41",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Relative potency data for the two catecholamines in stimulating glucose Ra.",
+      "label": "DATA",
+      "explanation": "Although noradrenaline levels in the artery and portal vein are much alike, noradrenaline is 30-fold weaker than adrenaline at raising Ra."
+    },
+    {
+      "id": "c11",
+      "hash": "55c17a6b40aa03a6",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Principle that arterial catecholamine levels overstate their hepatic glucoregulatory effect.",
+      "label": "STATEMENT",
+      "explanation": "So adrenaline measured in arterial blood overstates the amount reaching the liver, and noradrenaline is a weaker stimulus of glucose Ra than adrenaline."
+    },
+    {
+      "id": "c12",
+      "hash": "3b4ac2c06596ad56",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Hepatic adrenergic blockade outcome on glucose production during heavy exercise.",
+      "label": "DEFINITION",
+      "explanation": "By contrast, when phentolamine and propranolol were infused into the portal vein of dogs to block hepatic α- and β-adrenoceptors, neither glucose Ra nor the liver's net glucose output (NHGO) changed during heavy exercise."
+    },
+    {
+      "id": "c13",
+      "hash": "af3e4d09edd67e56",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Conclusion that hepatic adrenergic mechanisms are not required for glucose Ra in heavy exercise.",
+      "label": "STATEMENT",
+      "explanation": "Hence, experiments built specifically to test adrenergic action at the liver give no backing to the idea that it drives glucose Ra in heavy exercise."
+    },
+    {
+      "id": "c14",
+      "hash": "56eb98e393fa8f0a",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Principle on the dispensability of hepatic sympathetic innervation for exercise glucose Ra.",
+      "label": "STATEMENT",
+      "explanation": "[The liver-transplant results] suggest that the sympathetic nerves to the liver matter little for the increase in glucose Ra caused by exercise."
+    },
+    {
+      "id": "c15",
+      "hash": "ae7f78ae853516ff",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Human exercise glucose Ra response under sympathetic ganglion blockade.",
+      "label": "DATA",
+      "explanation": "With the coeliac ganglion anaesthetised, the rise in glucose Ra matched that seen in control trials."
+    },
+    {
+      "id": "c16",
+      "hash": "d3d3abe5d5dec8b1",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Dose-dependent effect of adrenaline on glucose Ra during exercise.",
+      "label": "DATA",
+      "explanation": "Yet adrenaline given at doses above the physiological range did boost glucose Ra while subjects exercised."
+    },
+    {
+      "id": "c17",
+      "hash": "0885eed541a7739f",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Time-course data on adrenaline's effect on glucose Ra in exercising adrenalectomised subjects.",
+      "label": "DATA",
+      "explanation": "In people without adrenal glands, infusing adrenaline to reach normal physiological levels raised glucose Ra only early in exercise; the peak response stayed unchanged, even when exercise was intense."
+    },
+    {
+      "id": "c18",
+      "hash": "f8fa5e8c4041a729",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Synthesised principle on the limited role of the adrenergic system in exercise glucose Ra.",
+      "label": "STATEMENT",
+      "explanation": "Overall, neither the liver's sympathetic nerves nor blood-borne noradrenaline seems to matter much for raising glucose Ra in heavy exercise, while blood-borne adrenaline contributes only slightly, in intense exercise and in the later part of prolonged exercise."
+    },
+    {
+      "id": "c19",
+      "hash": "a88cebdddb3bce3c",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Glucose kinetics during electrically induced exercise.",
+      "label": "DATA",
+      "explanation": "When people with spinal-cord injury cycled, glucose uptake rose 50%, blood glucose fell, and glucose Ra stayed at its resting level."
+    },
+    {
+      "id": "c20",
+      "hash": "d5993e9c354ce2f4",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Oxygen uptake and plasma glucose data during involuntary exercise.",
+      "label": "DATA",
+      "explanation": "[Healthy subjects with epidurally paralysed legs] cycled by FES at an oxygen uptake close to 2 L/min, and their plasma glucose fell, showing that during this involuntary, electrically driven exercise glucose Ra was not keeping pace with the increase in glucose uptake by peripheral tissues."
+    },
+    {
+      "id": "c21",
+      "hash": "eab51b552cef2549",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Evidence for muscle-derived blood-borne signals stimulating hepatic glucose release.",
+      "label": "DATA",
+      "explanation": "In a perfusion set-up with rat liver placed downstream of rat muscle, factors given off by contracting muscle were found to make the liver release glucose."
+    },
+    {
+      "id": "c22",
+      "hash": "d6580d346d52b940",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Authors' own finding that a glucose decrement itself drives hepatic glucose release during exercise.",
+      "label": "DATA",
+      "explanation": "Recent work has also shown that, during moderate exercise, a fall in glucose, or a signal triggered by a moderate fall in glucose, prompts the liver to release glucose without relying on catecholamines or hormones acting on the liver."
+    },
+    {
+      "id": "c23",
+      "hash": "f314190e32f34726",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Principle of portal glucose feedback as a glucose Ra stimulus.",
+      "label": "STATEMENT",
+      "explanation": "[The findings on glucose decrements during moderate exercise] back the view that modest drops in portal plasma glucose can stimulate glucose Ra."
+    },
+    {
+      "id": "c24",
+      "hash": "bdf363e2bd94499c",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Conclusion on the sufficiency but non-necessity of afferent neural reflexes in exercise glucoregulation.",
+      "label": "STATEMENT",
+      "explanation": "So reflexes carried by afferent nerves are able to boost the mobilisation of glucose during exercise, yet in healthy people they are likely not required."
+    },
+    {
+      "id": "c25",
+      "hash": "1eb5df4f4d2f0aa0",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Exercise fuel mobilisation data in a muscle glycogenolysis disorder.",
+      "label": "DEFINITION",
+      "explanation": "In people lacking myophosphorylase (McArdle's disease, in which muscle cannot break down its own glycogen), exercise drew more strongly on fuels from outside the muscle, such as glucose, than in healthy controls, which made up for the missing glycogenolysis."
+    },
+    {
+      "id": "c26",
+      "hash": "2e581118095054a6",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Interpretation attributing exaggerated glucose Ra to muscle neural feedback.",
+      "label": "STATEMENT",
+      "explanation": "[The exaggerated glucose Ra rise in McArdle's disease] is best explained by nerve signals fed back straight from the metabolism of the exercising muscle."
+    },
+    {
+      "id": "c27",
+      "hash": "44fdbe3f67a9e446",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Principle linking neural feedback to muscle oxidative demand rather than capacity.",
+      "label": "STATEMENT",
+      "explanation": "Just as in McArdle's disease, the hormonal and glucose-mobilising responses [in phosphofructokinase deficiency and mitochondrial myopathy] probably arise from neural feedback, and they may track how much oxidation the muscle requires rather than how much it is able to perform."
+    },
+    {
+      "id": "c28",
+      "hash": "946ac59c2777670a",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Effect of adrenaline on exercise glucose uptake and clearance.",
+      "label": "DATA",
+      "explanation": "Exercise raised glucose uptake in every case, but when adrenaline was infused the uptake was smaller and metabolic clearance fell."
+    },
+    {
+      "id": "c29",
+      "hash": "d73e38334d16c04c",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Principle that adrenaline inhibits muscle glucose uptake during exercise.",
+      "label": "STATEMENT",
+      "explanation": "[The lower uptake and clearance with adrenaline] show that adrenaline restrains glucose uptake by muscle during exercise, which agrees with what is seen in humans given adrenaline while at rest."
+    },
+    {
+      "id": "c30",
+      "hash": "9016606875266462",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Concept of adrenaline-induced mismatch between glucose production and clearance during exercise.",
+      "label": "STATEMENT",
+      "explanation": "Combined with the glucose Ra results, giving adrenaline to humans without adrenal glands appears to create an imbalance: glucose Ra goes up while glucose clearance is held back at the same time, so plasma glucose rises during exercise."
+    },
+    {
+      "id": "c31",
+      "hash": "95184d9acba41098",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Sympathetic drive data during exercise in diabetes versus health.",
+      "label": "DEFINITION",
+      "explanation": "Research has further shown that, during exercise, noradrenaline spillover from both the liver and the other splanchnic tissues (a marker of sympathetic drive) is higher in alloxan-diabetic dogs than in normal healthy dogs."
+    },
+    {
+      "id": "c32",
+      "hash": "ad53d2a104f62591",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Hepatic adrenergic blockade outcome on glucose Ra during exercise in diabetes.",
+      "label": "DATA",
+      "explanation": "[The intraportal phentolamine and propranolol studies in alloxan-diabetic dogs] found that blocking adrenergic receptors in the liver left the exercise rise in glucose Ra in diabetes unchanged."
+    },
+    {
+      "id": "c33",
+      "hash": "e9109817f6e19162",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Distinguishes direct hepatic from indirect peripheral catecholamine effects and states the resulting conclusion.",
+      "label": "STATEMENT",
+      "explanation": "Because the adrenergic blockers were delivered into the portal vein, this study could separate what catecholamines do directly at the liver from what they do indirectly (releasing gluconeogenic substrate from peripheral tissues), and it showed that direct adrenergic action does not contribute to raising glucose Ra when poorly controlled diabetic subjects exercise."
+    },
+    {
+      "id": "c34",
+      "hash": "78f03895142f61f2",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Portal glucagon response to exercise in diabetes versus health.",
+      "label": "DATA",
+      "explanation": "Recent studies have also found that the exercise-related rise in glucagon in the portal vein is 4-fold larger in alloxan-diabetic dogs than in normal healthy dogs."
+    },
+    {
+      "id": "c35",
+      "hash": "ac9e23bd51ef2435",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Concept that excess glucagon drives inappropriate glucose Ra during exercise in diabetes.",
+      "label": "STATEMENT",
+      "explanation": "[The exaggerated glucagon rise] could partly account for the unnecessary rise in glucose Ra seen when poorly controlled diabetics exercise, since glucagon drives both glycogenolysis and gluconeogenesis."
+    },
+    {
+      "id": "c36",
+      "hash": "ea085920cc521076",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Central thesis on the primacy of pancreatic hormones across exercise conditions.",
+      "label": "STATEMENT",
+      "explanation": "The shifts in glucagon and insulin brought on by exercise appear to be the dominant factor in glucose regulation across several situations, namely exercise in diabetes as well as moderate and heavy exercise."
+    },
+    {
+      "id": "c37",
+      "hash": "33907a86b64f55c5",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Verification data for the pancreatic denervation exercise model.",
+      "label": "DATA",
+      "explanation": "That the pancreas was fully denervated was confirmed by noradrenaline in its tissue falling by >98%."
+    },
+    {
+      "id": "c38",
+      "hash": "711643dcc5203575",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Hormonal and glucose kinetic responses to exercise after pancreatic denervation.",
+      "label": "DATA",
+      "explanation": "Dogs with a denervated pancreas and control dogs showed comparable exercise responses in insulin and glucagon, and also in arterial glucose, in NHGO and in glucose Ra."
+    },
+    {
+      "id": "c39",
+      "hash": "2b7bc39a94da0097",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Concluding principle on hormonal control of glucoregulation in moderate exercise.",
+      "label": "STATEMENT",
+      "explanation": "Effective control of glucose in moderate exercise rests mainly on glucagon and insulin."
+    },
+    {
+      "id": "c40",
+      "hash": "d2cff1ae8146f519",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Concluding principle on the non-necessity of hepatic adrenergic mechanisms.",
+      "label": "STATEMENT",
+      "explanation": "Experiments that blocked adrenergic receptors in the liver have also shown that liver-level adrenergic action is not needed for glucose Ra to rise in heavy exercise or when poorly controlled diabetics exercise."
+    },
+    {
+      "id": "c41",
+      "hash": "39830f5d88c0d7e3",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Final synthesis of the paper's main principle.",
+      "label": "STATEMENT",
+      "explanation": "Even so, the exercise-driven shifts in glucagon and insulin appear to be the main regulators of glucose Ra, and this holds for intense exercise and for poorly controlled diabetes alike."
+    },
+    {
+      "id": "u01",
+      "hash": "c10adaa9f955f92c",
+      "pick_tag": null,
+      "pick_reason": "Describes a prior hypothesis the paper examines rather than a principle it establishes; unclear whether it meets (1).",
+      "label": "STATEMENT",
+      "explanation": "It has also been suggested that catecholamines raise glucose Ra when metabolic stress is especially high, as in heavy exercise and diabetes."
+    },
+    {
+      "id": "u02",
+      "hash": "bdcd9caaa85622d3",
+      "pick_tag": null,
+      "pick_reason": "General splanchnic physiology without an explicit exercise condition; unclear whether it meets (2).",
+      "label": "STATEMENT",
+      "explanation": "Since the gut receives sympathetic nerve supply, noradrenaline levels in the portal vein are much the same as those in arterial blood."
+    },
+    {
+      "id": "u03",
+      "hash": "2d4981250717c5af",
+      "pick_tag": null,
+      "pick_reason": "Reports an earlier finding the paper later qualifies; unclear whether it counts as (2) data or background.",
+      "label": "DATA",
+      "explanation": "That catecholamines can directly drive glucose Ra is further backed by work in dogs without a pancreas, in which giving propranolol peripherally during exercise lowered glucose Ra."
+    },
+    {
+      "id": "u04",
+      "hash": "06865103b5ce0b3d",
+      "pick_tag": null,
+      "pick_reason": "Pancreatic pharmacology not tied to an exercise measurement; unclear whether it meets (2).",
+      "label": "STATEMENT",
+      "explanation": "In particular, stimulating either α- or β-adrenergic receptors makes the pancreas secrete more glucagon."
+    },
+    {
+      "id": "u05",
+      "hash": "fed3dfa52665d24e",
+      "pick_tag": null,
+      "pick_reason": "Pancreatic pharmacology not tied to an exercise measurement; unclear whether it meets (2).",
+      "label": "STATEMENT",
+      "explanation": "Activating α-adrenergic pathways suppresses insulin secretion, whereas activating β-adrenergic pathways raises insulin release."
+    }
+  ]
+}
