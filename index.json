@@ -568,6 +568,34 @@
           "bytes": 73097
         }
       }
+    },
+    {
+      "doi": "10.2165/00007256-200535070-00003",
+      "title": "Glucoregulation During Exercise",
+      "author": "Robert H Coker, Michael Kjaer",
+      "published_print": "2005",
+      "worker": "claude-fable-5-1",
+      "run_date": "2026-12-01",
+      "items": 46,
+      "pdf_sha256_16": "129c441660181f81",
+      "copyright": "under copyright: sentence text withheld (first and last word kept); explanations in the interpretation file",
+      "floor": 3,
+      "connects": [
+        "10.1152/advan.00107.2015",
+        "10.1152/advances.2001.25.4.213"
+      ],
+      "files": {
+        "coordinates": {
+          "path": "data/coker2005-neuroendocrine-glucoregulation__10.2165-00007256-200535070-00003__coordinates__fable5.1-20261201.json",
+          "sha256": "8b371df342a07a6d7df08e5811c556a7e433f11b60b2977755df1f29d5fb0738",
+          "bytes": 38758
+        },
+        "interpretation": {
+          "path": "data/coker2005-neuroendocrine-glucoregulation__10.2165-00007256-200535070-00003__interpretation__fable5.1-20261201.json",
+          "sha256": "4ff2244681084ccaafc9216969b2e4f422894873e1e44c99bc6ca13b79c1809b",
+          "bytes": 38152
+        }
+      }
     }
   ],
   "file_naming": "<author+year>-<keyword>__<DOI with / as ->__<layer>__<worker>-<run date>.json",
