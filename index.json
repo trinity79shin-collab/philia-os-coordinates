@@ -596,9 +596,38 @@
           "bytes": 38152
         }
       }
+    },
+    {
+      "doi": null,
+      "pmid": "16613809",
+      "title": "Exercise and the stress system.",
+      "author": "George Mastorakos, Maria Pavlatou, Evanthia Diamanti-Kandarakis, George P Chrousos",
+      "published_print": "2005",
+      "worker": "gpt-6.2",
+      "run_date": "2026-12-03",
+      "items": 165,
+      "pdf_sha256_16": "a1de88f8924de7ef",
+      "copyright": "under copyright: sentence text withheld (first and last word kept); explanations in the interpretation file",
+      "floor": 3,
+      "connects": [
+        "10.1152/ajpregu.00907.2006",
+        "10.1152/advances.2001.25.4.213"
+      ],
+      "files": {
+        "coordinates": {
+          "path": "data/mastorakos2005-exercise-stress-system__pmid-16613809__coordinates__gpt-6.2-20261203.json",
+          "sha256": "31f9d837956ee9a0146cb1749d443157339fc76470de551d50ed4e2303f7369e",
+          "bytes": 66602
+        },
+        "interpretation": {
+          "path": "data/mastorakos2005-exercise-stress-system__pmid-16613809__interpretation__gpt-6.2-20261203.json",
+          "sha256": "fe105b5dc2ba3a40c1889b4ef8274e1fe537ced002aa1547af9cb7c7bd729d68",
+          "bytes": 83254
+        }
+      }
     }
   ],
-  "file_naming": "<author+year>-<keyword>__<DOI with / as ->__<layer>__<worker>-<run date>.json",
+  "file_naming": "<author+year>-<keyword>__<DOI with / as ->__<layer>__<worker>-<run date>.json; for a source with no DOI, pmid-<PMID> stands in place of the DOI",
   "contact": {
     "name": "Doosub Shin",
     "email": "trinity79shin@gmail.com",
