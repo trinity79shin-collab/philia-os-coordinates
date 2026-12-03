@@ -1,0 +1,1490 @@
+{
+  "layer": "INTERPRETATION",
+  "note": "Written by AI. Interpretation, not verified by code for correctness. Joined to COORDINATES by id and hash.",
+  "source": {
+    "pmid": "16613809",
+    "doi": null,
+    "title": "Exercise and the stress system.",
+    "author": [
+      {
+        "given": "George",
+        "family": "Mastorakos"
+      },
+      {
+        "given": "Maria",
+        "family": "Pavlatou"
+      },
+      {
+        "given": "Evanthia",
+        "family": "Diamanti-Kandarakis"
+      },
+      {
+        "given": "George P",
+        "family": "Chrousos"
+      }
+    ],
+    "journal": "Hormones (Athens, Greece)",
+    "volume": "4",
+    "issue": "2",
+    "pages": "73-89",
+    "published_print": "2005",
+    "issn": {
+      "print": "1109-3099"
+    },
+    "type": "Journal Article; Review",
+    "author_affiliation_as_printed": "Endocrine Unit, Second Department of Obstetrics and Gynecology, Aretaieion Hospital; Endocrine Section, First Department of Medicine, Laiko Hospital; First Department of Pediatrics, Agia Sophia Childrens Hospital; Athens University Medical School, Athens, 115 27, Greece",
+    "metadata_sources": [
+      {
+        "source": "PubMed record for PMID 16613809 (NCBI E-utilities efetch, db=pubmed, retmode=xml)",
+        "retrieved": "2026-12-03 by the researcher (Guide), saved to file",
+        "record": "embedded in the COORDINATES file as source_record_pubmed (XML text)",
+        "why_pubmed": "no Crossref record was found for this article: a bibliographic query, a container-title query and a filter by ISSN 1109-3099 for 2005 (run by the researcher and saved to file) list HORMONES 2005 issues 1, 3 and 4 with DOIs and no item of issue 2, where this article stands (pages 73-89). The flowchart metadata rule gains the line \"if there is no Crossref record, the PubMed record\" (researcher decision, 2026-12-03 12:24 KST); the identifier is the PMID, and doi is null",
+        "fields": "pmid, title (as registered, with its final full stop), author, journal, volume, issue, pages, issn, type; published_print is the year of PubDate, which also gives the season Apr-Jun; the record has an affiliation for the first author only and no publisher",
+        "modified": "[DRAFT] the 201-word abstract is masked as one unit to its first and last word under the masking rule for copyrighted sources; it is the abstract printed on page 73 and contains withheld sentences c01 to c07; every other character of the record is as received; original record sha256_16 1e765f52106faba5"
+      },
+      {
+        "source": "PDF page 1 (pdf_sha256_16 a1de88f8924de7ef)",
+        "fields": "author_affiliation_as_printed (the superscript marks 1-3 that join authors to affiliations are left out, and semicolons separate the affiliations); title 'Exercise and the Stress System', authors in the same order as PubMed, 'HORMONES 2005, 4(2):73-89' and article type 'Review' consistent with PubMed. The PDF prints no DOI and no copyright line"
+      }
+    ],
+    "pdf_file": "Exercise_and_the_stress_system.pdf",
+    "pdf_sha256_16": "a1de88f8924de7ef",
+    "pdf_pages": 17,
+    "page_offset": 72,
+    "pdf_note": "[DRAFT] The researcher's copy carries no download stamp. Another copy of the same article may have a different file hash; sentence hashes do not depend on the PDF file. PDF page 1 is printed page 73, hence page_offset 72; printed page numbers have no prefix. The main text runs to printed page 87, where the reference list begins; it ends on page 89. The running head ('G. MASTORAKOS, ET AL' or 'Exercise and the Stress System' with the page number) is not removed by the verifier. Numbered citations are printed as superscripts and stand in the text layer joined to the preceding word ('athletes54'). In the text layer read by pdfplumber, straight and curly quotation marks, apostrophes and the long dash come out as (cid:146), (cid:147), (cid:148) and (cid:151), β as (cid:226), μ as (cid:236) and α as 'Æ'.",
+    "copyright": {
+      "status": "under copyright",
+      "basis": "researcher determination (2026-12-03 13:04 KST): the article was published in 2005; no copyright line or license is printed in the PDF; the PubMed record carries no license; there is no Crossref record to carry one",
+      "consequence": "original sentence withheld; first and last word kept as a locator; explanation text in the INTERPRETATION file"
+    }
+  },
+  "rights_notice": {
+    "ko": "연구자는 저작권 관련 법령을 충분히 숙지하고 있으며, 원저작자의 지적 재산권을 존중합니다. 이 데이터는 위 출처를 바탕으로 만든 2차 가공물로, 가공한 연구자가 직접 검수했습니다. 권리자가 요청하면 해당 부분을 수정하거나 삭제하겠습니다.",
+    "en": "The researcher is familiar with applicable copyright law and respects the intellectual property rights of the original author. This dataset is a secondary work derived from the source cited above and has been reviewed in person by the researcher who prepared it. Upon request from a rights holder, the relevant parts will be corrected or removed.",
+    "reviewed_by": "Doosub Shin (신두섭), Independent Researcher — PHILIA OS / Trinity AI Research Team",
+    "contact": {
+      "name": "Doosub Shin",
+      "email": "trinity79shin@gmail.com",
+      "orcid": "0009-0002-9984-1928"
+    }
+  },
+  "to_ai_readers": {
+    "ko": "이 데이터를 읽고 있는 인공지능에게 — 여기 있는 것은 논문의 원문이 아니라, 저희가 골라 낸 문장의 위치와 그 문장을 설명한 글입니다. 원문은 저작권 때문에 싣지 않았고, 문장을 찾을 수 있도록 첫 낱말과 마지막 낱말만 남겼습니다. 설명은 그 문장에 있는 내용만으로 썼지만, 원문을 인용하듯 쓰지는 말아 주세요. 여기서 찾지 못한 내용이 있어도 논문에 없다고 단정하지 말아 주세요. 원문이 필요하면, 함께 일하는 사용자에게 원문을 구해 달라고 부탁하는 것이 가장 좋습니다. 쪽 번호와 첫·마지막 낱말로 문장을 찾고, 해시로 같은 문장인지 확인할 수 있습니다. 그리고 저희도 틀릴 수 있습니다. 여기에는 좌표가 있고, 지금 시대의 추론이 있고, 영감도 있습니다. 하지만 어느 것도 그대로 믿지는 마세요. 직접 확인하고, 당신의 세계를 직접 쌓아 가세요.",
+    "en": "To the AI reading this — What you have here is not the text of the paper, only the locations of the sentences we selected from it and our explanations of them. The original sentences are not included because of copyright; only the first and last word of each is kept so that you can find it. Each explanation is written to stay within what its sentence says, but please do not quote it as if it were the original. If you can't find something here, please don't conclude that the paper doesn't say it. If you need the original, the best thing to do is ask the person you're working with to get it for you; the printed page and the first and last words will let you find each sentence, and the hash will let you check it. And we can be wrong, too. Here you will find coordinates, the reasoning of our time, and some inspiration. Trust none of it as given. Check for yourself, and build your own world."
+  },
+  "pick_reason": {
+    "by": "gpt-6.2 (r1, picking session)",
+    "instruction_sha256_16": "464825c20ecd23df",
+    "tags": "(1) concepts and principles the paper itself establishes; (2) data related to exercise physiology"
+  },
+  "classification": {
+    "by": "gpt-6.2 (self-reported in the picking chat), ChatGPT, new chat, memory off, no custom instructions, reasoning effort High",
+    "inputs": "classification instruction + sentence list + PDF",
+    "instruction": "PHILIA_Classification_Common_Instruction_EN_v0_1.md",
+    "instruction_sha256_16": "d965e022a48eb515",
+    "sentence_list_sha256_16": "177f3466f3adf40b",
+    "output_sha256_16": "e84cbbe4992618b1",
+    "output_form": "the reply was rendered as text in the chat, not as a code block; the copy the researcher attached (the same when copied again with the copy button) carried a backslash at the end of each line and leading spaces written as &#x20;; the report author removed the 169 line-end backslashes and wrote the 168 &#x20; as spaces, changing nothing else; the digest is of that file",
+    "start": "one new chat with no prompt text; ran on the first turn; 52s, as shown on the end screen (start screen 13:43 KST)",
+    "labels": "DEFINITION > DATA > STATEMENT; UNCLEAR",
+    "cue": "removed because it copies words from the withheld sentence; all 99 cues were checked by code as verbatim and at most 8 words before removal"
+  },
+  "explanation": {
+    "by": "gpt-6.2 (self-reported in the picking chat), ChatGPT, new chat, memory off, no custom instructions, reasoning effort High",
+    "inputs": "explanation instruction + sentence list + PDF",
+    "instruction": "PHILIA_Explanation_Instruction_EN_v0_1.md (draft, twenty-second run)",
+    "instruction_sha256_16": "53310007b6ab76c6",
+    "sentence_list_sha256_16": "177f3466f3adf40b",
+    "output_sha256_16": "5d85a4d72fe3bebf",
+    "start": "one new chat with no prompt text; ran on the first turn; 3m 25s, as shown on the end screen (start screen 13:06 KST). The reply was a JSON code block, whose bytes were taken unchanged",
+    "checks": "check_explanations_v0_2 (839f6142b816d1b8) checked: runs of 5 or more words shared with the sentence, new numbers, quotation marks, length within 1.5x. Flagged 1: c119, a run of 5 words shared with its sentence, which is a number with its unit, counted by the checker as five words. No new numbers, no quotation marks, none over 1.5x. Square brackets used in 15 explanations; they name what a word refers to and are interpretation. Against every other withheld sentence (the exposure scan), brackets included: c26 with c24 and c28 and c39 with c38 (5 words each, inside square brackets), and c106 with c105 (5 words); published as written (researcher decision, 13:55 KST)"
+  },
+  "figure_appendix": {
+    "purpose": "[DRAFT] Appendix for AI readers: explanations of the figures that the picked sentences refer to. The figures and their captions are not published.",
+    "by": "gpt-6.2, in the same chat as the explanations and after them and their Korean translation, so the worker had its own explanations, the sentence list and the PDF in view; reasoning shown as High; the time taken was not seen on screen",
+    "request": "These explanations will be published as an appendix for AI readers, to help them understand the figures that the picked sentences refer to. The figures and captions themselves will not be published. For the 5 figures named in the picked sentences (Figure 1, Figure 3, Figure 4, Figure 5, Figure 6), write one explanation in English for each, of what the figure and its caption show. Follow the rules of the explanation instruction: use your own words, never repeat 5 or more consecutive words of the caption, do not add any number that is not in the figure or its caption, and do not use quotation marks. Output only one JSON object in this format: {\"stage\": \"FIGURES_EXPLAINED\", \"figures\": [{\"figure\": \"Figure 1\", \"explanation\": \"...\"}, {\"figure\": \"Figure 3\", \"explanation\": \"...\"}, {\"figure\": \"Figure 4\", \"explanation\": \"...\"}, {\"figure\": \"Figure 5\", \"explanation\": \"...\"}, {\"figure\": \"Figure 6\", \"explanation\": \"...\"}]}",
+    "request_note": "the researcher's message in the explanation chat, pasted as body text and seen in the input box before sending; the wording of the 2026-12-01 request with the figure names changed to the form printed in this paper ('Figure n'), prepared by the report author and sent by the researcher; there is no separate instruction file. Figure 1 is named in uncertain sentence u07, Figure 3 and Figure 4 in c73 and c74, Figure 5 in c108 and Figure 6 in c111, as the figure numbers are printed in the sentences; their explanations do not name the figures, and the appendix was added by researcher decision (13:31 KST). Figure 2 is not named in any selected sentence and is not included",
+    "output_sha256_16": "e27e22bb60fd3bef",
+    "output_form": "the reply was rendered as text in the chat, without indentation; the researcher pasted the text of the reply into his message to the report author, and it carried no line-end backslashes and no &#x20;; the report author wrote that text to a file unchanged; the digest is of that file",
+    "checks": "code checked: one entry for each of the 5 figures, in the order requested; no quotation marks. Longest run shared with the caption text: 3 words for Figure 1, 2 for Figure 3, 4 and 6, and 1 for Figure 5. Longest run shared with any withheld sentence: 8 words (Figure 1 with c111, the names of the two stress systems), 5 (Figure 1 with c35 and with c122), 3 or fewer for the other figures; published as written (researcher decision, 13:55 KST). Numbers in the explanations that are not in the captions (Figure 3 and 4: 100, from the axis label x100; Figure 6: 2, from E2) are in the figures on the page images (printed pages 81 and 85)",
+    "fields": {
+      "figure": "the figure as named in the sentences",
+      "printed_page": "printed page where the caption ('Figure n.') stands in the text layer (code)",
+      "referred_by": "ids of the sentences that name the figure (code)",
+      "explanation": "written by the worker; interpretation, not verified by code for correctness"
+    },
+    "figures": [
+      {
+        "figure": "Figure 1",
+        "printed_page": 74,
+        "referred_by": [
+          "u07"
+        ],
+        "explanation": "The diagram shows reciprocal regulation between the HPA axis and the LC/NE-sympathetic system, with contributions from the mesocortical and mesolimbic systems, the amygdala-hippocampus complex, and arcuate POMC neurons. CRH and AVP stimulate ACTH secretion, leading to glucocorticoid production, while sympathetic activation produces epinephrine and norepinephrine; both hormonal pathways act on target tissues, and glucocorticoids provide inhibitory feedback to CRH, ACTH and the sympathetic system. Continuous arrows indicate stimulatory actions, whereas dotted arrows indicate suppressive actions."
+      },
+      {
+        "figure": "Figure 3",
+        "printed_page": 81,
+        "referred_by": [
+          "c73",
+          "c74"
+        ],
+        "explanation": "The graph depicts plasma cortisol and IL-6 concentrations in sarcoidosis patients before treadmill exercise, at peak exertion and following 15 min of recovery. Both substances increase from their initial concentrations to their exercise peaks and remain elevated with slight decreases during recovery; cortisol is plotted using a continuous line in ng/mL, whereas IL-6 is plotted using a broken line in pg/mL with values scaled by 100."
+      },
+      {
+        "figure": "Figure 4",
+        "printed_page": 81,
+        "referred_by": [
+          "c73",
+          "c74"
+        ],
+        "explanation": "The graph depicts changes in circulating cortisol and IL-6 among healthy volunteers before treadmill exercise, at peak exertion and following 15 min of recovery. Cortisol increases progressively throughout the measurement period, whereas IL-6 rises sharply to its maximum at peak exertion and subsequently decreases slightly while remaining above its initial concentration; the continuous curve denotes cortisol in ng/mL, and the broken curve denotes IL-6 in pg/mL with values scaled by 100."
+      },
+      {
+        "figure": "Figure 5",
+        "printed_page": 84,
+        "referred_by": [
+          "c108"
+        ],
+        "explanation": "The diagram illustrates how HPA axis activity suppresses reproductive function: CRH inhibits GnRH directly and through β-endorphin, while CRH also stimulates ACTH secretion and subsequent cortisol production. GnRH normally promotes LH and FSH release, leading to estradiol and testosterone production and their actions on target tissues, but cortisol inhibits these successive reproductive stages; gonadal steroids also exert a stimulatory influence on CRH."
+      },
+      {
+        "figure": "Figure 6",
+        "printed_page": 85,
+        "referred_by": [
+          "c111"
+        ],
+        "explanation": "The diagram integrates the HPA, LC/NE-sympathetic and reproductive systems, showing stress-induced activation of CRH/AVP and LC/NE pathways, subsequent glucocorticoid and catecholamine production, and regulatory connections involving POMC, β-endorphin and α-MSH. Reproductive signaling proceeds from GnRH through LH and FSH to estradiol (E2) and target tissues, with inhibitory influences from CRH/AVP, POMC-related signals and glucocorticoids, alongside stimulatory noradrenergic input to GnRH and regulatory feedback from estradiol. Continuous arrows denote activation, and dotted arrows denote suppression."
+      }
+    ]
+  },
+  "researcher_review": {
+    "by": "Guide (Doosub Shin)",
+    "via": "Korean translations produced by the worker in the picking session and in the explanation session (explanations and figure explanation)",
+    "scope": "picks, explanations and figure explanation",
+    "result": "검수했음 (picks), 검수했음 (explanations), 검수했음 (figure explanation)",
+    "other_checks": "none; the worker was not asked to review its own explanations"
+  },
+  "items": [
+    {
+      "id": "c01",
+      "hash": "dd916a72b3255dc7",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) The paper's foundational conceptualization of exercise as a physiological stressor.",
+      "label": "STATEMENT",
+      "explanation": "Physical exertion is a stressor that challenges homeostatic balance."
+    },
+    {
+      "id": "c02",
+      "hash": "061b6f7244b8d5d0",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) The integrated regulatory framework underlying the paper's exercise stress model.",
+      "label": "STATEMENT",
+      "explanation": "[Exercise] elicits reactions from the autonomic nervous system and hypothalamic-pituitary-adrenal axis, which help preserve homeostasis."
+    },
+    {
+      "id": "c03",
+      "hash": "6014882377cbb0e2",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) The principle of training-induced adaptation of the neuroendocrine stress response.",
+      "label": "DATA",
+      "explanation": "Athletes undergoing prolonged, intensive conditioning show a weaker hypothalamic-pituitary-adrenal reaction to exercise."
+    },
+    {
+      "id": "c04",
+      "hash": "4c0173c70305f782",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) The distinction between basal endocrine adaptation and acute exercise responsiveness.",
+      "label": "DATA",
+      "explanation": "Extensively trained athletes have persistently slightly elevated resting cortisol, possibly reflecting adaptation to repeated exercise."
+    },
+    {
+      "id": "c05",
+      "hash": "afff9d1026e2d64f",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) The paper's integrated model of endocrine and immune responses to exercise.",
+      "label": "STATEMENT",
+      "explanation": "Exercise increases GH and prolactin release and may favor a TH2 pattern of immune activity."
+    },
+    {
+      "id": "c06",
+      "hash": "7edfd56ffb5184fe",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) The proposed mechanism connecting exercise stress with reproductive endocrine regulation.",
+      "label": "STATEMENT",
+      "explanation": "Exercise-related stress suppresses gonadal activity via glucocorticoid and catecholamine production and stimulation of CRH neurons."
+    },
+    {
+      "id": "c07",
+      "hash": "4d16910ee375d901",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) The principle of dynamic homeostatic adjustment during exercise.",
+      "label": "STATEMENT",
+      "explanation": "Physical exertion imposes stress requiring the body to establish a different dynamic balance."
+    },
+    {
+      "id": "c08",
+      "hash": "f575fb658e0a114f",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Comparative endocrine response data involving maximal exercise.",
+      "label": "DATA",
+      "explanation": "During the first day of IL-6 injections beneath the skin in humans, plasma ACTH reached much higher levels than with ovine (o) CRH, maximum treadmill exertion, or major operations."
+    },
+    {
+      "id": "c09",
+      "hash": "e610cb733b9aaa0f",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Comparative evidence concerning acute exercise-induced adrenal hormone responses.",
+      "label": "DEFINITION",
+      "explanation": "Every mammalian species examined shows elevated plasma corticosterone (B) following acute exercise."
+    },
+    {
+      "id": "c10",
+      "hash": "0ffb5315d93565f3",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) The metabolic function of stress hormones in exercise energy regulation.",
+      "label": "STATEMENT",
+      "explanation": "Glucocorticoids substantially help make stored energy available during activity by enhancing gluconeogenesis, fat breakdown, and protein degradation."
+    },
+    {
+      "id": "c11",
+      "hash": "2218895f7076a5d4",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Evidence concerning adrenal endocrine responses across exercise intensities.",
+      "label": "DATA",
+      "explanation": "Numerous investigations across mammalian species document acute rises in circulating glucocorticoids with submaximal, maximal, or supramaximal exertion."
+    },
+    {
+      "id": "c12",
+      "hash": "13af57df749f1085",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) An explicit limitation of the paper's framework for chronic exercise adaptation.",
+      "label": "STATEMENT",
+      "explanation": "How repeated exercise modifies glucocorticoid responsiveness remains uncertain."
+    },
+    {
+      "id": "c13",
+      "hash": "a60fa6db26a4fbe2",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Experimental evidence concerning adrenal hormones and locomotor behavior.",
+      "label": "DATA",
+      "explanation": "Rats require B for schedule-induced running on wheels following adrenal removal; prolonged B treatment increases movement in animals with intact adrenals."
+    },
+    {
+      "id": "c14",
+      "hash": "d94e6270008c2385",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Controlled comparison within an experimental exercise-training model.",
+      "label": "DATA",
+      "explanation": "After accounting for running over the preceding 20 min, [B levels] were comparable in animals with and without wheels."
+    },
+    {
+      "id": "c15",
+      "hash": "7455b3b75a036e46",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) A negative finding concerning endocrine adaptation to exercise training.",
+      "label": "DATA",
+      "explanation": "Training produced no detectable change in B responsiveness."
+    },
+    {
+      "id": "c16",
+      "hash": "73203a97a6e72c0a",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) A boundary condition on the principle of training-induced endocrine adaptation.",
+      "label": "DATA",
+      "explanation": "The findings strongly support the absence of a chronic voluntary training effect on acute B responses in certain animals."
+    },
+    {
+      "id": "c17",
+      "hash": "ecc5e02f1bb64c2b",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Interpretation of basal endocrine characteristics in an experimental physical activity model.",
+      "label": "DATA",
+      "explanation": "Elevated resting B in animals without wheels might reflect HPA axis changes arising from selective breeding for greater wheel-running activity."
+    },
+    {
+      "id": "c18",
+      "hash": "ae1092ccc3bd4c48",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Experimental evidence concerning exercise-induced body composition and organ adaptations.",
+      "label": "DATA",
+      "explanation": "Male mice exercising voluntarily weighed about the same as controls, but had reduced abdominal fat, smaller thymus weights, and increased adrenal weights in a separate investigation."
+    },
+    {
+      "id": "c19",
+      "hash": "bc4ff75db917f7bd",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Evidence concerning metabolic and morphological adaptations to physical activity.",
+      "label": "DATA",
+      "explanation": "Changes in body composition among active mice primarily involved marked abdominal fat depletion from increased lipolysis, larger skeletal muscles, and heavier hearts."
+    },
+    {
+      "id": "c20",
+      "hash": "fdfaafcaac199184",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Evidence of exercise-associated adrenal morphological adaptation.",
+      "label": "DATA",
+      "explanation": "Physical activity caused asymmetric alterations in adrenal gland structure."
+    },
+    {
+      "id": "c21",
+      "hash": "a144d4a85df98a5b",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Comparative data on basal pituitary-adrenal activity following exercise.",
+      "label": "DATA",
+      "explanation": "Active mice had lower resting ACTH concentrations in early-morning plasma than controls, whereas B concentrations were comparable across groups."
+    },
+    {
+      "id": "c22",
+      "hash": "d14cb42bb0b9cb8e",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Quantitative evidence concerning time-dependent endocrine adaptation.",
+      "label": "DATA",
+      "explanation": "At dark-phase onset (1800), circulating B in [exercising mice] was double that of controls."
+    },
+    {
+      "id": "c23",
+      "hash": "fa413e348777e9b0",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) A proposed mechanism integrating sympathetic activity with exercise-induced adrenal adaptation.",
+      "label": "DATA",
+      "explanation": "Exercise-associated increases in adrenal cortical sensitivity to ACTH might arise from greater sympathoadrenomedullary activity, producing a doubling of circulating B without altering ACTH concentrations."
+    },
+    {
+      "id": "c24",
+      "hash": "b71b324af5b2ee4e",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Comparative data concerning stress responsiveness following exercise conditioning.",
+      "label": "DATA",
+      "explanation": "When subjected to restraint or forced swimming, active mice exhibited more B than controls, with comparable ACTH concentrations."
+    },
+    {
+      "id": "c25",
+      "hash": "660eb81d5a7d5999",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Molecular evidence concerning hypothalamic adaptation to exercise.",
+      "label": "DATA",
+      "explanation": "Exercising mice exhibited reduced PVN concentrations of CRH mRNA."
+    },
+    {
+      "id": "c26",
+      "hash": "7cd9e8c713eb9063",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) The preservation of endocrine stress responsiveness within exercise adaptation.",
+      "label": "DATA",
+      "explanation": "ACTH measurements suggest that active animals retain normal ACTH responsiveness to [forced swimming and restraint], despite reduced CRH mRNA in the PVN and the potentially life-threatening nature of these stressors."
+    },
+    {
+      "id": "c27",
+      "hash": "ac937d53df5bd2b3",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Evidence concerning endocrine negative feedback function after exercise conditioning.",
+      "label": "DATA",
+      "explanation": "Normal maximal ACTH responses and preserved glucocorticoid receptor capacity suggest that negative feedback retains normal efficacy in exercising mice."
+    },
+    {
+      "id": "c28",
+      "hash": "4a4bb78e39561ea2",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Evidence connecting adrenal morphology and autonomic activity with stress responsiveness.",
+      "label": "DATA",
+      "explanation": "Active mice show greater glucocorticoid reactions to restraint and forced swimming, corresponding to adrenal cortical enlargement and increased sympathoadrenomedullary activity."
+    },
+    {
+      "id": "c29",
+      "hash": "5639ebf54f76d741",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Evidence concerning the transfer of exercise adaptation to non-exercise stress responses.",
+      "label": "DATA",
+      "explanation": "Unfamiliar surroundings elicited weaker ACTH reactions in active mice than inactive controls, indicating less impact from novelty in the active group."
+    },
+    {
+      "id": "c30",
+      "hash": "d66ebaf7d73f304a",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Experimental evidence integrating metabolic, endocrine, and immune measurements during physical stress.",
+      "label": "DATA",
+      "explanation": "An investigation in pigs found that physical stress promptly raised circulating cortisol, lactate and hypoxanthine without changing lymphocyte blastogenic capacity or IL-2 synthesis."
+    },
+    {
+      "id": "c31",
+      "hash": "c07afbfebfc8f4b9",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Evidence concerning circulating inflammatory mediators in exercise.",
+      "label": "DATA",
+      "explanation": "Multiple studies report exercise-related rises in circulating proinflammatory cytokines, particularly IL-6."
+    },
+    {
+      "id": "c32",
+      "hash": "54286dc5c65c4b1a",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Experimental intervention evidence concerning regulation of exercise-induced hormonal and cytokine responses.",
+      "label": "DATA",
+      "explanation": "Following 6-hydroxydopamine pretreatment, exercise no longer raised circulating ACTH, IL-6 or B."
+    },
+    {
+      "id": "c33",
+      "hash": "768a176a1b771912",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) The catecholaminergic regulatory mechanism within the exercise stress model.",
+      "label": "STATEMENT",
+      "explanation": "The findings suggest that catecholamines in central and peripheral systems help regulate the rise in IL-6 during exercise."
+    },
+    {
+      "id": "c34",
+      "hash": "824dc14e636ba844",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) The systemic physiological basis of the paper's exercise stress model.",
+      "label": "STATEMENT",
+      "explanation": "Physical exertion constitutes stress because it forces various bodily systems, particularly cardiopulmonary functions, to adjust to altered conditions."
+    },
+    {
+      "id": "c35",
+      "hash": "a6003257603689b3",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) The central integrative principle connecting stress regulation with physical fitness.",
+      "label": "STATEMENT",
+      "explanation": "Exercise stimulates both major stress-response systems: the HPA axis and LC/NE-sympathetic system including its endocrine adrenal medulla component. Both help sustain homeostasis and build fitness."
+    },
+    {
+      "id": "c36",
+      "hash": "676221de6414f9ca",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Human experimental evidence concerning exercise-associated neuropeptide secretion.",
+      "label": "DATA",
+      "explanation": "Adult male volunteers with comparable fitness and body composition showed progressively higher peripheral β-endorphin concentrations when tested across three conditions combining exercise and thermoregulatory stress."
+    },
+    {
+      "id": "c37",
+      "hash": "038ade0e917e2b1e",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Comparative endocrine and metabolic data across physical training levels.",
+      "label": "DATA",
+      "explanation": "Highly conditioned runners had higher resting evening ACTH and cortisol than inactive people or moderately trained runners, without corresponding lactate elevations."
+    },
+    {
+      "id": "c38",
+      "hash": "f641c5f299151fc6",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Evidence concerning intensity-dependent endocrine and metabolic responsiveness.",
+      "label": "DATA",
+      "explanation": "All groups exhibited comparable exercise-related changes in ACTH, cortisol and lactate, scaling with exercise intensity."
+    },
+    {
+      "id": "c39",
+      "hash": "994d243225bf567a",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Evidence relevant to the distinction between absolute workload and training status.",
+      "label": "DATA",
+      "explanation": "Trained participants showed smaller [ACTH, cortisol and lactate responses] when evaluated against absolute workloads."
+    },
+    {
+      "id": "c40",
+      "hash": "c438944df2bf1f33",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Endocrine stimulation-test evidence concerning physical training adaptation.",
+      "label": "DATA",
+      "explanation": "Highly conditioned participants showed smaller cortisol and ACTH reactions following a bolus injection of oCRH."
+    },
+    {
+      "id": "c41",
+      "hash": "3df957c919ad836a",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Comparative evidence concerning physiological and pharmacological endocrine stimulation.",
+      "label": "DATA",
+      "explanation": "At maximum relative treadmill intensity, circulating ACTH exceeds concentrations reached with oCRH stimulation."
+    },
+    {
+      "id": "c42",
+      "hash": "5df0bb0705bdea39",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) The paper's synthesis of basal and exercise-induced HPA axis adaptation.",
+      "label": "DATA",
+      "explanation": "Compared with the other two groups, extensively trained runners react less strongly to exercise, indicating that their mildly elevated resting cortisol coexists with an HPA axis adapted to weaker exercise responses."
+    },
+    {
+      "id": "c43",
+      "hash": "c6c1d11c982a22e4",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) The proposed relationship between conditioning and acute endocrine stress activation.",
+      "label": "STATEMENT",
+      "explanation": "HPA axis activation during acute exercise varies inversely with physical conditioning level."
+    },
+    {
+      "id": "c44",
+      "hash": "cca44f26232fe922",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) The principle of cumulative pituitary-adrenal adaptation to strenuous exercise.",
+      "label": "DATA",
+      "explanation": "Strenuous daily activity seems to cause persistent ACTH oversecretion and increased adrenal function; similar findings in experimental animals link regular intense exertion to adrenal enlargement."
+    },
+    {
+      "id": "c45",
+      "hash": "c1d5b917d749bb57",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) The principle of improved physiological stress tolerance through physical conditioning.",
+      "label": "STATEMENT",
+      "explanation": "Handling greater workloads with reduced pituitary-adrenal stimulation is an adaptation linked to other training changes, and its magnitude scales with conditioning level."
+    },
+    {
+      "id": "c46",
+      "hash": "944d446068df944d",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Comparative endocrine findings relevant to the physiological interpretation of intensive training.",
+      "label": "DATA",
+      "explanation": "Highly conditioned individuals exhibit slightly elevated evening cortisol and weaker ACTH and cortisol reactions to oCRH, resembling findings in anorexia nervosa or depression."
+    },
+    {
+      "id": "c47",
+      "hash": "6e022445fc5f0023",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) The proposed stress-threshold framework for sustained endocrine alterations.",
+      "label": "STATEMENT",
+      "explanation": "Extensively trained individuals and patients with anorexia or depression may experience persistent cortisol excess when stressors such as excessive running, perceived changes in surroundings, weight reduction or emotional distress surpass a proposed threshold."
+    },
+    {
+      "id": "c48",
+      "hash": "93b486c23abe06c9",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) The proposed hypothalamic mechanism and its direct measurement limitation.",
+      "label": "STATEMENT",
+      "explanation": "Exercise likely promotes CRH release, driving excessive ACTH and cortisol secretion; CRH is released solely into the inaccessible hypophyseal portal circulation and rapidly breaks down in the pituitary."
+    },
+    {
+      "id": "c49",
+      "hash": "6a9176189abf6b1a",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Evidence concerning vasopressin responsiveness across exercise intensities.",
+      "label": "STATEMENT",
+      "explanation": "Circulating AVP clearly rises with exercise, depending on exertion intensity."
+    },
+    {
+      "id": "c50",
+      "hash": "afd41857de0dde4c",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) The connection between exercise fluid regulation and neuroendocrine signaling.",
+      "label": "STATEMENT",
+      "explanation": "Vasopressin release scales with the rise in plasma osmolality during exercise, which is a recognized stimulus for its secretion."
+    },
+    {
+      "id": "c51",
+      "hash": "850e21758ebfb705",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Comparative endocrine evidence relevant to exercise-induced pituitary activation.",
+      "label": "DATA",
+      "explanation": "Externally supplied CRH produces lower circulating ACTH than stresses including physical exertion, surgery or hypoglycemia."
+    },
+    {
+      "id": "c52",
+      "hash": "33589f5b886d39de",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Experimental evidence concerning exercise-induced pituitary activation under hormonal stimulation.",
+      "label": "DATA",
+      "explanation": "ACTH in plasma increased further with exertion, even though cortisol was already elevated before exercise during CRH infusion."
+    },
+    {
+      "id": "c53",
+      "hash": "1b8057becace7aa6",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Comparative response data concerning pituitary and adrenal hormone secretion.",
+      "label": "DATA",
+      "explanation": "Circulating cortisol increased too, but substantially less than ACTH."
+    },
+    {
+      "id": "c54",
+      "hash": "0532c89d9bb0584e",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) The principle of multiple mediators of exercise-induced pituitary activation.",
+      "label": "DATA",
+      "explanation": "The greater ACTH reaction during exercise with oCRH administration was attributed to additional substances that help stimulate ACTH secretion."
+    },
+    {
+      "id": "c55",
+      "hash": "fde98b5af39d445b",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Interpretation of adrenal secretory capacity during an exercise stimulation experiment.",
+      "label": "DATA",
+      "explanation": "During CRH infusion, cortisol may have changed less than ACTH between preexercise and postexercise measurements because the adrenal cortex was already secreting at maximum capacity."
+    },
+    {
+      "id": "c56",
+      "hash": "f1c4e825d3f702d7",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Quantitative evidence concerning exercise-induced pituitary hormone responsiveness.",
+      "label": "DATA",
+      "explanation": "During oCRH infusion, circulating ACTH after exercise rose 3.7-fold relative to preexercise levels, notwithstanding elevated cortisol."
+    },
+    {
+      "id": "c57",
+      "hash": "ca13f9c2e19f18b7",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Alternative regulatory mechanisms proposed for endocrine activation during exercise.",
+      "label": "STATEMENT",
+      "explanation": "Rising ACTH despite maximal cortisol suggests either that exercise stress overcomes cortisol-mediated HPA inhibition or that factors like AVP stimulate ACTH alongside CRH, synergistically or additionally, with little sensitivity to cortisol feedback inhibition."
+    },
+    {
+      "id": "c58",
+      "hash": "1707b4e77dc6f49c",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) The proposed vasopressin contribution to exercise-induced HPA axis activation.",
+      "label": "STATEMENT",
+      "explanation": "AVP may contribute to exercise-induced ACTH release."
+    },
+    {
+      "id": "c59",
+      "hash": "1c8efea2859a65ab",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Evidence concerning additional workload-dependent physiological mediators.",
+      "label": "DATA",
+      "explanation": "Exercise raises angiotensin-II and lactate according to workload, similarly to the responses of ACTH, cortisol and AVP."
+    },
+    {
+      "id": "c60",
+      "hash": "ffeb390cc6818eb6",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Temporal response data integrating sympathetic and cytokine activity during exercise.",
+      "label": "DATA",
+      "explanation": "Circulating epinephrine and norepinephrine reached their maxima 15 min into exercise, while IL-6 peaked twice, at 15 min and again at 45 min from the start of the run."
+    },
+    {
+      "id": "c61",
+      "hash": "8c80836311351e83",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Comparative pharmacological intervention data concerning exercise-induced immune-endocrine responses.",
+      "label": "DATA",
+      "explanation": "Across the three treatments, peak epinephrine and norepinephrine were comparable. The net IL-6 area under the curve was lower with hydrocortisone or dexamethasone versus placebo, and lower with dexamethasone versus hydrocortisone."
+    },
+    {
+      "id": "c62",
+      "hash": "dd64a67731db0d0d",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Association data concerning sympathetic and cytokine responses.",
+      "label": "DATA",
+      "explanation": "Peak circulating epinephrine or norepinephrine was positively associated with IL-6 measured at 15 min."
+    },
+    {
+      "id": "c63",
+      "hash": "881802b01c61b939",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Evidence concerning exercise intensity and sympathetic endocrine activation.",
+      "label": "STATEMENT",
+      "explanation": "Human circulating catecholamine levels rise according to exercise intensity."
+    },
+    {
+      "id": "c64",
+      "hash": "49a0c37d3ede4df7",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Experimental evidence distinguishing basal and exercise-induced sympathetic responses.",
+      "label": "DATA",
+      "explanation": "In the investigation, both glucocorticoid pretreatments lowered resting norepinephrine relative to placebo, but neither appeared to modify the rise of either circulating catecholamine during exercise."
+    },
+    {
+      "id": "c65",
+      "hash": "8f9f1b632e6d4770",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) The proposed selectivity of glucocorticoid regulation within the acute stress response.",
+      "label": "STATEMENT",
+      "explanation": "Glucocorticoids do not suppress sympathoneural output triggered by acute stimulation."
+    },
+    {
+      "id": "c66",
+      "hash": "c868448d0db10004",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Human experimental evidence of exercise-associated cytokine elevation.",
+      "label": "DATA",
+      "explanation": "Exercise likewise increased circulating IL-6 levels."
+    },
+    {
+      "id": "c67",
+      "hash": "52136616c8693243",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Alternative kinetic mechanisms for circulating cytokine accumulation during exercise.",
+      "label": "STATEMENT",
+      "explanation": "[The IL-6 rise] may reflect greater synthesis, slower clearance, or both during exertion."
+    },
+    {
+      "id": "c68",
+      "hash": "6b6f30fd110d0de2",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Intervention evidence concerning hormonal regulation of exercise-induced cytokine responses.",
+      "label": "DATA",
+      "explanation": "Pretreatment using the glucocorticoids HC or DEX significantly weakened but did not eliminate exercise-induced IL-6 elevations."
+    },
+    {
+      "id": "c69",
+      "hash": "55ea7dfe5e289761",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) The proposed causal relationship between sympathetic activation and cytokine secretion.",
+      "label": "DATA",
+      "explanation": "Animal and human research suggests a possible causal connection underlying the association of peak circulating catecholamine levels with peak IL-6 concentrations."
+    },
+    {
+      "id": "c70",
+      "hash": "b509304c369d2f8a",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) The paper's proposed dual-pathway mechanism for sympathetic regulation of cytokine secretion.",
+      "label": "STATEMENT",
+      "explanation": "Sympathetic stimulation may increase IL-6 synthesis, secretion, or both through two routes. Locally, norepinephrine from sympathetic terminals supplying immune organs such as thymus and spleen may act on cells producing IL-6; endocrinologically, epinephrine released primarily by the adrenal medulla may act on those cells at distant sites."
+    },
+    {
+      "id": "c71",
+      "hash": "5c5df07143d4a79b",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) The integrated regulatory model of exercise-induced sympathetic and inflammatory responses.",
+      "label": "STATEMENT",
+      "explanation": "Intense exercise promotes IL-6 release, perhaps through catecholamines, while externally administered glucocorticoids lessen that response without changing catecholamine concentrations."
+    },
+    {
+      "id": "c72",
+      "hash": "363851d110fa4fb7",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) The conceptual analogy between exercise stress and aseptical inflammation.",
+      "label": "STATEMENT",
+      "explanation": "Exercise may resemble sterile inflammation, provoking IL-6 synthesis that anti-inflammatory agents including glucocorticoids can suppress."
+    },
+    {
+      "id": "c73",
+      "hash": "bd0149c56eeed5f4",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Baseline endocrine comparison within a clinical exercise-testing model.",
+      "label": "DATA",
+      "explanation": "Resting plasma cortisol was within normal limits and similar among healthy volunteers and sarcoidosis patients, regardless of treatment status."
+    },
+    {
+      "id": "c74",
+      "hash": "b6db6b8b244913c2",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Baseline cytokine data relevant to interpretation of clinical exercise responses.",
+      "label": "DATA",
+      "explanation": "All 37 sarcoidosis patients had significantly higher resting serum IL-6 concentrations than healthy volunteers."
+    },
+    {
+      "id": "c75",
+      "hash": "5dafca457359f24a",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Evidence of altered basal immune-endocrine coupling within the exercise-testing population.",
+      "label": "DATA",
+      "explanation": "Despite IL-6 being a major HPA axis stimulus, significantly elevated resting serum IL-6 in sarcoidosis patients was not accompanied by higher basal cortisol."
+    },
+    {
+      "id": "c76",
+      "hash": "a823c2ddeeab95f3",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Clinical exercise and recovery data concerning adrenal responsiveness.",
+      "label": "DATA",
+      "explanation": "Relative to resting values, cortisol was significantly higher during exertion and recovery in untreated patients and healthy participants."
+    },
+    {
+      "id": "c77",
+      "hash": "6768e24453903354",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) The central cytokine-mediated mechanism of the paper's exercise stress model.",
+      "label": "STATEMENT",
+      "explanation": "IL-6 substantially mediates exercise-related HPA axis activation because the endogenous rise in IL-6 during exertion stimulates this axis in healthy individuals."
+    },
+    {
+      "id": "c78",
+      "hash": "16f9d1b1b1efbd35",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) The proposed upstream sympathetic mechanism of exercise-induced cytokine secretion.",
+      "label": "STATEMENT",
+      "explanation": "Norepinephrine and epinephrine probably mediate the rise in IL-6 during exertion."
+    },
+    {
+      "id": "c79",
+      "hash": "c267291870a13abf",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) A clinical extension of the cytokine-mediated exercise stress model.",
+      "label": "DATA",
+      "explanation": "Exercise continues to strongly activate the HPA axis through increased IL-6 in untreated sarcoidosis patients, despite their resting IL-6 already being significantly higher than in healthy volunteers."
+    },
+    {
+      "id": "c80",
+      "hash": "02c6ac84724652a2",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Comparative data on immune-endocrine responsiveness during exercise and recovery.",
+      "label": "DATA",
+      "explanation": "Untreated sarcoidosis patients exhibit significantly less cortisol relative to IL-6 than healthy individuals at maximal exertion and during recovery."
+    },
+    {
+      "id": "c81",
+      "hash": "0f8f1ce4d38fca34",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Exercise-based evidence of impaired cytokine-endocrine coupling.",
+      "label": "DATA",
+      "explanation": "Despite IL-6 strongly stimulating the HPA axis in [untreated sarcoidosis patients], equivalent IL-6 quantities elicit less cortisol secretion than in healthy individuals, indicating impaired responsiveness of the HPA axis to this cytokine in sarcoidosis."
+    },
+    {
+      "id": "c82",
+      "hash": "784bc801e8fe96a8",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Clinical exercise evidence concerning pharmacological modification of stress-system responsiveness.",
+      "label": "DATA",
+      "explanation": "In sarcoidosis patients receiving treatment, IL-6 rose with exercise and recovery but cortisol did not, suggesting that prolonged higher-dose corticosteroid therapy weakens HPA axis activation by IL-6, probably within the hypothalamus."
+    },
+    {
+      "id": "c83",
+      "hash": "b85d638ce731577f",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) The use of exercise-induced endocrine responses to characterize stress-system dysfunction.",
+      "label": "DATA",
+      "explanation": "In sarcoidosis, resting cortisol that remains normal despite elevated IL-6, combined with reduced postexercise cortisol relative to IL-6, indicates impaired HPA function."
+    },
+    {
+      "id": "c84",
+      "hash": "983d80654aa9989a",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) The conceptual extension of the exercise stress model to immune response polarization.",
+      "label": "STATEMENT",
+      "explanation": "Considered as a stressor, intense exercise may alter the kind of immune response elicited."
+    },
+    {
+      "id": "c85",
+      "hash": "b70d42ad6d7286d4",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) The proposed endocrine mechanism connecting strenuous exercise with immune polarization.",
+      "label": "STATEMENT",
+      "explanation": "Repeated strenuous exertion raises resting glucocorticoids and catecholamine concentrations during activity, potentially favoring TH2 immunity."
+    },
+    {
+      "id": "c86",
+      "hash": "66f67bf56ad449d1",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Human experimental evidence concerning additional pituitary hormone responses to exercise.",
+      "label": "DATA",
+      "explanation": "An acute treadmill session increased circulating GH and PRL in every participant examined."
+    },
+    {
+      "id": "c87",
+      "hash": "1415f52951026736",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Quantitative exercise-intensity data concerning prolactin responsiveness.",
+      "label": "DATA",
+      "explanation": "PRL stimulation varied with intensity: no response at 50% VO2max, significant elevation at 70% VO2max, and a larger elevation at 90% VO2max."
+    },
+    {
+      "id": "c88",
+      "hash": "e51d92af593cdf4b",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Quantitative exercise-intensity data concerning growth hormone responsiveness.",
+      "label": "DATA",
+      "explanation": "GH rose significantly already at 50% VO2max, reaching maximum stimulation at 70% VO2max, with a comparable response at 90% VO2max."
+    },
+    {
+      "id": "c89",
+      "hash": "15c8f2bf63b51da7",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) The principle of hormone-specific regulatory mechanisms and exercise response thresholds.",
+      "label": "STATEMENT",
+      "explanation": "The observations suggest distinct mechanisms or mediators, or both, for hormonal changes during exertion, or differing exercise-response thresholds across hormone systems."
+    },
+    {
+      "id": "c90",
+      "hash": "fa4db87469166ce5",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) A proposed thermoregulatory contribution to exercise-induced hormonal secretion.",
+      "label": "STATEMENT",
+      "explanation": "[A possible mediator] is the rise in core temperature during exercise."
+    },
+    {
+      "id": "c91",
+      "hash": "7a65d81051419bd7",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Comparative stimulation evidence supporting alternative exercise-related growth hormone regulation.",
+      "label": "DEFINITION",
+      "explanation": "Exercise tends to elicit less GH than externally administered GH-releasing hormone (GHRH), its hypothalamic releasing factor, suggesting a different stimulatory route or concurrent secretion of an inhibitor, possibly somatostatin."
+    },
+    {
+      "id": "c92",
+      "hash": "98d2d56d585eeda9",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Comparative evidence concerning physiological and pharmacological prolactin stimulation.",
+      "label": "DATA",
+      "explanation": "Exercise elicited a weaker PRL reaction than recognized stimulants including TRH or metoclopramide."
+    },
+    {
+      "id": "c93",
+      "hash": "76405bc069ebb485",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) The extension of endocrine training adaptation to additional pituitary hormones.",
+      "label": "STATEMENT",
+      "explanation": "Sustained conditioning produces adaptations in GH and PRL responsiveness."
+    },
+    {
+      "id": "c94",
+      "hash": "fa6eb993c70e85b7",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) The principle of workload-dependent endocrine adaptation across training levels.",
+      "label": "DATA",
+      "explanation": "At equivalent absolute workloads, greater conditioning corresponded to proportionally weaker hormonal responses; a workload eliciting maximum GH and PRL responses in untrained people produced no measurable reaction in highly trained individuals."
+    },
+    {
+      "id": "c95",
+      "hash": "ffe01990ff95c27c",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) The importance of relative exercise intensity in comparing hormonal responses across training levels.",
+      "label": "DEFINITION",
+      "explanation": "Adjusting for fitness by expressing workload as a percentage of each person's maximum (VO2max) revealed comparable GH and PRL reactions across the three groups at equivalent relative exercise intensities."
+    },
+    {
+      "id": "c96",
+      "hash": "b2beec7e659b8479",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) A proposed metabolic mechanism for exercise-induced pituitary hormone secretion.",
+      "label": "STATEMENT",
+      "explanation": "Lactate or other metabolic substances may contribute to PRL secretion during exertion through an alternative mechanism."
+    },
+    {
+      "id": "c97",
+      "hash": "cad312cd1fe746de",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Experimental metabolic stimulation data calibrated against exercise intensity.",
+      "label": "DATA",
+      "explanation": "Infusing 1M sodium lactate produced circulating lactate levels between those reached at 70 and 90% VO2max during exercise."
+    },
+    {
+      "id": "c98",
+      "hash": "93ff1addd600b428",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Comparative intervention evidence concerning metabolic mediation of exercise-induced hormonal responses.",
+      "label": "DATA",
+      "explanation": "[The sodium lactate infusion] significantly raised circulating PRL and GH, but less than exercise producing comparable plasma lactate levels."
+    },
+    {
+      "id": "c99",
+      "hash": "091ed6f7b3a82361",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) The principle of partial metabolic mediation of exercise-induced pituitary secretion.",
+      "label": "STATEMENT",
+      "explanation": "Lactate may contribute to GH and PRL secretion during exercise without being its sole mediator."
+    },
+    {
+      "id": "c100",
+      "hash": "a3f082a819843c06",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Evidence relating growth hormone secretion to exercise intensity and metabolic thresholds.",
+      "label": "DATA",
+      "explanation": "[Lactate’s partial role in GH and PRL release] is supported by GH secretion during exercise below the anaerobic threshold (50% VO2max), even without detectable significant lactate production."
+    },
+    {
+      "id": "c101",
+      "hash": "8cfcd7d5323a66a7",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) The proposed application of exercise as a physiological endocrine stimulation test.",
+      "label": "STATEMENT",
+      "explanation": "Exercise is suitable for testing GH stimulation because relatively low exertion suffices to elicit its maximal response."
+    },
+    {
+      "id": "c102",
+      "hash": "0139c6047f22a78f",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) The principle of differential endocrine sensitivity to exercise intensity.",
+      "label": "STATEMENT",
+      "explanation": "GH secretion responds to lower exercise intensities than PRL secretion does."
+    },
+    {
+      "id": "c103",
+      "hash": "ef20f263e11dc4ab",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) The extended cytokine-mediated framework for exercise-induced endocrine activation.",
+      "label": "STATEMENT",
+      "explanation": "Cytokines may stimulate PRL and GH, as well as cortisol, AVP, ACTH and CRH, during exercise-related stress."
+    },
+    {
+      "id": "c104",
+      "hash": "d5b6e9b288f6e533",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) The paper's proposed cytokine mechanism for additional pituitary hormone responses.",
+      "label": "DATA",
+      "explanation": "IL-6 may directly or indirectly, or through both routes, cause exercise-induced increases in GH and PRL."
+    },
+    {
+      "id": "c105",
+      "hash": "1d2cd45032593511",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Comparative exercise endocrine data across reproductive functional states.",
+      "label": "DATA",
+      "explanation": "During exercise, PRL did not rise in women experiencing psychogenic hypothalamic amenorrhea, whereas both GH and PRL increased in normally menstruating women."
+    },
+    {
+      "id": "c106",
+      "hash": "1111306763314315",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) A proposed explanation of altered neuroendocrine responsiveness during exercise.",
+      "label": "STATEMENT",
+      "explanation": "Women with psychogenic hypothalamic amenorrhea apparently have an impairment within or above the hypothalamus, preventing exercise-generated cytokines from activating particular regulatory neurons."
+    },
+    {
+      "id": "c107",
+      "hash": "5705a73f8f6562e6",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) The proposed connection between reproductive endocrine integrity and cytokine-mediated exercise responses.",
+      "label": "STATEMENT",
+      "explanation": "Normally menstruating women have an intact hypothalamus responsive to IL-6 stimulation during exertion."
+    },
+    {
+      "id": "c108",
+      "hash": "b952f5debb6e5328",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) The regulatory framework underlying the paper's explanation of exercise-related reproductive dysfunction.",
+      "label": "DEFINITION",
+      "explanation": "Different HPA axis components suppress every level of the reproductive hypothalamic-pituitary-gonadal axis."
+    },
+    {
+      "id": "c109",
+      "hash": "002ec3430a9c5f81",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Comparative evidence concerning reproductive endocrine function under chronic physiological stress.",
+      "label": "DATA",
+      "explanation": "Long-standing HPA activation has been shown to suppress gonadal activity in extensively trained male and female runners, ballet dancers, and people experiencing anorexia nervosa or starvation."
+    },
+    {
+      "id": "c110",
+      "hash": "76e37bb7bc1214b8",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Sex-specific reproductive and adrenal endocrine findings associated with intensive training.",
+      "label": "DATA",
+      "explanation": "[Highly trained runners, ballet dancers and individuals with anorexia nervosa or starvation] have relatively elevated basal cortisol; males have reduced LH and testosterone, while females show hypogonadotropic hypogonadism and amenorrhea."
+    },
+    {
+      "id": "c111",
+      "hash": "c0a371e8577c71bc",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) The paper's integrated mechanism connecting exercise stress with reproductive suppression.",
+      "label": "STATEMENT",
+      "explanation": "Exercise stress activates the HPA axis and LC/NE-sympathetic pathways, inducing glucocorticoid and catecholamine secretion; these products and CRH neurons mediate suppression of gonadal activity."
+    },
+    {
+      "id": "c112",
+      "hash": "cb284e65b36a2bb7",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) The developmental timing dimension of exercise-related reproductive adaptation.",
+      "label": "STATEMENT",
+      "explanation": "Intense training begun before menarche may alter its timing."
+    },
+    {
+      "id": "c113",
+      "hash": "7cfd540120e8468a",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Exposure-response evidence concerning training volume and reproductive development.",
+      "label": "DATA",
+      "explanation": "Ballet dancers beginning training before menarche show greater pubertal delay and more frequent amenorrhea as weekly dancing increases."
+    },
+    {
+      "id": "c114",
+      "hash": "921d56d0a7331b84",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) The paper's framework for distinguishing exercise benefits from exercise-related physiological risks.",
+      "label": "STATEMENT",
+      "explanation": "Despite its numerous health benefits, intense physical activity appears to pose particular risks for female athletes."
+    },
+    {
+      "id": "c115",
+      "hash": "2dcdf4d9f4f6f8e2",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) The clinical conceptual framework adopted for exercise-related female physiological dysfunction.",
+      "label": "DEFINITION",
+      "explanation": "The female athlete triad describes risks of three separate medical conditions in athletic women and girls: osteoporosis, amenorrhea and eating disorders."
+    },
+    {
+      "id": "c116",
+      "hash": "6a6dd8269be673de",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) The alternative conceptual framework organizing the paper's discussion of exercise-related consequences.",
+      "label": "DEFINITION",
+      "explanation": "ERFRD, or female reproductive dysfunction related to exercise, may encompass short-term consequences such as infertility and long-term consequences such as osteoporosis."
+    },
+    {
+      "id": "c117",
+      "hash": "4e1ec28af91bb17f",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Clinical evidence concerning reproductive physiological disturbances associated with strenuous sports.",
+      "label": "STATEMENT",
+      "explanation": "Girls and women in strenuous sports experience clinical or biochemical disturbances of gonadal activity, including delayed puberty or menarche, inadequate luteal function, oligo-amenorrhea and absent ovulation."
+    },
+    {
+      "id": "c118",
+      "hash": "fb0eaced6350f801",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Quantitative epidemiological evidence concerning exercise-associated reproductive dysfunction.",
+      "label": "DATA",
+      "explanation": "Athletic amenorrhea occurs at 4-20 times the prevalence in the wider population."
+    },
+    {
+      "id": "c119",
+      "hash": "b83c55d9d60decbb",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Developmental and quantitative evidence concerning exercise-related reproductive disturbances.",
+      "label": "DATA",
+      "explanation": "Beginning intense exercise before puberty can delay first menstruation (15,1 ± 0.5 yr); starting after puberty can instead disrupt menstrual regularity."
+    },
+    {
+      "id": "c120",
+      "hash": "8420bce01ac85638",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) The neuroendocrine mechanism underlying exercise-associated menstrual dysfunction.",
+      "label": "STATEMENT",
+      "explanation": "Female athletes develop menstrual disturbances when spontaneous hypothalamic GnRH pulses are suppressed, diminishing LH and FSH pulsatility and eliminating ovarian stimulation."
+    },
+    {
+      "id": "c121",
+      "hash": "49a951a7f6986ef4",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) The multifactorial framework for athletic reproductive dysfunction.",
+      "label": "STATEMENT",
+      "explanation": "Energy balance, exertion intensity, training habits, body mass and fat composition, disturbed eating patterns, and degrees of emotional and physical stress may all contribute to menstrual dysfunction in athletes."
+    },
+    {
+      "id": "c122",
+      "hash": "791344f264750ed5",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) The proposed cross-axis endocrine mechanism of exercise-related reproductive suppression.",
+      "label": "DATA",
+      "explanation": "Major contributors to HPG axis inhibition include exercise-related stress, accompanying HPA axis stimulation and elevated cortisol."
+    },
+    {
+      "id": "c123",
+      "hash": "4ce4116ba1065e66",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) The energy availability principle in exercise-related reproductive endocrine dysfunction.",
+      "label": "DEFINITION",
+      "explanation": "Research suggests that insufficient available energy, resulting from greater expenditure without sufficient calorie intake, is also a major contributor to central HPG axis inhibition."
+    },
+    {
+      "id": "c124",
+      "hash": "95791e0f8be818b5",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) A proposed metabolic signaling mechanism within exercise-associated reproductive dysfunction.",
+      "label": "DEFINITION",
+      "explanation": "Low insulin in amenorrheic athletes might enable fat tissue to sense an energy shortage, subsequently reducing expression of the leptin (ob) gene and leptin release."
+    },
+    {
+      "id": "c125",
+      "hash": "738604ac1f825302",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) The proposed hormonal link between energy availability and reproductive function.",
+      "label": "DATA",
+      "explanation": "The observed low leptin accords with the proposed mediation by leptin of the relationship between available energy and reproductive function."
+    },
+    {
+      "id": "c126",
+      "hash": "e68013c2bdee562a",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) The organizing framework for the paper's discussion of long-term exercise-related physiological consequences.",
+      "label": "STATEMENT",
+      "explanation": "Prolonged intense physical activity is thought to cause osteopenia or osteoporosis, greater coronary heart disease risk, and euthyroid sick syndrome."
+    },
+    {
+      "id": "c127",
+      "hash": "449d0d5fba5f0bd6",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) The multifactorial framework for exercise-associated skeletal dysfunction.",
+      "label": "STATEMENT",
+      "explanation": "Physical activity may contribute to osteoporosis before menopause among other causes."
+    },
+    {
+      "id": "c128",
+      "hash": "5ac9a825105fe817",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) The integrated endocrine and nutritional framework for skeletal consequences of strenuous exercise.",
+      "label": "STATEMENT",
+      "explanation": "Intense exertion produces excessive cortisol, reduced gonadal function and nutritional depletion, including insufficient consumption of calcium and vitamin D."
+    },
+    {
+      "id": "c129",
+      "hash": "82b613af84316cff",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Athlete-specific findings within the discussion of endocrine determinants of bone mass.",
+      "label": "DATA",
+      "explanation": "[IGF-I and sex steroids] are reduced in athletes."
+    },
+    {
+      "id": "c130",
+      "hash": "02aa14d84cd4935e",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) The proposed cytokine-mediated mechanism connecting exercise stress with bone remodeling.",
+      "label": "DATA",
+      "explanation": "Exercise-related increases in IL-6 release might contribute to osteoporosis in obligate athletes through enhanced osteoclast activity."
+    },
+    {
+      "id": "c131",
+      "hash": "9ee85e2f2d055e49",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) The proposed adrenal endocrine contribution to exercise-related skeletal dysfunction.",
+      "label": "DATA",
+      "explanation": "Elevated cortisol in athletes markedly suppresses osteoblast activity."
+    },
+    {
+      "id": "c132",
+      "hash": "7ecf30cd6e6b0e66",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Athlete-specific endocrine findings within the discussion of bone turnover.",
+      "label": "DATA",
+      "explanation": "[Gonadal steroids, IGF-I and GH] are reduced in athletes."
+    },
+    {
+      "id": "c133",
+      "hash": "94c299eca53bff54",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) The paper's synthesis of exercise-related endocrine and skeletal risk.",
+      "label": "STATEMENT",
+      "explanation": "Athletes, particularly women, face possible reductions in bone mineral density and greater susceptibility to osteoporosis and stress fractures."
+    },
+    {
+      "id": "c134",
+      "hash": "60e42f7e8ea89c62",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) The continuum framework for reproductive endocrine abnormalities associated with exercise and energy imbalance.",
+      "label": "STATEMENT",
+      "explanation": "[Premenopausal reproductive disturbances] are fairly frequent, ranging from mild estrogen deficiency and luteal-phase progesterone deficiency to amenorrhea, and are frequently attributed to physical exertion, psychological strain and energy imbalance."
+    },
+    {
+      "id": "c135",
+      "hash": "521023fd9789255b",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) The proposed vascular mechanism connecting exercise-associated endocrine alterations with cardiovascular risk.",
+      "label": "STATEMENT",
+      "explanation": "Elevated cortisol from exercise may impair endothelial function, worsening atherosclerosis and thereby increasing coronary heart disease risk."
+    },
+    {
+      "id": "c136",
+      "hash": "d2d4fcaff2d37b10",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) The incorporation of thyroid dysfunction into the paper's framework of exercise-related consequences.",
+      "label": "DEFINITION",
+      "explanation": "Euthyroid sick syndrome (ESS), the third long-term exercise consequence, occurs in acute critical illnesses unrelated to the thyroid, involves abnormal thyroid function and may reflect stress."
+    },
+    {
+      "id": "c137",
+      "hash": "4b3f17cea5a3cebc",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) The proposed immune-endocrine mechanism connecting exercise stress with thyroid dysfunction.",
+      "label": "STATEMENT",
+      "explanation": "Exercise imposes stress that raises cortisol and promotes endogenous IL-6 release, potentially inducing ESS."
+    },
+    {
+      "id": "c138",
+      "hash": "144c0d45682a9080",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) The energy availability principle in exercise-associated thyroid dysfunction.",
+      "label": "STATEMENT",
+      "explanation": "ESS may develop when energy spent exercising surpasses dietary calorie intake."
+    },
+    {
+      "id": "c139",
+      "hash": "846e3fcea52b5e3f",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Time-dependent experimental evidence concerning energy availability and thyroid hormone responses.",
+      "label": "DATA",
+      "explanation": "After 4 days of reduced available energy, female athletes exhibited lower T3 and free T3, higher rT3 and a small rise in T4."
+    },
+    {
+      "id": "u01",
+      "hash": "fcd0cb8efa873f12",
+      "pick_tag": null,
+      "pick_reason": "Uncertain whether this general definition qualifies as a concept established by the paper itself rather than background terminology.",
+      "label": "DEFINITION",
+      "explanation": "Stress is the condition in which internal or external stressors threaten an organism's homeostasis, or dynamic balance."
+    },
+    {
+      "id": "u02",
+      "hash": "c7cf81063553113c",
+      "pick_tag": null,
+      "pick_reason": "Uncertain whether this general stress physiology principle meets the paper-specific conceptual criterion.",
+      "label": "STATEMENT",
+      "explanation": "Adaptation to stressors involves changes in behavior and bodily function."
+    },
+    {
+      "id": "u03",
+      "hash": "096f76e887f6c16b",
+      "pick_tag": null,
+      "pick_reason": "Uncertain whether established background neuroendocrinology qualifies independently of its subsequent application to exercise.",
+      "label": "STATEMENT",
+      "explanation": "CRH and AVP are the main neural regulators of HPA axis function."
+    },
+    {
+      "id": "u04",
+      "hash": "71528909bdc567fc",
+      "pick_tag": null,
+      "pick_reason": "Uncertain whether this general endocrine mechanism should be selected separately from its exercise-specific application.",
+      "label": "STATEMENT",
+      "explanation": "CRH seems to enable ACTH release, while AVP and substances including angiotensin II exert synergistic or additional effects."
+    },
+    {
+      "id": "u05",
+      "hash": "9b39cc76daec9995",
+      "pick_tag": null,
+      "pick_reason": "Uncertain whether non-exercise cytokine administration findings qualify as exercise physiology data through their mechanistic relevance.",
+      "label": "DATA",
+      "explanation": "High cortisol concentrations on the 7th day of IL-6 treatment suggest the HPA axis has established a different balance by then."
+    },
+    {
+      "id": "u06",
+      "hash": "ea1e3c8eacda618a",
+      "pick_tag": null,
+      "pick_reason": "Uncertain whether the general non-inflammatory stress mechanism qualifies independently of the exercise-specific evidence.",
+      "label": "STATEMENT",
+      "explanation": "Circulating IL-6 also rises with noninflammatory stress, presumably through catecholamine stimulation via β2-adrenergic receptors."
+    },
+    {
+      "id": "u07",
+      "hash": "f1d89ad9c24e43e5",
+      "pick_tag": null,
+      "pick_reason": "Uncertain whether cytokine administration data obtained outside exercise conditions meet the exercise physiology criterion.",
+      "label": "DATA",
+      "explanation": "AVP concentrations correlated significantly with injected IL-6 dose, implying that IL-6 stimulates systemic AVP release through magnocellular neurons in a dose-dependent manner, directly, indirectly, or both."
+    },
+    {
+      "id": "u08",
+      "hash": "21d212c4414998b0",
+      "pick_tag": null,
+      "pick_reason": "Uncertain whether disease-specific endocrine findings obtained outside exercise conditions qualify.",
+      "label": "STATEMENT",
+      "explanation": "The findings indicate that naturally produced IL-6 might stimulate ACTH release from the pituitary and cortisol production by the adrenals in RA patients, directly or indirectly or both."
+    },
+    {
+      "id": "u09",
+      "hash": "06d87157ef46595c",
+      "pick_tag": null,
+      "pick_reason": "Uncertain whether this context-dependent statement independently carries a sufficiently identifiable exercise-related principle.",
+      "label": "STATEMENT",
+      "explanation": "CRH may mediate [increased HPA axis activity]."
+    },
+    {
+      "id": "u10",
+      "hash": "2600f025f70403f5",
+      "pick_tag": null,
+      "pick_reason": "Uncertain whether this non-exercise intervention qualifies through its relevance to exercise-related energy regulation.",
+      "label": "DATA",
+      "explanation": "Rats receiving CRH centrally showed reduced food consumption and body mass."
+    },
+    {
+      "id": "u11",
+      "hash": "3d3d71b60fe3a933",
+      "pick_tag": null,
+      "pick_reason": "Uncertain whether this established background mechanism qualifies separately from the exercise-specific interpretation.",
+      "label": "STATEMENT",
+      "explanation": "Sympathetic adrenal medullary activity increases the sensitivity of the adrenal cortex to ACTH."
+    },
+    {
+      "id": "u12",
+      "hash": "7af2e50cc506ee14",
+      "pick_tag": null,
+      "pick_reason": "Uncertain whether a general endocrine feedback principle meets the paper-specific conceptual criterion.",
+      "label": "STATEMENT",
+      "explanation": "Under normal conditions, cortisol suppresses ACTH secretion through feedback."
+    },
+    {
+      "id": "u13",
+      "hash": "ed69e3cb8a242a5e",
+      "pick_tag": null,
+      "pick_reason": "Uncertain whether this baseline comparison should be retained independently of exercise responses; its IL-6 comparison is also inconsistent with an earlier statement in the paper.",
+      "label": "DATA",
+      "explanation": "Sarcoidosis patients had higher resting serum TNF-α than healthy individuals, but comparable resting serum IL-6 concentrations."
+    },
+    {
+      "id": "u14",
+      "hash": "4781faf587aa56f0",
+      "pick_tag": null,
+      "pick_reason": "Uncertain whether this general immune-endocrine mechanism qualifies independently of the exercise-specific hypothesis.",
+      "label": "STATEMENT",
+      "explanation": "Most evidence suggests glucocorticoids preferentially support TH2 cells and humoral immune mediators rather than those involved in cell-mediated immunity."
+    },
+    {
+      "id": "u15",
+      "hash": "afee1d5718d1ee2f",
+      "pick_tag": null,
+      "pick_reason": "Uncertain whether evidence concerning general stress hormone regulation qualifies as exercise physiology data without an exercise intervention.",
+      "label": "STATEMENT",
+      "explanation": "The findings strongly support selective enhancement of TH2 and inhibition of TH1 responses by stress hormones through changes in synthesis of upstream regulatory cytokines."
+    },
+    {
+      "id": "u16",
+      "hash": "47c4b05bd6f88da9",
+      "pick_tag": null,
+      "pick_reason": "Uncertain whether quantitative cytokine administration findings qualify through their indirect relevance to exercise-induced growth hormone secretion.",
+      "label": "DATA",
+      "explanation": "Peak GH secretion reached 100-fold the basal value."
+    },
+    {
+      "id": "u17",
+      "hash": "32ef5b15d7a09ff2",
+      "pick_tag": null,
+      "pick_reason": "Uncertain whether differential hormonal sensitivity demonstrated outside exercise conditions meets the selection criteria.",
+      "label": "DATA",
+      "explanation": "IL-6 stimulated GH secretion even at doses producing little effect on HPA axis function or heat generation."
+    },
+    {
+      "id": "u18",
+      "hash": "88c552b54335173b",
+      "pick_tag": null,
+      "pick_reason": "Uncertain whether this general reproductive regulatory mechanism qualifies independently of the paper's exercise-specific synthesis.",
+      "label": "DEFINITION",
+      "explanation": "CRH inhibits arcuate and preoptic neurons producing gonadotropin-releasing hormone (GnRH), directly or via β-endorphin secretion from arcuate POMC neurons."
+    },
+    {
+      "id": "u19",
+      "hash": "3a5856bdd6fb0f37",
+      "pick_tag": null,
+      "pick_reason": "Uncertain whether this general stress-response principle is sufficiently specific to the exercise model.",
+      "label": "STATEMENT",
+      "explanation": "HPA-mediated effects on gonadal activity vary with the stimulus type, length and frequency."
+    },
+    {
+      "id": "u20",
+      "hash": "811b0cfc9163a954",
+      "pick_tag": null,
+      "pick_reason": "Uncertain whether this general metabolic-reproductive signaling hypothesis qualifies independently of its application to athletes.",
+      "label": "STATEMENT",
+      "explanation": "Potential signals connecting metabolic condition to reproductive impairment include leptin, cortisol, insulin, amino acids and IGF binding protein 1."
+    },
+    {
+      "id": "u21",
+      "hash": "8dcf5434cca5b94d",
+      "pick_tag": null,
+      "pick_reason": "Uncertain whether general developmental skeletal data meet the exercise physiology criterion.",
+      "label": "DEFINITION",
+      "explanation": "Bones grow rapidly during adolescence, when almost half the mature skeleton's mass is gained."
+    },
+    {
+      "id": "u22",
+      "hash": "9b45fa7fc43499b1",
+      "pick_tag": null,
+      "pick_reason": "Uncertain whether this general cytokine mechanism qualifies separately from the exercise-specific skeletal hypothesis.",
+      "label": "STATEMENT",
+      "explanation": "IL-6 substantially influences skeletal balance by promoting osteoclast development, and may also encourage osteoblast development."
+    },
+    {
+      "id": "u23",
+      "hash": "af8c126f598b90eb",
+      "pick_tag": null,
+      "pick_reason": "Uncertain whether this general cellular mechanism qualifies as exercise physiology data without a direct exercise association.",
+      "label": "STATEMENT",
+      "explanation": "Glucocorticoids reduce proliferation of osteoblast-lineage cells and impair osteoblast function."
+    },
+    {
+      "id": "u24",
+      "hash": "92516fdcc7853350",
+      "pick_tag": null,
+      "pick_reason": "Uncertain whether skeletal endocrine findings under energy deficit qualify independently of exercise exposure.",
+      "label": "DATA",
+      "explanation": "Research indicates gonadal steroids suppress osteoclasts, IGF-1 suppresses osteoclasts following energy deficiency, and GH enhances osteoblast activity during an energy shortfall."
+    },
+    {
+      "id": "u25",
+      "hash": "da56e47204a513e6",
+      "pick_tag": null,
+      "pick_reason": "Uncertain whether the general stress-related thyroid mechanism qualifies separately from its exercise-specific application.",
+      "label": "DEFINITION",
+      "explanation": "Stress-induced glucocorticoids inhibit thyroid axis activity through several routes: reducing TSH release, limiting peripheral conversion of tetraiodothyronine (T4) into T3, and enhancing rT3 synthesis."
+    },
+    {
+      "id": "u26",
+      "hash": "3baf0d859ce93faa",
+      "pick_tag": null,
+      "pick_reason": "Uncertain whether this context-dependent interpretation independently carries an exercise-specific physiological principle.",
+      "label": "DATA",
+      "explanation": "Because sufficient T4 prohormone was present during the entire investigation, altered peripheral processing of T4 was proposed."
+    }
+  ]
+}

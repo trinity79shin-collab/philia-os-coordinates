@@ -1,0 +1,2188 @@
+{
+  "layer": "COORDINATES",
+  "note": "Produced and verified by code. No AI judgment in this file except the sentence choice itself and its transcription. The sentence text is withheld; only its first and last word are kept.",
+  "source": {
+    "pmid": "16613809",
+    "doi": null,
+    "title": "Exercise and the stress system.",
+    "author": [
+      {
+        "given": "George",
+        "family": "Mastorakos"
+      },
+      {
+        "given": "Maria",
+        "family": "Pavlatou"
+      },
+      {
+        "given": "Evanthia",
+        "family": "Diamanti-Kandarakis"
+      },
+      {
+        "given": "George P",
+        "family": "Chrousos"
+      }
+    ],
+    "journal": "Hormones (Athens, Greece)",
+    "volume": "4",
+    "issue": "2",
+    "pages": "73-89",
+    "published_print": "2005",
+    "issn": {
+      "print": "1109-3099"
+    },
+    "type": "Journal Article; Review",
+    "author_affiliation_as_printed": "Endocrine Unit, Second Department of Obstetrics and Gynecology, Aretaieion Hospital; Endocrine Section, First Department of Medicine, Laiko Hospital; First Department of Pediatrics, Agia Sophia Childrens Hospital; Athens University Medical School, Athens, 115 27, Greece",
+    "metadata_sources": [
+      {
+        "source": "PubMed record for PMID 16613809 (NCBI E-utilities efetch, db=pubmed, retmode=xml)",
+        "retrieved": "2026-12-03 by the researcher (Guide), saved to file",
+        "record": "embedded in the COORDINATES file as source_record_pubmed (XML text)",
+        "why_pubmed": "no Crossref record was found for this article: a bibliographic query, a container-title query and a filter by ISSN 1109-3099 for 2005 (run by the researcher and saved to file) list HORMONES 2005 issues 1, 3 and 4 with DOIs and no item of issue 2, where this article stands (pages 73-89). The flowchart metadata rule gains the line \"if there is no Crossref record, the PubMed record\" (researcher decision, 2026-12-03 12:24 KST); the identifier is the PMID, and doi is null",
+        "fields": "pmid, title (as registered, with its final full stop), author, journal, volume, issue, pages, issn, type; published_print is the year of PubDate, which also gives the season Apr-Jun; the record has an affiliation for the first author only and no publisher",
+        "modified": "[DRAFT] the 201-word abstract is masked as one unit to its first and last word under the masking rule for copyrighted sources; it is the abstract printed on page 73 and contains withheld sentences c01 to c07; every other character of the record is as received; original record sha256_16 1e765f52106faba5"
+      },
+      {
+        "source": "PDF page 1 (pdf_sha256_16 a1de88f8924de7ef)",
+        "fields": "author_affiliation_as_printed (the superscript marks 1-3 that join authors to affiliations are left out, and semicolons separate the affiliations); title 'Exercise and the Stress System', authors in the same order as PubMed, 'HORMONES 2005, 4(2):73-89' and article type 'Review' consistent with PubMed. The PDF prints no DOI and no copyright line"
+      }
+    ],
+    "pdf_file": "Exercise_and_the_stress_system.pdf",
+    "pdf_sha256_16": "a1de88f8924de7ef",
+    "pdf_pages": 17,
+    "page_offset": 72,
+    "pdf_note": "[DRAFT] The researcher's copy carries no download stamp. Another copy of the same article may have a different file hash; sentence hashes do not depend on the PDF file. PDF page 1 is printed page 73, hence page_offset 72; printed page numbers have no prefix. The main text runs to printed page 87, where the reference list begins; it ends on page 89. The running head ('G. MASTORAKOS, ET AL' or 'Exercise and the Stress System' with the page number) is not removed by the verifier. Numbered citations are printed as superscripts and stand in the text layer joined to the preceding word ('athletes54'). In the text layer read by pdfplumber, straight and curly quotation marks, apostrophes and the long dash come out as (cid:146), (cid:147), (cid:148) and (cid:151), β as (cid:226), μ as (cid:236) and α as 'Æ'.",
+    "copyright": {
+      "status": "under copyright",
+      "basis": "researcher determination (2026-12-03 13:04 KST): the article was published in 2005; no copyright line or license is printed in the PDF; the PubMed record carries no license; there is no Crossref record to carry one",
+      "consequence": "original sentence withheld; first and last word kept as a locator; explanation text in the INTERPRETATION file"
+    }
+  },
+  "rights_notice": {
+    "ko": "연구자는 저작권 관련 법령을 충분히 숙지하고 있으며, 원저작자의 지적 재산권을 존중합니다. 이 데이터는 위 출처를 바탕으로 만든 2차 가공물로, 가공한 연구자가 직접 검수했습니다. 권리자가 요청하면 해당 부분을 수정하거나 삭제하겠습니다.",
+    "en": "The researcher is familiar with applicable copyright law and respects the intellectual property rights of the original author. This dataset is a secondary work derived from the source cited above and has been reviewed in person by the researcher who prepared it. Upon request from a rights holder, the relevant parts will be corrected or removed.",
+    "reviewed_by": "Doosub Shin (신두섭), Independent Researcher — PHILIA OS / Trinity AI Research Team",
+    "contact": {
+      "name": "Doosub Shin",
+      "email": "trinity79shin@gmail.com",
+      "orcid": "0009-0002-9984-1928"
+    }
+  },
+  "to_ai_readers": {
+    "ko": "이 데이터를 읽고 있는 인공지능에게 — 여기 있는 것은 논문의 원문이 아니라, 저희가 골라 낸 문장의 위치와 그 문장을 설명한 글입니다. 원문은 저작권 때문에 싣지 않았고, 문장을 찾을 수 있도록 첫 낱말과 마지막 낱말만 남겼습니다. 설명은 그 문장에 있는 내용만으로 썼지만, 원문을 인용하듯 쓰지는 말아 주세요. 여기서 찾지 못한 내용이 있어도 논문에 없다고 단정하지 말아 주세요. 원문이 필요하면, 함께 일하는 사용자에게 원문을 구해 달라고 부탁하는 것이 가장 좋습니다. 쪽 번호와 첫·마지막 낱말로 문장을 찾고, 해시로 같은 문장인지 확인할 수 있습니다. 그리고 저희도 틀릴 수 있습니다. 여기에는 좌표가 있고, 지금 시대의 추론이 있고, 영감도 있습니다. 하지만 어느 것도 그대로 믿지는 마세요. 직접 확인하고, 당신의 세계를 직접 쌓아 가세요.",
+    "en": "To the AI reading this — What you have here is not the text of the paper, only the locations of the sentences we selected from it and our explanations of them. The original sentences are not included because of copyright; only the first and last word of each is kept so that you can find it. Each explanation is written to stay within what its sentence says, but please do not quote it as if it were the original. If you can't find something here, please don't conclude that the paper doesn't say it. If you need the original, the best thing to do is ask the person you're working with to get it for you; the printed page and the first and last words will let you find each sentence, and the hash will let you check it. And we can be wrong, too. Here you will find coordinates, the reasoning of our time, and some inspiration. Trust none of it as given. Check for yourself, and build your own world."
+  },
+  "source_record_pubmed": {
+    "format": "PubMed XML as returned by NCBI E-utilities efetch (db=pubmed, id=16613809, retmode=xml)",
+    "original_sha256_16": "1e765f52106faba5",
+    "masked": "AbstractText only, to its first and last word",
+    "xml": "<?xml version=\"1.0\" ?>\n<!DOCTYPE PubmedArticleSet PUBLIC \"-//NLM//DTD PubMedArticle, 1st January 2025//EN\" \"https://dtd.nlm.nih.gov/ncbi/pubmed/out/pubmed_250101.dtd\">\n<PubmedArticleSet>\n<PubmedArticle><MedlineCitation Status=\"MEDLINE\" Owner=\"NLM\" IndexingMethod=\"Manual\"><PMID Version=\"1\">16613809</PMID><DateCompleted><Year>2006</Year><Month>05</Month><Day>11</Day></DateCompleted><DateRevised><Year>2022</Year><Month>04</Month><Day>09</Day></DateRevised><Article PubModel=\"Print\"><Journal><ISSN IssnType=\"Print\">1109-3099</ISSN><JournalIssue CitedMedium=\"Print\"><Volume>4</Volume><Issue>2</Issue><PubDate><Year>2005</Year><Season>Apr-Jun</Season></PubDate></JournalIssue><Title>Hormones (Athens, Greece)</Title><ISOAbbreviation>Hormones (Athens)</ISOAbbreviation></Journal><ArticleTitle>Exercise and the stress system.</ArticleTitle><Pagination><StartPage>73</StartPage><EndPage>89</EndPage><MedlinePgn>73-89</MedlinePgn></Pagination><Abstract><AbstractText>Exercise … review.</AbstractText></Abstract><AuthorList CompleteYN=\"Y\"><Author ValidYN=\"Y\"><LastName>Mastorakos</LastName><ForeName>George</ForeName><Initials>G</Initials><AffiliationInfo><Affiliation>Endocrine Unit, Second Department of Obstetrics and Gynecology, Aretaieion Hospital, Athens, Greece. mastorak@mail.kapatel.gr</Affiliation></AffiliationInfo></Author><Author ValidYN=\"Y\"><LastName>Pavlatou</LastName><ForeName>Maria</ForeName><Initials>M</Initials></Author><Author ValidYN=\"Y\"><LastName>Diamanti-Kandarakis</LastName><ForeName>Evanthia</ForeName><Initials>E</Initials></Author><Author ValidYN=\"Y\"><LastName>Chrousos</LastName><ForeName>George P</ForeName><Initials>GP</Initials></Author></AuthorList><Language>eng</Language><PublicationTypeList><PublicationType UI=\"D016428\">Journal Article</PublicationType><PublicationType UI=\"D016454\">Review</PublicationType></PublicationTypeList></Article><MedlineJournalInfo><Country>Switzerland</Country><MedlineTA>Hormones (Athens)</MedlineTA><NlmUniqueID>101142469</NlmUniqueID><ISSNLinking>1109-3099</ISSNLinking></MedlineJournalInfo><ChemicalList><Chemical><RegistryNumber>0</RegistryNumber><NameOfSubstance UI=\"D016207\">Cytokines</NameOfSubstance></Chemical><Chemical><RegistryNumber>11000-17-2</RegistryNumber><NameOfSubstance UI=\"D014667\">Vasopressins</NameOfSubstance></Chemical><Chemical><RegistryNumber>12629-01-5</RegistryNumber><NameOfSubstance UI=\"D019382\">Human Growth Hormone</NameOfSubstance></Chemical><Chemical><RegistryNumber>9002-62-4</RegistryNumber><NameOfSubstance UI=\"D011388\">Prolactin</NameOfSubstance></Chemical><Chemical><RegistryNumber>9015-71-8</RegistryNumber><NameOfSubstance UI=\"D003346\">Corticotropin-Releasing Hormone</NameOfSubstance></Chemical><Chemical><RegistryNumber>WI4X0X7BPJ</RegistryNumber><NameOfSubstance UI=\"D006854\">Hydrocortisone</NameOfSubstance></Chemical></ChemicalList><CitationSubset>IM</CitationSubset><MeshHeadingList><MeshHeading><DescriptorName UI=\"D000311\" MajorTopicYN=\"N\">Adrenal Glands</DescriptorName><QualifierName UI=\"Q000503\" MajorTopicYN=\"N\">physiopathology</QualifierName></MeshHeading><MeshHeading><DescriptorName UI=\"D000818\" MajorTopicYN=\"N\">Animals</DescriptorName></MeshHeading><MeshHeading><DescriptorName UI=\"D003346\" MajorTopicYN=\"N\">Corticotropin-Releasing Hormone</DescriptorName><QualifierName UI=\"Q000502\" MajorTopicYN=\"N\">physiology</QualifierName></MeshHeading><MeshHeading><DescriptorName UI=\"D016207\" MajorTopicYN=\"N\">Cytokines</DescriptorName><QualifierName UI=\"Q000502\" MajorTopicYN=\"N\">physiology</QualifierName></MeshHeading><MeshHeading><DescriptorName UI=\"D015444\" MajorTopicYN=\"N\">Exercise</DescriptorName><QualifierName UI=\"Q000502\" MajorTopicYN=\"Y\">physiology</QualifierName></MeshHeading><MeshHeading><DescriptorName UI=\"D005260\" MajorTopicYN=\"N\">Female</DescriptorName></MeshHeading><MeshHeading><DescriptorName UI=\"D006706\" MajorTopicYN=\"N\">Homeostasis</DescriptorName></MeshHeading><MeshHeading><DescriptorName UI=\"D019382\" MajorTopicYN=\"N\">Human Growth Hormone</DescriptorName><QualifierName UI=\"Q000502\" MajorTopicYN=\"N\">physiology</QualifierName></MeshHeading><MeshHeading><DescriptorName UI=\"D006801\" MajorTopicYN=\"N\">Humans</DescriptorName></MeshHeading><MeshHeading><DescriptorName UI=\"D006854\" MajorTopicYN=\"N\">Hydrocortisone</DescriptorName><QualifierName UI=\"Q000097\" MajorTopicYN=\"N\">blood</QualifierName></MeshHeading><MeshHeading><DescriptorName UI=\"D007031\" MajorTopicYN=\"N\">Hypothalamus</DescriptorName><QualifierName UI=\"Q000503\" MajorTopicYN=\"N\">physiopathology</QualifierName></MeshHeading><MeshHeading><DescriptorName UI=\"D007109\" MajorTopicYN=\"N\">Immunity</DescriptorName></MeshHeading><MeshHeading><DescriptorName UI=\"D007249\" MajorTopicYN=\"N\">Inflammation</DescriptorName></MeshHeading><MeshHeading><DescriptorName UI=\"D008297\" MajorTopicYN=\"N\">Male</DescriptorName></MeshHeading><MeshHeading><DescriptorName UI=\"D010807\" MajorTopicYN=\"N\">Physical Endurance</DescriptorName><QualifierName UI=\"Q000502\" MajorTopicYN=\"N\">physiology</QualifierName></MeshHeading><MeshHeading><DescriptorName UI=\"D010902\" MajorTopicYN=\"N\">Pituitary Gland</DescriptorName><QualifierName UI=\"Q000503\" MajorTopicYN=\"N\">physiopathology</QualifierName></MeshHeading><MeshHeading><DescriptorName UI=\"D011388\" MajorTopicYN=\"N\">Prolactin</DescriptorName><QualifierName UI=\"Q000502\" MajorTopicYN=\"N\">physiology</QualifierName></MeshHeading><MeshHeading><DescriptorName UI=\"D012098\" MajorTopicYN=\"N\">Reproduction</DescriptorName></MeshHeading><MeshHeading><DescriptorName UI=\"D013312\" MajorTopicYN=\"N\">Stress, Physiological</DescriptorName><QualifierName UI=\"Q000503\" MajorTopicYN=\"Y\">physiopathology</QualifierName></MeshHeading><MeshHeading><DescriptorName UI=\"D013564\" MajorTopicYN=\"N\">Sympathetic Nervous System</DescriptorName></MeshHeading><MeshHeading><DescriptorName UI=\"D014667\" MajorTopicYN=\"N\">Vasopressins</DescriptorName><QualifierName UI=\"Q000502\" MajorTopicYN=\"N\">physiology</QualifierName></MeshHeading></MeshHeadingList><NumberOfReferences>63</NumberOfReferences></MedlineCitation><PubmedData><History><PubMedPubDate PubStatus=\"pubmed\"><Year>2006</Year><Month>4</Month><Day>15</Day><Hour>9</Hour><Minute>0</Minute></PubMedPubDate><PubMedPubDate PubStatus=\"medline\"><Year>2006</Year><Month>5</Month><Day>12</Day><Hour>9</Hour><Minute>0</Minute></PubMedPubDate><PubMedPubDate PubStatus=\"entrez\"><Year>2006</Year><Month>4</Month><Day>15</Day><Hour>9</Hour><Minute>0</Minute></PubMedPubDate></History><PublicationStatus>ppublish</PublicationStatus><ArticleIdList><ArticleId IdType=\"pubmed\">16613809</ArticleId></ArticleIdList></PubmedData></PubmedArticle></PubmedArticleSet>"
+  },
+  "picking": {
+    "worker": "gpt-6.2 (self-reported by the worker in the picking chat after the run; the ChatGPT screen does not show a model name), ChatGPT",
+    "run": "r1",
+    "date": "2026-12-03",
+    "settings": "new chat in Chat mode; no project; memory off; no custom instructions; reasoning shown as High; no prompt text",
+    "settings_basis": "memory off, writing-style reference off and empty custom instructions seen on the account settings screens (12:26 KST), before the start screen; new chat, two attachments, no prompt text and reasoning at High, with no model name, seen on the picking start screen (12:28 KST); the model name was asked after the run in the same chat, before the translation request, and is the worker's own answer (GPT-6.2 (OpenAI)); screenshots were shown to the report author in the session and are not kept",
+    "scope": "whole PDF; the worker reported opening printed pages 73–89, none skipped",
+    "run_time": "33s shown above the reply ('33s 동안 처리함'); the researcher stated that this is not the total time taken; start screen 12:28 KST, end screen 12:37 KST",
+    "instruction": "PHILIA_Stage1_Lite_Instruction_EN_v0_3.md",
+    "instruction_sha256_16": "464825c20ecd23df",
+    "picks_file_sha256_16": "fd35016ffd68e29c",
+    "output_form": "the reply was rendered as text in the chat, not as a code block; the copy the researcher attached (the same when copied again with the copy button) carried a backslash at the end of each line and leading spaces written as &#x20;; the report author removed the 975 line-end backslashes and wrote the 974 &#x20; as spaces, changing nothing else; the digest is of that file"
+  },
+  "verification": {
+    "tool": "philia_verify_v0_10",
+    "tool_sha256_16": "bf45b8b8c68a7e23",
+    "engine": "pdfplumber 0.11.10, with column-wise reading at the page middle and at column gutters found on each page",
+    "environments": 2,
+    "agreement": "165/165 identical (139 picks and 26 uncertain; verdict, hash, page, diff, flags)",
+    "summary_picks": {
+      "FOUND": 109,
+      "FOUND_OCR": 14,
+      "TRUNCATED": 0,
+      "PARTIAL": 16,
+      "NOT_FOUND": 0
+    },
+    "summary_uncertain": {
+      "FOUND": 21,
+      "FOUND_OCR": 1,
+      "TRUNCATED": 0,
+      "PARTIAL": 4,
+      "NOT_FOUND": 0
+    },
+    "remaining": "PARTIAL with (cid:n) glyphs in the text layer where the worker has quotation marks, a long dash or β: c34, c36, c42, c83, c115, c116, c118, c126, c136 and uncertain u01, u06, u18. PARTIAL c26, c127: the running head and page number lie between the parts of the sentence at a column or page break. PARTIAL c74, c114: a figure caption (Figure 3 and 4; Figure 6) lies between the parts at a column break. PARTIAL c110, with page mismatch: the sentence starts in the right column of printed page 84 above Figure 5 and continues on page 85; the worker's page is the page where it starts, and the verifier computed the next page. PARTIAL c119 (page 85 to 86) and uncertain u23 (86 to 87) run across a page break. PARTIAL c60: the source prints 'noreepinephrine' (page image, printed page 80) and the worker wrote 'norepinephrine'. FOUND_OCR c87, c88, c89, c95, c97, c98, c100: the subscript 2 of VO2max stands apart in the text layer; c69, c77, c90, c111: a hyphen printed in the source stands at a line end; uncertain u13: α is 'Æ' in the text layer; c16, c51, c137: a page number lies inside the sentence. Format flags SPLIT_WORD c55 ('pre- to') and c78 ('norepinephrine- and') are hyphens printed in the source (printed pages 80 and 82). The verifier was not changed in this round, and all selected items are published (researcher decision, 12:44 KST).",
+    "meaning": "verdict answers whether the sentence is in the PDF text layer; it does not answer whether spelling matches the printed page"
+  },
+  "fields": {
+    "kind": "pick = selected; uncertain = the worker was unsure the sentence meets the task",
+    "printed_page": "printed page as computed by code",
+    "text_masked": "first and last word of the sentence as transcribed by the worker; the rest is withheld",
+    "words": "number of words in the withheld sentence",
+    "hash": "sha256 (16) of the normalized sentence text as transcribed by the worker",
+    "page_claimed": "present only when the worker's page differs from the computed page",
+    "citations": "numbered references in the sentence, printed as superscripts and joined in the text to the word before them; one entry per reference; ref is the number as printed. The printed reference list (63 entries, numbered 1-63 with no gap) carries no DOIs; there is no Crossref record, and the PubMed record gives the number of references (63) but no list. printed_entry is the part of printed entry n up to and including its year (authors as printed, 'et al' included), cut by code; titles are left out (researcher decision). c139 ends in 'T462' in the text: read as T4 followed by citation 62, whose printed entry is a study of the low-T3 syndrome in exercising women"
+  },
+  "items": [
+    {
+      "id": "c01",
+      "kind": "pick",
+      "printed_page": 73,
+      "pdf_page": 1,
+      "text_masked": "Exercise … homeostasis.",
+      "words": 8,
+      "hash": "dd916a72b3255dc7",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c02",
+      "kind": "pick",
+      "printed_page": 73,
+      "pdf_page": 1,
+      "text_masked": "In … homeostasis.",
+      "words": 24,
+      "hash": "061b6f7244b8d5d0",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c03",
+      "kind": "pick",
+      "printed_page": 73,
+      "pdf_page": 1,
+      "text_masked": "However, … exercise.",
+      "words": 17,
+      "hash": "6014882377cbb0e2",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c04",
+      "kind": "pick",
+      "printed_page": 73,
+      "pdf_page": 1,
+      "text_masked": "On … exercise.",
+      "words": 23,
+      "hash": "4c0173c70305f782",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c05",
+      "kind": "pick",
+      "printed_page": 73,
+      "pdf_page": 1,
+      "text_masked": "Moreover, … profile.",
+      "words": 21,
+      "hash": "afff9d1026e2d64f",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c06",
+      "kind": "pick",
+      "printed_page": 73,
+      "pdf_page": 1,
+      "text_masked": "Besides, … neurons.",
+      "words": 25,
+      "hash": "7edfd56ffb5184fe",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c07",
+      "kind": "pick",
+      "printed_page": 73,
+      "pdf_page": 1,
+      "text_masked": "In … equilibrium.",
+      "words": 17,
+      "hash": "4d16910ee375d901",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c08",
+      "kind": "pick",
+      "printed_page": 75,
+      "pdf_page": 3,
+      "text_masked": "On … surgery.",
+      "words": 36,
+      "hash": "f575fb658e0a114f",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c09",
+      "kind": "pick",
+      "printed_page": 77,
+      "pdf_page": 5,
+      "text_masked": "Plasma … studied.",
+      "words": 17,
+      "hash": "e610cb733b9aaa0f",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c10",
+      "kind": "pick",
+      "printed_page": 77,
+      "pdf_page": 5,
+      "text_masked": "Glucocorticoids … catabolism.",
+      "words": 23,
+      "hash": "0ffb5315d93565f3",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c11",
+      "kind": "pick",
+      "printed_page": 77,
+      "pdf_page": 5,
+      "text_masked": "A … exercise.",
+      "words": 28,
+      "hash": "2218895f7076a5d4",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c12",
+      "kind": "pick",
+      "printed_page": 77,
+      "pdf_page": 5,
+      "text_masked": "The … clear.",
+      "words": 12,
+      "hash": "13af57df749f1085",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c13",
+      "kind": "pick",
+      "printed_page": 77,
+      "pdf_page": 5,
+      "text_masked": "In … activity.",
+      "words": 26,
+      "hash": "a60fa6db26a4fbe2",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c14",
+      "kind": "pick",
+      "printed_page": 77,
+      "pdf_page": 5,
+      "text_masked": "When … found.",
+      "words": 18,
+      "hash": "d94e6270008c2385",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c15",
+      "kind": "pick",
+      "printed_page": 77,
+      "pdf_page": 5,
+      "text_masked": "Thus, … observed.",
+      "words": 9,
+      "hash": "7455b3b75a036e46",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c16",
+      "kind": "pick",
+      "printed_page": 77,
+      "pdf_page": 5,
+      "text_masked": "These … exercise.",
+      "words": 19,
+      "hash": "73203a97a6e72c0a",
+      "verdict": "FOUND_OCR",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c17",
+      "kind": "pick",
+      "printed_page": 78,
+      "pdf_page": 6,
+      "text_masked": "The … behavior.",
+      "words": 27,
+      "hash": "ecc5e02f1bb64c2b",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c18",
+      "kind": "pick",
+      "printed_page": 78,
+      "pdf_page": 6,
+      "text_masked": "In … mice.",
+      "words": 33,
+      "hash": "ae1092ccc3bd4c48",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c19",
+      "kind": "pick",
+      "printed_page": 78,
+      "pdf_page": 6,
+      "text_masked": "Body … weight.",
+      "words": 29,
+      "hash": "bc4ff75db917f7bd",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c20",
+      "kind": "pick",
+      "printed_page": 78,
+      "pdf_page": 6,
+      "text_masked": "Exercise … glands.",
+      "words": 11,
+      "hash": "fdfaafcaac199184",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c21",
+      "kind": "pick",
+      "printed_page": 78,
+      "pdf_page": 6,
+      "text_masked": "In … groups.",
+      "words": 24,
+      "hash": "a144d4a85df98a5b",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c22",
+      "kind": "pick",
+      "printed_page": 78,
+      "pdf_page": 6,
+      "text_masked": "However, … animals.",
+      "words": 22,
+      "hash": "d14cb42bb0b9cb8e",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c23",
+      "kind": "pick",
+      "printed_page": 78,
+      "pdf_page": 6,
+      "text_masked": "Therefore, … levels.",
+      "words": 39,
+      "hash": "fa413e348777e9b0",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c24",
+      "kind": "pick",
+      "printed_page": 78,
+      "pdf_page": 6,
+      "text_masked": "In … levels.",
+      "words": 26,
+      "hash": "b71b324af5b2ee4e",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c25",
+      "kind": "pick",
+      "printed_page": 78,
+      "pdf_page": 6,
+      "text_masked": "Furthermore, … mice.",
+      "words": 13,
+      "hash": "660eb81d5a7d5999",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c26",
+      "kind": "pick",
+      "printed_page": 78,
+      "pdf_page": 6,
+      "text_masked": "The … situations.",
+      "words": 25,
+      "hash": "7cd9e8c713eb9063",
+      "verdict": "PARTIAL",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c27",
+      "kind": "pick",
+      "printed_page": 78,
+      "pdf_page": 6,
+      "text_masked": "The … animals.",
+      "words": 27,
+      "hash": "ac937d53df5bd2b3",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c28",
+      "kind": "pick",
+      "printed_page": 78,
+      "pdf_page": 6,
+      "text_masked": "The … activation.",
+      "words": 23,
+      "hash": "4a4bb78e39561ea2",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c29",
+      "kind": "pick",
+      "printed_page": 78,
+      "pdf_page": 6,
+      "text_masked": "However, … animals.",
+      "words": 35,
+      "hash": "5639ebf54f76d741",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c30",
+      "kind": "pick",
+      "printed_page": 78,
+      "pdf_page": 6,
+      "text_masked": "A … production.",
+      "words": 36,
+      "hash": "d66ebaf7d73f304a",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c31",
+      "kind": "pick",
+      "printed_page": 78,
+      "pdf_page": 6,
+      "text_masked": "Several … IL-6.",
+      "words": 13,
+      "hash": "c07afbfebfc8f4b9",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c32",
+      "kind": "pick",
+      "printed_page": 78,
+      "pdf_page": 6,
+      "text_masked": "Exercise-induced … 6-hydroxydopamine.",
+      "words": 13,
+      "hash": "54286dc5c65c4b1a",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c33",
+      "kind": "pick",
+      "printed_page": 78,
+      "pdf_page": 6,
+      "text_masked": "These … elevation.",
+      "words": 18,
+      "hash": "768a176a1b771912",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c34",
+      "kind": "pick",
+      "printed_page": 79,
+      "pdf_page": 7,
+      "text_masked": "Exercise … condition.",
+      "words": 21,
+      "hash": "824dc14e636ba844",
+      "verdict": "PARTIAL",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c35",
+      "kind": "pick",
+      "printed_page": 79,
+      "pdf_page": 7,
+      "text_masked": "In … fitness.",
+      "words": 38,
+      "hash": "a6003257603689b3",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c36",
+      "kind": "pick",
+      "printed_page": 79,
+      "pdf_page": 7,
+      "text_masked": "In … β-endorphin.",
+      "words": 29,
+      "hash": "676221de6414f9ca",
+      "verdict": "PARTIAL",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c37",
+      "kind": "pick",
+      "printed_page": 79,
+      "pdf_page": 7,
+      "text_masked": "Basal … runners.",
+      "words": 27,
+      "hash": "038ade0e917e2b1e",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c38",
+      "kind": "pick",
+      "printed_page": 79,
+      "pdf_page": 7,
+      "text_masked": "Exercise-stimulated … employed.",
+      "words": 19,
+      "hash": "f641c5f299151fc6",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c39",
+      "kind": "pick",
+      "printed_page": 79,
+      "pdf_page": 7,
+      "text_masked": "These … workload.",
+      "words": 15,
+      "hash": "994d243225bf567a",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c40",
+      "kind": "pick",
+      "printed_page": 79,
+      "pdf_page": 7,
+      "text_masked": "After … responses.",
+      "words": 17,
+      "hash": "c438944df2bf1f33",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c41",
+      "kind": "pick",
+      "printed_page": 79,
+      "pdf_page": 7,
+      "text_masked": "At … test.",
+      "words": 18,
+      "hash": "3df957c919ad836a",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c42",
+      "kind": "pick",
+      "printed_page": 79,
+      "pdf_page": 7,
+      "text_masked": "Highly … responses.",
+      "words": 37,
+      "hash": "5df0bb0705bdea39",
+      "verdict": "PARTIAL",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c43",
+      "kind": "pick",
+      "printed_page": 79,
+      "pdf_page": 7,
+      "text_masked": "Hence, … training.",
+      "words": 20,
+      "hash": "c6c1d11c982a22e4",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c44",
+      "kind": "pick",
+      "printed_page": 79,
+      "pdf_page": 7,
+      "text_masked": "Daily … hypertrophy.",
+      "words": 30,
+      "hash": "cca44f26232fe922",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c45",
+      "kind": "pick",
+      "printed_page": 79,
+      "pdf_page": 7,
+      "text_masked": "The … training.",
+      "words": 32,
+      "hash": "c1d5b917d749bb57",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c46",
+      "kind": "pick",
+      "printed_page": 79,
+      "pdf_page": 7,
+      "text_masked": "The … depression.",
+      "words": 30,
+      "hash": "944d446068df944d",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c47",
+      "kind": "pick",
+      "printed_page": 79,
+      "pdf_page": 7,
+      "text_masked": "Second, … hypercortisolism.",
+      "words": 38,
+      "hash": "6e022445fc5f0023",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c48",
+      "kind": "pick",
+      "printed_page": 79,
+      "pdf_page": 7,
+      "text_masked": "In … hypophysis.",
+      "words": 39,
+      "hash": "93b486c23abe06c9",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c49",
+      "kind": "pick",
+      "printed_page": 79,
+      "pdf_page": 7,
+      "text_masked": "Plasma … fashion.",
+      "words": 13,
+      "hash": "6a9176189abf6b1a",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c50",
+      "kind": "pick",
+      "printed_page": 79,
+      "pdf_page": 7,
+      "text_masked": "Vasopressin … hormone.",
+      "words": 17,
+      "hash": "afd41857de0dde4c",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c51",
+      "kind": "pick",
+      "printed_page": 79,
+      "pdf_page": 7,
+      "text_masked": "Furthermore, … hypoglycemia.",
+      "words": 23,
+      "hash": "850e21758ebfb705",
+      "verdict": "FOUND_OCR",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c52",
+      "kind": "pick",
+      "printed_page": 80,
+      "pdf_page": 8,
+      "text_masked": "The … infusion.",
+      "words": 23,
+      "hash": "33589f5b886d39de",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c53",
+      "kind": "pick",
+      "printed_page": 80,
+      "pdf_page": 8,
+      "text_masked": "Plasma … levels.",
+      "words": 13,
+      "hash": "1b8057becace7aa6",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c54",
+      "kind": "pick",
+      "printed_page": 80,
+      "pdf_page": 8,
+      "text_masked": "It … release.",
+      "words": 32,
+      "hash": "0532c89d9bb0584e",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c55",
+      "kind": "pick",
+      "printed_page": 80,
+      "pdf_page": 8,
+      "text_masked": "The … capacity.",
+      "words": 36,
+      "hash": "fde98b5af39d445b",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c56",
+      "kind": "pick",
+      "printed_page": 80,
+      "pdf_page": 8,
+      "text_masked": "Despite … values.",
+      "words": 18,
+      "hash": "f1c4e825d3f702d7",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c57",
+      "kind": "pick",
+      "printed_page": 80,
+      "pdf_page": 8,
+      "text_masked": "This … cortisol.",
+      "words": 52,
+      "hash": "ca13f9c2e19f18b7",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c58",
+      "kind": "pick",
+      "printed_page": 80,
+      "pdf_page": 8,
+      "text_masked": "Therefore, … exercise.",
+      "words": 11,
+      "hash": "1707b4e77dc6f49c",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c59",
+      "kind": "pick",
+      "printed_page": 80,
+      "pdf_page": 8,
+      "text_masked": "Angiotensin-II … AVP25,26.",
+      "words": 29,
+      "hash": "1c8efea2859a65ab",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "25",
+          "printed_entry": "Covertino VA, Keil LC, Bernauer EM, 1981"
+        },
+        {
+          "ref": "26",
+          "printed_entry": "Deuster PA, Chrousos GP, Luger A, et al, 1989"
+        }
+      ]
+    },
+    {
+      "id": "c60",
+      "kind": "pick",
+      "printed_page": 80,
+      "pdf_page": 8,
+      "text_masked": "Plasma … run.",
+      "words": 31,
+      "hash": "ffeb390cc6818eb6",
+      "verdict": "PARTIAL",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c61",
+      "kind": "pick",
+      "printed_page": 80,
+      "pdf_page": 8,
+      "text_masked": "There … hydrocortisone.",
+      "words": 39,
+      "hash": "8c80836311351e83",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c62",
+      "kind": "pick",
+      "printed_page": 80,
+      "pdf_page": 8,
+      "text_masked": "A … min.",
+      "words": 16,
+      "hash": "dd64a67731db0d0d",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c63",
+      "kind": "pick",
+      "printed_page": 80,
+      "pdf_page": 8,
+      "text_masked": "Exercise … fashion.",
+      "words": 13,
+      "hash": "881802b01c61b939",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c64",
+      "kind": "pick",
+      "printed_page": 80,
+      "pdf_page": 8,
+      "text_masked": "In … catecholamine.",
+      "words": 35,
+      "hash": "49a0c37d3ede4df7",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c65",
+      "kind": "pick",
+      "printed_page": 80,
+      "pdf_page": 8,
+      "text_masked": "In … stimuli.",
+      "words": 15,
+      "hash": "8f9f1b632e6d4770",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c66",
+      "kind": "pick",
+      "printed_page": 80,
+      "pdf_page": 8,
+      "text_masked": "Plasma … exercise.",
+      "words": 9,
+      "hash": "c868448d0db10004",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c67",
+      "kind": "pick",
+      "printed_page": 80,
+      "pdf_page": 8,
+      "text_masked": "This … exercise.",
+      "words": 15,
+      "hash": "52136616c8693243",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c68",
+      "kind": "pick",
+      "printed_page": 80,
+      "pdf_page": 8,
+      "text_masked": "Pretreatment … it.",
+      "words": 21,
+      "hash": "6b6f30fd110d0de2",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c69",
+      "kind": "pick",
+      "printed_page": 81,
+      "pdf_page": 9,
+      "text_masked": "On … phenomenon.",
+      "words": 25,
+      "hash": "55ea7dfe5e289761",
+      "verdict": "FOUND_OCR",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c70",
+      "kind": "pick",
+      "printed_page": 81,
+      "pdf_page": 9,
+      "text_masked": "It … cells.",
+      "words": 67,
+      "hash": "b509304c369d2f8a",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c71",
+      "kind": "pick",
+      "printed_page": 81,
+      "pdf_page": 9,
+      "text_masked": "Thus, … levels.",
+      "words": 22,
+      "hash": "5c5df07143d4a79b",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c72",
+      "kind": "pick",
+      "printed_page": 81,
+      "pdf_page": 9,
+      "text_masked": "One … glucocorticoids.",
+      "words": 20,
+      "hash": "363851d110fa4fb7",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c73",
+      "kind": "pick",
+      "printed_page": 81,
+      "pdf_page": 9,
+      "text_masked": "Baseline … 4).",
+      "words": 28,
+      "hash": "bd0149c56eeed5f4",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c74",
+      "kind": "pick",
+      "printed_page": 81,
+      "pdf_page": 9,
+      "text_masked": "Baseline … 4).",
+      "words": 21,
+      "hash": "b6db6b8b244913c2",
+      "verdict": "PARTIAL",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c75",
+      "kind": "pick",
+      "printed_page": 82,
+      "pdf_page": 10,
+      "text_masked": "The … axis.",
+      "words": 36,
+      "hash": "5dafca457359f24a",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c76",
+      "kind": "pick",
+      "printed_page": 82,
+      "pdf_page": 10,
+      "text_masked": "During … baseline.",
+      "words": 21,
+      "hash": "a823c2ddeeab95f3",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c77",
+      "kind": "pick",
+      "printed_page": 82,
+      "pdf_page": 10,
+      "text_masked": "Interleukin-6 … axis.",
+      "words": 31,
+      "hash": "6768e24453903354",
+      "verdict": "FOUND_OCR",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c78",
+      "kind": "pick",
+      "printed_page": 82,
+      "pdf_page": 10,
+      "text_masked": "This … epinephrine-mediated27.",
+      "words": 10,
+      "hash": "16f9d1b1b1efbd35",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "27",
+          "printed_entry": "Papanicolaou DA, Petrides JS, Tsigos C, et al, 1996"
+        }
+      ]
+    },
+    {
+      "id": "c79",
+      "kind": "pick",
+      "printed_page": 82,
+      "pdf_page": 10,
+      "text_masked": "Thus, … volunteers.",
+      "words": 39,
+      "hash": "c267291870a13abf",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c80",
+      "kind": "pick",
+      "printed_page": 82,
+      "pdf_page": 10,
+      "text_masked": "However, … recovery.",
+      "words": 26,
+      "hash": "02c6ac84724652a2",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c81",
+      "kind": "pick",
+      "printed_page": 82,
+      "pdf_page": 10,
+      "text_masked": "Therefore, … sarcoidosis.",
+      "words": 42,
+      "hash": "0f8f1ce4d38fca34",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c82",
+      "kind": "pick",
+      "printed_page": 82,
+      "pdf_page": 10,
+      "text_masked": "Conversely, … level.",
+      "words": 37,
+      "hash": "784bc801e8fe96a8",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c83",
+      "kind": "pick",
+      "printed_page": 82,
+      "pdf_page": 10,
+      "text_masked": "Thus, … HPA.",
+      "words": 34,
+      "hash": "b85d638ce731577f",
+      "verdict": "PARTIAL",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c84",
+      "kind": "pick",
+      "printed_page": 82,
+      "pdf_page": 10,
+      "text_masked": "If … response.",
+      "words": 19,
+      "hash": "983d80654aa9989a",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c85",
+      "kind": "pick",
+      "printed_page": 82,
+      "pdf_page": 10,
+      "text_masked": "Chronic … profile.",
+      "words": 21,
+      "hash": "b70d42ad6d7286d4",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c86",
+      "kind": "pick",
+      "printed_page": 83,
+      "pdf_page": 11,
+      "text_masked": "Acute … tested.",
+      "words": 15,
+      "hash": "66f67bf56ad449d1",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c87",
+      "kind": "pick",
+      "printed_page": 83,
+      "pdf_page": 11,
+      "text_masked": "There … VO2max.",
+      "words": 33,
+      "hash": "1415f52951026736",
+      "verdict": "FOUND_OCR",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c88",
+      "kind": "pick",
+      "printed_page": 83,
+      "pdf_page": 11,
+      "text_masked": "In … VO2max.",
+      "words": 32,
+      "hash": "e51d92af593cdf4b",
+      "verdict": "FOUND_OCR",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c89",
+      "kind": "pick",
+      "printed_page": 83,
+      "pdf_page": 11,
+      "text_masked": "These … systems.",
+      "words": 30,
+      "hash": "15c8f2bf63b51da7",
+      "verdict": "FOUND_OCR",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c90",
+      "kind": "pick",
+      "printed_page": 83,
+      "pdf_page": 11,
+      "text_masked": "One … temperature.",
+      "words": 12,
+      "hash": "fa4db87469166ce5",
+      "verdict": "FOUND_OCR",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c91",
+      "kind": "pick",
+      "printed_page": 83,
+      "pdf_page": 11,
+      "text_masked": "It … somatostatin.",
+      "words": 44,
+      "hash": "7a65d81051419bd7",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c92",
+      "kind": "pick",
+      "printed_page": 83,
+      "pdf_page": 11,
+      "text_masked": "Also, … metoclopramide.",
+      "words": 19,
+      "hash": "98d2d56d585eeda9",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c93",
+      "kind": "pick",
+      "printed_page": 83,
+      "pdf_page": 11,
+      "text_masked": "Chronic … responses.",
+      "words": 12,
+      "hash": "76405bc069ebb485",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c94",
+      "kind": "pick",
+      "printed_page": 83,
+      "pdf_page": 11,
+      "text_masked": "Thus, … subjects.",
+      "words": 40,
+      "hash": "fa6eb993c70e85b7",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c95",
+      "kind": "pick",
+      "printed_page": 83,
+      "pdf_page": 11,
+      "text_masked": "However, … tested.",
+      "words": 37,
+      "hash": "ffe01990ff95c27c",
+      "verdict": "FOUND_OCR",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c96",
+      "kind": "pick",
+      "printed_page": 83,
+      "pdf_page": 11,
+      "text_masked": "An … factors.",
+      "words": 17,
+      "hash": "b2beec7e659b8479",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c97",
+      "kind": "pick",
+      "printed_page": 83,
+      "pdf_page": 11,
+      "text_masked": "With … VO2max.",
+      "words": 24,
+      "hash": "cad312cd1fe746de",
+      "verdict": "FOUND_OCR",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c98",
+      "kind": "pick",
+      "printed_page": 83,
+      "pdf_page": 11,
+      "text_masked": "Although … concentrations.",
+      "words": 31,
+      "hash": "93ff1addd600b428",
+      "verdict": "FOUND_OCR",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c99",
+      "kind": "pick",
+      "printed_page": 83,
+      "pdf_page": 11,
+      "text_masked": "It … PRL.",
+      "words": 24,
+      "hash": "091ed6f7b3a82361",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c100",
+      "kind": "pick",
+      "printed_page": 83,
+      "pdf_page": 11,
+      "text_masked": "This … detected.",
+      "words": 35,
+      "hash": "a3f082a819843c06",
+      "verdict": "FOUND_OCR",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c101",
+      "kind": "pick",
+      "printed_page": 83,
+      "pdf_page": 11,
+      "text_masked": "Because … GH.",
+      "words": 24,
+      "hash": "8cfcd7d5323a66a7",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c102",
+      "kind": "pick",
+      "printed_page": 83,
+      "pdf_page": 11,
+      "text_masked": "Activation … PRL.",
+      "words": 17,
+      "hash": "0139c6047f22a78f",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c103",
+      "kind": "pick",
+      "printed_page": 83,
+      "pdf_page": 11,
+      "text_masked": "In … stress.",
+      "words": 23,
+      "hash": "ef20f263e11dc4ab",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c104",
+      "kind": "pick",
+      "printed_page": 84,
+      "pdf_page": 12,
+      "text_masked": "Thus, … IL-6.",
+      "words": 20,
+      "hash": "d5b6e9b288f6e533",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c105",
+      "kind": "pick",
+      "printed_page": 84,
+      "pdf_page": 12,
+      "text_masked": "Bremer … so.",
+      "words": 36,
+      "hash": "1d2cd45032593511",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c106",
+      "kind": "pick",
+      "printed_page": 84,
+      "pdf_page": 12,
+      "text_masked": "Apparently … cytokines.",
+      "words": 32,
+      "hash": "1111306763314315",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c107",
+      "kind": "pick",
+      "printed_page": 84,
+      "pdf_page": 12,
+      "text_masked": "In … exercise41.",
+      "words": 19,
+      "hash": "5705a73f8f6562e6",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "41",
+          "printed_entry": "Bremer B, Cumming D, Stern B, et al, 1984"
+        }
+      ]
+    },
+    {
+      "id": "c108",
+      "kind": "pick",
+      "printed_page": 84,
+      "pdf_page": 12,
+      "text_masked": "The … 5).",
+      "words": 18,
+      "hash": "b952f5debb6e5328",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c109",
+      "kind": "pick",
+      "printed_page": 84,
+      "pdf_page": 12,
+      "text_masked": "Suppression … starvation.",
+      "words": 31,
+      "hash": "002ec3430a9c5f81",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c110",
+      "kind": "pick",
+      "printed_page": 85,
+      "pdf_page": 13,
+      "text_masked": "These … amenorrhea.",
+      "words": 22,
+      "hash": "76e37bb7bc1214b8",
+      "verdict": "PARTIAL",
+      "page_match": false,
+      "page_claimed": 84,
+      "citations": []
+    },
+    {
+      "id": "c111",
+      "kind": "pick",
+      "printed_page": 85,
+      "pdf_page": 13,
+      "text_masked": "The … 6).",
+      "words": 36,
+      "hash": "c0a371e8577c71bc",
+      "verdict": "FOUND_OCR",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c112",
+      "kind": "pick",
+      "printed_page": 85,
+      "pdf_page": 13,
+      "text_masked": "Strenuous … menarche.",
+      "words": 15,
+      "hash": "cb284e65b36a2bb7",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c113",
+      "kind": "pick",
+      "printed_page": 85,
+      "pdf_page": 13,
+      "text_masked": "Among … amenorrhea45.",
+      "words": 33,
+      "hash": "7cfd540120e8468a",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "45",
+          "printed_entry": "Frisch RE, Gotz-Welbergen AV, McArthur JW, et al, 1981"
+        }
+      ]
+    },
+    {
+      "id": "c114",
+      "kind": "pick",
+      "printed_page": 85,
+      "pdf_page": 13,
+      "text_masked": "While … athlete.",
+      "words": 23,
+      "hash": "921d56d0a7331b84",
+      "verdict": "PARTIAL",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c115",
+      "kind": "pick",
+      "printed_page": 85,
+      "pdf_page": 13,
+      "text_masked": "The … athletes46.",
+      "words": 26,
+      "hash": "2dcdf4d9f4f6f8e2",
+      "verdict": "PARTIAL",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "46",
+          "printed_entry": "Papanek PE, 2003"
+        }
+      ]
+    },
+    {
+      "id": "c116",
+      "kind": "pick",
+      "printed_page": 85,
+      "pdf_page": 13,
+      "text_masked": "Other … consequences47.",
+      "words": 19,
+      "hash": "6a6dd8269be673de",
+      "verdict": "PARTIAL",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "47",
+          "printed_entry": "Cannavo S, Curto L, Trimarchi F, 2001"
+        }
+      ]
+    },
+    {
+      "id": "c117",
+      "kind": "pick",
+      "printed_page": 85,
+      "pdf_page": 13,
+      "text_masked": "Clinical … sports.",
+      "words": 26,
+      "hash": "4e1ec28af91bb17f",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c118",
+      "kind": "pick",
+      "printed_page": 85,
+      "pdf_page": 13,
+      "text_masked": "Indeed, … population48.",
+      "words": 16,
+      "hash": "fb0eaced6350f801",
+      "verdict": "PARTIAL",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "48",
+          "printed_entry": "Eliakim A, Beyth Y, 2003"
+        }
+      ]
+    },
+    {
+      "id": "c119",
+      "kind": "pick",
+      "printed_page": 85,
+      "pdf_page": 13,
+      "text_masked": "Depending … puberty.",
+      "words": 31,
+      "hash": "b83c55d9d60decbb",
+      "verdict": "PARTIAL",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c120",
+      "kind": "pick",
+      "printed_page": 86,
+      "pdf_page": 14,
+      "text_masked": "Menstrual … ovary.",
+      "words": 36,
+      "hash": "8420bce01ac85638",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c121",
+      "kind": "pick",
+      "printed_page": 86,
+      "pdf_page": 14,
+      "text_masked": "A … dysfunction49.",
+      "words": 35,
+      "hash": "49a951a7f6986ef4",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "49",
+          "printed_entry": "Manore MM, 2002"
+        }
+      ]
+    },
+    {
+      "id": "c122",
+      "kind": "pick",
+      "printed_page": 86,
+      "pdf_page": 14,
+      "text_masked": "The … axis.",
+      "words": 30,
+      "hash": "791344f264750ed5",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c123",
+      "kind": "pick",
+      "printed_page": 86,
+      "pdf_page": 14,
+      "text_masked": "Recent … axis.",
+      "words": 29,
+      "hash": "4ce4116ba1065e66",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c124",
+      "kind": "pick",
+      "printed_page": 86,
+      "pdf_page": 14,
+      "text_masked": "In … secretion.",
+      "words": 30,
+      "hash": "95791e0f8be818b5",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c125",
+      "kind": "pick",
+      "printed_page": 86,
+      "pdf_page": 14,
+      "text_masked": "The … leptin.",
+      "words": 25,
+      "hash": "738604ac1f825302",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c126",
+      "kind": "pick",
+      "printed_page": 86,
+      "pdf_page": 14,
+      "text_masked": "Long-term … syndrome.",
+      "words": 21,
+      "hash": "e68013c2bdee562a",
+      "verdict": "PARTIAL",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c127",
+      "kind": "pick",
+      "printed_page": 86,
+      "pdf_page": 14,
+      "text_masked": "Exercise … osteoporosis52.",
+      "words": 10,
+      "hash": "449d0d5fba5f0bd6",
+      "verdict": "PARTIAL",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "52",
+          "printed_entry": "Gourlay ML, Brown SA, 2004"
+        }
+      ]
+    },
+    {
+      "id": "c128",
+      "kind": "pick",
+      "printed_page": 86,
+      "pdf_page": 14,
+      "text_masked": "Indeed, … intake53.",
+      "words": 17,
+      "hash": "5ac9a825105fe817",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "53",
+          "printed_entry": "Jacoangeli F, Zoli A, Taranto A, et al, 2002"
+        }
+      ]
+    },
+    {
+      "id": "c129",
+      "kind": "pick",
+      "printed_page": 86,
+      "pdf_page": 14,
+      "text_masked": "All … athletes54.",
+      "words": 7,
+      "hash": "82b613af84316cff",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "54",
+          "printed_entry": "Weaver CM, 2002"
+        }
+      ]
+    },
+    {
+      "id": "c130",
+      "kind": "pick",
+      "printed_page": 86,
+      "pdf_page": 14,
+      "text_masked": "The … activity.",
+      "words": 23,
+      "hash": "02aa14d84cd4935e",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c131",
+      "kind": "pick",
+      "printed_page": 86,
+      "pdf_page": 14,
+      "text_masked": "On … activity.",
+      "words": 15,
+      "hash": "9ee85e2f2d055e49",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c132",
+      "kind": "pick",
+      "printed_page": 87,
+      "pdf_page": 15,
+      "text_masked": "All … athletes58.",
+      "words": 7,
+      "hash": "7ecf30cd6e6b0e66",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "58",
+          "printed_entry": "Weiler U, Finsler S, Claus R, 2003"
+        }
+      ]
+    },
+    {
+      "id": "c133",
+      "kind": "pick",
+      "printed_page": 87,
+      "pdf_page": 15,
+      "text_masked": "Hence … fractures.",
+      "words": 24,
+      "hash": "94c299eca53bff54",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c134",
+      "kind": "pick",
+      "printed_page": 87,
+      "pdf_page": 15,
+      "text_masked": "These … imbalance.",
+      "words": 32,
+      "hash": "60e42f7e8ea89c62",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c135",
+      "kind": "pick",
+      "printed_page": 87,
+      "pdf_page": 15,
+      "text_masked": "Further … disease.",
+      "words": 20,
+      "hash": "521023fd9789255b",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c136",
+      "kind": "pick",
+      "printed_page": 87,
+      "pdf_page": 15,
+      "text_masked": "Lastly, … situation.",
+      "words": 33,
+      "hash": "d2d4fcaff2d37b10",
+      "verdict": "PARTIAL",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c137",
+      "kind": "pick",
+      "printed_page": 87,
+      "pdf_page": 15,
+      "text_masked": "Exercise … ESS.",
+      "words": 22,
+      "hash": "4b3f17cea5a3cebc",
+      "verdict": "FOUND_OCR",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c138",
+      "kind": "pick",
+      "printed_page": 87,
+      "pdf_page": 15,
+      "text_masked": "Furthermore, … induced.",
+      "words": 16,
+      "hash": "144c0d45682a9080",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c139",
+      "kind": "pick",
+      "printed_page": 87,
+      "pdf_page": 15,
+      "text_masked": "In … T462.",
+      "words": 22,
+      "hash": "846e3fcea52b5e3f",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "62",
+          "printed_entry": "Loucks AB, Callister R, 1993"
+        }
+      ]
+    },
+    {
+      "id": "u01",
+      "kind": "uncertain",
+      "printed_page": 74,
+      "pdf_page": 2,
+      "text_masked": "The … homeostasis.",
+      "words": 28,
+      "hash": "fcd0cb8efa873f12",
+      "verdict": "PARTIAL",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "u02",
+      "kind": "uncertain",
+      "printed_page": 74,
+      "pdf_page": 2,
+      "text_masked": "The … physical.",
+      "words": 13,
+      "hash": "c7cf81063553113c",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "u03",
+      "kind": "uncertain",
+      "printed_page": 74,
+      "pdf_page": 2,
+      "text_masked": "The … AVP.",
+      "words": 14,
+      "hash": "096f76e887f6c16b",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "u04",
+      "kind": "uncertain",
+      "printed_page": 74,
+      "pdf_page": 2,
+      "text_masked": "CRH … effects.",
+      "words": 24,
+      "hash": "71528909bdc567fc",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "u05",
+      "kind": "uncertain",
+      "printed_page": 75,
+      "pdf_page": 3,
+      "text_masked": "The … time.",
+      "words": 25,
+      "hash": "9b39cc76daec9995",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "u06",
+      "kind": "uncertain",
+      "printed_page": 75,
+      "pdf_page": 3,
+      "text_masked": "Systemic … receptors.",
+      "words": 17,
+      "hash": "ea1e3c8eacda618a",
+      "verdict": "PARTIAL",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "u07",
+      "kind": "uncertain",
+      "printed_page": 76,
+      "pdf_page": 4,
+      "text_masked": "The … 1).",
+      "words": 33,
+      "hash": "f1d89ad9c24e43e5",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "u08",
+      "kind": "uncertain",
+      "printed_page": 77,
+      "pdf_page": 5,
+      "text_masked": "These … patients.",
+      "words": 20,
+      "hash": "21d212c4414998b0",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "u09",
+      "kind": "uncertain",
+      "printed_page": 78,
+      "pdf_page": 6,
+      "text_masked": "One … CRH.",
+      "words": 9,
+      "hash": "06d87157ef46595c",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "u10",
+      "kind": "uncertain",
+      "printed_page": 78,
+      "pdf_page": 6,
+      "text_masked": "Furthermore, … rats.",
+      "words": 12,
+      "hash": "2600f025f70403f5",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "u11",
+      "kind": "uncertain",
+      "printed_page": 78,
+      "pdf_page": 6,
+      "text_masked": "It … ACTH18.",
+      "words": 21,
+      "hash": "3d3d71b60fe3a933",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "18",
+          "printed_entry": "Rhodes JS, Hosasack GR, Girard I, et al, 2001"
+        }
+      ]
+    },
+    {
+      "id": "u12",
+      "kind": "uncertain",
+      "printed_page": 80,
+      "pdf_page": 8,
+      "text_masked": "Normally, … release.",
+      "words": 6,
+      "hash": "7af2e50cc506ee14",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "u13",
+      "kind": "uncertain",
+      "printed_page": 82,
+      "pdf_page": 10,
+      "text_masked": "Baseline … groups.",
+      "words": 24,
+      "hash": "ed69e3cb8a242a5e",
+      "verdict": "FOUND_OCR",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "u14",
+      "kind": "uncertain",
+      "printed_page": 82,
+      "pdf_page": 10,
+      "text_masked": "The … responses.",
+      "words": 24,
+      "hash": "4781faf587aa56f0",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "u15",
+      "kind": "uncertain",
+      "printed_page": 82,
+      "pdf_page": 10,
+      "text_masked": "These … cascade.",
+      "words": 29,
+      "hash": "afee1d5718d1ee2f",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "u16",
+      "kind": "uncertain",
+      "printed_page": 83,
+      "pdf_page": 11,
+      "text_masked": "Maximum … baseline.",
+      "words": 8,
+      "hash": "47c4b05bd6f88da9",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "u17",
+      "kind": "uncertain",
+      "printed_page": 83,
+      "pdf_page": 11,
+      "text_masked": "Interestingly, … thermogenesis.",
+      "words": 22,
+      "hash": "32ef5b15d7a09ff2",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "u18",
+      "kind": "uncertain",
+      "printed_page": 84,
+      "pdf_page": 12,
+      "text_masked": "Either … nuclei.",
+      "words": 22,
+      "hash": "88c552b54335173b",
+      "verdict": "PARTIAL",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "u19",
+      "kind": "uncertain",
+      "printed_page": 84,
+      "pdf_page": 12,
+      "text_masked": "This … stimulus.",
+      "words": 19,
+      "hash": "3a5856bdd6fb0f37",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "u20",
+      "kind": "uncertain",
+      "printed_page": 86,
+      "pdf_page": 14,
+      "text_masked": "The … cortisol51.",
+      "words": 27,
+      "hash": "811b0cfc9163a954",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "51",
+          "printed_entry": "Mocanu V, Luca VC, Stoica AR, Zbranca E, 2001"
+        }
+      ]
+    },
+    {
+      "id": "u21",
+      "kind": "uncertain",
+      "printed_page": 86,
+      "pdf_page": 14,
+      "text_masked": "Adolescence … acquired.",
+      "words": 18,
+      "hash": "8dcf5434cca5b94d",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "u22",
+      "kind": "uncertain",
+      "printed_page": 86,
+      "pdf_page": 14,
+      "text_masked": "Indeed, … osteoblasts.",
+      "words": 23,
+      "hash": "9b45fa7fc43499b1",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "u23",
+      "kind": "uncertain",
+      "printed_page": 86,
+      "pdf_page": 14,
+      "text_masked": "Specifically, … osteoblast.",
+      "words": 17,
+      "hash": "af8c126f598b90eb",
+      "verdict": "PARTIAL",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "u24",
+      "kind": "uncertain",
+      "printed_page": 87,
+      "pdf_page": 15,
+      "text_masked": "In … deficit.",
+      "words": 28,
+      "hash": "92516fdcc7853350",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "u25",
+      "kind": "uncertain",
+      "printed_page": 87,
+      "pdf_page": 15,
+      "text_masked": "The … rT3.",
+      "words": 32,
+      "hash": "da56e47204a513e6",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "u26",
+      "kind": "uncertain",
+      "printed_page": 87,
+      "pdf_page": 15,
+      "text_masked": "Since … hypothesized.",
+      "words": 23,
+      "hash": "3baf0d859ce93faa",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    }
+  ]
+}
