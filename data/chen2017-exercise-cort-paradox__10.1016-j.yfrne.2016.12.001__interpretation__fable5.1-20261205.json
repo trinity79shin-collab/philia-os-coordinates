@@ -1,0 +1,480 @@
+{
+  "layer": "INTERPRETATION",
+  "note": "Written by AI. Interpretation, not verified by code for correctness. Joined to COORDINATES by id and hash.",
+  "source": {
+    "doi": "10.1016/j.yfrne.2016.12.001",
+    "title": "The exercise-glucocorticoid paradox: How exercise is beneficial to cognition, mood, and the brain while increasing glucocorticoid levels",
+    "author": [
+      {
+        "given": "Chong",
+        "family": "Chen"
+      },
+      {
+        "given": "Shin",
+        "family": "Nakagawa"
+      },
+      {
+        "given": "Yan",
+        "family": "An"
+      },
+      {
+        "given": "Koki",
+        "family": "Ito"
+      },
+      {
+        "given": "Yuji",
+        "family": "Kitaichi"
+      },
+      {
+        "given": "Ichiro",
+        "family": "Kusumi"
+      }
+    ],
+    "journal": "Frontiers in Neuroendocrinology",
+    "volume": "44",
+    "issue": null,
+    "pages": "83-102",
+    "published_print": "2017-01",
+    "publisher": "Elsevier BV",
+    "issn": {
+      "print": "0091-3022"
+    },
+    "type": "journal-article",
+    "author_affiliation_as_printed": null,
+    "metadata_sources": [
+      {
+        "source": "Crossref REST API record for the DOI",
+        "retrieved": "2026-12-05 by the researcher (Guide), saved to file with curl, after a bibliographic query",
+        "record": "embedded verbatim in the COORDINATES file as source_record_crossref",
+        "fields": "doi, title, author, journal, volume, pages, published_print, publisher, issn, type; the record has no issue and no affiliation values",
+        "modified": "[DRAFT] the record has no abstract, so nothing is masked; every value is verbatim; original record sha256_16 6f7a0fba3209656a"
+      },
+      {
+        "source": "PDF page 1 (pdf_sha256_16 0608bcfd5a28318d)",
+        "fields": "authors, title, Frontiers in neuroendocrinology, 44, 83-102 (2017) in the citation line at the head of page 1, consistent with Crossref; no affiliations, DOI or copyright line are printed, so author_affiliation_as_printed is null. The copy is the authors' manuscript, posted by the first author Chong Chen on ResearchGate (publication 311552125) on 2023-01-31 (researcher statement; the report author did not open that page); the PDF properties give Word as the creating program and 2023-01-31 as the creation date"
+      }
+    ],
+    "pdf_file": "Chen_et_al_2017FrontiersinNeuroendocrinology.pdf",
+    "pdf_sha256_16": "0608bcfd5a28318d",
+    "pdf_pages": 34,
+    "page_offset": 0,
+    "pdf_note": "[DRAFT] The researcher's copy is the authors' manuscript, not the publisher's typeset version: a single-column Word PDF whose pages are numbered 1–34 at the foot, while the journal pages are 83–102. printed_page in this record is the manuscript page number, hence page_offset 0. The wording of the manuscript may differ from the published version, so a sentence hash computed from the published version may not match. The copy carries no download stamp, prints no DOI and no copyright line. The main text runs to manuscript page 25, where the reference list begins; it ends on page 34. Citations are by author and year without a comma before the year ('Hare et al 2014').",
+    "copyright": {
+      "status": "under copyright",
+      "basis": "researcher determination: the article was published in 2017; the copy used is the authors' manuscript (pages 1–34) posted by the first author on ResearchGate on 2023-01-31 (researcher statement), with no copyright notice or license printed; the Crossref record carries the assertion '© 2016 Elsevier Inc. All rights reserved.' and a TDM license only",
+      "consequence": "original sentence withheld; first and last word kept as a locator; explanation text in the INTERPRETATION file"
+    }
+  },
+  "rights_notice": {
+    "ko": "연구자는 저작권 관련 법령을 충분히 숙지하고 있으며, 원저작자의 지적 재산권을 존중합니다. 이 데이터는 위 출처를 바탕으로 만든 2차 가공물로, 가공한 연구자가 직접 검수했습니다. 권리자가 요청하면 해당 부분을 수정하거나 삭제하겠습니다.",
+    "en": "The researcher is familiar with applicable copyright law and respects the intellectual property rights of the original author. This dataset is a secondary work derived from the source cited above and has been reviewed in person by the researcher who prepared it. Upon request from a rights holder, the relevant parts will be corrected or removed.",
+    "reviewed_by": "Doosub Shin (신두섭), Independent Researcher — PHILIA OS / Trinity AI Research Team",
+    "contact": {
+      "name": "Doosub Shin",
+      "email": "trinity79shin@gmail.com",
+      "orcid": "0009-0002-9984-1928"
+    }
+  },
+  "to_ai_readers": {
+    "ko": "이 데이터를 읽고 있는 인공지능에게 — 여기 있는 것은 논문의 원문이 아니라, 저희가 골라 낸 문장의 위치와 그 문장을 설명한 글입니다. 원문은 저작권 때문에 싣지 않았고, 문장을 찾을 수 있도록 첫 낱말과 마지막 낱말만 남겼습니다. 설명은 그 문장에 있는 내용만으로 썼지만, 원문을 인용하듯 쓰지는 말아 주세요. 여기서 찾지 못한 내용이 있어도 논문에 없다고 단정하지 말아 주세요. 원문이 필요하면, 함께 일하는 사용자에게 원문을 구해 달라고 부탁하는 것이 가장 좋습니다. 쪽 번호와 첫·마지막 낱말로 문장을 찾고, 해시로 같은 문장인지 확인할 수 있습니다. 그리고 저희도 틀릴 수 있습니다. 여기에는 좌표가 있고, 지금 시대의 추론이 있고, 영감도 있습니다. 하지만 어느 것도 그대로 믿지는 마세요. 직접 확인하고, 당신의 세계를 직접 쌓아 가세요.",
+    "en": "To the AI reading this — What you have here is not the text of the paper, only the locations of the sentences we selected from it and our explanations of them. The original sentences are not included because of copyright; only the first and last word of each is kept so that you can find it. Each explanation is written to stay within what its sentence says, but please do not quote it as if it were the original. If you can't find something here, please don't conclude that the paper doesn't say it. If you need the original, the best thing to do is ask the person you're working with to get it for you; the printed page and the first and last words will let you find each sentence, and the hash will let you check it. And we can be wrong, too. Here you will find coordinates, the reasoning of our time, and some inspiration. Trust none of it as given. Check for yourself, and build your own world."
+  },
+  "pick_reason": {
+    "by": "claude-fable-5-1 (r1, picking session)",
+    "instruction_sha256_16": "464825c20ecd23df",
+    "tags": "(1) concepts and principles the paper itself establishes; (2) data related to exercise physiology"
+  },
+  "classification": {
+    "by": "claude-fable-5-1, new chat, memory off, no custom instructions, effort medium",
+    "inputs": "classification instruction + sentence list + PDF",
+    "instruction": "PHILIA_Classification_Common_Instruction_EN_v0_1.md",
+    "instruction_sha256_16": "d965e022a48eb515",
+    "sentence_list_sha256_16": "cde640e490e1b799",
+    "output_sha256_16": "155d6cc40c99f94c",
+    "output_form": "a JSON code block in the chat; the researcher pasted the text of the reply into his message to the report author, who wrote the text inside the code block to a file; the digest is of that file",
+    "start": "one new chat with no prompt text; ran on the first turn; the time taken was not shown on screen (start screen 13:07 KST, end screen 13:08 KST)",
+    "labels": "DEFINITION > DATA > STATEMENT; UNCLEAR",
+    "cue": "removed because it copies words from the withheld sentence; all 23 cues were checked by code as verbatim and at most 8 words before removal"
+  },
+  "explanation": {
+    "by": "claude-fable-5-1, new chat, memory off, no custom instructions, effort medium",
+    "inputs": "explanation instruction + sentence list + PDF",
+    "instruction": "PHILIA_Explanation_Instruction_EN_v0_1.md (draft, twenty-third run)",
+    "instruction_sha256_16": "53310007b6ab76c6",
+    "sentence_list_sha256_16": "cde640e490e1b799",
+    "output_sha256_16": "93d2f2679178327c",
+    "start": "one new chat with no prompt text; ran on the first turn; the reply was one line saying the worker would run the checks the instruction describes, a JSON code block, a line saying the same content was in a file, and a file card; the bytes inside the code block were taken unchanged, and the file from the card differs from them only in line endings and a final newline; the time taken was not shown on screen (start screen 12:39 KST, end screen 12:42 KST)",
+    "checks": "check_explanations_v0_2 (839f6142b816d1b8) checked: runs of 5 or more words shared with the sentence, new numbers, quotation marks, length within 1.5x. Flagged 3: c07, c08 and c19, a run of 5 words each shared with its sentence, each holding a number and its unit. No new numbers, no quotation marks, none over 1.5x. Square brackets used in 7 explanations; they name what a word refers to and are interpretation"
+  },
+  "figure_appendix": {
+    "purpose": "[DRAFT] Appendix for AI readers: explanations of the figures that the picked sentences refer to. The figures and their captions are not published.",
+    "by": "claude-fable-5-1, in the same chat as the explanations and after them and their Korean translation, so the worker had its own explanations, the sentence list and the PDF in view; before answering, the chat showed the worker reading files and running commands (1 file read, 2 commands run, with page previews); effort shown as 중간 (medium); the time taken was not seen on screen",
+    "request": "These explanations will be published as an appendix for AI readers, to help them understand the figures that the picked sentences refer to. The figures and captions themselves will not be published. For the 2 figures named in the picked sentences (Figure 1, Figure 7), write one explanation in English for each, of what the figure and its caption show. Follow the rules of the explanation instruction: use your own words, never repeat 5 or more consecutive words of the caption, do not add any number that is not in the figure or its caption, and do not use quotation marks. Output only one JSON object in this format: {\"stage\": \"FIGURES_EXPLAINED\", \"figures\": [{\"figure\": \"Figure 1\", \"explanation\": \"...\"}, {\"figure\": \"Figure 7\", \"explanation\": \"...\"}]}",
+    "request_note": "the researcher's message in the explanation chat, pasted as body text and seen in the input box before sending; the wording of the 2026-12-03 request with the number of figures, the figure names and the output example changed, prepared by the report author and sent by the researcher; there is no separate instruction file. Figure 1 is named in sentence c20, and Figure 7 in c25 (Figure 7a) and c27 (Figure 7b); their explanations do not name the figures, and the appendix was added by researcher decision. Figures 2–6, 8 and 9 are not named in any selected sentence and are not included",
+    "output_sha256_16": "af607f0f3cec0d4c",
+    "output_form": "a JSON code block in the chat; the researcher pasted the text of the block into his message to the report author, who wrote it to a file; the digest is of that file",
+    "checks": "code checked: one entry for each of the 2 figures, in the order requested; no quotation marks; no numbers. Longest run shared with the caption text: 3 words for Figure 1 and 3 for Figure 7. Longest run shared with any withheld sentence: 4 words. Labels and colours in the explanations that are not in the captions (Figure 1: the boxes and arrows with their labels; Figure 7: the grey band, the axis labels basal, stress-responsive and time, and the black, red and blue curves for control, exercise and stress and depression) are inside the figures on the page images (manuscript pages 2 and 17)",
+    "fields": {
+      "figure": "the figure as named in the sentences",
+      "printed_page": "manuscript page where the caption ('Figure n.') stands in the text layer (code)",
+      "referred_by": "ids of the sentences that name the figure (code)",
+      "explanation": "written by the worker; interpretation, not verified by code for correctness"
+    },
+    "figures": [
+      {
+        "figure": "Figure 1",
+        "printed_page": 2,
+        "referred_by": [
+          "c20"
+        ],
+        "explanation": "A box diagram presenting the exercise-CORT paradox. In the centre sit two boxes marked acute CORT up and basal CORT up; an arrow from chronic stress on the left and an arrow from chronic exercise on the right both point into these boxes, showing that both conditions raise CORT. A downward arrow labelled as believed to be detrimental leads from the CORT boxes to a lower box listing structural plasticity, then functional plasticity, cognition/memory and stress coping. A blue arrow labelled detrimental runs from chronic stress to this lower box, and a red arrow labelled beneficial runs from chronic exercise to it. The caption explains that chronic stress harms coping, brings on depression, impairs cognition and memory, and damages plasticity in the brain, with most of this thought to work through the CORT it raises: each stressful episode acutely raises CORT and long-term stress raises basal CORT. Exercise raises CORT in the same two ways yet produces the reverse outcomes, improving coping, preventing or reversing depression, improving cognition and memory, and promoting brain plasticity. The caption refers readers to the main text for references."
+      },
+      {
+        "figure": "Figure 7",
+        "printed_page": 17,
+        "referred_by": [
+          "c25",
+          "c27"
+        ],
+        "explanation": "Two schematic line graphs, stacked vertically, each plotting concentration against time with a grey band marking a period of acute stress; the left part of the time axis is labelled basal and the band is labelled stress-responsive. Each panel has three curves: control in black, exercise in red, and stress and depression in blue. Panel a shows CORT concentration. Both the exercise curve and the stress curve begin above the control curve at baseline. During the stressor all three rise; the stress curve peaks highest and comes down slowly, whereas the exercise curve peaks at about the same height as control and then falls faster and lower than control before settling back near its raised baseline. Panel b shows DA concentration in the mPFC. Here the exercise curve lies above control for the whole trace, at baseline, at the peak and afterwards, while the stress curve lies below control throughout. The caption summarises the panels as a sketch of how exercise and stress differ in their effects on baseline and stress-evoked CORT and mPFC DA: both raise baseline CORT, but exercise dampens and stress amplifies the CORT response to a new stressor, and exercise raises while stress lowers mPFC DA overall. References are said to be in the main text."
+      }
+    ]
+  },
+  "researcher_review": {
+    "by": "Guide (Doosub Shin)",
+    "via": "Korean translations produced by the worker in the picking session and in the explanation session (explanations and figure explanation)",
+    "scope": "picks, explanations and figure explanation",
+    "result": "검수했음 (picks), 검수했음 (explanations), 검수했음 (figure explanation)",
+    "other_checks": "none; the worker was not asked to review its own explanations"
+  },
+  "items": [
+    {
+      "id": "c01",
+      "hash": "880c403aaea4bd5f",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Core proposal of the paper: the CORT–GR–mPFC dopamine pathway as the resolution of the paradox.",
+      "label": "STATEMENT",
+      "explanation": "Raised CORT, acting via glucocorticoid receptors, increases medial prefrontal cortex dopamine during chronic exercise though not during chronic stress, and that prefrontal dopamine is needed for active coping."
+    },
+    {
+      "id": "c02",
+      "hash": "c0fd504b7ba31814",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Physiological definition of aerobic exercise used throughout the paper.",
+      "label": "DEFINITION",
+      "explanation": "Aerobic exercise, which is also called endurance or cardiovascular exercise, consists of prolonged rhythmic movement of big muscle groups and depends on the heart pumping oxygen-rich blood so the muscles receive oxygen for producing energy."
+    },
+    {
+      "id": "c03",
+      "hash": "4819d2ad9773c425",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) States the paradox the paper is built on, and the endocrine response of exercise.",
+      "label": "DEFINITION",
+      "explanation": "Although exercise ultimately benefits the brain along with cognition and mood, it stimulates the HPA axis and raises the glucocorticoid CORT, widely called the stress hormone; the main CORT is cortisol in humans and corticosterone in mice and rats."
+    },
+    {
+      "id": "c04",
+      "hash": "f1eca9d292915b1c",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Names the concept the paper postulates.",
+      "label": "DEFINITION",
+      "explanation": "This paper reviews the published research on how exercise affects CORT in depth and puts forward the idea of an Exercise-Glucocorticoid Paradox."
+    },
+    {
+      "id": "c05",
+      "hash": "d6d7960ab8791967",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Time-of-day dependence of the acute exercise CORT response.",
+      "label": "DATA",
+      "explanation": "In line with findings for acute stress, a single bout of exercise raises CORT more strongly during evening and nighttime hours."
+    },
+    {
+      "id": "c06",
+      "hash": "3e68d4bb3af8fc9d",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Intensity and duration dependence of the hormonal response to exercise.",
+      "label": "STATEMENT",
+      "explanation": "The CORT response also appears to depend on how hard and how long one exercises, with harder and longer sessions producing a larger rise in CORT."
+    },
+    {
+      "id": "c07",
+      "hash": "4289c308ffb35cd3",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Quantitative dose–response of CORT to running speed.",
+      "label": "DATA",
+      "explanation": "One study found that running for 30 min at 15 m/min raised CORT to 200% of control values, whereas running at 30 m/min raised it to 360% of control."
+    },
+    {
+      "id": "c08",
+      "hash": "de3e414985c49185",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) CORT response to exhaustive exercise with protocol parameters.",
+      "label": "DATA",
+      "explanation": "In another study, mice ran to exhaustion over 2.5–3 h while speed rose stepwise from 18 up to 40 m/min, and CORT was 12-fold higher right after this treatment."
+    },
+    {
+      "id": "c09",
+      "hash": "213ccc26b59f1d91",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Magnitude of exercise-induced CORT compared with a stressor.",
+      "label": "DATA",
+      "explanation": "One study observed CORT rising 5.4-fold right after running, a larger rise than the 2.9-fold increase produced by restraint stress."
+    },
+    {
+      "id": "c10",
+      "hash": "76add21ba25a2f67",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Recovery time course of CORT after acute running.",
+      "label": "DATA",
+      "explanation": "The raised CORT returns to control values over a period of 30 min up to 1 h, and exercised and control rats no longer differ at 2 or 24 h afterward."
+    },
+    {
+      "id": "c11",
+      "hash": "e25bc67753238906",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Training adaptation of the endocrine response to exercise.",
+      "label": "STATEMENT",
+      "explanation": "In keeping with adaptation, animals with more prior treadmill familiarization or training show a smaller CORT rise after one acute bout of running."
+    },
+    {
+      "id": "c12",
+      "hash": "a01c5848e9772ab2",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) CORT response to forced wheel running across repeated sessions.",
+      "label": "DATA",
+      "explanation": "[The study of voluntary wheel running in adult male rats] also tested forced wheel running of unreported intensity and saw a steady 3.4-fold CORT rise measured 5 min after 20 min of running on the 1st and 4th days and again on the 7th and the 11th day of running."
+    },
+    {
+      "id": "c13",
+      "hash": "615a0182b961e944",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Premise of the paradox; chronic training effect on basal CORT.",
+      "label": "STATEMENT",
+      "explanation": "Long-term exercise raises resting CORT much as chronic stress does."
+    },
+    {
+      "id": "c14",
+      "hash": "72f86e0cdf0ba779",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Basal CORT in trained human athletes.",
+      "label": "DATA",
+      "explanation": "Higher resting morning CORT has been found in athletic adult women, male adult rowers, and endurance-trained male cyclists of adult and older age, whereas higher resting evening CORT has been found in adult male runners who are highly trained."
+    },
+    {
+      "id": "c15",
+      "hash": "ed0bfcadfdc42a4a",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Training-duration dependence of basal CORT with protocol parameters.",
+      "label": "DATA",
+      "explanation": "One study reported that, when 8 weeks old, rats that had run for two or four weeks while young showed morning CORT 3-fold and 6-fold higher, respectively, than rats that had run for only one week, running 60 min/day on five days/week at 5–25 m/min."
+    },
+    {
+      "id": "c16",
+      "hash": "85bc06d358ba06b2",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Effect of high-intensity chronic treadmill training on basal CORT.",
+      "label": "DATA",
+      "explanation": "By contrast, four weeks of harder running, at 40 m/min for 60 min/day on five days/week, raised early-morning CORT by >13-fold in adult rats."
+    },
+    {
+      "id": "c17",
+      "hash": "318b4578f394a4d7",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Chronic wheel running effect on extracellular hippocampal CORT.",
+      "label": "DATA",
+      "explanation": "[A study of hippocampal extracellular CORT in young male rats] showed that running for four weeks, though not one week, significantly raised average CORT by 1.4-fold in samples taken from 0900–2100, with lights on at 0500 and off at 1900."
+    },
+    {
+      "id": "c18",
+      "hash": "cb1815198d27351e",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) 24-h CORT output under chronic wheel running.",
+      "label": "DATA",
+      "explanation": "One study found a 3.7-fold rise in CORT in 24-h urine from young male mice after ten weeks of running, and another found a 1.6-fold rise in CORT in 24-h feces from adult male mice after three weeks of running."
+    },
+    {
+      "id": "c19",
+      "hash": "3c2fda8d63837cd7",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Summary comparison underpinning the paradox; magnitude of training effect on basal CORT.",
+      "label": "DATA",
+      "explanation": "Chronic stress raises resting CORT more reliably, but stress and exercise alike, when chronic, and especially wheel running, usually push resting CORT to 1.5–3 fold over control values."
+    },
+    {
+      "id": "c20",
+      "hash": "eac922059a26afbe",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Formal statement of the exercise-CORT paradox.",
+      "label": "STATEMENT",
+      "explanation": "Given these findings, it is striking that exercise produces many benefits even though it raises CORT much as stress does."
+    },
+    {
+      "id": "c21",
+      "hash": "af97aa95fc4b30a3",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) The exercise side of the paradox as the paper frames it.",
+      "label": "STATEMENT",
+      "explanation": "Yet although chronic exercise raises CORT in both the short and long term, its effects run the other way: it prevents or reverses depression, enhances cognition and memory, and boosts the brain's structural and functional plasticity."
+    },
+    {
+      "id": "c22",
+      "hash": "d42c6ec32c2e22b4",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) The inference that motivates the three proposed solutions.",
+      "label": "STATEMENT",
+      "explanation": "So there has to be at least one mechanism or important distinction separating chronic stress from chronic exercise that underlies exercise's benefits."
+    },
+    {
+      "id": "c23",
+      "hash": "43644a765a216be8",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Time course of the stress CORT response in exercised animals.",
+      "label": "DATA",
+      "explanation": "In [the study of the CORT time course after restraint in adult male mice], animals with wheel access had higher absolute CORT 20 min after the stressor began but lower CORT at 90 min after it ended."
+    },
+    {
+      "id": "c24",
+      "hash": "19ae22e33a0ce28a",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) First proposed solution: exercise buffers overall stress-responsive CORT.",
+      "label": "STATEMENT",
+      "explanation": "[The earlier-peaking, faster-declining CORT in exercised animals] implies exercise may aid stress coping partly by cutting the CORT response short, which lowers total CORT output."
+    },
+    {
+      "id": "c25",
+      "hash": "05c1e301bb94feed",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Conclusion of solution 1 (HPA buffering).",
+      "label": "STATEMENT",
+      "explanation": "Drawing on data that come mostly from male rodents that were young or adult, dampening total CORT release in response to a new stressor could be one route through which exercise produces its benefits."
+    },
+    {
+      "id": "c26",
+      "hash": "45637783adf28248",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Key observation behind solution 2; neurochemical effect of chronic running.",
+      "label": "DATA",
+      "explanation": "By contrast, a recent observation is that long-term wheel running raises mPFC DA in young male rats."
+    },
+    {
+      "id": "c27",
+      "hash": "1927bc1fd0bb8597",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Statement of solution 2 (mPFC dopamine).",
+      "label": "STATEMENT",
+      "explanation": "Because chronic stress lowers mPFC DA whereas chronic exercise raises it, and because mPFC DA is linked to antidepressant-like effects and active coping, mPFC DA may be a central point of difference between stress and exercise when chronic, offering a further candidate answer to the exercise-CORT paradox."
+    },
+    {
+      "id": "c28",
+      "hash": "80de74fbf3355026",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) The CORT→GR→DA causal proposal.",
+      "label": "STATEMENT",
+      "explanation": "[The evidence that CORT sustains mPFC DA] prompts the proposal that higher CORT drives higher DA in exercising rats, perhaps via a GR-dependent route."
+    },
+    {
+      "id": "c29",
+      "hash": "489b32101cec6750",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Principle distinguishing exercise from stress via the CORT–DA function.",
+      "label": "STATEMENT",
+      "explanation": "Under ordinary conditions CORT raises medial prefrontal DA during chronic exercise, a function that breaks down in chronic stress and in depression."
+    },
+    {
+      "id": "c30",
+      "hash": "832fdeb3575a9c4d",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Reinterpretation of elevated basal CORT proposed by the paper.",
+      "label": "STATEMENT",
+      "explanation": "Against the conventional idea that higher resting CORT is harmful, it might in fact be helpful."
+    },
+    {
+      "id": "c31",
+      "hash": "531cbf2b891648a2",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Conceptual claim about what CORT does and does not index.",
+      "label": "STATEMENT",
+      "explanation": "CORT might merely indicate the first stage of the stress response rather than how well coping succeeds, which mPFC DA levels would capture better."
+    },
+    {
+      "id": "c32",
+      "hash": "aedd1a570bd9ada1",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Exercise-induced change in dopamine synthetic enzyme expression.",
+      "label": "DATA",
+      "explanation": "For example, treadmill running for five days in male rats of adult and older age, and wheel running for six weeks in adult male rats, raise VTA mRNA for tyrosine hydroxylase, which limits the rate of DA synthesis and marks DA neurons, by 80% and by 100%, respectively."
+    },
+    {
+      "id": "c33",
+      "hash": "bbc10a9acb8805b8",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Peripheral-to-central physiological mechanism of exercise.",
+      "label": "STATEMENT",
+      "explanation": "[The exercise-induced rise in tyrosine hydroxylase expression] has been tied to elevated serum calcium from exercise, which can reach the brain and affect calcium/calmodulin-dependent DA synthesis through tyrosine hydroxylase activation."
+    },
+    {
+      "id": "c34",
+      "hash": "29ee9936a607b58f",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Acute exercise effect on dopamine transporter in humans.",
+      "label": "DATA",
+      "explanation": "A PET study in people also found that walking for 50 min lowers striatal DAT in healthy older subjects and lowers DAT in both striatum and mPFC in older Parkinson's disease patients."
+    },
+    {
+      "id": "c35",
+      "hash": "fe7e7d534cbd83d6",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Time course of receptor response to a training bout.",
+      "label": "DATA",
+      "explanation": "One study found that in adult male mice treadmill running lowers hippocampal MR expression only briefly: the drop appears 1 h after the final session of a five-week program and returns to control values within 4 or 24 h after that session."
+    },
+    {
+      "id": "c36",
+      "hash": "7ec967b9c7531447",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Statement of solution 3 (MR/GR regulation).",
+      "label": "STATEMENT",
+      "explanation": "From [the findings on MR and GR expression after running], one may conclude that although chronic stress and exercise both raise CORT, stress lowers GR expression whereas exercise raises it or leaves it unchanged."
+    },
+    {
+      "id": "c37",
+      "hash": "38e8b583bde260e9",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Unifying theory stated in the concluding remarks.",
+      "label": "STATEMENT",
+      "explanation": "This review argues that raising resting CORT, whether by chronic stress or chronic exercise, may serve the purpose of increasing mPFC DA, acting through GR, so as to gain control and produce active coping."
+    },
+    {
+      "id": "c38",
+      "hash": "844dfffb7827f43c",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Broader framing principle the paper offers for the stress–exercise difference.",
+      "label": "STATEMENT",
+      "explanation": "Viewed more broadly, chronic stress and exercise differ in an obvious way: stress is unpleasant, whereas exercise done voluntarily is rewarding."
+    },
+    {
+      "id": "u01",
+      "hash": "49e66d5565a771e6",
+      "pick_tag": null,
+      "pick_reason": "Exercise-induced neurotrophin change; unclear whether this counts as exercise physiology data (2) or as a neuroscience outcome outside the task scope.",
+      "label": "DATA",
+      "explanation": "Long-term exercise raises BDNF in human blood and in several brain areas of adult male rodents, among them the dentate gyrus of the hippocampus."
+    },
+    {
+      "id": "u02",
+      "hash": "b63866bff26796c2",
+      "pick_tag": null,
+      "pick_reason": "Behavioral/reward data about exercise; unclear whether it qualifies as exercise physiology under (2).",
+      "label": "DATA",
+      "explanation": "For example, rats will press a bar hard just to get short access to a running wheel, and running on a wheel reduces their food intake and produces a conditioned place preference."
+    },
+    {
+      "id": "u03",
+      "hash": "e8a3bcebd5659a3f",
+      "pick_tag": null,
+      "pick_reason": "Offered as a possible additional answer rather than a principle the paper establishes; unclear whether it meets (1) or (2).",
+      "label": "DATA",
+      "explanation": "For instance, reports indicate that long-term exercise stimulates 5-HT neurotransmission, whereas long-term stress suppresses it."
+    }
+  ]
+}
