@@ -625,6 +625,34 @@
           "bytes": 83254
         }
       }
+    },
+    {
+      "doi": "10.1016/j.yfrne.2016.12.001",
+      "title": "The exercise-glucocorticoid paradox: How exercise is beneficial to cognition, mood, and the brain while increasing glucocorticoid levels",
+      "author": "Chong Chen, Shin Nakagawa, Yan An, Koki Ito, Yuji Kitaichi, Ichiro Kusumi",
+      "published_print": "2017-01",
+      "worker": "claude-fable-5-1",
+      "run_date": "2026-12-05",
+      "items": 41,
+      "pdf_sha256_16": "0608bcfd5a28318d",
+      "copyright": "under copyright: sentence text withheld (first and last word kept); explanations in the interpretation file",
+      "floor": 3,
+      "connects": [
+        "10.1152/ajpregu.00907.2006",
+        "10.1152/ajpcell.00470.2024"
+      ],
+      "files": {
+        "coordinates": {
+          "path": "data/chen2017-exercise-cort-paradox__10.1016-j.yfrne.2016.12.001__coordinates__fable5.1-20261205.json",
+          "sha256": "d9aba863d73662e263cc9f092907def90d8372818495f94ecc415874cf072b8c",
+          "bytes": 201211
+        },
+        "interpretation": {
+          "path": "data/chen2017-exercise-cort-paradox__10.1016-j.yfrne.2016.12.001__interpretation__fable5.1-20261205.json",
+          "sha256": "7580d40f67a4c4db78f8bec6afdfda454f2aaae7e2b272d7480ba8d3407d879e",
+          "bytes": 32675
+        }
+      }
     }
   ],
   "file_naming": "<author+year>-<keyword>__<DOI with / as ->__<layer>__<worker>-<run date>.json; for a source with no DOI, pmid-<PMID> stands in place of the DOI",
