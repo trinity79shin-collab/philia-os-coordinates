@@ -653,6 +653,34 @@
           "bytes": 32675
         }
       }
+    },
+    {
+      "doi": "10.1113/expphysiol.2009.047449",
+      "title": "Exercise‐induced neuronal plasticity in central autonomic networks: role in cardiovascular control",
+      "author": "Lisete C. Michelini, Javier E. Stern",
+      "published_print": "2009-09",
+      "worker": "gpt-6.2",
+      "run_date": "2026-12-07",
+      "items": 101,
+      "pdf_sha256_16": "72e57a23e834220c",
+      "copyright": "under copyright: sentence text withheld (first and last word kept); explanations in the interpretation file",
+      "floor": 3,
+      "connects": [
+        "10.1152/advan.00012.2004",
+        "10.1152/ajpcell.00470.2024"
+      ],
+      "files": {
+        "coordinates": {
+          "path": "data/michelini2009-exercise-autonomic-plasticity__10.1113-expphysiol.2009.047449__coordinates__gpt-6.2-20261207.json",
+          "sha256": "b8c5a64c331a53a6d06311cff77842eeb719e75e958e36e3158bd0a0d7936d81",
+          "bytes": 82788
+        },
+        "interpretation": {
+          "path": "data/michelini2009-exercise-autonomic-plasticity__10.1113-expphysiol.2009.047449__interpretation__gpt-6.2-20261207.json",
+          "sha256": "e2abe7cdd76024824b1ce899acff33a99a21488708e15df8e253409548139a17",
+          "bytes": 67586
+        }
+      }
     }
   ],
   "file_naming": "<author+year>-<keyword>__<DOI with / as ->__<layer>__<worker>-<run date>.json; for a source with no DOI, pmid-<PMID> stands in place of the DOI",
