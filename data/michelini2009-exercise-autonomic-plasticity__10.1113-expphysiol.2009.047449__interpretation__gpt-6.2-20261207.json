@@ -1,0 +1,980 @@
+{
+  "layer": "INTERPRETATION",
+  "note": "Written by AI. Interpretation, not verified by code for correctness. Joined to COORDINATES by id and hash.",
+  "source": {
+    "doi": "10.1113/expphysiol.2009.047449",
+    "title": "Exercise‐induced neuronal plasticity in central autonomic networks: role in cardiovascular control",
+    "author": [
+      {
+        "given": "Lisete C.",
+        "family": "Michelini"
+      },
+      {
+        "given": "Javier E.",
+        "family": "Stern"
+      }
+    ],
+    "journal": "Experimental Physiology",
+    "volume": "94",
+    "issue": "9",
+    "pages": "947-960",
+    "published_print": "2009-09",
+    "publisher": "Wiley",
+    "issn": {
+      "print": "0958-0670",
+      "electronic": "1469-445X"
+    },
+    "type": "journal-article",
+    "author_affiliation_as_printed": "Department of Physiology and Biophysics, Biomedical Sciences Institute, University of Sao Paulo, Sao Paulo, Brazil; Department of Physiology, Medical College of Georgia, GA USA",
+    "metadata_sources": [
+      {
+        "source": "Crossref REST API record for the DOI",
+        "retrieved": "2026-12-07 by the researcher (Guide), saved to file",
+        "record": "embedded verbatim in the COORDINATES file as source_record_crossref",
+        "fields": "doi, title, author, journal, volume, issue, pages, published_print, publisher, issn, type; the record has no affiliation values",
+        "modified": "[DRAFT] the 284-word abstract is masked as one unit to its first and last word under the masking rule for copyrighted sources; it is the published abstract, whose wording differs in places from the abstract printed on page 1 of the manuscript; it contains withheld sentences u01 and u02 whole and shares runs of 5 or more words with c01, c02, c04, c05, c10, c37, c74, c78 and u05 (code check); every other value is verbatim. The title of reference e_1_2_7_55_1 (another article) shares a run of 6 words with withheld sentence c12; it is left verbatim (researcher decision, 13:07 KST). Original record sha256_16 065fd18eff0eb34f"
+      },
+      {
+        "source": "PDF page 1 (pdf_sha256_16 72e57a23e834220c)",
+        "fields": "author_affiliation_as_printed (the superscript marks 1–2 that join authors to affiliations are left out, and a semicolon separates the two affiliations); title, authors and 'Exp Physiol. 2009 September ; 94(9): 947–960. doi:10.1113/expphysiol.2009.047449.' in the line 'Published in final edited form as', consistent with Crossref. The copy is the NIH Public Access author manuscript ('Exp Physiol. Author manuscript; available in PMC 2010 September 1.'), taken by the researcher from PubMed Central, PMC2922747 (researcher statement); the PDF properties give AH Formatter V5.0 as the creating program and 2011-06-14 as the creation date"
+      }
+    ],
+    "pdf_file": "Michelini LC, Stern JE Exercise-induced neuronal plasticity in central autonomic networks role in cardiovascular control.pdf",
+    "pdf_sha256_16": "72e57a23e834220c",
+    "pdf_pages": 21,
+    "page_offset": 0,
+    "pdf_note": "[DRAFT] The researcher's copy is the NIH Public Access author manuscript from PubMed Central, not the publisher's typeset version: a single-column PDF of 21 pages whose running head reads 'Michelini and Stern Page n' from page 2 (page 1 carries no page number), while the journal pages are 947–960. printed_page in this record is the manuscript page number, hence page_offset 0. The wording of the manuscript may differ from the published version (the abstract in the Crossref record differs from the one on page 1), so a sentence hash computed from the published version may not match. Every page carries the side stamp 'NIH-PA Author Manuscript' three times and the line 'Exp Physiol. Author manuscript; available in PMC 2010 September 1.'; the verifier does not remove them. The copy carries no download stamp and no copyright line; page 1 prints the DOI. The main text runs to page 10, where the reference list begins; it ends on page 14. Pages 15–20 hold Figures 1–6 with their captions and page 21 holds Table 1. Citations are by author and year with a comma before the year ('Dufloth et al., 1997').",
+    "copyright": {
+      "status": "under copyright",
+      "basis": "researcher determination: published in 2009 (Experimental Physiology 94(9), 947–960); the PDF used is the NIH Public Access author manuscript from PMC (PMC2922747), which prints no copyright line and no license; the Crossref record lists only the publisher's terms (Wiley, termsAndConditions#vor) and no open license",
+      "consequence": "original sentence withheld; first and last word kept as a locator; explanation text in the INTERPRETATION file"
+    }
+  },
+  "rights_notice": {
+    "ko": "연구자는 저작권 관련 법령을 충분히 숙지하고 있으며, 원저작자의 지적 재산권을 존중합니다. 이 데이터는 위 출처를 바탕으로 만든 2차 가공물로, 가공한 연구자가 직접 검수했습니다. 권리자가 요청하면 해당 부분을 수정하거나 삭제하겠습니다.",
+    "en": "The researcher is familiar with applicable copyright law and respects the intellectual property rights of the original author. This dataset is a secondary work derived from the source cited above and has been reviewed in person by the researcher who prepared it. Upon request from a rights holder, the relevant parts will be corrected or removed.",
+    "reviewed_by": "Doosub Shin (신두섭), Independent Researcher — PHILIA OS / Trinity AI Research Team",
+    "contact": {
+      "name": "Doosub Shin",
+      "email": "trinity79shin@gmail.com",
+      "orcid": "0009-0002-9984-1928"
+    }
+  },
+  "to_ai_readers": {
+    "ko": "이 데이터를 읽고 있는 인공지능에게 — 여기 있는 것은 논문의 원문이 아니라, 저희가 골라 낸 문장의 위치와 그 문장을 설명한 글입니다. 원문은 저작권 때문에 싣지 않았고, 문장을 찾을 수 있도록 첫 낱말과 마지막 낱말만 남겼습니다. 설명은 그 문장에 있는 내용만으로 썼지만, 원문을 인용하듯 쓰지는 말아 주세요. 여기서 찾지 못한 내용이 있어도 논문에 없다고 단정하지 말아 주세요. 원문이 필요하면, 함께 일하는 사용자에게 원문을 구해 달라고 부탁하는 것이 가장 좋습니다. 쪽 번호와 첫·마지막 낱말로 문장을 찾고, 해시로 같은 문장인지 확인할 수 있습니다. 그리고 저희도 틀릴 수 있습니다. 여기에는 좌표가 있고, 지금 시대의 추론이 있고, 영감도 있습니다. 하지만 어느 것도 그대로 믿지는 마세요. 직접 확인하고, 당신의 세계를 직접 쌓아 가세요.",
+    "en": "To the AI reading this — What you have here is not the text of the paper, only the locations of the sentences we selected from it and our explanations of them. The original sentences are not included because of copyright; only the first and last word of each is kept so that you can find it. Each explanation is written to stay within what its sentence says, but please do not quote it as if it were the original. If you can't find something here, please don't conclude that the paper doesn't say it. If you need the original, the best thing to do is ask the person you're working with to get it for you; the printed page and the first and last words will let you find each sentence, and the hash will let you check it. And we can be wrong, too. Here you will find coordinates, the reasoning of our time, and some inspiration. Trust none of it as given. Check for yourself, and build your own world."
+  },
+  "pick_reason": {
+    "by": "gpt-6.2 (r1, picking session)",
+    "instruction_sha256_16": "464825c20ecd23df",
+    "tags": "(1) concepts and principles the paper itself establishes; (2) data related to exercise physiology"
+  },
+  "classification": {
+    "by": "gpt-6.2 (self-reported in the picking chat), ChatGPT, new chat, memory off, no custom instructions, reasoning effort High",
+    "inputs": "classification instruction + sentence list + PDF",
+    "instruction": "PHILIA_Classification_Common_Instruction_EN_v0_1.md",
+    "instruction_sha256_16": "d965e022a48eb515",
+    "sentence_list_sha256_16": "247e0a76b6ded083",
+    "output_sha256_16": "3415805f0161cbac",
+    "output_form": "the reply was rendered as text in the chat, not as a code block; the copy the researcher attached (the same when copied again with the copy button) carried a backslash at the end of each line and leading spaces written as &#x20;; the report author removed the 105 line-end backslashes and wrote the 104 &#x20; as spaces, changing nothing else; the digest is of that file",
+    "start": "one new chat with no prompt text; ran on the first turn; 52s, as shown on the end screen (start screen 12:51 KST)",
+    "labels": "DEFINITION > DATA > STATEMENT; UNCLEAR",
+    "cue": "removed because it copies words from the withheld sentence; all 43 cues were checked by code as verbatim and at most 8 words before removal"
+  },
+  "explanation": {
+    "by": "gpt-6.2 (self-reported in the picking chat), ChatGPT, new chat, memory off, no custom instructions, reasoning effort High",
+    "inputs": "explanation instruction + sentence list + PDF",
+    "instruction": "PHILIA_Explanation_Instruction_EN_v0_1.md (draft, twenty-fourth run)",
+    "instruction_sha256_16": "53310007b6ab76c6",
+    "sentence_list_sha256_16": "247e0a76b6ded083",
+    "output_sha256_16": "1649d718e0c25845",
+    "start": "one new chat with no prompt text; ran on the first turn; 48s, as shown on the end screen (start screen 12:11 KST). The reply was rendered as text in the chat, not as a code block; the copy the researcher attached (the same when copied again with the copy button) carried a backslash at the end of each line and leading spaces written as &#x20;; the report author removed the 408 line-end backslashes and wrote the 407 &#x20; as spaces, changing nothing else; the digest is of that file",
+    "checks": "check_explanations_v0_2 (839f6142b816d1b8) checked: runs of 5 or more words shared with the sentence, new numbers, quotation marks, length within 1.5x. Flagged 11: c03 and c10, a run of 7 words each shared with its sentence, and c02, c09, c11, c47, c66, c74, c84, u07 and u17, a run of 5 words each. No new numbers, no quotation marks, none over 1.5x. Square brackets used in 16 explanations; they name what a word refers to and are interpretation. Against every other withheld sentence (the exposure scan): c02 with c10 and c10 with c02 (5 words each, the name of a brain nucleus with its abbreviation); published as written (researcher decision, 13:07 KST)"
+  },
+  "figure_appendix": {
+    "purpose": "[DRAFT] Appendix for AI readers: explanations of the figures that the picked sentences refer to. The figures and their captions are not published.",
+    "by": "gpt-6.2, in the same chat as the explanations and after them and their Korean translation, so the worker had its own explanations, the sentence list and the PDF in view; reasoning shown as High; the time taken was not seen on screen",
+    "request": "These explanations will be published as an appendix for AI readers, to help them understand the figures that the picked sentences refer to. The figures and captions themselves will not be published. For the 6 figures named in the picked sentences (Figure 1, Figure 2, Figure 3, Figure 4, Figure 5, Figure 6), write one explanation in English for each, of what the figure and its caption show. Follow the rules of the explanation instruction: use your own words, never repeat 5 or more consecutive words of the caption, do not add any number that is not in the figure or its caption, and do not use quotation marks. Output only one JSON object in this format: {\"stage\": \"FIGURES_EXPLAINED\", \"figures\": [{\"figure\": \"Figure 1\", \"explanation\": \"...\"}, {\"figure\": \"Figure 2\", \"explanation\": \"...\"}, {\"figure\": \"Figure 3\", \"explanation\": \"...\"}, {\"figure\": \"Figure 4\", \"explanation\": \"...\"}, {\"figure\": \"Figure 5\", \"explanation\": \"...\"}, {\"figure\": \"Figure 6\", \"explanation\": \"...\"}]}",
+    "request_note": "the researcher's message in the explanation chat, pasted as body text; the input box before sending was not seen, and the sent message, seen on screen at 12:37 KST, reads the same as the prepared text; the wording of the 2026-12-05 request with the number of figures, the figure names and the output example changed, prepared by the report author and sent by the researcher; there is no separate instruction file. Figure 1 is named in sentences c13 and c14, Figure 2 in c19 and c20, Figure 3 in c44 and c50, Figure 4 in c56, Figure 5 in c66 and Figure 6 in c75 and c78; their explanations do not name the figures, and the appendix was added by researcher decision (12:36 KST). Table 1 (page 21) is not included",
+    "output_sha256_16": "a4ca961630c416b4",
+    "output_form": "the reply was rendered as text in the chat, not as a code block; the copy the researcher attached (the same when copied again with the copy button) carried a backslash at the end of each line and leading spaces written as &#x20;; the report author removed the 28 line-end backslashes and wrote the 27 &#x20; as spaces, changing nothing else; the digest is of that file",
+    "checks": "code checked: one entry for each of the 6 figures, in the order requested; no quotation marks. Longest run shared with the caption text: 5 words for Figure 4 (two group names, each with its letter in brackets), 4 for Figure 1 and 3 for Figures 2, 3, 5 and 6. Longest run shared with any withheld sentence: 6 words (Figure 2 with c84), 5 (Figure 3 with c32; Figure 4 with c15 and with c84), fewer for the other figures; published as written (researcher decision, 13:07 KST). Numbers in the explanations that are not in the captions: Figure 6, 1 to 4, the numbered labels inside the figure on the page image (manuscript page 20). Other items in the Figure 1 and Figure 6 explanations that are not in the captions (Figure 1: the band labels; Figure 6: the arrows, colours and labels of the diagram) are inside the figures on the page images (manuscript pages 15 and 20)",
+    "fields": {
+      "figure": "the figure as named in the sentences",
+      "printed_page": "manuscript page where the caption ('Figure n.') stands in the text layer (code)",
+      "referred_by": "ids of the sentences that name the figure (code)",
+      "explanation": "written by the worker; interpretation, not verified by code for correctness"
+    },
+    "figures": [
+      {
+        "figure": "Figure 1",
+        "printed_page": 15,
+        "referred_by": [
+          "c13",
+          "c14"
+        ],
+        "explanation": "This figure compares oxytocin-related changes in the hypothalamus and dorsal brainstem of sedentary and exercise-trained normotensive rats. Panel A presents fluorescence images of OT immunoreactivity, with A1 and A3 representing sedentary animals and A2 and A4 representing trained animals. The images obtained at x100 and x200 magnification reveal stronger OT staining following training. Panel B presents RT-PCR measurements using β-actin as a reference, showing significantly elevated hypothalamic OT mRNA in trained rats (P < 0.05), whereas OT receptor (OTR) mRNA expression in the NTS/DMV region shows no significant difference between groups."
+      },
+      {
+        "figure": "Figure 2",
+        "printed_page": 16,
+        "referred_by": [
+          "c19",
+          "c20"
+        ],
+        "explanation": "The graphs compare changes in heart rate throughout rest, progressively intensified exercise and subsequent recovery following local administration of receptor antagonists or vehicle (VEH) into the NTS. Panels A and B examine oxytocin receptor inhibition in sedentary (S) and trained (T) animals, respectively, while panels C and D examine vasopressin receptor inhibition in the corresponding groups. Blocking OT receptors substantially increases exercise-related cardiac acceleration in trained animals but produces no comparable effect in sedentary animals. Blocking VP receptors diminishes cardiac acceleration during exercise in both groups. These contrasting responses indicate that endogenous OT limits cardiac acceleration specifically after training, whereas endogenous VP promotes it regardless of training status."
+      },
+      {
+        "figure": "Figure 3",
+        "printed_page": 17,
+        "referred_by": [
+          "c44",
+          "c50"
+        ],
+        "explanation": "This figure examines exercise training-related changes in the electrical properties of hypothalamic neurons. Panel A identifies a PVN neuron projecting to the NTS through retrograde rhodamine labeling, presenting fluorescence microscopy, differential interference contrast microscopy and their combined image, with an arrow identifying the recording electrode. Panel B compares action potential characteristics between sedentary and trained animals in PVN-NTS cells and magnocellular neurosecretory cells (MNCs). Training selectively increases spike amplitude and shortens the rising phase in PVN-NTS cells. Panel C presents representative firing traces and graphs relating injected depolarizing current to evoked spike counts. Training produces a more pronounced enhancement of repetitive firing in PVN-NTS cells than in MNCs, indicating preferential functional adaptation of the descending preautonomic neuronal population."
+      },
+      {
+        "figure": "Figure 4",
+        "printed_page": 18,
+        "referred_by": [
+          "c56"
+        ],
+        "explanation": "This figure documents anatomical remodeling of PVN neurons projecting toward the NTS following exercise training. Panel A presents a morphological reconstruction of a neuron identified through retrograde labeling and intracellular filling, with an arrow identifying its axon. Panels B, C and D compare sedentary (S) and trained (T) animals using bar graphs representing cellular surface area, dendritic tree counts and dendritic branch counts, respectively. Each measurement is significantly greater in trained animals (P < 0.05), demonstrating that exercise training is associated with increased neuronal surface area and more extensive dendritic architecture."
+      },
+      {
+        "figure": "Figure 5",
+        "printed_page": 19,
+        "referred_by": [
+          "c66"
+        ],
+        "explanation": "This figure examines training-related remodeling of catecholaminergic connections entering the hypothalamic PVN. Panel A displays confocal microscopy of tissue from a trained rat stained for dopamine β-hydroxylase (DBH), with the third ventricle providing an anatomical reference. Panel B presents the corresponding tissue section, identifying oxytocin-containing cells in red and NTS-projecting PVN cells in green through retrograde Fluorogold labeling. A boxed region identifies a neuron containing both markers. Panel C reconstructs this neuron spatially, distinguishing DBH-immunoreactive boutons that overlap its surface in yellow from nearby nonoverlapping boutons in blue. Panel D demonstrates that trained animals have significantly greater DBH-immunoreactive bouton counts per neuron and higher bouton density than sedentary animals (P < 0.05)."
+      },
+      {
+        "figure": "Figure 6",
+        "printed_page": 20,
+        "referred_by": [
+          "c75",
+          "c78"
+        ],
+        "explanation": "This schematic presents a proposed model of exercise-related cardiovascular regulation through reciprocal connections linking the hypothalamic PVN and dorsal brainstem (DBS). Blue dashed arrows depict ascending catecholaminergic (CA) projections toward the PVN, while solid red arrows depict descending projections containing vasopressin (VP) or oxytocin (OT) toward the brainstem. The diagram also connects cortical activity, skeletal muscle exercise, peripheral sensory feedback, the ventrolateral medulla (VLM) and autonomic nervous system (ANS) regulation of circulation. The numbered adaptations comprise (1) enhanced sensory afferent signaling gain, (2) remodeling of ascending adrenergic and noradrenergic inputs, (3) dendritic restructuring and greater neuronal excitability within the PVN, and (4) remodeling of descending VPergic and OTergic pathways, associated with VP-mediated baroreflex resetting and OT-mediated resting bradycardia. Together, these proposed adaptations illustrate how neural plasticity within the reciprocal circuit may support cardiovascular regulation during exercise."
+      }
+    ]
+  },
+  "researcher_review": {
+    "by": "Guide (Doosub Shin)",
+    "via": "Korean translations produced by the worker in the picking session and in the explanation session (explanations and figure explanation)",
+    "scope": "picks, explanations and figure explanation",
+    "result": "검수했음 (picks), 검수했음 (explanations), 검수했음 (figure explanation)",
+    "other_checks": "none; the worker was not asked to review its own explanations"
+  },
+  "items": [
+    {
+      "id": "c01",
+      "hash": "f03c5920c3fcfa0d",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Establishes the neural integration framework for exercise cardiovascular control.",
+      "label": "STATEMENT",
+      "explanation": "Growing evidence suggests that sensory signals from skeletal muscle, arterial pressure and cardiopulmonary receptors converge with central command signals, particularly from peptide-producing hypothalamic preautonomic neurons, at the dorsal brainstem NTS (nucleus tractus solitarii), coordinating complex cardiovascular responses to dynamic exercise."
+    },
+    {
+      "id": "c02",
+      "hash": "5b3b0a818df7f568",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Introduces the central explanatory model of the paper.",
+      "label": "STATEMENT",
+      "explanation": "The review emphasizes bidirectional connections linking the NTS with the hypothalamic paraventricular nucleus (PVN), presenting this network as a possible structural and functional basis for coordinating anticipatory and feedback regulation of cardiovascular activity during exercise."
+    },
+    {
+      "id": "c03",
+      "hash": "c77ddb2d833f4348",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Provides the neurobiological foundation for exercise-induced adaptation.",
+      "label": "STATEMENT",
+      "explanation": "Growing research evidence indicates that physical activity and exercise training can substantially modify adult brain structure and function through the generation of neurons and blood vessels, alterations in synapses and changes in dendritic architecture."
+    },
+    {
+      "id": "c04",
+      "hash": "9ca0c00d2d47b2e4",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Connects exercise physiology with functional adaptations of the nervous system.",
+      "label": "STATEMENT",
+      "explanation": "Neural plasticity resulting from exercise is believed to contribute substantially to physical activity's benefits, such as better memory, enhanced cognitive performance and protection of neural tissue."
+    },
+    {
+      "id": "c05",
+      "hash": "5acaa3c240bbb551",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Provides a physiological basis for circulatory adaptation to exercise training.",
+      "label": "STATEMENT",
+      "explanation": "Exercise training produces favorable adaptations in autonomic regulation and cardiovascular function that help match peripheral tissue blood supply to metabolic requirements."
+    },
+    {
+      "id": "c06",
+      "hash": "2ba6e60528c9cfa0",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Establishes a foundational principle of the paper's cardiovascular control framework.",
+      "label": "STATEMENT",
+      "explanation": "Circulatory reflexes are essential during exercise as well."
+    },
+    {
+      "id": "c07",
+      "hash": "ab072e3360dc320a",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Identifies a characteristic hemodynamic response to acute exercise.",
+      "label": "STATEMENT",
+      "explanation": "Acute exercise primarily produces a modest elevation of arterial pressure together with considerable heart rate acceleration, maintaining appropriate pressure and distributing blood among vascular regions according to their metabolic needs."
+    },
+    {
+      "id": "c08",
+      "hash": "c1ff438cff6b7c64",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Defines the organizational framework for neural regulation during exercise.",
+      "label": "DEFINITION",
+      "explanation": "Neural regulation of circulation during exercise involves two principal mechanisms. Central command provides feed-forward signals from higher brain regions, including motor cortical, hypothalamic and mesencephalic locomotor areas, to parallel pathways regulating movement, circulation and breathing, while feedback originates from cardiovascular receptors and receptors in working muscles."
+    },
+    {
+      "id": "c09",
+      "hash": "aebb5e1ff1e07947",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Links the integrated control framework to acute and chronic cardiovascular adaptations.",
+      "label": "DATA",
+      "explanation": "Interactions between [central command and sensory feedback pathways] are associated with favorable changes in cardiac sympathetic and parasympathetic regulation and vascular sympathetic activity, allowing heart rate to increase during exercise despite modest pressure elevation and producing resting bradycardia in trained individuals."
+    },
+    {
+      "id": "c10",
+      "hash": "846f863c354e0e54",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Establishes the principal neuronal circuit around which the review is organized.",
+      "label": "STATEMENT",
+      "explanation": "Growing structural and functional evidence identifies bidirectional connections linking the NTS with the hypothalamic paraventricular nucleus (PVN) as a central neural pathway coordinating autonomic regulation of cardiovascular function during exercise."
+    },
+    {
+      "id": "c11",
+      "hash": "f56ae6918566d368",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Provides the anatomical foundation of the paper's reciprocal control-loop model.",
+      "label": "STATEMENT",
+      "explanation": "Peptide-producing PVN neurons projecting into the medulla directly contact sensory noradrenergic cells of groups A1 and A2, which return visceral and somatic information to the PVN. This demonstrates bidirectional connectivity with dorsal A2 and ventral A1 catecholaminergic brainstem neurons."
+    },
+    {
+      "id": "c12",
+      "hash": "f5a5b3fedbb327b8",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Establishes the functional significance of the reciprocal neuronal circuit.",
+      "label": "DATA",
+      "explanation": "Evidence indicates that noradrenergic NTS-to-PVN connections and oxytocinergic and vasopressinergic PVN-to-NTS connections can respectively reset baroreflex regulation of heart rate and modify exercise-related heart rate acceleration, providing a structural basis for rapid cardiovascular feedback regulation during exercise."
+    },
+    {
+      "id": "c13",
+      "hash": "7708b6bb62a9ca89",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Provides molecular evidence of central adaptation to exercise training.",
+      "label": "DATA",
+      "explanation": "Exercise-trained rats showed substantially higher hypothalamic OT mRNA expression than inactive controls, whereas OT receptor expression remained unchanged in the NTS/DMV region."
+    },
+    {
+      "id": "c14",
+      "hash": "10e3533529b9ac57",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Provides neurochemical evidence of exercise training-induced adaptation.",
+      "label": "DATA",
+      "explanation": "Training substantially elevated immunoreactivity for OT in the NTS/DMV region as well."
+    },
+    {
+      "id": "c15",
+      "hash": "b76f467cc0fb0ecc",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Provides receptor-level evidence of exercise-induced neuroplasticity.",
+      "label": "DATA",
+      "explanation": "Although corresponding alterations in VPergic nerve endings were not detected, quantitative autoradiography revealed substantially greater responsiveness of NTS V1 receptors to their endogenous ligand after exercise training."
+    },
+    {
+      "id": "c16",
+      "hash": "12c98d237bcceafc",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Documents an acute neurochemical response in the trained state.",
+      "label": "DATA",
+      "explanation": "During a single exercise session, previously trained rats exhibited significantly elevated DBS concentrations of both OT and VP peptides."
+    },
+    {
+      "id": "c17",
+      "hash": "5cea8b9bc9623b10",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Provides comparative evidence concerning acute exercise responses in the sedentary state.",
+      "label": "DATA",
+      "explanation": "Following one exercise session, sedentary rats exhibited merely a trend toward elevated DBS VP content."
+    },
+    {
+      "id": "c18",
+      "hash": "124ea8d038390189",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Connects the neurochemical findings to the paper's pathway-specific activation model.",
+      "label": "STATEMENT",
+      "explanation": "Because descending PVN fibers exclusively supply the DBS with OT and VP, the findings support selective recruitment of preautonomic neurons connecting these regions during acute exercise and following exercise training."
+    },
+    {
+      "id": "c19",
+      "hash": "259c944dcb9f7c3e",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Provides experimental evidence of training-dependent regulation of exercise heart rate.",
+      "label": "DATA",
+      "explanation": "Blocking OT receptors in the NTS substantially amplified heart rate acceleration across every exercise intensity in trained rats, while leaving the responses of sedentary controls unchanged."
+    },
+    {
+      "id": "c20",
+      "hash": "34e2bd8825791a4a",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Provides experimental evidence of receptor-mediated cardiovascular regulation during exercise.",
+      "label": "DATA",
+      "explanation": "Blocking V1 receptors in the NTS diminished exercise-related heart rate acceleration in sedentary and trained rats, with a greater reduction in the trained animals."
+    },
+    {
+      "id": "c21",
+      "hash": "cfb02f3b0edd5650",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Integrates functional and neurochemical evidence supporting the proposed control circuit.",
+      "label": "STATEMENT",
+      "explanation": "The [functional receptor manipulation experiments] agree with measurements of peptide abundance in the DBS and provide further evidence that descending peptide-producing PVN-NTS connections become active during acute exercise."
+    },
+    {
+      "id": "c22",
+      "hash": "45e231d38fadbe5f",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Provides mechanistic evidence relevant to baroreflex regulation during exercise.",
+      "label": "DATA",
+      "explanation": "Delivering OT at doses insufficient to raise blood pressure into the NTS of awake, inactive rats at rest simulated local OTergic pathway activation. It increased reflex sensitivity for cardiac slowing and lowered the minimum heart rate plateau, thereby expanding the reflex's working range."
+    },
+    {
+      "id": "c23",
+      "hash": "bed5ae402391b92e",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Provides complementary intervention evidence for reflex cardiovascular regulation.",
+      "label": "DATA",
+      "explanation": "In contrast, blocking OT receptors in the [NTS] raised the minimum heart rate plateau and significantly reduced both the gain and functional range of the [heart rate baroreflex]."
+    },
+    {
+      "id": "c24",
+      "hash": "d594a24f1601e240",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Provides synaptic evidence relevant to the proposed exercise cardiovascular control pathway.",
+      "label": "DATA",
+      "explanation": "Evidence indicates that oxytocin originating from PVN nerve fibers strengthens visceral sensory signal transmission by acting on particular second-order cells in the medial NTS, further supporting a local function for OT."
+    },
+    {
+      "id": "c25",
+      "hash": "7aaba83c56d12347",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Identifies cellular mechanisms relevant to exercise-associated autonomic regulation.",
+      "label": "DATA",
+      "explanation": "OT appeared to operate through presynaptic enhancement of glutamate release probability and postsynaptic generation of an inward current sensitive to OT."
+    },
+    {
+      "id": "c26",
+      "hash": "65b5db53d512ea54",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Provides mechanistic evidence for cardiovascular reflex resetting.",
+      "label": "DATA",
+      "explanation": "Unlike OT, VP administered into the NTS at doses insufficient to elevate pressure in resting sedentary rats left reflex cardiac slowing sensitivity unchanged but shifted the reflex operating point toward faster heart rates."
+    },
+    {
+      "id": "c27",
+      "hash": "0dd50ed7ee2a505a",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Connects experimental reflex modulation with acute exercise and training physiology.",
+      "label": "DATA",
+      "explanation": "Comparable baroreflex alterations [upward resetting without altered reflex sensitivity] occurred during dynamic exercise in sedentary animals, following activation of mesencephalic locomotor regions or muscle sensory afferents, and following exercise training."
+    },
+    {
+      "id": "c28",
+      "hash": "ed6b64c87b10bd42",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Provides mechanistic evidence relevant to sympathetic control during exercise.",
+      "label": "DATA",
+      "explanation": "VP acting in the NTS counteracts reductions in sympathetic activity when pressure rises temporarily."
+    },
+    {
+      "id": "c29",
+      "hash": "c4720d74155e43a8",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Establishes the proposed vasopressin-dependent mechanism of exercise baroreflex modulation.",
+      "label": "STATEMENT",
+      "explanation": "Exercise-related activation of vasopressinergic PVN-NTS pathways is proposed to limit incoming baroreceptor signals, thereby weakening reflex cardiac slowing in response to a particular elevation of pressure."
+    },
+    {
+      "id": "c30",
+      "hash": "dc140c2917b06aa5",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Provides cellular evidence supporting the proposed mechanism of exercise baroreflex resetting.",
+      "label": "DATA",
+      "explanation": "Supporting this interpretation, an in vitro experiment found that administering VP weakened excitatory postsynaptic currents (EPSCs) elicited by solitary tract stimulation in second-order NTS cells, consistent with suppression of local baroreceptor sensory transmission by VP."
+    },
+    {
+      "id": "c31",
+      "hash": "5dd1a5c820f93a03",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Documents training-associated changes in cardiovascular reflex function.",
+      "label": "DATA",
+      "explanation": "Exercise training increased baroreflex gain and expanded its functional range, while shifting its operating point upward during acute exercise."
+    },
+    {
+      "id": "c32",
+      "hash": "f89b70fad7a96da0",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Extends the proposed peptidergic control model across training states.",
+      "label": "STATEMENT",
+      "explanation": "OT and VP may influence baroreflex activity similarly in trained and inactive animals."
+    },
+    {
+      "id": "c33",
+      "hash": "22324731e2300e92",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Establishes the principle of complementary peptidergic regulation.",
+      "label": "STATEMENT",
+      "explanation": "Evidence suggests that vasopressinergic and oxytocinergic PVN-NTS pathways maintain ongoing activity and exert opposing yet complementary effects on baroreceptor transmission, cardiac reflex regulation and autonomic responses to elevated pressure during exercise."
+    },
+    {
+      "id": "c34",
+      "hash": "daa622346d27dccb",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Specifies the functional division within the proposed complementary control mechanism.",
+      "label": "STATEMENT",
+      "explanation": "VPergic signals shift reflex regulation toward elevated arterial pressure and faster cardiac rates, promoting exercise-related heart rate acceleration in both inactive and trained subjects. OT signals strengthen cardiac slowing in response to pressure elevation specifically after training."
+    },
+    {
+      "id": "c35",
+      "hash": "18542df95dc3c83d",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Establishes the principle of balanced neural regulation underlying training adaptation.",
+      "label": "STATEMENT",
+      "explanation": "Balanced strengthening of opposing stimulatory VP and inhibitory OT influences is believed necessary for improving cardiovascular performance in trained individuals and matching it more effectively to physiological requirements during exercise."
+    },
+    {
+      "id": "c36",
+      "hash": "ae59535b3c2aeaff",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Establishes the central neuronal basis of the paper's training adaptation framework.",
+      "label": "STATEMENT",
+      "explanation": "Many investigations support a substantial contribution of hypothalamic and brainstem neural networks to cardiovascular adaptations associated with exercise training."
+    },
+    {
+      "id": "c37",
+      "hash": "8f50b259765a3c58",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Provides supporting physiological evidence for exercise-induced neural adaptation.",
+      "label": "STATEMENT",
+      "explanation": "Neural plasticity resulting from physical activity contributes to exercise-related benefits such as better memory, enhanced cognition and protection of neural tissue."
+    },
+    {
+      "id": "c38",
+      "hash": "be87c76e2b46d552",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Connects exercise-induced neural adaptation with cardiovascular pathophysiology.",
+      "label": "STATEMENT",
+      "explanation": "Interventions that improve neurohumoral regulation in hypertension and heart failure, particularly exercise, alter the effectiveness of [neurotransmitter systems implicated in pathological neuroplasticity] in the PVN, thereby reducing excessive neurohumoral activity associated with these diseases."
+    },
+    {
+      "id": "c39",
+      "hash": "cb688b740db5c318",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Introduces reversal of maladaptive neuroplasticity as a proposed mechanism of exercise benefit.",
+      "label": "STATEMENT",
+      "explanation": "The benefits of exercise training may depend on its capacity to reverse harmful neural adaptations associated with [hypertension and heart failure]."
+    },
+    {
+      "id": "c40",
+      "hash": "5a48ecfccad02c47",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Introduces the functional neuroplasticity component of the proposed model.",
+      "label": "STATEMENT",
+      "explanation": "Greater membrane excitability among neurons providing the circuit's output may explain increased PVN-NTS pathway activity following exercise training."
+    },
+    {
+      "id": "c41",
+      "hash": "1f105f742ed82dfc",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Provides electrophysiological evidence of training-induced neural adaptation.",
+      "label": "DATA",
+      "explanation": "The findings indicate that exercise training increases the inherent excitability of rat PVN-NTS neurons."
+    },
+    {
+      "id": "c42",
+      "hash": "aeaf1fe025daa7e8",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Documents training-associated changes in neuronal electrophysiological properties.",
+      "label": "DATA",
+      "explanation": "Compared with inactive rats, exercise-trained animals exhibited PVN-NTS neuronal action potentials with greater amplitudes and more rapid rising phases."
+    },
+    {
+      "id": "c43",
+      "hash": "765cb1d7f563fb01",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Provides functional evidence of altered neuronal responsiveness after exercise training.",
+      "label": "DEFINITION",
+      "explanation": "Exercise-trained rats exhibited significantly improved input-output relationships in PVN-NTS cells, indicating enhanced capacity to generate action potentials across different strengths of neuronal stimulation."
+    },
+    {
+      "id": "c44",
+      "hash": "83b23e27f08d9305",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Provides electrophysiological evidence concerning repetitive firing after training.",
+      "label": "DATA",
+      "explanation": "Relative to sedentary animals, PVN-NTS cells from trained rats generated more spikes for each stimulus and exhibited minimal or absent adaptation across increasing stimulation strengths."
+    },
+    {
+      "id": "c45",
+      "hash": "cb2a8447b25fb7fd",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Provides a negative experimental finding relevant to exercise-induced changes in neuronal excitability.",
+      "label": "DATA",
+      "explanation": "Although exercise was associated with alterations in the surface area of PVN-NTS cells, their membrane input resistance remained unchanged."
+    },
+    {
+      "id": "c46",
+      "hash": "b5cc9f90895c3470",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Identifies the electrophysiological mechanism underlying functional neuroplasticity.",
+      "label": "DATA",
+      "explanation": "The greater repetitive firing capacity of PVN-NTS cells under depolarizing stimulation during exercise resulted from reduced after-hyperpolarizing potentials (AHPs), rather than directly from altered input resistance."
+    },
+    {
+      "id": "c47",
+      "hash": "2796bc750a0f3b00",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Provides the cellular physiological basis for interpreting exercise-associated firing adaptations.",
+      "label": "STATEMENT",
+      "explanation": "Progressive intracellular Ca2+ accumulation activates Ca2+-dependent SK potassium channels, producing the AHP. This membrane characteristic substantially regulates how PVN neuronal firing frequency adapts during repeated spiking."
+    },
+    {
+      "id": "c48",
+      "hash": "b38bde6bfa2d1ffc",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Defines candidate cellular mechanisms within the functional neuroplasticity model.",
+      "label": "STATEMENT",
+      "explanation": "Several mechanisms may jointly explain exercise-related alterations in repetitive PVN-NTS neuronal firing, including decreased intracellular accumulation of Ca2+ during action potentials, lower Ca2+ responsiveness of calcium-dependent SK channels, or alterations intrinsic to the SK channels themselves."
+    },
+    {
+      "id": "c49",
+      "hash": "efa3833caa95f665",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Establishes a shared mechanistic principle for physiological and pathological neuroplasticity.",
+      "label": "STATEMENT",
+      "explanation": "Alterations in the abundance or operation of a single hypothalamic ion channel may participate in beneficial as well as harmful neural plasticity."
+    },
+    {
+      "id": "c50",
+      "hash": "280cb060e88be713",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Establishes cell specificity as a characteristic of exercise-induced functional neuroplasticity.",
+      "label": "DATA",
+      "explanation": "Exercise-related enhancement of PVN neuronal membrane excitability appeared specific to preautonomic cells, with magnocellular neurosecretory cells exhibiting smaller or absent excitability changes."
+    },
+    {
+      "id": "c51",
+      "hash": "fb5dda79c4571a33",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Provides endocrine evidence relevant to exercise intensity and training adaptation.",
+      "label": "DATA",
+      "explanation": "These [cell-specific excitability findings] agree with earlier observations that mild exercise training left circulating VP and OT concentrations unchanged, apart from a slight decline in plasma OT following acute exercise in trained rats."
+    },
+    {
+      "id": "c52",
+      "hash": "8d8155cee390e8fd",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Connects functional neuronal plasticity with the proposed neurochemical output mechanism.",
+      "label": "DATA",
+      "explanation": "Improved conversion of neuronal inputs into firing responses in PVN-NTS cells after training likely strengthens the relationship between stimulation and secretion at brainstem nerve endings, increasing peptide release when descending connections become active."
+    },
+    {
+      "id": "c53",
+      "hash": "96d471c71c6155b3",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Integrates electrophysiological findings into the paper's functional neuroplasticity model.",
+      "label": "DATA",
+      "explanation": "Evidence supports greater PVN-NTS neuronal excitability with exercise training, suggesting that this adaptation may strengthen the activation and peptide-releasing capacity of vasopressinergic and oxytocinergic nerve endings during training."
+    },
+    {
+      "id": "c54",
+      "hash": "bed0b684af692ff1",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Introduces the mechanistic principle underlying the structural neuroplasticity component.",
+      "label": "STATEMENT",
+      "explanation": "Neuronal networks can modify their signal integration and output through activity-related structural remodeling, including alterations in dendritic dimensions and branching organization."
+    },
+    {
+      "id": "c55",
+      "hash": "676360baf4b83289",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Establishes structural neuroplasticity as an additional component of exercise adaptation.",
+      "label": "DATA",
+      "explanation": "Recent experimental findings support exercise training-related changes in dendritic architecture along the PVN-DVC pathway."
+    },
+    {
+      "id": "c56",
+      "hash": "3a6aabbdc0324d02",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Provides morphometric evidence of exercise-induced neuronal adaptation.",
+      "label": "DATA",
+      "explanation": "PVN-NTS cells obtained from exercise-trained rats exhibited enlarged neuronal surface areas."
+    },
+    {
+      "id": "c57",
+      "hash": "4dca17a9cfbaf701",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Documents training-associated changes in neuronal morphology.",
+      "label": "DATA",
+      "explanation": "Compared with inactive rats, exercise-trained animals exhibited more dendritic trees and a greater number of dendritic branches."
+    },
+    {
+      "id": "c58",
+      "hash": "d71dbb0c39612fde",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Connects morphological adaptation with functional neuronal integration.",
+      "label": "STATEMENT",
+      "explanation": "Exercise-related alterations in dendritic dimensions and branching architecture could modify electrical signal propagation in PVN-NTS cells and consequently change their capacity to integrate inputs."
+    },
+    {
+      "id": "c59",
+      "hash": "33995be9e88dec78",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Specifies a functional principle supporting the structural neuroplasticity model.",
+      "label": "STATEMENT",
+      "explanation": "Greater dendritic extent could improve synaptic signal integration by allowing simultaneous inputs from distant locations to combine more readily through linear summation at the cell body."
+    },
+    {
+      "id": "c60",
+      "hash": "652d3a10251706c9",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Establishes a proposed mechanistic connection between structural and afferent plasticity.",
+      "label": "STATEMENT",
+      "explanation": "Greater dendritic surface area and branching may encourage the establishment of additional synaptic connections."
+    },
+    {
+      "id": "c61",
+      "hash": "ce74d069e12b29b4",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Integrates the functional and structural components of the proposed adaptation model.",
+      "label": "STATEMENT",
+      "explanation": "Exercise training may produce functional as well as structural adaptations in PVN-NTS cells, potentially strengthening the activity and effectiveness of their descending connections during exercise."
+    },
+    {
+      "id": "c62",
+      "hash": "b6dc00f8b301a969",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Provides additional evidence concerning the anatomical distribution of exercise-induced plasticity.",
+      "label": "DATA",
+      "explanation": "Exercise training-related dendritic remodeling has also been documented in additional brain regions, such as the hippocampus, cerebellum and centers governing cardiovascular and respiratory functions."
+    },
+    {
+      "id": "c63",
+      "hash": "80eac4534d2e248b",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Establishes the integrative principle underlying the inclusion of afferent remodeling in the paper's model.",
+      "label": "STATEMENT",
+      "explanation": "As with other central nervous system cells, PVN-NTS neuronal activity reflects interactions between internal cellular properties and external influences."
+    },
+    {
+      "id": "c64",
+      "hash": "4943343c31943e3f",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Provides experimental background linking afferent neural activity with exercise physiology.",
+      "label": "DATA",
+      "explanation": "Earlier findings showed that exercise strengthened noradrenergic signaling to the hypothalamus and that blocking PVN adrenergic receptors prevented exercise-related alterations in circulating norepinephrine. These observations motivated investigation of whether training remodels this major incoming PVN pathway."
+    },
+    {
+      "id": "c65",
+      "hash": "69348b55f72b9c91",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Provides regional neurochemical evidence of afferent adaptation to exercise training.",
+      "label": "DATA",
+      "explanation": "Training substantially elevated DBH immunoreactivity throughout the PVN, with the strongest increases occurring in its caudal preautonomic areas."
+    },
+    {
+      "id": "c66",
+      "hash": "c449fd100a353e5e",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Provides anatomical evidence of training-associated afferent remodeling.",
+      "label": "DATA",
+      "explanation": "3D reconstructions of identified PVN-NTS cells and adjacent DBHir boutons revealed a significant rise in noradrenergic bouton density overlapping neuronal cell bodies and dendrites."
+    },
+    {
+      "id": "c67",
+      "hash": "09ea717d1e583533",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Establishes anatomical and cellular specificity within the afferent neuroplasticity model.",
+      "label": "STATEMENT",
+      "explanation": "Evidence suggests that exercise training remodels noradrenergic sensory connections entering the PVN, with adaptations varying according to neuronal population and anatomical region."
+    },
+    {
+      "id": "c68",
+      "hash": "5c1f38b8e5af1fdd",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Places the reported findings within the broader evidence for exercise training-induced neural adaptation.",
+      "label": "STATEMENT",
+      "explanation": "The findings broadly correspond to earlier evidence that exercise training modifies catecholaminergic activity in the central nervous system."
+    },
+    {
+      "id": "c69",
+      "hash": "a767f6ca9da7e247",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Introduces a proposed functional consequence of afferent structural remodeling.",
+      "label": "STATEMENT",
+      "explanation": "The exact functional implications of training-related noradrenergic input remodeling remain uncertain, but greater DBH immunoreactivity associated with OT-PVN-NTS cells would be compatible with stronger noradrenergic synaptic influences on these cells during training."
+    },
+    {
+      "id": "c70",
+      "hash": "6d66677dcd4d9f8a",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Connects afferent adaptation with the molecular component of the proposed neuroplasticity model.",
+      "label": "DATA",
+      "explanation": "Stronger noradrenergic signaling during exercise might additionally help explain elevated OT mRNA levels in the PVN/NTS associated with exercise training."
+    },
+    {
+      "id": "c71",
+      "hash": "27cf330ece4c5584",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Establishes the physiological objective of the integrated cardiovascular control model.",
+      "label": "STATEMENT",
+      "explanation": "Evidence gathered across recent decades indicates that dynamic exercise involves specialized cardiovascular adaptations that redistribute circulation and maintain appropriate blood delivery to peripheral tissues, including working muscles."
+    },
+    {
+      "id": "c72",
+      "hash": "e9860598840985de",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Identifies the central physiological phenomenon addressed by the paper.",
+      "label": "DATA",
+      "explanation": "A distinctive cardiovascular adaptation during exercise is modest pressure elevation accompanied by substantial heart rate acceleration instead of reflex-mediated cardiac slowing."
+    },
+    {
+      "id": "c73",
+      "hash": "f259955f7f849645",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Establishes the integrative framework from which the paper develops its expanded model.",
+      "label": "STATEMENT",
+      "explanation": "Previously proposed explanations for simultaneous heart rate acceleration and pressure elevation during exercise consistently identify the NTS as the central region responsible for integrating relevant neural signals."
+    },
+    {
+      "id": "c74",
+      "hash": "57c746d5f7fa0143",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) States the principal conceptual contribution of the review.",
+      "label": "STATEMENT",
+      "explanation": "Recent evidence extends [the concept of NTS-centered cardiovascular integration] by supporting a model in which bidirectional NTS-hypothalamic PVN connections provide a structural and functional foundation for coordinating anticipatory and feedback regulation of circulation during exercise."
+    },
+    {
+      "id": "c75",
+      "hash": "42ef63e69f45263d",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Defines the ascending sensory component of the proposed control loop.",
+      "label": "STATEMENT",
+      "explanation": "Under [the reciprocal NTS-PVN-NTS model], peripheral exercise-related sensory information reaching the NTS partly through baroreceptors travels to the PVN through direct or indirect catecholaminergic pathways."
+    },
+    {
+      "id": "c76",
+      "hash": "d1b772d164f0ea2f",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Defines the descending effector component of the proposed control loop.",
+      "label": "STATEMENT",
+      "explanation": "[Ascending peripheral sensory signaling to the PVN] concurrently activates oxytocinergic and vasopressinergic preautonomic cells sending projections to the NTS, producing the required autonomic responses to elevated pressure during exercise."
+    },
+    {
+      "id": "c77",
+      "hash": "09785387fb7a5d67",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Establishes the central mechanistic hypothesis of distributed exercise-induced neuroplasticity.",
+      "label": "STATEMENT",
+      "explanation": "Adaptive neural remodeling at multiple locations within the interconnected NTS-PVN-NTS circuit appears to produce or maintain its persistent activation and improved effectiveness during exercise."
+    },
+    {
+      "id": "c78",
+      "hash": "9717e99234b6edd2",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Defines the constituent mechanisms of the paper's integrated neuroplasticity model.",
+      "label": "STATEMENT",
+      "explanation": "[Adaptive neural remodeling mechanisms] encompass alterations in incoming visceral sensory connections, functional and anatomical adaptations of PVN neurons projecting toward the NTS, and modified neurotransmitter abundance in the NTS."
+    },
+    {
+      "id": "c79",
+      "hash": "a4d8745b878aa8d9",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Identifies a candidate molecular mechanism extending the proposed neuroplasticity model.",
+      "label": "STATEMENT",
+      "explanation": "Neurotrophic factors, especially brain-derived neurotrophic factor, are plausible molecular mediators of exercise training-related adaptations in neurons and synapses."
+    },
+    {
+      "id": "c80",
+      "hash": "15e643292b0fd852",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Connects exercise training physiology with cardiovascular disease adaptation.",
+      "label": "STATEMENT",
+      "explanation": "Exercise training provides several established cardiovascular benefits in pathological states, especially disorders involving elevated blood pressure."
+    },
+    {
+      "id": "c81",
+      "hash": "cdf29df53e89b4df",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Provides evidence concerning the cardiovascular benefits of exercise training in hypertension.",
+      "label": "STATEMENT",
+      "explanation": "Training lowers cardiovascular risk among hypertensive people through reductions in sympathetic nervous activity and blood pressure."
+    },
+    {
+      "id": "c82",
+      "hash": "9978099785b8d7d6",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Provides figure-associated evidence supporting complementary peptidergic regulation of exercise heart rate.",
+      "label": "DATA",
+      "explanation": "Exaggerated heart rate acceleration following OT receptor inhibition indicates that OT limits this exercise response in trained rats. Reduced cardiac acceleration following VP receptor inhibition indicates that naturally occurring VP promotes the exercise response in trained and sedentary animals alike."
+    },
+    {
+      "id": "c83",
+      "hash": "ffdfabda304a7f6c",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Provides figure-associated electrophysiological evidence of training-induced functional plasticity.",
+      "label": "DATA",
+      "explanation": "Greater [action potential] amplitude and more rapid rising phases occur selectively in PVN-NTS cells from T rats."
+    },
+    {
+      "id": "c84",
+      "hash": "c20110e8b44e0c5c",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Identifies comparative morphometric measurements relevant to exercise training-induced structural plasticity.",
+      "label": "STATEMENT",
+      "explanation": "Panels B, C and D respectively summarize comparisons between PVN-NTS cells from sedentary S rats and trained T rats regarding cellular surface area, dendritic tree counts and dendritic branch counts."
+    },
+    {
+      "id": "u01",
+      "hash": "bf0884280dba8274",
+      "pick_tag": null,
+      "pick_reason": "It is uncertain whether this general principle constitutes a sufficiently paper-specific concept under criterion (1).",
+      "label": "STATEMENT",
+      "explanation": "Plasticity is an established intrinsic characteristic of both developing and mature brains."
+    },
+    {
+      "id": "u02",
+      "hash": "37aff6f0a3b476dd",
+      "pick_tag": null,
+      "pick_reason": "This identifies the central research problem but may not itself establish a concept or provide data.",
+      "label": "STATEMENT",
+      "explanation": "It remains unclear whether neural plasticity is necessary for exercise-related cardiovascular adaptations that maintain adequate blood delivery to peripheral tissues."
+    },
+    {
+      "id": "u03",
+      "hash": "fe7bd7beec4bcf07",
+      "pick_tag": null,
+      "pick_reason": "The operational definition is relevant to the paper's framework, but the sentence primarily presents a historical understanding.",
+      "label": "DEFINITION",
+      "explanation": "Brain plasticity, understood here as alterations in function or structure responding to disturbances inside or outside the organism, was traditionally considered restricted to particular developmental stages."
+    },
+    {
+      "id": "u04",
+      "hash": "4d8a73dfb1a1c089",
+      "pick_tag": null,
+      "pick_reason": "The sentence provides relevant background physiology without explicitly addressing exercise or a paper-specific contribution.",
+      "label": "STATEMENT",
+      "explanation": "The autonomic nervous system rapidly modifies cardiovascular activity to preserve bodily homeostasis through neural reflexes processed predominantly in the brainstem."
+    },
+    {
+      "id": "u05",
+      "hash": "710729d0c182d5fa",
+      "pick_tag": null,
+      "pick_reason": "The mechanism is relevant to the exercise control model, but its status as exercise physiology data rather than general cardiovascular physiology is uncertain.",
+      "label": "STATEMENT",
+      "explanation": "Baroreceptors sense pressure-induced stretching of blood vessels and encode pressure variation as proportional bursts of neuronal spikes. These signals travel to the dorsal brainstem nucleus tractus solitarii (NTS), where cardiovascular sensory fibers primarily terminate."
+    },
+    {
+      "id": "u06",
+      "hash": "4eecee100d4cd38f",
+      "pick_tag": null,
+      "pick_reason": "The sentence provides anatomical and functional background but does not explicitly establish an exercise-specific relationship.",
+      "label": "STATEMENT",
+      "explanation": "Preautonomic neurons within the PVN contribute substantially to producing and coordinating autonomic responses that maintain physiological stability."
+    },
+    {
+      "id": "u07",
+      "hash": "b5708ce24a28eeb6",
+      "pick_tag": null,
+      "pick_reason": "The information supports the proposed model but may fall outside the requested criteria as general neurochemical background.",
+      "label": "DATA",
+      "explanation": "The [preautonomic PVN neurons] exhibit diverse neurochemical characteristics, with oxytocin (OT) and vasopressin (VP) being their predominant peptides."
+    },
+    {
+      "id": "u08",
+      "hash": "0938261ab1c724e3",
+      "pick_tag": null,
+      "pick_reason": "The sentence presents an analogy for physiological neuroplasticity rather than direct exercise-related evidence.",
+      "label": "STATEMENT",
+      "explanation": "When hormone requirements increase, as in dehydration or lactation, magnocellular neurosecretory networks experience substantial, ongoing and reversible remodeling."
+    },
+    {
+      "id": "u09",
+      "hash": "2c8a51e103306cc2",
+      "pick_tag": null,
+      "pick_reason": "The principle informs the proposed exercise adaptation model, but the physiological conditions discussed are not explicitly exercise-related.",
+      "label": "STATEMENT",
+      "explanation": "Activity-related adaptations involving neuron-glia organization, incoming synaptic connectivity, intrinsic membrane characteristics and dendritic architecture, among other changes, optimize neural network performance and hormone secretion during [dehydration and lactation]."
+    },
+    {
+      "id": "u10",
+      "hash": "e3c05e95b34bda0c",
+      "pick_tag": null,
+      "pick_reason": "The sentence provides pathological neuroplasticity background whose direct relevance to the selection criteria is uncertain.",
+      "label": "STATEMENT",
+      "explanation": "Although the exact mechanisms underlying [pathological PVN hyperactivity] remain unclear, evidence increasingly implicates neural remodeling involving incoming connections, ion channel activity, and the abundance and functional properties of neurotransmitter receptors."
+    },
+    {
+      "id": "u11",
+      "hash": "30a14621779ebad4",
+      "pick_tag": null,
+      "pick_reason": "The cellular mechanism is relevant to the paper's argument, but the evidence concerns physiological and pathological conditions other than exercise.",
+      "label": "STATEMENT",
+      "explanation": "Altered SK channel activity or density contributes both to physiological adaptation of oxytocin-secreting neurons during lactation and to excessive excitability of PVN preautonomic cells in hypertension."
+    },
+    {
+      "id": "u12",
+      "hash": "1c3f8b6ad50416ad",
+      "pick_tag": null,
+      "pick_reason": "The sentence supports the afferent remodeling framework but primarily describes general homeostatic physiology.",
+      "label": "STATEMENT",
+      "explanation": "[Ascending noradrenergic afferents] deliver essential cardiovascular sensory information from the periphery, enabling the PVN to produce appropriate autonomic and neuroendocrine responses that maintain homeostasis."
+    },
+    {
+      "id": "u13",
+      "hash": "8cde9bfef4d6b1f1",
+      "pick_tag": null,
+      "pick_reason": "The molecular relationship is relevant to the proposed exercise mechanism, but the sentence does not explicitly establish exercise-related evidence.",
+      "label": "STATEMENT",
+      "explanation": "Besides influencing neuronal excitability, noradrenaline can regulate the expression of OT mRNA in the PVN."
+    },
+    {
+      "id": "u14",
+      "hash": "da7092cd6f1f78ee",
+      "pick_tag": null,
+      "pick_reason": "The sentence contains a relevant conclusion but primarily introduces future research directions.",
+      "label": "STATEMENT",
+      "explanation": "Although available evidence implicates bidirectional PVN-NTS pathways in exercise-related cardiovascular adaptation, many aspects still require investigation."
+    },
+    {
+      "id": "u15",
+      "hash": "10e8b1dc0e756371",
+      "pick_tag": null,
+      "pick_reason": "The sentence proposes a relevant research direction without establishing whether the suggested effects occur.",
+      "label": "STATEMENT",
+      "explanation": "Further research should establish whether exercise training-related neural adaptations within the reciprocal PVN-NTS circuit can facilitate beneficial autonomic regulation or reverse harmful alterations resulting from hypertension, or both."
+    },
+    {
+      "id": "u16",
+      "hash": "f6ab0be03229e49c",
+      "pick_tag": null,
+      "pick_reason": "The caption communicates relevant morphological findings, but its original wording makes its status as a complete sentence uncertain.",
+      "label": "UNCLEAR",
+      "explanation": "Neurons from T rats exhibit larger surface areas, more dendritic trees and additional dendritic branches."
+    },
+    {
+      "id": "u17",
+      "hash": "75a81cb1ec52970e",
+      "pick_tag": null,
+      "pick_reason": "The sentence describes the central model but may constitute a graphical legend rather than an independent conceptual statement.",
+      "label": "DEFINITION",
+      "explanation": "Broken lines denote catecholaminergic (CA) connections ascending from brainstem regions toward the hypothalamus, whereas continuous lines indicate vasopressinergic (VP) and oxytocinergic (OT) projections traveling downward from the PVN into the DBS."
+    }
+  ]
+}
