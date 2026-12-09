@@ -681,6 +681,34 @@
           "bytes": 67586
         }
       }
+    },
+    {
+      "doi": "10.3389/fphys.2018.00369",
+      "title": "Cardiovascular Adaptive Homeostasis in Exercise",
+      "author": "Kelvin J. A. Davies",
+      "published_print": null,
+      "worker": "claude-fable-5-1",
+      "run_date": "2026-12-09",
+      "items": 33,
+      "pdf_sha256_16": "f6bca5eff6c3ef0f",
+      "copyright": "under copyright: sentence text withheld (first and last word kept); explanations in the interpretation file",
+      "floor": 3,
+      "connects": [
+        "10.1152/advan.00012.2004",
+        "10.1016/j.mam.2016.04.007"
+      ],
+      "files": {
+        "coordinates": {
+          "path": "data/davies2018-exercise-adaptive-homeostasis__10.3389-fphys.2018.00369__coordinates__fable5.1-20261209.json",
+          "sha256": "0b40de7585ac4a4f0ee546e25c9355d19a76bc0f78de96f36fa8b3ef2e3e6265",
+          "bytes": 59078
+        },
+        "interpretation": {
+          "path": "data/davies2018-exercise-adaptive-homeostasis__10.3389-fphys.2018.00369__interpretation__fable5.1-20261209.json",
+          "sha256": "af1fcc955dc74924312e4f5e5c6e8c5494e3c43c57afb462d739fca1fe07aa4e",
+          "bytes": 31636
+        }
+      }
     }
   ],
   "file_naming": "<author+year>-<keyword>__<DOI with / as ->__<layer>__<worker>-<run date>.json; for a source with no DOI, pmid-<PMID> stands in place of the DOI",
