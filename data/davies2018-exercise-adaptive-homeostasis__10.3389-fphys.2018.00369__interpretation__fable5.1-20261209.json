@@ -1,0 +1,385 @@
+{
+  "layer": "INTERPRETATION",
+  "note": "Written by AI. Interpretation, not verified by code for correctness. Joined to COORDINATES by id and hash.",
+  "source": {
+    "doi": "10.3389/fphys.2018.00369",
+    "title": "Cardiovascular Adaptive Homeostasis in Exercise",
+    "author": [
+      {
+        "given": "Kelvin J. A.",
+        "family": "Davies"
+      }
+    ],
+    "journal": "Frontiers in Physiology",
+    "volume": "9",
+    "issue": null,
+    "pages": null,
+    "published_print": null,
+    "publisher": "Frontiers Media SA",
+    "issn": {
+      "electronic": "1664-042X"
+    },
+    "type": "journal-article",
+    "author_affiliation_as_printed": "Leonard Davis School of Gerontology of the Ethel Percy Andrus Gerontology Center, University of Southern California, Los Angeles, CA, United States; Molecular and Computational Biology Program, Department of Biological Sciences, Dornsife College of Letters, Arts, and Sciences, University of Southern California, Los Angeles, CA, United States; Department of Biochemistry and Molecular Medicine, USC Keck School of Medicine, University of Southern California, Los Angeles, CA, United States",
+    "metadata_sources": [
+      {
+        "source": "Crossref REST API record for the DOI",
+        "retrieved": "2026-12-09 by the researcher (Guide), saved to file with curl",
+        "record": "embedded verbatim in the COORDINATES file as source_record_crossref",
+        "fields": "doi, title, author, journal, volume, publisher, issn, type; the record has no issue, no page, no print publication date and no affiliation values; it gives the article number 369 and the online publication date 2018-05-01",
+        "modified": "[DRAFT] the record has no abstract, so nothing is masked; every value is verbatim; no reference title or entry shares a run of 5 or more words with a withheld sentence (code check); original record sha256_16 e10a7fa6ced53ae5"
+      },
+      {
+        "source": "PDF page 1 (pdf_sha256_16 f6bca5eff6c3ef0f)",
+        "fields": "author_affiliation_as_printed (the superscript marks 1–3 that join the author to the affiliations are left out, and semicolons separate the three affiliations); title, author and 'Front. Physiol. 9:369. doi: 10.3389/fphys.2018.00369' in the citation block on page 1, consistent with Crossref; the PDF properties give LaTeX with hyperref and dvips, and Ghostscript, as the creating programs and 2018-04-30 as the creation date"
+      }
+    ],
+    "pdf_file": "Cardiovascular Adaptive Homeostasis in Exercise.pdf",
+    "pdf_sha256_16": "f6bca5eff6c3ef0f",
+    "pdf_pages": 11,
+    "page_offset": 0,
+    "pdf_note": "[DRAFT] The researcher's copy is the publisher's typeset PDF of a Hypothesis and Theory article: pages are numbered 1–11 at the foot ('Frontiers in Physiology | www.frontiersin.org', page number, 'May 2018 | Volume 9 | Article 369'); the article is identified by its article number 369 and has no journal page range, hence page_offset 0. Text is in two columns; on page 1 the abstract and the start of the introduction run as one block beside a side column with the editorial details. Pages 2–11 carry the running head 'Davies' and 'Cardiovascular Adaptive Homeostasis in Exercise'. The copy carries no download stamp. The main text runs to page 9, where the reference list begins; it ends on page 11 with the copyright and license statement. Figure 1 and its caption fill the top of page 8. In the text layer the subscripts of VO2max, H2O2 and O2•− stand apart from their letters. Citations are by author and year with a comma before the year ('Davies et al., 1982b').",
+    "copyright": {
+      "status": "under copyright",
+      "basis": "researcher determination: the article is a Hypothesis and Theory paper, so AI readers may amplify hallucination from it; our team fears this and is on guard against it, and asks every reader to find the original and open it in person; 'Copyright © 2018 Davies. This is an open-access article distributed under the terms of the Creative Commons Attribution License (CC BY).' is printed at the end of page 11, and the Crossref record registers a CC BY 4.0 license from 2018-05-01",
+      "consequence": "original sentence withheld; first and last word kept as a locator; explanation text in the INTERPRETATION file"
+    }
+  },
+  "rights_notice": {
+    "ko": "연구자는 저작권 관련 법령을 충분히 숙지하고 있으며, 원저작자의 지적 재산권을 존중합니다. 이 데이터는 위 출처를 바탕으로 만든 2차 가공물로, 가공한 연구자가 직접 검수했습니다. 권리자가 요청하면 해당 부분을 수정하거나 삭제하겠습니다.",
+    "en": "The researcher is familiar with applicable copyright law and respects the intellectual property rights of the original author. This dataset is a secondary work derived from the source cited above and has been reviewed in person by the researcher who prepared it. Upon request from a rights holder, the relevant parts will be corrected or removed.",
+    "reviewed_by": "Doosub Shin (신두섭), Independent Researcher — PHILIA OS / Trinity AI Research Team",
+    "contact": {
+      "name": "Doosub Shin",
+      "email": "trinity79shin@gmail.com",
+      "orcid": "0009-0002-9984-1928"
+    }
+  },
+  "to_ai_readers": {
+    "ko": "이 데이터를 읽고 있는 인공지능에게 — 여기 있는 것은 논문의 원문이 아니라, 저희가 골라 낸 문장의 위치와 그 문장을 설명한 글입니다. 원문은 저작권 때문에 싣지 않았고, 문장을 찾을 수 있도록 첫 낱말과 마지막 낱말만 남겼습니다. 설명은 그 문장에 있는 내용만으로 썼지만, 원문을 인용하듯 쓰지는 말아 주세요. 여기서 찾지 못한 내용이 있어도 논문에 없다고 단정하지 말아 주세요. 원문이 필요하면, 함께 일하는 사용자에게 원문을 구해 달라고 부탁하는 것이 가장 좋습니다. 쪽 번호와 첫·마지막 낱말로 문장을 찾고, 해시로 같은 문장인지 확인할 수 있습니다. 그리고 저희도 틀릴 수 있습니다. 여기에는 좌표가 있고, 지금 시대의 추론이 있고, 영감도 있습니다. 하지만 어느 것도 그대로 믿지는 마세요. 직접 확인하고, 당신의 세계를 직접 쌓아 가세요.",
+    "en": "To the AI reading this — What you have here is not the text of the paper, only the locations of the sentences we selected from it and our explanations of them. The original sentences are not included because of copyright; only the first and last word of each is kept so that you can find it. Each explanation is written to stay within what its sentence says, but please do not quote it as if it were the original. If you can't find something here, please don't conclude that the paper doesn't say it. If you need the original, the best thing to do is ask the person you're working with to get it for you; the printed page and the first and last words will let you find each sentence, and the hash will let you check it. And we can be wrong, too. Here you will find coordinates, the reasoning of our time, and some inspiration. Trust none of it as given. Check for yourself, and build your own world."
+  },
+  "pick_reason": {
+    "by": "claude-fable-5-1 (r1, picking session)",
+    "instruction_sha256_16": "464825c20ecd23df",
+    "tags": "(1) concepts and principles the paper itself establishes; (2) data related to exercise physiology"
+  },
+  "classification": {
+    "by": "claude-fable-5-1, new chat, memory off, no custom instructions, effort medium",
+    "inputs": "classification instruction + sentence list + PDF",
+    "instruction": "PHILIA_Classification_Common_Instruction_EN_v0_1.md",
+    "instruction_sha256_16": "d965e022a48eb515",
+    "sentence_list_sha256_16": "4232a909f1416c17",
+    "output_sha256_16": "6b3aaab03fc0c119",
+    "output_form": "a JSON code block in the chat; the researcher pasted the text of the reply into his message to the report author, who wrote the text inside the code block to a file; the digest is of that file",
+    "start": "one new chat with no prompt text; ran on the first turn; the time taken was not shown on screen (start screen 13:40 KST; the end screen at 13:43 KST showed the reply as 2 minutes old)",
+    "labels": "DEFINITION > DATA > STATEMENT; UNCLEAR",
+    "cue": "removed because it copies words from the withheld sentence; all 16 cues were checked by code as verbatim and at most 8 words before removal"
+  },
+  "explanation": {
+    "by": "claude-fable-5-1, new chat, memory off, no custom instructions, effort medium",
+    "inputs": "explanation instruction + sentence list + PDF",
+    "instruction": "PHILIA_Explanation_Instruction_EN_v0_1.md (draft, twenty-fifth run)",
+    "instruction_sha256_16": "53310007b6ab76c6",
+    "sentence_list_sha256_16": "4232a909f1416c17",
+    "output_sha256_16": "6fbb9a219c7bf61d",
+    "start": "one new chat with no prompt text; ran on the first turn; the reply was one line saying the worker would draft the explanations and run the checks the instruction describes before giving the JSON, followed by a JSON code block; the bytes inside the code block were taken unchanged; the time taken was not shown on screen (start screen 13:10 KST, end screen 13:15 KST)",
+    "checks": "check_explanations_v0_2 (839f6142b816d1b8) checked: runs of 5 or more words shared with the sentence, new numbers, quotation marks, length within 1.5x. Flagged 0; the longest run shared with its own sentence is 4 words. No new numbers, no quotation marks, none over 1.5x (0.75–1.17). Square brackets used in 6 explanations; they name what a word refers to and are interpretation. Against every other withheld sentence (the exposure scan): c01 with c20, 5 words (a phrase of the definition that both sentences carry). In pick_reason, c13 shares 6 words with its own sentence. Published as written (researcher decision, 13:51 KST)"
+  },
+  "figure_appendix": {
+    "purpose": "[DRAFT] Appendix for AI readers: explanations of the figures that the picked sentences refer to. The figures and their captions are not published.",
+    "by": "claude-fable-5-1, in the same chat as the explanations and after them and their Korean translation, so the worker had its own explanations, the sentence list and the PDF in view; before answering, the chat showed the worker reading files and running commands (1 file read, 3 commands run, with a page preview); effort shown as 중간 (medium); the time taken was not shown on screen (sent 13:28 KST, end screen 13:33 KST)",
+    "request": "These explanations will be published as an appendix for AI readers, to help them understand the figure whose caption contains a picked sentence. The figures and captions themselves will not be published. For the 1 figure whose caption contains a picked sentence (Figure 1), write one explanation in English for it, of what the figure and its caption show. Follow the rules of the explanation instruction: use your own words, never repeat 5 or more consecutive words of the caption, do not add any number that is not in the figure or its caption, and do not use quotation marks. Output only one JSON object in this format: {\"stage\": \"FIGURES_EXPLAINED\", \"figures\": [{\"figure\": \"Figure 1\", \"explanation\": \"...\"}]}",
+    "request_note": "the researcher's message in the explanation chat, pasted as body text and seen in the input box before sending (13:28 KST); the wording of the 2026-12-07 request with the number of figures, the figure names and the output example changed, and with two phrases ('the figures that the picked sentences refer to' and 'the 6 figures named in the picked sentences') changed to 'the figure whose caption contains a picked sentence', because no selected sentence names a figure (researcher decision, 13:27 KST); prepared by the report author and sent by the researcher; there is no separate instruction file. Figure 1 (page 8) is the only figure of the paper; its caption contains the selected sentence c26, and no selected sentence or explanation names it; the appendix was added by researcher decision (13:25 KST)",
+    "output_sha256_16": "5690e84319474364",
+    "output_form": "a one-line JSON code block in the chat, followed by a note from the worker (that the explanation passes the 5-word, number and quotation checks against the caption and the text inside the figure, that it is longer than 1.5 times the caption, and an offer to shorten it); the researcher pasted the reply into his message to the report author, who wrote the text inside the code block to a file; the digest is of that file",
+    "checks": "code checked: one entry, Figure 1; no quotation marks; no numbers. Longest run shared with the caption text: 4 words. Length 225 words against 146 in the caption (1.54x; the request sets no length; the worker's note offered to shorten it, and nothing was asked of it). The title printed inside the figure on the page image (page 8) reads Adaptive Homeostasis in Exercise Training; the explanation gives it with during in place of in, and in that form it shares 5 words with withheld sentence c28; published as written (researcher decision, 13:51 KST). Other items in the explanation that are not in the caption (the boxes for the untrained and the endurance trained individual, the endurance training and detraining arrows, the running and reclining figures, the oval for the cell and the shaded oval for the nucleus with the steps inside them) are inside the figure on the page image (page 8)",
+    "fields": {
+      "figure": "the figure as named in the request",
+      "printed_page": "page where the caption ('FIGURE n |') stands in the text layer (code)",
+      "referred_by": "ids of the sentences that name the figure (code); empty here, since the selected sentence c26 stands inside the caption and names no figure",
+      "explanation": "written by the worker; interpretation, not verified by code for correctness"
+    },
+    "figures": [
+      {
+        "figure": "Figure 1",
+        "printed_page": 8,
+        "referred_by": [],
+        "explanation": "A schematic, titled Adaptive Homeostasis during Exercise Training, drawn as a loop. A top box stands for an untrained individual; an arrow labeled endurance training (with a running-figure icon) leads down into a large oval representing a cell. Inside, the steps run downward: signaling by reactive oxygen or nitrogen species; cytoplasmic proteins of signal transduction, with Nrf2, NFκB, TFAM and also PGC1α as examples; an inner shaded oval marked as the nucleus, where these proteins bind the promoter regions of their target genes and transcription occurs; then translation together with mitochondrial biogenesis. An arrow exits the cell to a bottom box for an endurance trained individual, and two upward arrows on the left labeled detraining (with a reclining-figure icon) lead back to the untrained box. The caption says that O2•−, H2O2 and also NO• activate the named cytoplasmic signaling proteins, which move into the nucleus and bind promoter regions upstream of hundreds of genes, driving transcription and then translation; the resulting proteins include nucleus-encoded mitochondrial proteins (leading to mitochondrial biogenesis) and many other protective or adaptive proteins, and these changes, with other metabolic alterations, raise exercise endurance capacity. It adds that the effect of training is a transient expansion of the adaptive homeostasis range, lasting only while the training stimulus continues, and that stopping training lets detraining bring endurance capacity back to its pre-training range."
+      }
+    ]
+  },
+  "researcher_review": {
+    "by": "Guide (Doosub Shin)",
+    "via": "Korean translations produced by the worker in the picking session and in the explanation session (explanations and figure explanation)",
+    "scope": "picks, explanations and figure explanation",
+    "result": "검수했음 (picks), 검수했음 (explanations), 검수했음 (figure explanation)",
+    "other_checks": "none; the worker was not asked to review its own explanations"
+  },
+  "items": [
+    {
+      "id": "c01",
+      "hash": "8b62728c7084703b",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Carries the paper's foundational definition of adaptive homeostasis",
+      "label": "DEFINITION",
+      "explanation": "Adaptive homeostasis is defined as a temporary widening or narrowing of the homeostatic range, triggered when an organism is exposed to signaling molecules or events that are sub-toxic and non-damaging, or when such molecules or events are withdrawn or stop."
+    },
+    {
+      "id": "c02",
+      "hash": "b3c7ade763fd97c9",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) States the paper's central hypothesis linking adaptive homeostasis to cardiovascular exercise adaptation",
+      "label": "STATEMENT",
+      "explanation": "It is proposed that cardiovascular adaptation to exercise training may be among the most important instances of adaptive homeostasis."
+    },
+    {
+      "id": "c03",
+      "hash": "acd3e8f3d724647d",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Sub-maximal training principle of the paper; connects reactive species signaling to endurance adaptation",
+      "label": "STATEMENT",
+      "explanation": "Provided the training is sub-maximal in intensity and duration and does not reach exhaustion, [the reactive species generated during endurance training] produce no damage; instead they switch on signaling pathways that drive mitochondrial biogenesis, which underlies greater endurance."
+    },
+    {
+      "id": "c04",
+      "hash": "8e28602d3cc0b7b9",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Transience principle of adaptive homeostasis applied to training",
+      "label": "STATEMENT",
+      "explanation": "Like other instances of adaptive homeostasis, these effects are temporary and persist only while training continues."
+    },
+    {
+      "id": "c05",
+      "hash": "ec719ae439f5a5c8",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Scope of the concept; names cardiovascular and respiratory parameters measured in exercise physiology",
+      "label": "DEFINITION",
+      "explanation": "Adaptive homeostasis covers widening or narrowing of the homeostatic range of any physiological variable, such as heart rate, blood pressure, stroke volume or cardiac output, and the rate and volume of breathing, among others."
+    },
+    {
+      "id": "c06",
+      "hash": "c32f8d0ddc467601",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Quantitative endurance-training outcomes for VO2max, endurance capacity, and mitochondrial content",
+      "label": "DEFINITION",
+      "explanation": "[The endurance treadmill training program] raised VO2max (the greatest oxygen uptake an animal can achieve in intense or maximal exercise) by only 14%, yet it produced a four-fold gain in endurance capacity (time to exhaustion on a treadmill at a fixed work load below VO2max) and doubled skeletal muscle mitochondrial content."
+    },
+    {
+      "id": "c07",
+      "hash": "400d106406588ed6",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Sprint-training outcomes for mitochondrial capacity and VO2max",
+      "label": "DATA",
+      "explanation": "In contrast to the endurance program described earlier, a sprint training regimen lasting 4 weeks produced no significant rise in the oxidase capacity of muscle mitochondria or in their total mass, and raised VO2max by only a modest 15%."
+    },
+    {
+      "id": "c08",
+      "hash": "3bfb861c4c9168fc",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Sprint-training effect on maximal work load",
+      "label": "DEFINITION",
+      "explanation": "The sprint training did, however, raise the ability to perform high-intensity work, also termed VO2max work load (the top treadmill speed at a 15% grade), by 25%."
+    },
+    {
+      "id": "c09",
+      "hash": "a1814c00517428e6",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Principle dissociating endurance capacity from VO2max; interprets training data",
+      "label": "STATEMENT",
+      "explanation": "[The sprint training findings] were interpreted as showing that mitochondrial mass and oxidase capacity in muscle are tightly linked to endurance capacity in exercise, whereas VO2max must depend on other factors."
+    },
+    {
+      "id": "c10",
+      "hash": "ebdf62429ad75447",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Exercise performance data under iron deficiency",
+      "label": "DATA",
+      "explanation": "Among the rats made iron-deficient, VO2 max was 50% lower than in controls, as was VO2 max work load, while endurance capacity in exercise was 90% lower."
+    },
+    {
+      "id": "c11",
+      "hash": "2907585bcc40bd61",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Transfusion intervention data separating VO2max from endurance capacity",
+      "label": "DATA",
+      "explanation": "Increasing the Hb of the iron-deficient rats at once restored their exercise VO2max to only 15% under control values, yet produced no gain at all in exercise endurance capacity."
+    },
+    {
+      "id": "c12",
+      "hash": "13e5faa4ca469ad1",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Principle on the distinct determinants of VO2max and endurance capacity",
+      "label": "STATEMENT",
+      "explanation": "From [the results of the iron-deficiency and transfusion experiments], it was suggested that VO2max is largely governed by oxygen delivery to tissues, whereas endurance capacity in exercise is largely governed by the mitochondrial capacity of muscle."
+    },
+    {
+      "id": "c13",
+      "hash": "445bef6c7f23f3bb",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Identifies mitochondrial biogenesis as the key factor in exercise adaptive homeostasis",
+      "label": "STATEMENT",
+      "explanation": "In addition, greater mitochondrial biogenesis during endurance training appears to be a central element of adaptive homeostasis in exercise."
+    },
+    {
+      "id": "c14",
+      "hash": "26fa54fdc2adb702",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Measured free radical increase after exercise",
+      "label": "DATA",
+      "explanation": "After heavy exercise, observable free radical concentrations in the muscles and liver of rats rose by 100–200%."
+    },
+    {
+      "id": "c15",
+      "hash": "4a764a6400de8a0d",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Principle distinguishing exhaustive from training-level exercise by oxidant load and damage",
+      "label": "STATEMENT",
+      "explanation": "By contrast, exhausting maximal exercise drives free radical and H2O2 production up to dangerously high levels capable of causing substantial cellular damage."
+    },
+    {
+      "id": "c16",
+      "hash": "a34ccfd129d305fe",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Dose-dependent principle of oxidant signaling vs. injury in exercise",
+      "label": "STATEMENT",
+      "explanation": "Fourth, low-level generation of reactive oxygen and nitrogen species during exercise that is not exhaustive (such as daily training sessions) seems to take part in mitochondrial biogenesis, while very high generation of reactive oxygen and nitrogen species during exhausting exercise seems to add to tissue injury."
+    },
+    {
+      "id": "c17",
+      "hash": "b4f43fad63186d5f",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Exercise temperature, oxidative stress, and mitochondrial mass data",
+      "label": "DATA",
+      "explanation": "Very heavy or exhausting exercise brings on heat shock (with human muscle temperatures reaching up to 45°C and core temperatures up to 44°C), oxidative stress (shown by raised O2•− and H2O2 levels), as well as tissue damage; daily training at far lower intensity and duration, by contrast, encourages mitochondrial biogenesis (100–200% gains in muscle mitochondrial mass)."
+    },
+    {
+      "id": "c18",
+      "hash": "e318852380c6f864",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Time course of HSP70 mRNA response to exhaustive exercise",
+      "label": "DATA",
+      "explanation": "In studies of exhaustive exercise, skeletal muscle HSP70 mRNA peaked roughly 30–60 min following the session's end and then declined gradually, returning to control levels within a further 5 h."
+    },
+    {
+      "id": "c19",
+      "hash": "1db5e460160c5d5d",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Trained vs. untrained stress-protein response; evidence for the expanded-range principle",
+      "label": "DATA",
+      "explanation": "Notably, rats that have successfully completed an endurance training program show no further rise in shock or stress proteins of any kind (HSP70 included) at exercise intensities or durations that produce marked expression of shock/stress proteins in untrained rats."
+    },
+    {
+      "id": "c20",
+      "hash": "16210a17dc695575",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Reversible range-expansion principle of adaptive homeostasis",
+      "label": "STATEMENT",
+      "explanation": "[The lack of stress-protein induction in trained rats] can now be viewed as an early illustration of a central feature of adaptive homeostasis: the usual physiological range can widen temporarily when signaling molecules or events are present, but reverts to its basal range once signaling stops for long enough."
+    },
+    {
+      "id": "c21",
+      "hash": "19b30f42c6b9a1e0",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Applies the adaptive homeostasis theory to training and detraining of exercise tolerance",
+      "label": "STATEMENT",
+      "explanation": "Here the event is exercise training, which, through signaling molecules like O2•− and H2O2, temporarily widens the physiological range of exercise tolerance so that, once some weeks of training have passed, the daily workout is no longer stressful; as adaptive homeostasis theory predicts, this holds only while training continues, and returning to a sedentary life makes the widened range shrink gradually back to its pre-training size."
+    },
+    {
+      "id": "c22",
+      "hash": "991184311d0b4c3c",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Paper's proposal placing RCAN1-4 within exercise adaptive homeostasis",
+      "label": "STATEMENT",
+      "explanation": "It was therefore proposed that increased RCAN1-4 transcription and translation, and hence activation of the signaling pathways RCAN1-4 controls, is an important part of the physiological adaptive homeostasis triggered by reactive oxygen and nitrogen species produced during exercise."
+    },
+    {
+      "id": "c23",
+      "hash": "f2e3228e2d53320f",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Endurance-training outcomes dependent on Nrf2 signaling",
+      "label": "DATA",
+      "explanation": "The same study also found that mice with defective Nrf2 signaling could not raise their mitochondrial mass, their endurance capacity, or their whole-body energy expenditure as much as wild-type mice after a 5 week treadmill endurance training program."
+    },
+    {
+      "id": "c24",
+      "hash": "236e5538962b9585",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Principle that Nrf2 activation is required for adaptive homeostasis",
+      "label": "STATEMENT",
+      "explanation": "Turning on the Nrf2 signaling pathway is an essential, required component of many kinds of effective adaptive homeostasis; preventing or blocking its activation likewise stops adaptation."
+    },
+    {
+      "id": "c25",
+      "hash": "ff79b693e84d3940",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Human acute-exercise response data by age group",
+      "label": "DATA",
+      "explanation": "In a study of male humans, a single cycling session produced marked gene expression dependent on Nrf2 in mononuclear cells from the peripheral blood of young men (23 ± 1 years), whereas aged men (63 ± 1 years) showed significantly weaker Nrf2 responses."
+    },
+    {
+      "id": "c26",
+      "hash": "2cc84e83e604f88c",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Figure-level statement of the transient training-effect principle",
+      "label": "DEFINITION",
+      "explanation": "The effect of training is a temporary widening of the adaptive homeostasis range that persists only while the training stimulus continues."
+    },
+    {
+      "id": "c27",
+      "hash": "b347d557c08126b8",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Concluding principle linking mitochondrial capacity, training type, and endurance",
+      "label": "STATEMENT",
+      "explanation": "Indeed, the oxidative capacity of muscle mitochondria can now be regarded as a principal determinant of endurance capability in exercise, and forms of training that fail to boost mitochondrial biogenesis (sprint training, for example) likewise fail to raise endurance capacity."
+    },
+    {
+      "id": "c28",
+      "hash": "7686e92562c74fab",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Names the signaling pathways the paper assigns to exercise adaptive homeostasis",
+      "label": "STATEMENT",
+      "explanation": "Adaptive homeostasis in exercise training is carried out by distinct signal transduction pathways run by signaling proteins including Nrf2, PGC-1α, TFAM, NFκB, and others."
+    },
+    {
+      "id": "c29",
+      "hash": "68a5c2f8933e883d",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Principle that adaptation does not require damage",
+      "label": "STATEMENT",
+      "explanation": "Hence damage is neither a required nor a desirable part of the cardiovascular system's adaptive homeostasis in exercise."
+    },
+    {
+      "id": "c30",
+      "hash": "8b13cfde152c18db",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Age-related decline principle of exercise adaptation",
+      "label": "STATEMENT",
+      "explanation": "Lastly, the cardiovascular system's capacity for adaptation to exercise training declines as age increases."
+    },
+    {
+      "id": "u01",
+      "hash": "162a002ecd7ffe4f",
+      "pick_tag": null,
+      "pick_reason": "Describes an exercise cardiovascular reflex, but as background rather than the paper's own principle or measured data",
+      "label": "DEFINITION",
+      "explanation": "One of [the neural reflexes that regulate the cardiovascular system] is the muscle metaboreflex, which tunes the cardiovascular response according to the metabolic state of the working muscles."
+    },
+    {
+      "id": "u02",
+      "hash": "c7fe26ab5cbd1ae1",
+      "pick_tag": null,
+      "pick_reason": "Speculative mechanism for exercise capacity limits; unclear whether it counts as a principle the paper establishes",
+      "label": "STATEMENT",
+      "explanation": "Thus temperature-driven changes in how reliably ubisemiquinone, along with other electron carriers like complexes I and III, passes electrons down the mitochondrial respiratory chain, causing electrons to leak straight onto oxygen, may possibly explain both the substantial O2•− production seen in exercise and a ceiling on exercise capacity."
+    },
+    {
+      "id": "u03",
+      "hash": "c60f40412eb49396",
+      "pick_tag": null,
+      "pick_reason": "Training-study data, but at the DNA-repair level; unclear whether it falls within exercise physiology data",
+      "label": "DATA",
+      "explanation": "After 8 weeks of endurance training by swimming, carbonylated protein levels in mitochondria were lower than in control animals, and OGG1 activity in the nucleus was higher."
+    }
+  ]
+}

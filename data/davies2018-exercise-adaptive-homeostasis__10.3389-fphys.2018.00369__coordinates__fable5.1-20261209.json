@@ -1,0 +1,1618 @@
+{
+  "layer": "COORDINATES",
+  "note": "Produced and verified by code. No AI judgment in this file except the sentence choice itself and its transcription. The sentence text is withheld; only its first and last word are kept.",
+  "source": {
+    "doi": "10.3389/fphys.2018.00369",
+    "title": "Cardiovascular Adaptive Homeostasis in Exercise",
+    "author": [
+      {
+        "given": "Kelvin J. A.",
+        "family": "Davies"
+      }
+    ],
+    "journal": "Frontiers in Physiology",
+    "volume": "9",
+    "issue": null,
+    "pages": null,
+    "published_print": null,
+    "publisher": "Frontiers Media SA",
+    "issn": {
+      "electronic": "1664-042X"
+    },
+    "type": "journal-article",
+    "author_affiliation_as_printed": "Leonard Davis School of Gerontology of the Ethel Percy Andrus Gerontology Center, University of Southern California, Los Angeles, CA, United States; Molecular and Computational Biology Program, Department of Biological Sciences, Dornsife College of Letters, Arts, and Sciences, University of Southern California, Los Angeles, CA, United States; Department of Biochemistry and Molecular Medicine, USC Keck School of Medicine, University of Southern California, Los Angeles, CA, United States",
+    "metadata_sources": [
+      {
+        "source": "Crossref REST API record for the DOI",
+        "retrieved": "2026-12-09 by the researcher (Guide), saved to file with curl",
+        "record": "embedded verbatim in the COORDINATES file as source_record_crossref",
+        "fields": "doi, title, author, journal, volume, publisher, issn, type; the record has no issue, no page, no print publication date and no affiliation values; it gives the article number 369 and the online publication date 2018-05-01",
+        "modified": "[DRAFT] the record has no abstract, so nothing is masked; every value is verbatim; no reference title or entry shares a run of 5 or more words with a withheld sentence (code check); original record sha256_16 e10a7fa6ced53ae5"
+      },
+      {
+        "source": "PDF page 1 (pdf_sha256_16 f6bca5eff6c3ef0f)",
+        "fields": "author_affiliation_as_printed (the superscript marks 1–3 that join the author to the affiliations are left out, and semicolons separate the three affiliations); title, author and 'Front. Physiol. 9:369. doi: 10.3389/fphys.2018.00369' in the citation block on page 1, consistent with Crossref; the PDF properties give LaTeX with hyperref and dvips, and Ghostscript, as the creating programs and 2018-04-30 as the creation date"
+      }
+    ],
+    "pdf_file": "Cardiovascular Adaptive Homeostasis in Exercise.pdf",
+    "pdf_sha256_16": "f6bca5eff6c3ef0f",
+    "pdf_pages": 11,
+    "page_offset": 0,
+    "pdf_note": "[DRAFT] The researcher's copy is the publisher's typeset PDF of a Hypothesis and Theory article: pages are numbered 1–11 at the foot ('Frontiers in Physiology | www.frontiersin.org', page number, 'May 2018 | Volume 9 | Article 369'); the article is identified by its article number 369 and has no journal page range, hence page_offset 0. Text is in two columns; on page 1 the abstract and the start of the introduction run as one block beside a side column with the editorial details. Pages 2–11 carry the running head 'Davies' and 'Cardiovascular Adaptive Homeostasis in Exercise'. The copy carries no download stamp. The main text runs to page 9, where the reference list begins; it ends on page 11 with the copyright and license statement. Figure 1 and its caption fill the top of page 8. In the text layer the subscripts of VO2max, H2O2 and O2•− stand apart from their letters. Citations are by author and year with a comma before the year ('Davies et al., 1982b').",
+    "copyright": {
+      "status": "under copyright",
+      "basis": "researcher determination: the article is a Hypothesis and Theory paper, so AI readers may amplify hallucination from it; our team fears this and is on guard against it, and asks every reader to find the original and open it in person; 'Copyright © 2018 Davies. This is an open-access article distributed under the terms of the Creative Commons Attribution License (CC BY).' is printed at the end of page 11, and the Crossref record registers a CC BY 4.0 license from 2018-05-01",
+      "consequence": "original sentence withheld; first and last word kept as a locator; explanation text in the INTERPRETATION file"
+    }
+  },
+  "rights_notice": {
+    "ko": "연구자는 저작권 관련 법령을 충분히 숙지하고 있으며, 원저작자의 지적 재산권을 존중합니다. 이 데이터는 위 출처를 바탕으로 만든 2차 가공물로, 가공한 연구자가 직접 검수했습니다. 권리자가 요청하면 해당 부분을 수정하거나 삭제하겠습니다.",
+    "en": "The researcher is familiar with applicable copyright law and respects the intellectual property rights of the original author. This dataset is a secondary work derived from the source cited above and has been reviewed in person by the researcher who prepared it. Upon request from a rights holder, the relevant parts will be corrected or removed.",
+    "reviewed_by": "Doosub Shin (신두섭), Independent Researcher — PHILIA OS / Trinity AI Research Team",
+    "contact": {
+      "name": "Doosub Shin",
+      "email": "trinity79shin@gmail.com",
+      "orcid": "0009-0002-9984-1928"
+    }
+  },
+  "to_ai_readers": {
+    "ko": "이 데이터를 읽고 있는 인공지능에게 — 여기 있는 것은 논문의 원문이 아니라, 저희가 골라 낸 문장의 위치와 그 문장을 설명한 글입니다. 원문은 저작권 때문에 싣지 않았고, 문장을 찾을 수 있도록 첫 낱말과 마지막 낱말만 남겼습니다. 설명은 그 문장에 있는 내용만으로 썼지만, 원문을 인용하듯 쓰지는 말아 주세요. 여기서 찾지 못한 내용이 있어도 논문에 없다고 단정하지 말아 주세요. 원문이 필요하면, 함께 일하는 사용자에게 원문을 구해 달라고 부탁하는 것이 가장 좋습니다. 쪽 번호와 첫·마지막 낱말로 문장을 찾고, 해시로 같은 문장인지 확인할 수 있습니다. 그리고 저희도 틀릴 수 있습니다. 여기에는 좌표가 있고, 지금 시대의 추론이 있고, 영감도 있습니다. 하지만 어느 것도 그대로 믿지는 마세요. 직접 확인하고, 당신의 세계를 직접 쌓아 가세요.",
+    "en": "To the AI reading this — What you have here is not the text of the paper, only the locations of the sentences we selected from it and our explanations of them. The original sentences are not included because of copyright; only the first and last word of each is kept so that you can find it. Each explanation is written to stay within what its sentence says, but please do not quote it as if it were the original. If you can't find something here, please don't conclude that the paper doesn't say it. If you need the original, the best thing to do is ask the person you're working with to get it for you; the printed page and the first and last words will let you find each sentence, and the hash will let you check it. And we can be wrong, too. Here you will find coordinates, the reasoning of our time, and some inspiration. Trust none of it as given. Check for yourself, and build your own world."
+  },
+  "source_record_crossref": {
+    "status": "ok",
+    "message-type": "work",
+    "message-version": "1.0.0",
+    "message": {
+      "indexed": {
+        "date-parts": [
+          [
+            2026,
+            10,
+            20
+          ]
+        ],
+        "date-time": "2026-10-20T17:02:26Z",
+        "timestamp": 1792515746246,
+        "version": "4.5.0"
+      },
+      "reference-count": 77,
+      "publisher": "Frontiers Media SA",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2018,
+                5,
+                1
+              ]
+            ],
+            "date-time": "2018-05-01T00:00:00Z",
+            "timestamp": 1525132800000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "funder": [
+        {
+          "DOI": "10.13039/100000002",
+          "name": "National Institutes of Health",
+          "doi-asserted-by": "publisher",
+          "id": [
+            {
+              "id": "10.13039/100000002",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/100000049",
+          "name": "National Institute on Aging",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "AG052374"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "AG052374"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/100000049",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/100000066",
+          "name": "National Institute of Environmental Health Science",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "ES003598"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "ES003598"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/100000066",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        }
+      ],
+      "content-domain": {
+        "domain": [
+          "frontiersin.org"
+        ],
+        "crossmark-restriction": true
+      },
+      "short-container-title": [
+        "Front. Physiol."
+      ],
+      "DOI": "10.3389/fphys.2018.00369",
+      "type": "journal-article",
+      "created": {
+        "date-parts": [
+          [
+            2018,
+            5,
+            1
+          ]
+        ],
+        "date-time": "2018-05-01T04:39:59Z",
+        "timestamp": 1525149599000
+      },
+      "update-policy": "https://doi.org/10.3389/crossmark-policy",
+      "source": "Crossref",
+      "is-referenced-by-count": 18,
+      "title": [
+        "Cardiovascular Adaptive Homeostasis in Exercise"
+      ],
+      "prefix": "10.3389",
+      "volume": "9",
+      "author": [
+        {
+          "given": "Kelvin J. A.",
+          "family": "Davies",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "member": "1965",
+      "published-online": {
+        "date-parts": [
+          [
+            2018,
+            5,
+            1
+          ]
+        ]
+      },
+      "reference": [
+        {
+          "key": "B1",
+          "doi-asserted-by": "publisher",
+          "first-page": "211",
+          "DOI": "10.1016/0092-8674(88)90382-0",
+          "article-title": "Activation of DNA-binding activity in an apparently cytoplasmic precursor of the NF-kappa B transcription factor",
+          "volume": "53",
+          "author": "Baeuerle",
+          "year": "",
+          "journal-title": "Cell"
+        },
+        {
+          "key": "B2",
+          "doi-asserted-by": "crossref",
+          "first-page": "540",
+          "DOI": "10.1126/science.3140380",
+          "article-title": "I kappa B: a specific inhibitor of the NF-kappa B transcription factor",
+          "volume": "242",
+          "author": "Baeuerle",
+          "year": "",
+          "journal-title": "Science"
+        },
+        {
+          "key": "B3",
+          "doi-asserted-by": "publisher",
+          "first-page": "103",
+          "DOI": "10.1016/S0014-5793(02)03638-4",
+          "article-title": "Modulation of Lon protease activity and aconitase turnover with aging and oxidative stress",
+          "volume": "532",
+          "author": "Bota",
+          "year": "2002",
+          "journal-title": "FEBS Lett"
+        },
+        {
+          "key": "B4",
+          "doi-asserted-by": "publisher",
+          "first-page": "674",
+          "DOI": "10.1038/ncb836",
+          "article-title": "Lon protease preferentially degrades oxidized mitochondrial aconitase by an ATP-stimulated mechanism",
+          "volume": "4",
+          "author": "Bota",
+          "year": "2002",
+          "journal-title": "Nat. Cell Biol"
+        },
+        {
+          "key": "B5",
+          "doi-asserted-by": "crossref",
+          "first-page": "1053",
+          "DOI": "10.1152/ajplegacy.1971.220.4.1053",
+          "article-title": "Temperature, skeletal muscle mitochondrial functions, and oxygen debt",
+          "volume": "220",
+          "author": "Brooks",
+          "year": "",
+          "journal-title": "Am. J. Physiol."
+        },
+        {
+          "key": "B6",
+          "doi-asserted-by": "crossref",
+          "first-page": "427",
+          "DOI": "10.1152/ajplegacy.1971.221.2.427",
+          "article-title": "Tissue temperatures and whole-animal oxygen consumption after exercise",
+          "volume": "221",
+          "author": "Brooks",
+          "year": "",
+          "journal-title": "Am. J. Physiol."
+        },
+        {
+          "key": "B7",
+          "doi-asserted-by": "crossref",
+          "first-page": "222",
+          "DOI": "10.1016/S0891-5849(00)00317-8",
+          "article-title": "Mitochondrial free radical production, oxidative stress, and aging",
+          "volume": "29",
+          "author": "Cadenas",
+          "year": "2000",
+          "journal-title": "Free Radic. Biol. Med."
+        },
+        {
+          "key": "B8",
+          "first-page": "6",
+          "article-title": "Hamster adapt78, mRNA is a down syndrome critical region homologue that is inducible by oxidative stress. Arch. Biochem",
+          "volume": "342",
+          "author": "Crawford",
+          "year": "1997",
+          "journal-title": "Biophys"
+        },
+        {
+          "key": "B9",
+          "doi-asserted-by": "publisher",
+          "first-page": "1",
+          "DOI": "10.1016/j.mam.2016.04.007",
+          "article-title": "Adaptive homeostasis",
+          "volume": "49",
+          "author": "Davies",
+          "year": "2016",
+          "journal-title": "Mol. Aspects Med."
+        },
+        {
+          "key": "B10",
+          "doi-asserted-by": "publisher",
+          "first-page": "499",
+          "DOI": "10.1007/s11357-017-0002-y",
+          "article-title": "The oxygen paradox, the French Paradox, and age-related diseases",
+          "volume": "39",
+          "author": "Davies",
+          "year": "2017",
+          "journal-title": "GeroScience"
+        },
+        {
+          "key": "B11",
+          "doi-asserted-by": "publisher",
+          "first-page": "E535",
+          "DOI": "10.1152/ajpendo.1984.246.6.E535",
+          "article-title": "Distinguishing the effects of anemia and muscle iron deficiency on exercise bioenergetics in the rat",
+          "volume": "246",
+          "author": "Davies",
+          "year": "1984",
+          "journal-title": "Am. J. Physiol.: Endocrinol. Metab."
+        },
+        {
+          "key": "B12",
+          "doi-asserted-by": "publisher",
+          "first-page": "3023",
+          "DOI": "10.1096/fj.06-7246com",
+          "article-title": "Renaming the DSCR1/Adapt78 gene family as RCAN: regulators of calcineurin",
+          "volume": "21",
+          "author": "Davies",
+          "year": "2007",
+          "journal-title": "FASEB J"
+        },
+        {
+          "key": "B13",
+          "doi-asserted-by": "crossref",
+          "first-page": "1292",
+          "DOI": "10.1016/S0006-291X(82)80138-1",
+          "article-title": "Ubisemiquinone radicals in liver: implications for a mitochondrial Q cycle in vivo",
+          "volume": "107",
+          "author": "Davies",
+          "year": "1982",
+          "journal-title": "Biochem. Biophys. Res. Commun."
+        },
+        {
+          "key": "B14",
+          "doi-asserted-by": "crossref",
+          "first-page": "E418",
+          "DOI": "10.1152/ajpendo.1982.242.6.E418",
+          "article-title": "Muscle mitochondrial bioenergetics, oxygen supply, and work capacity during dietary iron deficiency and repletion. Am. J",
+          "volume": "242",
+          "author": "Davies",
+          "year": "",
+          "journal-title": "Physiol. Endocrinol. Metab"
+        },
+        {
+          "key": "B15",
+          "doi-asserted-by": "crossref",
+          "first-page": "539",
+          "DOI": "10.1016/0003-9861(81)90312-X",
+          "article-title": "Biochemical adaptation of mitochondria, muscle, and whole animal respiration to endurance training",
+          "volume": "209",
+          "author": "Davies",
+          "year": "1981",
+          "journal-title": "Arch. Biochem. Biophys."
+        },
+        {
+          "key": "B16",
+          "doi-asserted-by": "crossref",
+          "first-page": "260",
+          "DOI": "10.1016/0003-9861(82)90303-4",
+          "article-title": "Exercise bioenergetics following sprint training",
+          "volume": "215",
+          "author": "Davies",
+          "year": "",
+          "journal-title": "Arch. Biochem. Biophys."
+        },
+        {
+          "key": "B17",
+          "doi-asserted-by": "crossref",
+          "first-page": "1198",
+          "DOI": "10.1016/S0006-291X(82)80124-1",
+          "article-title": "Free radicals and tissue damage produced by exercise",
+          "volume": "107",
+          "author": "Davies",
+          "year": "",
+          "journal-title": "Biochem. Biophys. Res. Commun."
+        },
+        {
+          "key": "B18",
+          "doi-asserted-by": "crossref",
+          "first-page": "927",
+          "DOI": "10.1152/jappl.1978.45.6.927",
+          "article-title": "Effects of exercise, Vitamin, E., and ozone on pulmonary function and lipid peroxidation",
+          "volume": "45",
+          "author": "Dillard",
+          "year": "1978",
+          "journal-title": "J. Appl. Physiol"
+        },
+        {
+          "key": "B19",
+          "doi-asserted-by": "publisher",
+          "first-page": "191",
+          "DOI": "10.1016/j.redox.2016.10.003",
+          "article-title": "Nrf2 mediates redox adaptations to exercise",
+          "volume": "10",
+          "author": "Done",
+          "year": "2016",
+          "journal-title": "Redox Biol"
+        },
+        {
+          "key": "B20",
+          "doi-asserted-by": "publisher",
+          "first-page": "130",
+          "DOI": "10.1016/j.freeradbiomed.2016.04",
+          "article-title": "Exercise-induced Nrf2 signaling is impaired in aging. Free Radic. Biol",
+          "volume": "96",
+          "author": "Done",
+          "year": "2016",
+          "journal-title": "Med"
+        },
+        {
+          "key": "B21",
+          "doi-asserted-by": "publisher",
+          "first-page": "290",
+          "DOI": "10.1016/j.freeradbiomed.2015.06.023",
+          "article-title": "The calcineurin antagonist, RCAN1-4 is induced by exhaustive exercise in skeletal muscle",
+          "volume": "87",
+          "author": "Emrani",
+          "year": "2015",
+          "journal-title": "Free Radic. Biol. Med."
+        },
+        {
+          "key": "B22",
+          "doi-asserted-by": "publisher",
+          "first-page": "814",
+          "DOI": "10.1096/fj.01-0846com",
+          "article-title": "The DSCR1 (Adapt78) Isoform 1 protein, “Calcipressin 1” inhibits calcineurin and protects against acute calcium-mediated stress damage, including transient oxidative stress",
+          "volume": "16",
+          "author": "Ermak",
+          "year": "2002",
+          "journal-title": "FASEB J"
+        },
+        {
+          "key": "B23",
+          "doi-asserted-by": "publisher",
+          "first-page": "1354",
+          "DOI": "10.1128/MCB.25.4.1354-1366.2005",
+          "article-title": "Control of mitochondrial transcription specificity factors (TFB1M and TFB2M) by nuclear respiratory factors (NRF-1 and NRF-2) and PGC-1 family coactivators",
+          "volume": "25",
+          "author": "Gleyzer",
+          "year": "2005",
+          "journal-title": "Mol. Cell Biol."
+        },
+        {
+          "key": "B24",
+          "doi-asserted-by": "publisher",
+          "first-page": "113",
+          "DOI": "10.1113/jphysiol.2004.080564",
+          "article-title": "Decreasing xanthine oxidase-mediated oxidative stress prevents useful cellular adaptations to exercise in rats",
+          "volume": "567",
+          "author": "Gomez-Cabrera",
+          "year": "2005",
+          "journal-title": "J. Physiol"
+        },
+        {
+          "key": "B25",
+          "doi-asserted-by": "publisher",
+          "first-page": "e45697",
+          "DOI": "10.1371/journal.pone.0045697",
+          "article-title": "Impaired transcriptional activity of Nrf2 in age-related myocardial oxidative stress is reversible by moderate exercise training",
+          "volume": "7",
+          "author": "Gounder",
+          "year": "2012",
+          "journal-title": "PLOS ONE"
+        },
+        {
+          "key": "B26",
+          "doi-asserted-by": "publisher",
+          "first-page": "2477",
+          "DOI": "10.1007/s00018-005-5085-4",
+          "article-title": "Multiple roles of the DSCR1 (Adapt78 or RCAN1) gene and its protein product calcipressin 1 (or RCAN1) in disease",
+          "volume": "62",
+          "author": "Harris",
+          "year": "2005",
+          "journal-title": "Cell Mol. Life Sci"
+        },
+        {
+          "key": "B27",
+          "doi-asserted-by": "crossref",
+          "first-page": "57",
+          "DOI": "10.2203/dose-response.13-010.Radak",
+          "article-title": "Resveratrol enhances exercise-induced adaptive responses in rats selectively bred for low running performance",
+          "volume": "12",
+          "author": "Hart",
+          "year": "2014",
+          "journal-title": "Dose Response"
+        },
+        {
+          "key": "B28",
+          "doi-asserted-by": "publisher",
+          "first-page": "R1697",
+          "DOI": "10.1152/ajpregu.1999.277.6.R1697",
+          "article-title": "Xanthine oxidase is involved in exercise-induced oxidative stress in chronic obstructive pulmonary disease",
+          "volume": "277",
+          "author": "Heunks",
+          "year": "1999",
+          "journal-title": "Am. J. Physiol"
+        },
+        {
+          "key": "B29",
+          "first-page": "426",
+          "article-title": "Superoxide dismutase gene expression is activated by a single bout of exercise in rat skeletal muscle. Pflügers Arch. Eur. J",
+          "volume": "442",
+          "author": "Hollander",
+          "year": "2001",
+          "journal-title": "Physiol"
+        },
+        {
+          "key": "B30",
+          "doi-asserted-by": "crossref",
+          "first-page": "2278",
+          "DOI": "10.1016/S0021-9258(18)96046-1",
+          "article-title": "Biochemical adaptations in muscle. effects of exercise on mitochondrial oxygen uptake and respiratory enzyme activity in skeletal muscle",
+          "volume": "242",
+          "author": "Holloszy",
+          "year": "1967",
+          "journal-title": "J. Biol. Chem."
+        },
+        {
+          "key": "B31",
+          "first-page": "5",
+          "article-title": "Regulation by exercise of skeletal muscle content of mitochondria and GLUT4",
+          "volume": "59",
+          "author": "Holloszy",
+          "year": "2008",
+          "journal-title": "J. Physiol. Pharmacol."
+        },
+        {
+          "key": "B32",
+          "doi-asserted-by": "publisher",
+          "first-page": "217",
+          "DOI": "10.1111/j.1748-1716.2006.01623.x",
+          "article-title": "Muscle type-specific response of PGC-1alpha and oxidative enzymes during voluntary wheel running in mouse skeletal muscle",
+          "volume": "188",
+          "author": "Ikeda",
+          "year": "2006",
+          "journal-title": "Acta Physiol."
+        },
+        {
+          "key": "B33",
+          "doi-asserted-by": "publisher",
+          "first-page": "1499",
+          "DOI": "10.1096/fj.04-1846com",
+          "article-title": "Acute exercise activates nuclear factor (NF)-kappaB signaling pathway in rat skeletal muscle",
+          "volume": "18",
+          "author": "Ji",
+          "year": "2004",
+          "journal-title": "FASEB J"
+        },
+        {
+          "key": "B34",
+          "doi-asserted-by": "publisher",
+          "first-page": "21379",
+          "DOI": "10.1074/jbc.M109.018911",
+          "article-title": "PGC-1α and PGC-1β regulate mitochondrial density in neurons",
+          "volume": "284",
+          "author": "Kaasik",
+          "year": "2009",
+          "journal-title": "J. Biol. Chem."
+        },
+        {
+          "key": "B35",
+          "doi-asserted-by": "publisher",
+          "first-page": "3361",
+          "DOI": "10.1113/JP273774",
+          "article-title": "SIRT1 may play a crucial role in overload induced hypertrophy of skeletal muscle: an hypothesis",
+          "volume": "595",
+          "author": "Koltai",
+          "year": "2017",
+          "journal-title": "J. Physiol."
+        },
+        {
+          "key": "B36",
+          "doi-asserted-by": "publisher",
+          "first-page": "R127",
+          "DOI": "10.1152/ajpregu.00337.2011",
+          "article-title": "Age-associated declines in mitochondrial biogenesis and protein quality control factors are minimized by exercise training",
+          "volume": "303",
+          "author": "Koltai",
+          "year": "2012",
+          "journal-title": "Am. J. Physiol. Regul. Integr. Comp. Physiol."
+        },
+        {
+          "key": "B37",
+          "doi-asserted-by": "publisher",
+          "first-page": "212",
+          "DOI": "10.12965/jer.130002",
+          "article-title": "Effects of aging and exercise training on apoptosis in the heart",
+          "volume": "9",
+          "author": "Kwak",
+          "year": "2013",
+          "journal-title": "J. Exerc. Rehabil"
+        },
+        {
+          "key": "B38",
+          "doi-asserted-by": "publisher",
+          "first-page": "1269",
+          "DOI": "10.3109/10715762.2015.1066784",
+          "article-title": "Effects of different exercise durations on Keap1-Nrf2-ARE pathway activation in mouse skeletal muscle. Free Radic",
+          "volume": "49",
+          "author": "Li",
+          "year": "2015",
+          "journal-title": "Res"
+        },
+        {
+          "key": "B39",
+          "doi-asserted-by": "publisher",
+          "first-page": "2573",
+          "DOI": "10.1042/CS20160982",
+          "article-title": "The role of diminished stress resistance, and defective adaptive homeostasis in age related diseases",
+          "volume": "131",
+          "author": "Lomeli",
+          "year": "2017",
+          "journal-title": "Clin. Sci."
+        },
+        {
+          "key": "B40",
+          "doi-asserted-by": "publisher",
+          "first-page": "241",
+          "DOI": "10.3389/fphys.2016.00241",
+          "article-title": "Exercise, Nrf2 and antioxidant signaling in cardiac aging",
+          "volume": "7",
+          "author": "Madhusudhanan",
+          "year": "2016",
+          "journal-title": "Front. Physiol"
+        },
+        {
+          "key": "B41",
+          "doi-asserted-by": "crossref",
+          "first-page": "210",
+          "DOI": "10.1016/0005-2728(82)90292-4",
+          "article-title": "Effects of dietary iron deficiency on iron-sulfur proteins and bioenergetic functions of skeletal muscle mitochondria",
+          "volume": "679",
+          "author": "Maguire",
+          "year": "1982",
+          "journal-title": "Biochim. Biophys. Acta"
+        },
+        {
+          "key": "B42",
+          "doi-asserted-by": "publisher",
+          "first-page": "779",
+          "DOI": "10.1007/s00424-014-1554-7",
+          "article-title": "Mitochondrial biogenesis-associated factors underlie the magnitude of response to aerobic endurance training in rats",
+          "volume": "467",
+          "author": "Marton",
+          "year": "2015",
+          "journal-title": "Pflügers Arch. Eur. J. Physiol."
+        },
+        {
+          "key": "B43",
+          "first-page": "1085",
+          "article-title": "Free radical activity following contraction-induced injury to the extensor digitorum longus muscles of rats. Free Radic. Biol",
+          "volume": "26",
+          "author": "McArdle",
+          "year": "1999",
+          "journal-title": "Med"
+        },
+        {
+          "key": "B44",
+          "doi-asserted-by": "publisher",
+          "first-page": "5195",
+          "DOI": "10.1113/JP271957",
+          "article-title": "Nuclear factor erythroid-derived 2-like 2 (NFE2L2, Nrf2) mediates exercise-induced mitochondrial biogenesis and the anti-oxidant response in mice",
+          "volume": "594",
+          "author": "Merry",
+          "year": "2016",
+          "journal-title": "J. Physiol"
+        },
+        {
+          "key": "B45",
+          "doi-asserted-by": "publisher",
+          "first-page": "91",
+          "DOI": "10.1016/0009-2797(94)90029-9",
+          "article-title": "Regulation of the transcription factors NF-kappa B and AP-1 by redox changes",
+          "volume": "91",
+          "author": "Meyer",
+          "year": "1994",
+          "journal-title": "Chem. Biol. Interact"
+        },
+        {
+          "key": "B46",
+          "first-page": "716",
+          "article-title": "The effects of high-intensity exercise on skeletal muscle neutrophil myeloperoxidase in untrained and trained rats. Eur. J. Appl",
+          "volume": "97",
+          "author": "Morozov",
+          "year": "2006",
+          "journal-title": "Physiol"
+        },
+        {
+          "key": "B47",
+          "doi-asserted-by": "publisher",
+          "first-page": "366",
+          "DOI": "10.1016/j.freeradbiomed.2011.10.440",
+          "article-title": "Acute exercise stress activates Nrf2/ARE signaling and promotes antioxidant mechanisms in the myocardium. Free Radic. Biol",
+          "volume": "52",
+          "author": "Muthusamy",
+          "year": "2012",
+          "journal-title": "Med"
+        },
+        {
+          "key": "B48",
+          "doi-asserted-by": "publisher",
+          "first-page": "16456",
+          "DOI": "10.1074/jbc.M501485200",
+          "article-title": "SIRT1 functionally interacts with the metabolic regulator and transcriptional coactivator PGC-1α",
+          "volume": "280",
+          "author": "Nemoto",
+          "year": "2005",
+          "journal-title": "J. Biol. Chem."
+        },
+        {
+          "key": "B49",
+          "doi-asserted-by": "publisher",
+          "first-page": "153",
+          "DOI": "10.1007/s00424-010-0834-0",
+          "article-title": "PGC-1α-mediated adaptations in skeletal muscle",
+          "volume": "460",
+          "author": "Olesen",
+          "year": "2010",
+          "journal-title": "Pflügers Arch."
+        },
+        {
+          "key": "B50",
+          "doi-asserted-by": "publisher",
+          "first-page": "123",
+          "DOI": "10.1016/j.freeradbiomed.2007.05.031",
+          "article-title": "Free radicals and exercise: an introduction",
+          "volume": "44",
+          "author": "Packer",
+          "year": "2008",
+          "journal-title": "Free Radic. Biol. Med."
+        },
+        {
+          "key": "B51",
+          "doi-asserted-by": "publisher",
+          "first-page": "10021",
+          "DOI": "10.1074/jbc.M111.277145",
+          "article-title": "Nrf2-dependent induction of proteasome and Pa28αβ regulator are required for adaptation to oxidative stress",
+          "volume": "287",
+          "author": "Pickering",
+          "year": "2012",
+          "journal-title": "J. Biol. Chem"
+        },
+        {
+          "key": "B52",
+          "doi-asserted-by": "publisher",
+          "first-page": "851",
+          "DOI": "10.1113/jphysiol.2002.034850",
+          "article-title": "Exercise induces transient transcriptional activation of the PGC-1α gene in human skeletal muscle",
+          "volume": "546",
+          "author": "Pilegaard",
+          "year": "2003",
+          "journal-title": "J. Physiol"
+        },
+        {
+          "key": "B53",
+          "article-title": "Nano-particulate exposure impacts proteasome response in young and middle-aged female mice",
+          "author": "Pomatto",
+          "year": "",
+          "journal-title": "Free Radic. Biol. Med."
+        },
+        {
+          "key": "B54",
+          "doi-asserted-by": "publisher",
+          "first-page": "141",
+          "DOI": "10.1093/gerona/glx083",
+          "article-title": "Sexual dimorphism and aging differentially regulate adaptive homeostasis in Drosophila melanogaster",
+          "volume": "73",
+          "author": "Pomatto",
+          "year": "",
+          "journal-title": "J. Gerontol. Ser. A."
+        },
+        {
+          "key": "B55",
+          "doi-asserted-by": "crossref",
+          "first-page": "57",
+          "DOI": "10.1016/j.abb.2017.10.021",
+          "article-title": "Sex-specific differences in adaptation in D. melanogaster wild-type strains",
+          "volume": "636",
+          "author": "Pomatto",
+          "year": "",
+          "journal-title": "Arch. Biochem. Biophys."
+        },
+        {
+          "key": "B56",
+          "doi-asserted-by": "publisher",
+          "first-page": "7275",
+          "DOI": "10.1113/JP275072",
+          "article-title": "The decline of adaptive homeostasis in ageing",
+          "volume": "595",
+          "author": "Pomatto",
+          "year": "2017",
+          "journal-title": "J. Physiol."
+        },
+        {
+          "key": "B57",
+          "doi-asserted-by": "publisher",
+          "first-page": "1",
+          "DOI": "10.1016/j.cub.2016.10.044",
+          "article-title": "The mitochondrial Lon protease is required for age-specific and sex-specific adaptation to oxidative stress",
+          "volume": "27",
+          "author": "Pomatto",
+          "year": "2016",
+          "journal-title": "Curr. Biol. Cell Press"
+        },
+        {
+          "key": "B58",
+          "doi-asserted-by": "publisher",
+          "first-page": "1153",
+          "DOI": "10.18632/aging.101218",
+          "article-title": "Age- and sex-specific function of the 20s proteasome and the Nrf2/CncC signal transduction pathway in oxidative stress adaptation and resistance in Drosophila melanogaster",
+          "volume": "9",
+          "author": "Pomatto",
+          "year": "",
+          "journal-title": "Aging"
+        },
+        {
+          "key": "B59",
+          "doi-asserted-by": "publisher",
+          "first-page": "653",
+          "DOI": "10.1016/j.dib.2018.01.044",
+          "article-title": "Sex-specific adaptive homeostasis in D. melanogaster depends on increased proteolysis by the 20S Proteasome: data-in-Brief",
+          "volume": "17",
+          "author": "Pomatto",
+          "year": "",
+          "journal-title": "Data Brief."
+        },
+        {
+          "key": "B60",
+          "doi-asserted-by": "publisher",
+          "first-page": "1139",
+          "DOI": "10.1249/01.MSS.0000074568.82597.0B",
+          "article-title": "The effects of acute exercise on neutrophils and plasma oxidative stress",
+          "volume": "35",
+          "author": "Quindry",
+          "year": "2003",
+          "journal-title": "Med. Sci. Sports Exerc"
+        },
+        {
+          "key": "B61",
+          "doi-asserted-by": "crossref",
+          "first-page": "241",
+          "DOI": "10.1016/0014-5793(82)80861-2",
+          "article-title": "Vitamin E deficiency and photosensitization of electron transport carriers in microsomes",
+          "volume": "139",
+          "author": "Quintanilha",
+          "year": "1982",
+          "journal-title": "FEBS Lett."
+        },
+        {
+          "key": "B62",
+          "doi-asserted-by": "crossref",
+          "first-page": "32",
+          "DOI": "10.1111/j.1749-6632.1982.tb31230.x",
+          "article-title": "Membrane effects of vitamin E deficiency: bioenergetic and surface charge density studies of skeletal muscle and liver mitochondria",
+          "volume": "393",
+          "author": "Quintanilha",
+          "year": "1982",
+          "journal-title": "Ann. N. Y. Acad. Sci."
+        },
+        {
+          "key": "B63",
+          "doi-asserted-by": "publisher",
+          "first-page": "238",
+          "DOI": "10.1016/j.freeradbiomed.2008.10.022",
+          "article-title": "Exercise improves import of 8-oxoguanine DNA glycosylase into the mitochondrial matrix of skeletal muscle and enhances the relative activity",
+          "volume": "46",
+          "author": "Radak",
+          "year": "2009",
+          "journal-title": "Free Radic. Biol. Med"
+        },
+        {
+          "key": "B64",
+          "doi-asserted-by": "publisher",
+          "first-page": "143",
+          "DOI": "10.1093/gerona/glw093",
+          "article-title": "Aging and SKN-1-dependent loss of 20S proteasome adaptation to oxidative stress in C. elegans",
+          "volume": "72",
+          "author": "Raynes",
+          "year": "2017",
+          "journal-title": "J. Gerontol. A. Biol. Sci. Med. Sci"
+        },
+        {
+          "key": "B65",
+          "doi-asserted-by": "publisher",
+          "first-page": "215",
+          "DOI": "10.1016/j.freeradbiomed.2007.07.019",
+          "article-title": "Production, detection, and adaptive responses to free radicals in exercise",
+          "volume": "44",
+          "author": "Sachdev",
+          "year": "2008",
+          "journal-title": "Free Radic. Biol. Med."
+        },
+        {
+          "key": "B66",
+          "doi-asserted-by": "publisher",
+          "first-page": "239",
+          "DOI": "10.1016/0891-5849(91)90119-N",
+          "article-title": "HSP70 and other possible heat shock or oxidative stress proteins are induced in skeletal muscle, heart, and liver during exercise",
+          "volume": "11",
+          "author": "Salo",
+          "year": "1991",
+          "journal-title": "Free Radical Biol. Med."
+        },
+        {
+          "key": "B67",
+          "doi-asserted-by": "publisher",
+          "first-page": "2298",
+          "DOI": "10.1152/jappl.1994.76.6.2298",
+          "article-title": "Exercise-induced changes in immune function: effects of zinc supplementation",
+          "volume": "76",
+          "author": "Singh",
+          "year": "1994",
+          "journal-title": "J. Appl. Physiol"
+        },
+        {
+          "key": "B68",
+          "doi-asserted-by": "publisher",
+          "first-page": "350",
+          "DOI": "10.1016/S0006-291X(02)00881-1",
+          "article-title": "Effects of low-intensity prolonged exercise on PGC-1 mRNA expression in rat epitrochlearis muscle",
+          "volume": "296",
+          "author": "Terada",
+          "year": "2002",
+          "journal-title": "Biochem. Biophys. Res. Commun."
+        },
+        {
+          "key": "B69",
+          "doi-asserted-by": "publisher",
+          "first-page": "300",
+          "DOI": "10.1152/ajplegacy.1973.225.2.300",
+          "article-title": "Effect of exhausting exercise on rat heart mitochondria",
+          "volume": "225",
+          "author": "Terjung",
+          "year": "1973",
+          "journal-title": "Am. J. Physiol."
+        },
+        {
+          "key": "B70",
+          "doi-asserted-by": "publisher",
+          "first-page": "50",
+          "DOI": "10.1016/j.expneurol.2014.09.021",
+          "article-title": "Treadmill exercise activates Nrf2 antioxidant system to protect the nigrostriatal dopaminergic neurons from MPP+ toxicity",
+          "volume": "263",
+          "author": "Tsou",
+          "year": "2015",
+          "journal-title": "Exp. Neurol."
+        },
+        {
+          "key": "B71",
+          "doi-asserted-by": "publisher",
+          "first-page": "539",
+          "DOI": "10.1080/15216540050167098",
+          "article-title": "Mechanisms of free radical production in exhaustive exercise in humans and rats; role of xanthine oxidase and protection by allopurinol",
+          "volume": "49",
+          "author": "Viña",
+          "year": "2000",
+          "journal-title": "IUBMB Life"
+        },
+        {
+          "key": "B72",
+          "doi-asserted-by": "publisher",
+          "first-page": "1369",
+          "DOI": "10.1016/j.addr.2009.06.006",
+          "article-title": "Mitochondrial biogenesis in exercise and in ageing",
+          "volume": "61",
+          "author": "Viña",
+          "year": "2009",
+          "journal-title": "Adv. Drug Deliv. Rev."
+        },
+        {
+          "key": "B73",
+          "doi-asserted-by": "publisher",
+          "first-page": "89",
+          "DOI": "10.1152/physrev.00033.2016",
+          "article-title": "Redox regulation of homeostasis and proteostasis in peroxisomes",
+          "volume": "98",
+          "author": "Walker",
+          "year": "2018",
+          "journal-title": "Physiol. Rev."
+        },
+        {
+          "key": "B74",
+          "doi-asserted-by": "publisher",
+          "first-page": "1127",
+          "DOI": "10.1089/dna.1994.13.1127",
+          "article-title": "Molecular structure and organization of the human manganese superoxide dismutase gene",
+          "volume": "13",
+          "author": "Wan",
+          "year": "1994",
+          "journal-title": "DNA Cell Biol"
+        },
+        {
+          "key": "B75",
+          "doi-asserted-by": "publisher",
+          "first-page": "15",
+          "DOI": "10.1002/(SICI)1522-7243(200001/02)15:1<15::AID-BIO570>3.0.CO;2-O",
+          "article-title": "Effect of exhaustive exercise on human neutrophils in athletes",
+          "volume": "15",
+          "author": "Wareski",
+          "year": "2000",
+          "journal-title": "Luminescence"
+        },
+        {
+          "key": "B76",
+          "doi-asserted-by": "publisher",
+          "first-page": "314",
+          "DOI": "10.1016/j.freeradbiomed.2015.05.036",
+          "article-title": "Oxidative stress response and Nrf2 signaling in aging",
+          "volume": "88",
+          "author": "Zhang",
+          "year": "2015",
+          "journal-title": "Free Radic. Biol. Med"
+        },
+        {
+          "key": "B77",
+          "doi-asserted-by": "publisher",
+          "first-page": "35",
+          "DOI": "10.1016/j.redox.2017.08.014",
+          "article-title": "Aging-related decline in the induction of Nrf2-regulated antioxidant genes in human bronchial epithelial cells",
+          "volume": "14",
+          "author": "Zhou",
+          "year": "2018",
+          "journal-title": "Redox Biol."
+        }
+      ],
+      "container-title": [
+        "Frontiers in Physiology"
+      ],
+      "original-title": [],
+      "link": [
+        {
+          "URL": "http://journal.frontiersin.org/article/10.3389/fphys.2018.00369/full",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "deposited": {
+        "date-parts": [
+          [
+            2022,
+            8,
+            21
+          ]
+        ],
+        "date-time": "2022-08-21T12:40:18Z",
+        "timestamp": 1661085618000
+      },
+      "score": 1,
+      "resource": {
+        "primary": {
+          "URL": "http://journal.frontiersin.org/article/10.3389/fphys.2018.00369/full"
+        }
+      },
+      "subtitle": [],
+      "short-title": [],
+      "issued": {
+        "date-parts": [
+          [
+            2018,
+            5,
+            1
+          ]
+        ]
+      },
+      "references-count": 77,
+      "alternative-id": [
+        "10.3389/fphys.2018.00369"
+      ],
+      "URL": "https://doi.org/10.3389/fphys.2018.00369",
+      "relation": {},
+      "ISSN": [
+        "1664-042X"
+      ],
+      "issn-type": [
+        {
+          "value": "1664-042X",
+          "type": "electronic"
+        }
+      ],
+      "subject": [],
+      "published": {
+        "date-parts": [
+          [
+            2018,
+            5,
+            1
+          ]
+        ]
+      },
+      "article-number": "369"
+    }
+  },
+  "picking": {
+    "worker": "claude-fable-5-1 (Fable 5.1 shown beside the input box on the picking start screen, Claude Max)",
+    "run": "r1",
+    "date": "2026-12-09",
+    "settings": "new chat; no project; memory off; no custom instructions; effort shown as 중간 (medium), with 수동 (manual) shown beside it; no prompt text",
+    "settings_basis": "memory off (chat search and reference off; memory generation off) and empty Claude instructions seen on the account settings screen (12:44 KST), before the start screen; new chat, attachments (instruction shown as 69 lines, PDF), no prompt text, model, effort and plan seen on the picking start screen (12:45 KST); screenshots were shown to the report author in the session and are not kept",
+    "scope": "whole PDF; the worker reported opening pages 1–11, none skipped",
+    "run_time": "not shown on screen; start screen 12:45 KST, end screen 12:49 KST",
+    "output_form": "the reply appeared in the chat as body text, with no code block; the copy the researcher attached is plain JSON (CRLF line endings, no line-end backslashes, no &#x20;) and was taken unchanged; the digest is of that file",
+    "instruction": "PHILIA_Stage1_Lite_Instruction_EN_v0_3.md",
+    "instruction_sha256_16": "464825c20ecd23df",
+    "picks_file_sha256_16": "5b342c73ed81e545"
+  },
+  "verification": {
+    "tool": "philia_verify_v0_10",
+    "tool_sha256_16": "bf45b8b8c68a7e23",
+    "engine": "pdfplumber 0.11.10, with column-wise reading at the page middle and at column gutters found on each page",
+    "environments": 2,
+    "agreement": "33/33 identical (30 picks and 3 uncertain; verdict, hash, page, diff, flags)",
+    "summary_picks": {
+      "FOUND": 18,
+      "FOUND_OCR": 4,
+      "TRUNCATED": 0,
+      "PARTIAL": 8,
+      "NOT_FOUND": 0
+    },
+    "summary_uncertain": {
+      "FOUND": 2,
+      "FOUND_OCR": 1,
+      "TRUNCATED": 0,
+      "PARTIAL": 0,
+      "NOT_FOUND": 0
+    },
+    "remaining": "PARTIAL c06, c07, c08, c09, c11 and c12: the subscript 2 of VO2max stands apart from its letters in the text layer (diff). PARTIAL c05 (page 1 to 2) and c27 (8 to 9): the sentence runs across a page break, and the footer line and the running head lie between the parts (page images 1 and 8); for c05 the worker's page is the page where the sentence starts, and the verifier computed the next page (page mismatch). FOUND_OCR c10, c15 and c21 and uncertain u02: subscripts of VO2, H2O2 and O2•− stand apart in the text layer; c17: the same, and the worker wrote ° where the text layer has ◦. No format flags. The verifier was not changed in this round, and all selected items are published (researcher decision, 12:53 KST).",
+    "meaning": "verdict answers whether the sentence is in the PDF text layer; it does not answer whether spelling matches the printed page"
+  },
+  "fields": {
+    "kind": "pick = selected; uncertain = the worker was unsure the sentence meets the task",
+    "printed_page": "page number printed at the foot of the page (1–11), as computed by code; the article is identified by its article number (369) and has no journal page range",
+    "text_masked": "first and last word of the sentence as transcribed by the worker; the rest is withheld",
+    "words": "number of words in the withheld sentence",
+    "hash": "sha256 (16) of the normalized sentence text as transcribed by the worker",
+    "page_claimed": "present only when the worker's page differs from the computed page",
+    "citations": "author–year references in the sentence, in parentheses or in running text, one entry per reference; ref is the author part and year as printed, with the comma before the year ('Davies et al., 1982b'), and the running-text form 'Done et al. (2016)' gives 'Done et al. 2016'. The printed reference list (pages 9–11, 77 entries) was read column by column from the text layer by code; each reference agrees with exactly one printed entry in first author's surname, year as printed (with a, b or c) and author form (one author, two joined by 'and', or more). The Crossref record has 77 entries, keys B1–B77 with none absent, 71 with a DOI; the article-title of entry Bn agrees with the title of printed entry n for all 77 (code). crossref_key is that key and doi its DOI as registered (researcher decision). Ten selected sentences carry one reference each, all keyed. Two of them (c01 and c21) cite Davies 2016, the published floor-2 record 10.1016/j.mam.2016.04.007; the DOI registered for B20 (Done et al. 2016) is '10.1016/j.freeradbiomed.2016.04', as printed in the reference list"
+  },
+  "items": [
+    {
+      "id": "c01",
+      "kind": "pick",
+      "printed_page": 1,
+      "pdf_page": 1,
+      "text_masked": "Adaptive … 2016).",
+      "words": 38,
+      "hash": "8b62728c7084703b",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "Davies, 2016",
+          "crossref_key": "B9",
+          "doi": "10.1016/j.mam.2016.04.007"
+        }
+      ]
+    },
+    {
+      "id": "c02",
+      "kind": "pick",
+      "printed_page": 1,
+      "pdf_page": 1,
+      "text_masked": "I … training.",
+      "words": 23,
+      "hash": "b3c7ade763fd97c9",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c03",
+      "kind": "pick",
+      "printed_page": 1,
+      "pdf_page": 1,
+      "text_masked": "As … endurance.",
+      "words": 35,
+      "hash": "acd3e8f3d724647d",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c04",
+      "kind": "pick",
+      "printed_page": 1,
+      "pdf_page": 1,
+      "text_masked": "As … maintained.",
+      "words": 20,
+      "hash": "8e28602d3cc0b7b9",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c05",
+      "kind": "pick",
+      "printed_page": 2,
+      "pdf_page": 2,
+      "text_masked": "Adaptive … etc.",
+      "words": 32,
+      "hash": "ec719ae439f5a5c8",
+      "verdict": "PARTIAL",
+      "page_match": false,
+      "page_claimed": 1,
+      "citations": []
+    },
+    {
+      "id": "c06",
+      "kind": "pick",
+      "printed_page": 2,
+      "pdf_page": 2,
+      "text_masked": "This … 1981).",
+      "words": 59,
+      "hash": "c32f8d0ddc467601",
+      "verdict": "PARTIAL",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "Davies et al., 1981",
+          "crossref_key": "B15",
+          "doi": "10.1016/0003-9861(81)90312-X"
+        }
+      ]
+    },
+    {
+      "id": "c07",
+      "kind": "pick",
+      "printed_page": 2,
+      "pdf_page": 2,
+      "text_masked": "Unlike … 1982b).",
+      "words": 46,
+      "hash": "400d106406588ed6",
+      "verdict": "PARTIAL",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "Davies et al., 1982b",
+          "crossref_key": "B16",
+          "doi": "10.1016/0003-9861(82)90303-4"
+        }
+      ]
+    },
+    {
+      "id": "c08",
+      "kind": "pick",
+      "printed_page": 2,
+      "pdf_page": 2,
+      "text_masked": "The … 25%.",
+      "words": 26,
+      "hash": "3bfb861c4c9168fc",
+      "verdict": "PARTIAL",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c09",
+      "kind": "pick",
+      "printed_page": 2,
+      "pdf_page": 2,
+      "text_masked": "These … 1982b).",
+      "words": 34,
+      "hash": "a1814c00517428e6",
+      "verdict": "PARTIAL",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "Davies et al., 1982b",
+          "crossref_key": "B16",
+          "doi": "10.1016/0003-9861(82)90303-4"
+        }
+      ]
+    },
+    {
+      "id": "c10",
+      "kind": "pick",
+      "printed_page": 3,
+      "pdf_page": 3,
+      "text_masked": "In … lower.",
+      "words": 27,
+      "hash": "ebdf62429ad75447",
+      "verdict": "FOUND_OCR",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c11",
+      "kind": "pick",
+      "printed_page": 3,
+      "pdf_page": 3,
+      "text_masked": "Raising … capacity.",
+      "words": 31,
+      "hash": "2907585bcc40bd61",
+      "verdict": "PARTIAL",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c12",
+      "kind": "pick",
+      "printed_page": 3,
+      "pdf_page": 3,
+      "text_masked": "Based … 1984).",
+      "words": 36,
+      "hash": "13e5faa4ca469ad1",
+      "verdict": "PARTIAL",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "Davies et al., 1984",
+          "crossref_key": "B11",
+          "doi": "10.1152/ajpendo.1984.246.6.E535"
+        }
+      ]
+    },
+    {
+      "id": "c13",
+      "kind": "pick",
+      "printed_page": 3,
+      "pdf_page": 3,
+      "text_masked": "Furthermore, … homeostasis.",
+      "words": 19,
+      "hash": "445bef6c7f23f3bb",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c14",
+      "kind": "pick",
+      "printed_page": 4,
+      "pdf_page": 4,
+      "text_masked": "Following … 1982c).",
+      "words": 23,
+      "hash": "26fa54fdc2adb702",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "Davies et al., 1982c",
+          "crossref_key": "B17",
+          "doi": "10.1016/S0006-291X(82)80124-1"
+        }
+      ]
+    },
+    {
+      "id": "c15",
+      "kind": "pick",
+      "printed_page": 4,
+      "pdf_page": 4,
+      "text_masked": "In … damage.",
+      "words": 22,
+      "hash": "4a764a6400de8a0d",
+      "verdict": "FOUND_OCR",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c16",
+      "kind": "pick",
+      "printed_page": 5,
+      "pdf_page": 5,
+      "text_masked": "Fourth, … injury.",
+      "words": 41,
+      "hash": "a34ccfd129d305fe",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c17",
+      "kind": "pick",
+      "printed_page": 5,
+      "pdf_page": 5,
+      "text_masked": "Very … mass).",
+      "words": 57,
+      "hash": "b4f43fad63186d5f",
+      "verdict": "FOUND_OCR",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c18",
+      "kind": "pick",
+      "printed_page": 5,
+      "pdf_page": 5,
+      "text_masked": "In … h.",
+      "words": 37,
+      "hash": "e318852380c6f864",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c19",
+      "kind": "pick",
+      "printed_page": 5,
+      "pdf_page": 5,
+      "text_masked": "Importantly, … 1991).",
+      "words": 45,
+      "hash": "1db5e460160c5d5d",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "Salo et al., 1991",
+          "crossref_key": "B66",
+          "doi": "10.1016/0891-5849(91)90119-N"
+        }
+      ]
+    },
+    {
+      "id": "c20",
+      "kind": "pick",
+      "printed_page": 5,
+      "pdf_page": 5,
+      "text_masked": "This … period.",
+      "words": 48,
+      "hash": "16210a17dc695575",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c21",
+      "kind": "pick",
+      "printed_page": 5,
+      "pdf_page": 5,
+      "text_masked": "In … dimensions.",
+      "words": 88,
+      "hash": "19b30f42c6b9a1e0",
+      "verdict": "FOUND_OCR",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "Davies, 2016",
+          "crossref_key": "B9",
+          "doi": "10.1016/j.mam.2016.04.007"
+        }
+      ]
+    },
+    {
+      "id": "c22",
+      "kind": "pick",
+      "printed_page": 6,
+      "pdf_page": 6,
+      "text_masked": "We, … 2015).",
+      "words": 40,
+      "hash": "991184311d0b4c3c",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "Emrani et al., 2015",
+          "crossref_key": "B21",
+          "doi": "10.1016/j.freeradbiomed.2015.06.023"
+        }
+      ]
+    },
+    {
+      "id": "c23",
+      "kind": "pick",
+      "printed_page": 7,
+      "pdf_page": 7,
+      "text_masked": "The … training.",
+      "words": 39,
+      "hash": "f2e3228e2d53320f",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c24",
+      "kind": "pick",
+      "printed_page": 7,
+      "pdf_page": 7,
+      "text_masked": "Activation … adaptation.",
+      "words": 27,
+      "hash": "236e5538962b9585",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c25",
+      "kind": "pick",
+      "printed_page": 8,
+      "pdf_page": 8,
+      "text_masked": "In … blunted.",
+      "words": 50,
+      "hash": "ff79b693e84d3940",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "Done et al. 2016",
+          "crossref_key": "B20",
+          "doi": "10.1016/j.freeradbiomed.2016.04"
+        }
+      ]
+    },
+    {
+      "id": "c26",
+      "kind": "pick",
+      "printed_page": 8,
+      "pdf_page": 8,
+      "text_masked": "The … maintained.",
+      "words": 26,
+      "hash": "2cc84e83e604f88c",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c27",
+      "kind": "pick",
+      "printed_page": 8,
+      "pdf_page": 8,
+      "text_masked": "In … capacity.",
+      "words": 37,
+      "hash": "b347d557c08126b8",
+      "verdict": "PARTIAL",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c28",
+      "kind": "pick",
+      "printed_page": 9,
+      "pdf_page": 9,
+      "text_masked": "Adaptive … others.",
+      "words": 24,
+      "hash": "7686e92562c74fab",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c29",
+      "kind": "pick",
+      "printed_page": 9,
+      "pdf_page": 9,
+      "text_masked": "Thus, … system.",
+      "words": 17,
+      "hash": "68a5c2f8933e883d",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c30",
+      "kind": "pick",
+      "printed_page": 9,
+      "pdf_page": 9,
+      "text_masked": "Finally, … age.",
+      "words": 15,
+      "hash": "8b13cfde152c18db",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "u01",
+      "kind": "uncertain",
+      "printed_page": 3,
+      "pdf_page": 3,
+      "text_masked": "One … muscles.",
+      "words": 24,
+      "hash": "162a002ecd7ffe4f",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "u02",
+      "kind": "uncertain",
+      "printed_page": 4,
+      "pdf_page": 4,
+      "text_masked": "Thus, … capacity.",
+      "words": 55,
+      "hash": "c7fe26ab5cbd1ae1",
+      "verdict": "FOUND_OCR",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "u03",
+      "kind": "uncertain",
+      "printed_page": 6,
+      "pdf_page": 6,
+      "text_masked": "Following … increased.",
+      "words": 26,
+      "hash": "c60f40412eb49396",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    }
+  ]
+}
