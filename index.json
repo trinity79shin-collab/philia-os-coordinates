@@ -709,6 +709,34 @@
           "bytes": 31636
         }
       }
+    },
+    {
+      "doi": "10.1152/japplphysiol.01055.2014",
+      "title": "Modulating exercise-induced hormesis: Does less equal more?",
+      "author": "Jonathan M. Peake, James F. Markworth, Kazunori Nosaka, Truls Raastad, Glenn D. Wadley, Vernon G. Coffey",
+      "published_print": "2015-08-01",
+      "worker": "gpt-6.2",
+      "run_date": "2026-12-11",
+      "items": 234,
+      "pdf_sha256_16": "0ba08544654e5abe",
+      "copyright": "under copyright: sentence text withheld (first and last word kept); explanations in the interpretation file",
+      "floor": 3,
+      "connects": [
+        "10.1152/physrev.00054.2021",
+        "10.1016/j.mam.2016.04.007"
+      ],
+      "files": {
+        "coordinates": {
+          "path": "data/peake2015-exercise-hormesis__10.1152-japplphysiol.01055.2014__coordinates__gpt-6.2-20261211.json",
+          "sha256": "022a89664ee900f7f34d1a3a9882cddde6a6bb00cd88da854e75a73662283df4",
+          "bytes": 156021
+        },
+        "interpretation": {
+          "path": "data/peake2015-exercise-hormesis__10.1152-japplphysiol.01055.2014__interpretation__gpt-6.2-20261211.json",
+          "sha256": "dc8228a7fa09ae57366f89a2ea3b07c7b83277b6b00c11d95ef376de798057e5",
+          "bytes": 106737
+        }
+      }
     }
   ],
   "file_naming": "<author+year>-<keyword>__<DOI with / as ->__<layer>__<worker>-<run date>.json; for a source with no DOI, pmid-<PMID> stands in place of the DOI",
