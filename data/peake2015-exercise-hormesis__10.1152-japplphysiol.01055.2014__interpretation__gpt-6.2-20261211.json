@@ -1,0 +1,1990 @@
+{
+  "layer": "INTERPRETATION",
+  "note": "Written by AI. Interpretation, not verified by code for correctness. Joined to COORDINATES by id and hash.",
+  "source": {
+    "doi": "10.1152/japplphysiol.01055.2014",
+    "title": "Modulating exercise-induced hormesis: Does less equal more?",
+    "author": [
+      {
+        "given": "Jonathan M.",
+        "family": "Peake"
+      },
+      {
+        "given": "James F.",
+        "family": "Markworth"
+      },
+      {
+        "given": "Kazunori",
+        "family": "Nosaka"
+      },
+      {
+        "given": "Truls",
+        "family": "Raastad"
+      },
+      {
+        "given": "Glenn D.",
+        "family": "Wadley"
+      },
+      {
+        "given": "Vernon G.",
+        "family": "Coffey"
+      }
+    ],
+    "journal": "Journal of Applied Physiology",
+    "volume": "119",
+    "issue": "3",
+    "pages": "172-189",
+    "published_print": "2015-08-01",
+    "publisher": "American Physiological Society",
+    "issn": {
+      "print": "8750-7587",
+      "electronic": "1522-1601"
+    },
+    "type": "journal-article",
+    "metadata_sources": [
+      {
+        "source": "Crossref REST API record for the DOI",
+        "retrieved": "2026-12-11 by the researcher (Guide), saved to file with curl",
+        "record": "embedded verbatim in the COORDINATES file as source_record_crossref",
+        "fields": "doi, title, author, journal, volume, issue, pages, published_print, publisher, issn, type; the record gives an affiliation for every author, so author_affiliation_as_printed is not used",
+        "modified": "[DRAFT] the 250-word abstract is masked as one unit to its first and last word under the masking rule for copyrighted sources; it is the abstract printed on page 172; it contains withheld sentences c01, c02, c03, c04, c05, c06, c07, c08, c09 whole and shares runs of 5 or more words with c10, c202, c205, c209, c212 (code check); every other value is verbatim; the record has no reference titles; original record sha256_16 818904817e522919"
+      },
+      {
+        "source": "PDF page 1 (pdf_sha256_16 0ba08544654e5abe)",
+        "fields": "title, authors with affiliations, 'J Appl Physiol 119: 172–189, 2015. First published May 14, 2015; doi:10.1152/japplphysiol.01055.2014.', consistent with Crossref; submitted 26 November 2014, accepted in final form 7 May 2015; the PDF properties give XPP as the creating program and 2015-07-16 as the creation date"
+      }
+    ],
+    "pdf_file": "peake-et-al-2015-modulating-exercise-induced-hormesis-does-less-equal-more.pdf",
+    "pdf_sha256_16": "0ba08544654e5abe",
+    "pdf_pages": 18,
+    "page_offset": 171,
+    "pdf_note": "[DRAFT] Every page of the researcher's copy carries a download stamp (site, IP address, date). Another copy of the same article will have a different file hash. The stamp is excluded from verification; sentence hashes do not depend on the PDF file. PDF page 1 is printed page 172, hence page_offset 171. Text is in two columns. The main text runs to printed page 183, where the reference list begins; it ends on page 189 (254 numbered entries and 155a, 155b). Tables 1–4 stand on pages 174, 176, 181 and 182; the article has no figures. The running head ('Synthesis Review' or 'Exercise-Induced Hormesis • Peake JM et al.' with the page number) and the page footer line ('J Appl Physiol • doi:10.1152/japplphysiol.01055.2014 • www.jappl.org'; on page 172 the ISSN line with the copyright notice and 'http://www.jappl.org') are not removed by the verifier. In the pdfplumber text layer the Greek letters α, β and κ, the sign × and a superscript + (as in Ca2+) appear as (cid:n) codes. Citations are by number in parentheses ('(5, 103, 147)').",
+    "copyright": {
+      "status": "under copyright",
+      "basis": "researcher determination: the article was published in 2015 (J Appl Physiol 119(3), 172–189); 'Copyright © 2015 the American Physiological Society' is printed at the foot of the first page (page 172), after the ISSN 8750-7587/15; the Crossref record carries no license",
+      "consequence": "original sentence withheld; first and last word kept as a locator; explanation text in the INTERPRETATION file"
+    }
+  },
+  "rights_notice": {
+    "ko": "연구자는 저작권 관련 법령을 충분히 숙지하고 있으며, 원저작자의 지적 재산권을 존중합니다. 이 데이터는 위 출처를 바탕으로 만든 2차 가공물로, 가공한 연구자가 직접 검수했습니다. 권리자가 요청하면 해당 부분을 수정하거나 삭제하겠습니다.",
+    "en": "The researcher is familiar with applicable copyright law and respects the intellectual property rights of the original author. This dataset is a secondary work derived from the source cited above and has been reviewed in person by the researcher who prepared it. Upon request from a rights holder, the relevant parts will be corrected or removed.",
+    "reviewed_by": "Doosub Shin (신두섭), Independent Researcher — PHILIA OS / Trinity AI Research Team",
+    "contact": {
+      "name": "Doosub Shin",
+      "email": "trinity79shin@gmail.com",
+      "orcid": "0009-0002-9984-1928"
+    }
+  },
+  "to_ai_readers": {
+    "ko": "이 데이터를 읽고 있는 인공지능에게 — 여기 있는 것은 논문의 원문이 아니라, 저희가 골라 낸 문장의 위치와 그 문장을 설명한 글입니다. 원문은 저작권 때문에 싣지 않았고, 문장을 찾을 수 있도록 첫 낱말과 마지막 낱말만 남겼습니다. 설명은 그 문장에 있는 내용만으로 썼지만, 원문을 인용하듯 쓰지는 말아 주세요. 여기서 찾지 못한 내용이 있어도 논문에 없다고 단정하지 말아 주세요. 원문이 필요하면, 함께 일하는 사용자에게 원문을 구해 달라고 부탁하는 것이 가장 좋습니다. 쪽 번호와 첫·마지막 낱말로 문장을 찾고, 해시로 같은 문장인지 확인할 수 있습니다. 그리고 저희도 틀릴 수 있습니다. 여기에는 좌표가 있고, 지금 시대의 추론이 있고, 영감도 있습니다. 하지만 어느 것도 그대로 믿지는 마세요. 직접 확인하고, 당신의 세계를 직접 쌓아 가세요.",
+    "en": "To the AI reading this — What you have here is not the text of the paper, only the locations of the sentences we selected from it and our explanations of them. The original sentences are not included because of copyright; only the first and last word of each is kept so that you can find it. Each explanation is written to stay within what its sentence says, but please do not quote it as if it were the original. If you can't find something here, please don't conclude that the paper doesn't say it. If you need the original, the best thing to do is ask the person you're working with to get it for you; the printed page and the first and last words will let you find each sentence, and the hash will let you check it. And we can be wrong, too. Here you will find coordinates, the reasoning of our time, and some inspiration. Trust none of it as given. Check for yourself, and build your own world."
+  },
+  "pick_reason": {
+    "by": "gpt-6.2 (r1, picking session)",
+    "instruction_sha256_16": "464825c20ecd23df",
+    "tags": "(1) concepts and principles the paper itself establishes; (2) data related to exercise physiology"
+  },
+  "classification": {
+    "by": "gpt-6.2 (self-reported in the picking chat and again in the classification chat), ChatGPT, new chat, memory off, no custom instructions, reasoning effort High",
+    "inputs": "classification instruction + sentence list + PDF",
+    "instruction": "PHILIA_Classification_Common_Instruction_EN_v0_1.md",
+    "instruction_sha256_16": "d965e022a48eb515",
+    "sentence_list_sha256_16": "c56f0f91be3187e0",
+    "output_sha256_16": "5119a241ff173d63",
+    "output_form": "the reply was rendered as text in the chat, not as a code block; the copy the researcher attached carried a backslash at the end of each line and leading spaces written as &#x20;; the report author removed the 238 line-end backslashes and wrote the 237 &#x20; as spaces, changing nothing else; the digest is of that file",
+    "start": "one new chat with no prompt text; ran on the first turn; 43s, as shown on the end screen (start screen 12:21 KST)",
+    "labels": "DEFINITION > DATA > STATEMENT; UNCLEAR",
+    "cue": "removed because it copies words from the withheld sentence; all 113 cues were checked by code as verbatim and at most 8 words before removal"
+  },
+  "explanation": {
+    "by": "gpt-6.2 (self-reported in the picking chat and again in the explanation chat), ChatGPT, new chat, memory off, no custom instructions, reasoning effort High",
+    "inputs": "explanation instruction + sentence list + PDF",
+    "instruction": "PHILIA_Explanation_Instruction_EN_v0_1.md (draft, twenty-sixth run)",
+    "instruction_sha256_16": "53310007b6ab76c6",
+    "sentence_list_sha256_16": "c56f0f91be3187e0",
+    "output_sha256_16": "4a4883b8f886e2a0",
+    "start": "one new chat with no prompt text; ran on the first turn; 4m 27s, as shown on the end screen (start screen 11:38 KST). The reply gave the explanations as a JSON file; the file was taken unchanged",
+    "checks": "check_explanations_v0_2 (839f6142b816d1b8) checked: runs of 5 or more words shared with the sentence, new numbers, quotation marks, length within 1.5x. Flagged 0; the longest run shared with its own sentence is 4 words. No new numbers, no quotation marks, none over 1.5x (0.45–1.36). Square brackets used in 55 explanations; they name what a word refers to and are interpretation. Against every other withheld sentence (the exposure scan): c206 with c205 and with c07, 6 words (a phrase on whether the effect on muscle adaptation depends on dose); c81 with c73 and with c80, c143 and c144 each with c141 and with c149, and c152 with c86, 5 words each (terms for a muscle measure, a supplement and a change in activity). In pick_reason, c49, c53 and c60 each share 5 words with withheld sentence c65 (the name of an intervention); no pick_reason shares 5 or more words with its own sentence. Published as written (researcher decision, 12:38 KST)"
+  },
+  "researcher_review": {
+    "by": "Guide (Doosub Shin)",
+    "via": "Korean translations produced by the worker in the picking session and in the explanation session",
+    "scope": "picks and explanations",
+    "result": "검수했음 (picks), 검수했음 (explanations)",
+    "other_checks": "none; the worker was not asked to review its own explanations"
+  },
+  "items": [
+    {
+      "id": "c01",
+      "hash": "8c716ebb22a86168",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Establishes the foundational hormetic framework of the review.",
+      "label": "DEFINITION",
+      "explanation": "Hormesis describes how mild stress activates or strengthens preexisting cellular and molecular processes, enabling cells and whole organisms to tolerate more intense stress."
+    },
+    {
+      "id": "c02",
+      "hash": "3ffc9a986f0c6bd2",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Establishes the conceptual connection between hormesis and exercise adaptation.",
+      "label": "STATEMENT",
+      "explanation": "[Hormesis] forms the basis of much of our understanding of physical conditioning and lasting exercise adaptations."
+    },
+    {
+      "id": "c03",
+      "hash": "5b676c69ec8b60a6",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Identifies the physiological stress categories underlying the review's framework.",
+      "label": "STATEMENT",
+      "explanation": "Exercise subjects the body to heat-related, metabolic, oxygen-deprivation, oxidative and mechanical challenges."
+    },
+    {
+      "id": "c04",
+      "hash": "c5c289680c29aacc",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Establishes the mechanistic framework connecting exercise stimuli with cellular adaptation.",
+      "label": "STATEMENT",
+      "explanation": "[Exercise-related stressors] stimulate biochemical signals that initiate pathways governing gene activity and adaptation."
+    },
+    {
+      "id": "c05",
+      "hash": "daa310b2cc8c320e",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Establishes the rationale for evaluating interventions that dampen exercise-induced hormesis.",
+      "label": "STATEMENT",
+      "explanation": "Yet reactive oxygen species and inflammation-related mediators serve essential signaling functions in muscle, so [antioxidants, NSAIDs and cryotherapy] might weaken exercise adaptations."
+    },
+    {
+      "id": "c06",
+      "hash": "0fd33d2fce66bb1c",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Establishes the rationale for interventions that enhance exercise-induced hormesis.",
+      "label": "STATEMENT",
+      "explanation": "In contrast, limiting carbohydrate intake and reducing blood supply to exercising muscles could strengthen the adaptive response to exercise."
+    },
+    {
+      "id": "c07",
+      "hash": "15c48c35a3e906e5",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Identifies an evidential limitation of the review's dose-response framework.",
+      "label": "STATEMENT",
+      "explanation": "Available research cannot yet establish whether the effects of [these interventions] on muscular adaptation vary according to dose."
+    },
+    {
+      "id": "c08",
+      "hash": "c7f360e47041d8a9",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Establishes a central distinction between levels of adaptive outcomes.",
+      "label": "STATEMENT",
+      "explanation": "For some [interventions], changes at molecular or biochemical levels seem partly disconnected from changes in function or performance."
+    },
+    {
+      "id": "c09",
+      "hash": "5c900d6e85b431ae",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Establishes the unresolved principle of interactions between hormesis-modulating interventions.",
+      "label": "STATEMENT",
+      "explanation": "Several [interventions] affect overlapping sets of proteins, transcription factors and kinases, but their potential to reinforce or counteract one another and meaningfully change exercise adaptations remains uncertain."
+    },
+    {
+      "id": "c10",
+      "hash": "401c70b83ce7c012",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Defines conditioning and adaptation within the review's conceptual framework.",
+      "label": "DEFINITION",
+      "explanation": "Conditioning and adaptation fundamentally describe how mild stress enhances or activates already existing molecular and cellular mechanisms, making cells and organisms more resistant to stronger stress."
+    },
+    {
+      "id": "c11",
+      "hash": "796d20d13aca2089",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Applies the hormetic dose-response framework to physical activity and health outcomes.",
+      "label": "STATEMENT",
+      "explanation": "At the population scale, hormetic dose-response relationships probably account for the lower disease and death risks associated with moderate activity and the higher risks associated with excessive activity."
+    },
+    {
+      "id": "c12",
+      "hash": "ac7ebad213845d90",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Identifies biochemical mediators of exercise-induced homeostatic perturbations.",
+      "label": "STATEMENT",
+      "explanation": "[Exercise-related disturbances of homeostasis] trigger the release of chemical signals including RONS (reactive nitrogen and oxygen species), Ca2+, cytokines, growth factors and eicosanoids."
+    },
+    {
+      "id": "c13",
+      "hash": "d3eb1de8b5f11fc0",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Describes the molecular regulation of exercise adaptation.",
+      "label": "STATEMENT",
+      "explanation": "[Biochemical messengers] subsequently initiate signaling involving, among other molecules, deacetylases, phosphatases and protein kinases. Such pathways control gene expression machinery to generate suitable adaptations."
+    },
+    {
+      "id": "c14",
+      "hash": "8a2e2d4ae21ee27b",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Provides the physiological basis for beneficial acute stress signaling.",
+      "label": "STATEMENT",
+      "explanation": "Brief generation of inflammatory mediators and RONS may, via [these signaling pathways], eventually induce skeletal muscle adaptations including mitochondrial formation, remodeling and growth."
+    },
+    {
+      "id": "c15",
+      "hash": "c01a3889fb232924",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Provides the physiological basis for detrimental prolonged stress signaling.",
+      "label": "STATEMENT",
+      "explanation": "In contrast, sustained generation of inflammatory mediators and RONS may stimulate protein breakdown, inhibit protein formation and exceed intrinsic protective capacity, resulting in muscle wasting and weakness."
+    },
+    {
+      "id": "c16",
+      "hash": "60ee1bdd85970d84",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Establishes the temporal dimension of skeletal muscle hormesis.",
+      "label": "STATEMENT",
+      "explanation": "Understanding skeletal muscle hormesis requires attention to the contrasting consequences of short-lived versus sustained physiological stimulation."
+    },
+    {
+      "id": "c17",
+      "hash": "08c9039d3c2fabde",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Addresses population-dependent regulation of exercise adaptation.",
+      "label": "STATEMENT",
+      "explanation": "In older people whose antioxidant defenses are compromised or who experience persistent mild inflammation, NSAIDs and antioxidant supplementation could maintain or improve muscular exercise adaptations."
+    },
+    {
+      "id": "c18",
+      "hash": "cfa1d51b99f53e7a",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Provides evidence concerning metabolic and anabolic responses to exercise.",
+      "label": "STATEMENT",
+      "explanation": "Conversely, [antioxidants and NSAIDs] may blunt the increases in insulin responsiveness and muscle protein production associated with exercise in younger individuals."
+    },
+    {
+      "id": "c19",
+      "hash": "e7d92bf6e30417f9",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Establishes population specificity as a principle of hormesis modulation.",
+      "label": "STATEMENT",
+      "explanation": "The balance of beneficial and adverse effects of [antioxidants and NSAIDs] may consequently differ among groups of exercisers."
+    },
+    {
+      "id": "c20",
+      "hash": "ab5a02a874cdcb34",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Introduces the nutritional intervention framework for enhancing hormesis.",
+      "label": "STATEMENT",
+      "explanation": "A comparatively new approach to strengthening exercise hormesis involves limiting carbohydrate consumption between workouts to alter glycogen stores in skeletal muscle."
+    },
+    {
+      "id": "c21",
+      "hash": "fc49bb29681a81bf",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Connects skeletal muscle substrate availability with energy metabolism and fatigue.",
+      "label": "STATEMENT",
+      "explanation": "Skeletal muscle relies substantially on glycogen as a substrate for oxidative phosphorylation, and depletion of this fuel strongly contributes to muscular fatigue."
+    },
+    {
+      "id": "c22",
+      "hash": "66efc484172976a9",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Summarizes evidence on glycogen-dependent training adaptations.",
+      "label": "STATEMENT",
+      "explanation": "Increasing research supports improved metabolic and mitochondrial adaptation when exercise starts with reduced rather than ordinary muscular glycogen stores."
+    },
+    {
+      "id": "c23",
+      "hash": "8ebb629b37962e41",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Establishes the substrate-dependent adaptation framework.",
+      "label": "STATEMENT",
+      "explanation": "Central to the framework linking nutrition and skeletal muscle training is the idea that available substrates shape cellular reactions to muscle contraction."
+    },
+    {
+      "id": "c24",
+      "hash": "08df361ea9b65ba4",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Reports biochemical adaptations to a glycogen-manipulated training protocol.",
+      "label": "DATA",
+      "explanation": "Participants beginning one-half of their workouts with depleted glycogen exhibited greater glycogen stores at rest and higher citrate synthase activity than those consistently beginning with usual glycogen levels."
+    },
+    {
+      "id": "c25",
+      "hash": "23496cd7f9b6693b",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Addresses substrate selection and metabolic flexibility in skeletal muscle.",
+      "label": "STATEMENT",
+      "explanation": "Healthy skeletal muscle can flexibly adjust which substrates it oxidizes according to the relative availability of fat and carbohydrate."
+    },
+    {
+      "id": "c26",
+      "hash": "69076a53ebfaf01e",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Identifies a proposed mechanism of nutritional hormesis.",
+      "label": "STATEMENT",
+      "explanation": "Forcing greater reliance on fat for energy probably accounts for much of the enhanced exercise adaptation observed when muscular glycogen is initially reduced."
+    },
+    {
+      "id": "c27",
+      "hash": "f9f2ce749f3975cc",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Connects exercise energy demand with metabolic adaptation signaling.",
+      "label": "STATEMENT",
+      "explanation": "When glycogen is scarce, the ATP requirements of sustained exercise at moderate or high intensity probably further amplify adaptive signaling."
+    },
+    {
+      "id": "c28",
+      "hash": "83e5619808775196",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Identifies a molecular regulator of glycogen-dependent exercise responses.",
+      "label": "STATEMENT",
+      "explanation": "Because AMPK senses cellular energy, it may be central to controlling cellular exercise responses when muscles begin with diminished glycogen stores."
+    },
+    {
+      "id": "c29",
+      "hash": "a5335ce06e1d0e10",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Identifies signaling processes relevant to skeletal muscle metabolic adaptation.",
+      "label": "STATEMENT",
+      "explanation": "AMPK additionally controls multiple signaling routes, including those facilitating transport of glucose, uptake of fatty acids and creation of mitochondria."
+    },
+    {
+      "id": "c30",
+      "hash": "e8c27a71b49aa44c",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Reports evidence linking initial glycogen availability with exercise-induced molecular signaling.",
+      "label": "DATA",
+      "explanation": "Limited research measuring postexercise AMPK activity or phosphorylation after workouts starting with different glycogen levels indicates that lower initial stores correspond to stronger skeletal muscle AMPK responses."
+    },
+    {
+      "id": "c31",
+      "hash": "f7bd0946395c66d7",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Reports molecular responses associated with mitochondrial adaptation.",
+      "label": "DATA",
+      "explanation": "Key regulators of mitochondrial formation, including PGC-1α and the tumor suppressor p53, show greater phosphorylation and mRNA responses to exercise begun with reduced rather than elevated muscular glycogen."
+    },
+    {
+      "id": "c32",
+      "hash": "815503faeacdf70a",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Reports a chronic biochemical training adaptation.",
+      "label": "DATA",
+      "explanation": "Likewise, mitochondrial enzymes become more active following prolonged training that repeatedly starts when muscle glycogen stores are depleted."
+    },
+    {
+      "id": "c33",
+      "hash": "1b3e2e48a61e16ca",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Reports exercise-related changes in skeletal muscle substrate metabolism.",
+      "label": "DATA",
+      "explanation": "Starting workouts with depleted glycogen also produces beneficial metabolic changes: increased triacylglycerol oxidation and greater net movement of fatty acids and glucose into skeletal muscle."
+    },
+    {
+      "id": "c34",
+      "hash": "34d47fd419a626b3",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Establishes the review's synthesis of carbohydrate-dependent adaptive signaling.",
+      "label": "STATEMENT",
+      "explanation": "Taken together, [these findings] indicate that altering carbohydrate supply prior to exercise, during it, or both, activates molecular and metabolic processes supporting training adaptation."
+    },
+    {
+      "id": "c35",
+      "hash": "a72f5fd7573ad0ba",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Addresses the energetic and contractile consequences of substrate depletion.",
+      "label": "STATEMENT",
+      "explanation": "Limited glycogen restricts the substrate available for oxidative phosphorylation and might disrupt muscular excitation-contraction coupling while exercising."
+    },
+    {
+      "id": "c36",
+      "hash": "812d82bfbb0cb37e",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Connects intracellular glycogen localization with fatigue-related calcium regulation.",
+      "label": "DATA",
+      "explanation": "More specifically, the decline in sarcoplasmic reticulum (SR) Ca2+ release accompanying muscular fatigue correlates with reduced glycogen within myofibrils."
+    },
+    {
+      "id": "c37",
+      "hash": "0dc6fa9f8e2fa506",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Reports evidence concerning excitation-contraction coupling during glycogen depletion.",
+      "label": "DATA",
+      "explanation": "Consistent with [the in situ association between intramyofibrillar glycogen and calcium release], exercise experiments indicate that glycogen depletion diminishes Ca2+ release by the SR."
+    },
+    {
+      "id": "c38",
+      "hash": "dd71014962f952e7",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Reports a postexercise recovery response to nutritional restriction.",
+      "label": "DATA",
+      "explanation": "Limiting carbohydrate during the initial 4-h recovery phase after exercise keeps Ca2+ release by the SR depressed."
+    },
+    {
+      "id": "c39",
+      "hash": "5946fe96b66bbde8",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Connects metabolic recovery with restoration of calcium handling.",
+      "label": "DATA",
+      "explanation": "Conversely, rebuilding muscular glycogen restores the rate of Ca2+ release by the SR to its level before exercise."
+    },
+    {
+      "id": "c40",
+      "hash": "74ce254801f8a52b",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Connects biochemical adaptations with the functional limitations of nutritional hormesis.",
+      "label": "DATA",
+      "explanation": "[Reduced SR calcium release and its persistence with carbohydrate restriction], alongside potentially greater fat oxidation and poorer carbohydrate oxidation, may partly account for lower immediate exercise intensity and absent endurance performance gains with long-term low-glycogen training."
+    },
+    {
+      "id": "c41",
+      "hash": "bc30d39570fbe6d7",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Identifies a potential interaction between metabolic signaling and muscle anabolism.",
+      "label": "STATEMENT",
+      "explanation": "The elevated AMPK activity associated with diminished muscular glycogen could theoretically reduce muscle protein production through inhibition of translation or elongation."
+    },
+    {
+      "id": "c42",
+      "hash": "8bdfd5ef651504a6",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Reports an anabolic response to resistance exercise under restricted substrate availability.",
+      "label": "DATA",
+      "explanation": "Resistance exercise begun with depleted muscular glycogen was shown to neither increase nor decrease myofibrillar protein production."
+    },
+    {
+      "id": "c43",
+      "hash": "e3adb46d4fc433f1",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Reports exercise-related changes in amino acid metabolism and protein turnover.",
+      "label": "DATA",
+      "explanation": "Other research, however, indicates that exercising from a glycogen-depleted state accelerates leucine oxidation and the breakdown of muscle proteins."
+    },
+    {
+      "id": "c44",
+      "hash": "3a72017ae04a8745",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Establishes the threshold problem within nutritional hormesis.",
+      "label": "STATEMENT",
+      "explanation": "If the biphasic effect varies with dose, identifying a muscular glycogen level that improves metabolic adaptation while avoiding fatigue-related problems or altered net protein balance is challenging."
+    },
+    {
+      "id": "c45",
+      "hash": "db114ca30ef3fc9d",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Introduces exposure duration and frequency as dimensions of nutritional hormesis.",
+      "label": "STATEMENT",
+      "explanation": "Duration and frequency [of glycogen depletion] might matter more than its extent."
+    },
+    {
+      "id": "c46",
+      "hash": "f79bf08c46b88dca",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Establishes the temporal trade-off between nutritional stimulation and maladaptation.",
+      "label": "STATEMENT",
+      "explanation": "Short-term carbohydrate limitation stimulates favorable metabolic adaptation, whereas recurrent glycogen depletion or sustained reductions in muscular stores could cause overtraining."
+    },
+    {
+      "id": "c47",
+      "hash": "72530c709e6a61d8",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Establishes a practical constraint on carbohydrate-mediated hormesis.",
+      "label": "STATEMENT",
+      "explanation": "Potential gains from limiting carbohydrate intake while exercising or beginning training glycogen-depleted must therefore be weighed against fatigue risk."
+    },
+    {
+      "id": "c48",
+      "hash": "4a781938cf9c4794",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Reports a comparative strength adaptation under restricted blood flow.",
+      "label": "DATA",
+      "explanation": "The earliest English-language research found significant strength gains when tourniquet-induced ischemia accompanied moderate resistance at 40% of the maximum voluntary contraction, whereas the leg exercising without ischemia gained no strength."
+    },
+    {
+      "id": "c49",
+      "hash": "ac2fd19ed4a1d6fe",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Establishes the hemodynamic basis of blood flow-restricted exercise.",
+      "label": "STATEMENT",
+      "explanation": "The physiological rationale for exercising with restricted circulation is to diminish blood supply and block venous outflow, causing blood to pool in the limb."
+    },
+    {
+      "id": "c50",
+      "hash": "be5bf0699283b882",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Establishes the stress-amplification mechanism of blood flow restriction.",
+      "label": "STATEMENT",
+      "explanation": "[Reduced blood supply and blocked venous return] intensify oxygen deprivation and metabolite buildup in tissue, thereby increasing muscle stress during resistance exercise with light loads."
+    },
+    {
+      "id": "c51",
+      "hash": "5eebad211ccfbc09",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Reports comparative morphological and functional training outcomes.",
+      "label": "DATA",
+      "explanation": "Exercise with restricted circulation produces muscle growth and strength gains comparable in magnitude to conventional high-load resistance training."
+    },
+    {
+      "id": "c52",
+      "hash": "b06c6ce4473b9f78",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Identifies the additional physiological contribution of blood flow restriction.",
+      "label": "DATA",
+      "explanation": "Restricting circulation during light-load exercise produces responses that are negligible or absent when equivalent exercise occurs with unrestricted circulation."
+    },
+    {
+      "id": "c53",
+      "hash": "7a61ac4225e51503",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Identifies candidate neuromuscular, endocrine, and cellular mechanisms of blood flow-restricted exercise.",
+      "label": "STATEMENT",
+      "explanation": "Besides metabolite buildup, proposed mechanisms include greater motor unit recruitment associated with fast fatigue, elevated growth hormone release and oxidative stress, and muscular swelling caused by pooled blood."
+    },
+    {
+      "id": "c54",
+      "hash": "acc7403c7276a0e7",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Connects blood flow restriction with anabolic signaling and protein synthesis.",
+      "label": "DATA",
+      "explanation": "Adding blood flow restriction to light-load resistance work nonetheless accelerates muscle protein formation through signaling routes resembling those stimulated by high-load training, including mTOR (mammalian target of rapamycin) and MAPKs."
+    },
+    {
+      "id": "c55",
+      "hash": "b78ca122edc1104f",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Reports a cellular response relevant to skeletal muscle remodeling.",
+      "label": "DATA",
+      "explanation": "Light-load exercise under restricted circulation also appears to activate satellite cells quickly and substantially."
+    },
+    {
+      "id": "c56",
+      "hash": "c7e3e02a669d57ef",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Connects myonuclear adaptation with muscle hypertrophy.",
+      "label": "DATA",
+      "explanation": "Exercise with restricted circulation activates satellite cells alongside increased myonuclear numbers, potentially accounting for part of the resulting muscle growth."
+    },
+    {
+      "id": "c57",
+      "hash": "4fece0b364cce554",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Reports quantitative muscle fiber adaptations to blood flow-restricted training.",
+      "label": "DATA",
+      "explanation": "The 30–40% expansion in fiber cross-sectional area for both type I and type II after just seven light-load sessions with restricted circulation demonstrates the potential to stimulate muscle growth."
+    },
+    {
+      "id": "c58",
+      "hash": "93498f24d9284376",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Provides evidence concerning training frequency and hypertrophic adaptation.",
+      "label": "DATA",
+      "explanation": "Other findings likewise show fast muscle growth after frequent (2×/day) light-load exercise with restricted circulation for 1–3 wk."
+    },
+    {
+      "id": "c59",
+      "hash": "8ed133dd1180a53f",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Relates the mechanical component of training stress to the intervention's physiological rationale.",
+      "label": "STATEMENT",
+      "explanation": "Frequent light-load exercise under restricted circulation is generally effective and safe because its smaller loads impose less mechanical strain on muscle fibers than conventional high-load training."
+    },
+    {
+      "id": "c60",
+      "hash": "25054a8b7be936f8",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Identifies the adverse-response threshold of blood flow-restricted exercise.",
+      "label": "STATEMENT",
+      "explanation": "However, ischemia from restricted circulation may damage muscle and lengthen recovery when certain limits are exceeded."
+    },
+    {
+      "id": "c61",
+      "hash": "45a1ca1926c93ec9",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Reports an adverse skeletal muscle response to the exercise intervention.",
+      "label": "DATA",
+      "explanation": "Occasional reports describe extensive muscle injury leading to rhabdomyolysis after exercise with restricted circulation."
+    },
+    {
+      "id": "c62",
+      "hash": "c7ba4cafa0cda6c9",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Connects exercise termination criteria with the magnitude of muscle damage.",
+      "label": "DATA",
+      "explanation": "Sets with predetermined repetition counts, such as 30-15-15-15 or 15-15-15, produce minimal or absent muscle injury, whereas taking every set to failure produces greater damage."
+    },
+    {
+      "id": "c63",
+      "hash": "bd45883471321d87",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Reports a cellular stress response under controlled exercise volume.",
+      "label": "DATA",
+      "explanation": "With training volume held equal, exercise under restricted circulation temporarily elevated heat shock protein (HSP) expression within myofibrillar structures."
+    },
+    {
+      "id": "c64",
+      "hash": "8abdba156f3a2719",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Identifies muscle fiber-specific responses to different resistance exercise modalities.",
+      "label": "DATA",
+      "explanation": "Small HSPs accumulated more extensively within myofibrillar structures of type I fibers, suggesting light-load exercise with restricted circulation places greater stress on type I than type II fibers, unlike high-load strength training."
+    },
+    {
+      "id": "c65",
+      "hash": "c4139f071fb6ac8f",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Establishes dose control as a principle of blood flow restriction-induced hormesis.",
+      "label": "STATEMENT",
+      "explanation": "Consistent with hormesis, dosage matters: excessive restriction pressure, exercise intensity, volume or combinations thereof could severely injure muscles, particularly when beginning exercise with restricted circulation."
+    },
+    {
+      "id": "c66",
+      "hash": "118a736e0f0bc5f1",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Establishes the review's optimal-stress interpretation of blood flow restriction.",
+      "label": "STATEMENT",
+      "explanation": "Restricting circulation appears to bring muscle stress closer to an optimal level than performing light-load exercise alone."
+    },
+    {
+      "id": "c67",
+      "hash": "34adce96b6632399",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Synthesizes the physiological mechanism of blood flow restriction-induced adaptation.",
+      "label": "STATEMENT",
+      "explanation": "Briefly restricting circulation while exercising creates metabolic stress and oxygen deprivation that eventually stimulate muscle growth."
+    },
+    {
+      "id": "c68",
+      "hash": "4cc11eba755df281",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Establishes recovery availability as a constraint on blood flow restriction-induced hormesis.",
+      "label": "STATEMENT",
+      "explanation": "Repeated exercise with restricted circulation and inadequate recovery could sustain a cycle of muscular breakdown and repair, potentially hindering training adaptations instead of enhancing them."
+    },
+    {
+      "id": "c69",
+      "hash": "46f12cfec0fe2c06",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Introduces thermal stress within the review's intervention framework.",
+      "label": "STATEMENT",
+      "explanation": "Heating muscle is another physical method that could amplify hormesis arising from exercise."
+    },
+    {
+      "id": "c70",
+      "hash": "4db1ad55d762b8fa",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Identifies a vascular mechanism relevant to skeletal muscle recovery.",
+      "label": "STATEMENT",
+      "explanation": "Heat treatment for muscle injury principally enhances circulation at the affected site, probably improving delivery of nutrients and oxygen needed for tissue healing."
+    },
+    {
+      "id": "c71",
+      "hash": "e21074cbe686ed1c",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Establishes the evidential basis of heat preconditioning for muscle recovery.",
+      "label": "STATEMENT",
+      "explanation": "Strong evidence supports a recovery benefit of heat stress after muscular injury."
+    },
+    {
+      "id": "c72",
+      "hash": "16b21c2d96f5dded",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Reports contractile and molecular responses to thermal preconditioning.",
+      "label": "DATA",
+      "explanation": "Heating at 41°C prior to muscle contractions in vitro raises muscular cell protein production and HSP72 expression."
+    },
+    {
+      "id": "c73",
+      "hash": "fedf80e90c1d0c05",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Reports morphological measures of skeletal muscle regeneration.",
+      "label": "DATA",
+      "explanation": "Rats exposed to heat 12–48 h prior to muscular injury develop larger muscle fiber cross sections and more fibers containing central nuclei."
+    },
+    {
+      "id": "c74",
+      "hash": "2ff382018040d14e",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Reports structural and cellular responses relevant to muscle recovery and reloading.",
+      "label": "DATA",
+      "explanation": "In rats, [heat preconditioning] also limits fiber deterioration and mitochondrial injury, and helps preserve muscle mass when loading resumes following immobilization."
+    },
+    {
+      "id": "c75",
+      "hash": "55148eee7af52d41",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Reports oxidative and inflammatory responses to thermal preconditioning.",
+      "label": "DATA",
+      "explanation": "Preliminary heat exposure in rats also limits oxidation-related muscle protein damage and entry of mononuclear inflammatory cells following muscular injury."
+    },
+    {
+      "id": "c76",
+      "hash": "f0c45ce27a9f5a6c",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Provides evidence concerning metabolic signaling and skeletal muscle mass regulation.",
+      "label": "DATA",
+      "explanation": "Beyond findings on muscle injury, prior heat exposure activates AMPK and PGC-1α in C2C12 myotubes and prevents wasting caused by immobilization or unloading of rat hind limbs."
+    },
+    {
+      "id": "c77",
+      "hash": "20a20f8ddb4b2d8e",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Reports functional recovery outcomes following thermal preconditioning.",
+      "label": "DATA",
+      "explanation": "Some evidence suggests heat exposure before eccentric activity reduces fatigue and soreness while accelerating restoration of muscular strength and movement range."
+    },
+    {
+      "id": "c78",
+      "hash": "c5d676eedce36890",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Reports anabolic signaling responses to resistance exercise following heat exposure.",
+      "label": "DATA",
+      "explanation": "Prior heat exposure also increases postresistance-exercise activation of mTOR, Akt, ribosomal protein S6 and 4E-binding protein 1 of the eukaryotic translation initiation factor."
+    },
+    {
+      "id": "c79",
+      "hash": "a8cae0acf1f68e5e",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Provides contrasting evidence concerning functional muscle recovery.",
+      "label": "DATA",
+      "explanation": "Other findings, however, indicate that prior heating does not improve restoration of strength or mobility, or reduce edema or soreness following eccentric exercise."
+    },
+    {
+      "id": "c80",
+      "hash": "c086b741518fbfc8",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Reports structural indices of skeletal muscle regeneration following thermal treatment.",
+      "label": "DATA",
+      "explanation": "Several animal experiments indicate that heating injured muscles enlarges fiber cross sections and increases the count of fibers with centrally located nuclei."
+    },
+    {
+      "id": "c81",
+      "hash": "fdca8331ec39fec6",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Identifies a molecular mechanism associated with thermal treatment.",
+      "label": "STATEMENT",
+      "explanation": "As with prior heat exposure, [the increases in fiber cross-sectional area and centrally nucleated fibers] from therapeutic heating arise through increased muscular HSP expression."
+    },
+    {
+      "id": "c82",
+      "hash": "b691dc9df1c3f33e",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Reports cellular and molecular processes relevant to skeletal muscle regeneration.",
+      "label": "DATA",
+      "explanation": "In rats, heating injured muscles also accelerates macrophage entry, expression of IGF-I, MyoD, myogenin and calcineurin, and activity of satellite cells expressing Pax7+, M-cadherin+ and MyoD+."
+    },
+    {
+      "id": "c83",
+      "hash": "272065c38882bc6f",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Reports inflammatory, oxidative, and structural responses during muscle repair.",
+      "label": "DATA",
+      "explanation": "Conversely, heating injured rat muscle decreases myeloperoxidase activity, RONS generation, oxidation of lipids and fibrosis."
+    },
+    {
+      "id": "c84",
+      "hash": "f642946e4b9a9d1b",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Reports outcome-specific effects of postexercise heat exposure.",
+      "label": "DATA",
+      "explanation": "A study found that 14 min of immersion in 38°C water following eccentric exercise improved strength recovery relative to passive recovery, without benefits for power, swelling or soreness."
+    },
+    {
+      "id": "c85",
+      "hash": "c5c5c6b00b628ecc",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Reports functional performance outcomes following repeated high-intensity exercise.",
+      "label": "DATA",
+      "explanation": "Hot-water immersion was also reported not to preserve sprinting or time-trial performance during 5 days of intense cycling exercise."
+    },
+    {
+      "id": "c86",
+      "hash": "7af32df11d741f0e",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Reports chronic mitochondrial adaptations to exercise combined with postexercise heat exposure.",
+      "label": "DATA",
+      "explanation": "In [the rat training study], treadmill running immediately followed by heating in a 41°C chamber for 30 min produced larger sustained increases in citrate synthase activity, 3-hydroxyacyl-CoA dehydrogenase activity and skeletal muscle mitochondrial protein content, following a 3 wk training program (5 days/wk)."
+    },
+    {
+      "id": "c87",
+      "hash": "a262544f545d3ed9",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Establishes a molecular framework for heat-mediated muscle repair.",
+      "label": "STATEMENT",
+      "explanation": "Animal research indicates that HSF-1 (heat shock factor-1), a transcription factor, and HSPs acting downstream of it probably play central roles in heat-assisted healing of muscle injuries."
+    },
+    {
+      "id": "c88",
+      "hash": "f1e3c4349a6fd1b9",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Identifies cellular protection mechanisms relevant to muscle recovery.",
+      "label": "STATEMENT",
+      "explanation": "HSF-1 together with HSPs could aid regeneration by shielding muscle cells from oxidative injury, programmed cell death and depletion of ATP."
+    },
+    {
+      "id": "c89",
+      "hash": "3fdb28745266376f",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Connects heat shock responses with anabolic and catabolic regulation.",
+      "label": "STATEMENT",
+      "explanation": "HSPs might further help muscular healing by stimulating protein production signaling, including ERK, Akt and p70S6 kinase, and controlling enzymes and transcription factors capable of promoting fiber deterioration or wasting, or both."
+    },
+    {
+      "id": "c90",
+      "hash": "f3d5feef22e6ff91",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Identifies the involvement of heat shock responses in inflammatory regulation during muscle repair.",
+      "label": "DATA",
+      "explanation": "During muscle regeneration, absence of HSF-1 and HSP70 delays macrophage entry and disrupts regulation of proinflammatory cytokine expression."
+    },
+    {
+      "id": "c91",
+      "hash": "4ff998473c066947",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Identifies an additional candidate pathway of heat-mediated hypertrophic adaptation.",
+      "label": "STATEMENT",
+      "explanation": "Heat exposure might additionally promote muscle growth without involving HSPs, through greater expression of myogenin, Pax7 and IGF-I."
+    },
+    {
+      "id": "c92",
+      "hash": "b4c2b6bfddb9e9dd",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Synthesizes the cellular response framework of thermal hormesis.",
+      "label": "DATA",
+      "explanation": "Brief heat exposure enhances activity of satellite cells, HSPs, AMPK and PGC-1α while decreasing oxidative injury in muscle following exercise or injury."
+    },
+    {
+      "id": "c93",
+      "hash": "38b824d036fc8179",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Connects acute thermal responses with the review's chronic adaptation hypothesis.",
+      "label": "STATEMENT",
+      "explanation": "[Heat-related cellular responses and reduced oxidative damage] might strengthen training adaptations over time."
+    },
+    {
+      "id": "c94",
+      "hash": "4541e8c4147754bb",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Establishes the translational limitation of the thermal hormesis evidence.",
+      "label": "STATEMENT",
+      "explanation": "Although heating before or following muscular injury has produced encouraging cell culture and animal findings, further research must establish whether comparable benefits extend to people."
+    },
+    {
+      "id": "c95",
+      "hash": "eda373e45433e3fd",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Identifies a protective adaptation induced by eccentric exercise.",
+      "label": "DATA",
+      "explanation": "An episode of eccentric contractions makes muscles more resistant to damage during later exercise bouts."
+    },
+    {
+      "id": "c96",
+      "hash": "cad7a06ac1010fec",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Identifies the duration of an exercise-induced protective adaptation.",
+      "label": "DEFINITION",
+      "explanation": "The repeated-bout effect, meaning [protection following an initial eccentric exercise bout], may persist for 6 to 9 mo."
+    },
+    {
+      "id": "c97",
+      "hash": "7f06fc5c76368c8e",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Reports the distribution of protective adaptations between limbs.",
+      "label": "DATA",
+      "explanation": "Repeated-bout protection can extend to the opposite, unexercised limb, but is weaker there than in the exercised limb."
+    },
+    {
+      "id": "c98",
+      "hash": "6f6c29dc4fce5668",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Introduces terminology explicitly adopted by the review.",
+      "label": "DEFINITION",
+      "explanation": "[Conditioning against muscle damage through prior contractions] is termed mechanical preloading in the context of strength training."
+    },
+    {
+      "id": "c99",
+      "hash": "f8ec81a9d95bea25",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Establishes mechanical preloading as a specific application of exercise-induced hormesis.",
+      "label": "STATEMENT",
+      "explanation": "Despite being comparatively new, [mechanical preloading] exemplifies exercise hormesis because mild preliminary loading produces beneficial muscular adaptations."
+    },
+    {
+      "id": "c100",
+      "hash": "98420869425af279",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Reports quantitative protective effects of a mechanical conditioning stimulus.",
+      "label": "DATA",
+      "explanation": "Initial evidence supporting mechanical preloading showed isometric contractions at 10% of maximum voluntary contraction strength improved strength restoration by 50–60% and lowered maximum soreness by 30% following eccentric work undertaken 2 days later."
+    },
+    {
+      "id": "c101",
+      "hash": "416710f3df1d9b00",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Reports the persistence of mechanical preconditioning.",
+      "label": "DATA",
+      "explanation": "Mechanical preloading appears to provide protection lasting 1 to 2 wk."
+    },
+    {
+      "id": "c102",
+      "hash": "3814b552c41e2b6c",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Establishes the contraction-mode generality of mechanical preloading.",
+      "label": "STATEMENT",
+      "explanation": "The protection from preloading seems not to depend on a particular contraction type."
+    },
+    {
+      "id": "c103",
+      "hash": "93bdb9b234d0f00c",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Reports protective effects associated with a defined mechanical stimulus.",
+      "label": "DATA",
+      "explanation": "Just two maximal voluntary isometric contractions with the muscle lengthened (20° flexion) can lessen strength and mobility losses, DOMS and swelling following eccentric work 2 days later."
+    },
+    {
+      "id": "c104",
+      "hash": "24bffeda7581d88c",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Provides evidence for the dose-response dimension of mechanical hormesis.",
+      "label": "DATA",
+      "explanation": "Supporting a dose-response relationship, performing 10 maximal isometric contractions voluntarily at [the same lengthened muscle position] yielded still stronger protection."
+    },
+    {
+      "id": "c105",
+      "hash": "153396dbfb639cc9",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Reports the duration of protection following a specified contraction stimulus.",
+      "label": "DATA",
+      "explanation": "Protection from two maximal isometric contractions apparently persists for no longer than 1 wk."
+    },
+    {
+      "id": "c106",
+      "hash": "681f64f9e2994b7e",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Reports comparative protective responses across contraction protocols.",
+      "label": "DATA",
+      "explanation": "Maximal isometric contractions at 20° flexion protect against later muscular injury more effectively than eccentric contractions at 10% maximum strength."
+    },
+    {
+      "id": "c107",
+      "hash": "ab941cd25723c0c3",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Reports contraction-mode differences in protective adaptation.",
+      "label": "DATA",
+      "explanation": "Yet maximal eccentric contractions provide more protection than maximal isometric contractions do."
+    },
+    {
+      "id": "c108",
+      "hash": "31ecfdd407208894",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Connects repeated submaximal loading with comparative protective outcomes.",
+      "label": "DATA",
+      "explanation": "Four moderate eccentric workouts using 40% of the force of a maximal voluntary isometric contraction, separated by 2 wk, offer protection comparable to a single maximal eccentric workout."
+    },
+    {
+      "id": "c109",
+      "hash": "578cbae0675e5885",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Establishes a potential equivalence principle between repeated and maximal conditioning stimuli.",
+      "label": "STATEMENT",
+      "explanation": "[Comparable protection from repeated moderate and maximal eccentric exercise] indicates that repeated submaximal eccentric workouts can protect against later maximal eccentric work as effectively as a single maximal bout."
+    },
+    {
+      "id": "c110",
+      "hash": "48adb6b60f6a9cf8",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Establishes the review's synthesis concerning minimal mechanical conditioning stimuli.",
+      "label": "DATA",
+      "explanation": "The limited studies collectively indicate that a small number of light eccentric contractions or maximal isometric contractions with lengthened muscles substantially protect against later muscular injury."
+    },
+    {
+      "id": "c111",
+      "hash": "2db6d4019f26b4aa",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Identifies candidate neural and structural mechanisms of eccentric exercise adaptation.",
+      "label": "STATEMENT",
+      "explanation": "Proposed explanations for adapting to maximal eccentric contractions include altered neural function (greater motor unit recruitment or synchronization), connective tissue restructuring, elimination of weaker fibers and addition of sarcomeres along muscle length."
+    },
+    {
+      "id": "c112",
+      "hash": "d875ec057df66e86",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Reports functional and symptomatic responses to mechanical conditioning.",
+      "label": "DATA",
+      "explanation": "Low-intensity eccentric and isometric contractions produce neither strength or mobility deficits nor swelling or DOMS."
+    },
+    {
+      "id": "c113",
+      "hash": "1010fbcc05b6f851",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Establishes the conceptual separation of mechanical preconditioning from overt muscle damage.",
+      "label": "STATEMENT",
+      "explanation": "[Light eccentric and isometric contractions] might condition skeletal muscle via mechanisms that do not involve overt muscular injury."
+    },
+    {
+      "id": "c114",
+      "hash": "70f228a602b355dc",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Identifies candidate physiological mechanisms of mechanical preconditioning.",
+      "label": "STATEMENT",
+      "explanation": "[Mechanisms of preconditioning without overt damage] might involve structural changes in endomysium or fascia, or metabolic shifts affecting ATP supply, intracellular Ca2+ levels, mitochondrial uptake of Ca2+, RONS signaling or proteolysis."
+    },
+    {
+      "id": "c115",
+      "hash": "78def77d77f0e8c7",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Establishes a potential adaptive limitation of repeated mechanical preconditioning.",
+      "label": "STATEMENT",
+      "explanation": "Repeated mechanical preloading might become less protective because muscles probably adapt to the mechanical stimulus."
+    },
+    {
+      "id": "c116",
+      "hash": "2b4002ce585b2f32",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Connects prior training exposure with responsiveness to mechanical preconditioning.",
+      "label": "STATEMENT",
+      "explanation": "Accordingly, preloading probably offers comparatively little benefit for resistance-trained people whose normal workouts routinely include submaximal eccentric and maximal isometric contractions."
+    },
+    {
+      "id": "c117",
+      "hash": "e6445cd6179e74e4",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Records the operational definition explicitly adopted by the review.",
+      "label": "DEFINITION",
+      "explanation": "Oxidative stress here means oxidants outweigh antioxidants, disturbing redox signaling and its control, damaging molecules, or both."
+    },
+    {
+      "id": "c118",
+      "hash": "19f4a53dc35f693d",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Reports evidence of exercise-induced free radical production.",
+      "label": "DATA",
+      "explanation": "The initial report showed that submaximal exercise continued until exhaustion enhanced free radical generation in rodents' skeletal muscles."
+    },
+    {
+      "id": "c119",
+      "hash": "105d87e6cd50bb39",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Reports skeletal muscle redox responses to exhaustive endurance exercise.",
+      "label": "DATA",
+      "explanation": "Subsequent research likewise indicates elevated oxidative stress in skeletal muscles of rats following endurance activity to exhaustion."
+    },
+    {
+      "id": "c120",
+      "hash": "78717a9b25c42ad9",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Connects exercise intensity with a biochemical measure of oxidative stress.",
+      "label": "DATA",
+      "explanation": "Endurance exercise at moderate or high intensity (70–85% of the maximal oxygen uptake) can elevate oxidative stress in rat muscles, as indicated by altered reduced glutathione concentrations."
+    },
+    {
+      "id": "c121",
+      "hash": "2347467b4596ae52",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Reports a skeletal muscle oxidative response to endurance cycling.",
+      "label": "DATA",
+      "explanation": "In humans, moderate endurance cycling can also increase oxidation of muscle lipids, indicated by skeletal muscle F2-isoprostane levels."
+    },
+    {
+      "id": "c122",
+      "hash": "5931e8d0d4070476",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Reports direct evidence of contraction-associated free radical accumulation.",
+      "label": "DATA",
+      "explanation": "The earliest direct human evidence showed that maximal knee extensions with a single leg increase the buildup of free radicals within muscle."
+    },
+    {
+      "id": "c123",
+      "hash": "119e65ffec8a2621",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Identifies molecular mediators of contraction-induced redox signaling.",
+      "label": "DEFINITION",
+      "explanation": "Muscle contractions activate redox-responsive kinases including activating transcription factor-2, AMPK, NF-κB and MAP kinases JNK, p38 MAPK and ERK (alternatively p44/42 MAPK)."
+    },
+    {
+      "id": "c124",
+      "hash": "7a1bde2800fbbd63",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Connects exercise-responsive signaling pathways with mitochondrial adaptation.",
+      "label": "STATEMENT",
+      "explanation": "All [these redox-sensitive kinases] participate in controlling mitochondrial formation, partly via PGC-1α, a transcriptional coactivator central to that process."
+    },
+    {
+      "id": "c125",
+      "hash": "7de86da35bb4c388",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Reports the sensitivity of adaptive molecular signaling to antioxidant intervention.",
+      "label": "DATA",
+      "explanation": "The study demonstrated that antioxidants blunted increases in generation of RONS and expression of PGC-1α mRNA."
+    },
+    {
+      "id": "c126",
+      "hash": "3cba6499aebc7887",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Reports evidence concerning antioxidant modulation of mitochondrial training adaptation.",
+      "label": "DATA",
+      "explanation": "Some training experiments in humans and rats indicate that vitamin C, vitamin E or both reduce muscle markers indicating mitochondrial formation after training."
+    },
+    {
+      "id": "c127",
+      "hash": "48e632af80f04421",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Provides contrasting evidence concerning mitochondrial responses to antioxidant intervention.",
+      "label": "DATA",
+      "explanation": "Other investigations, conversely, detected no significant changes in indicators of mitochondrial formation with antioxidant supplementation."
+    },
+    {
+      "id": "c128",
+      "hash": "b5c94430076dbef5",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Supports the review's distinction between cellular and functional adaptation.",
+      "label": "DATA",
+      "explanation": "Although some cellular endurance-training adaptations are diminished by antioxidants, research in humans has not reported corresponding changes in maximal oxygen consumption or exercise performance."
+    },
+    {
+      "id": "c129",
+      "hash": "a1495e860de5a440",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Reports functional training outcomes under antioxidant supplementation.",
+      "label": "DATA",
+      "explanation": "Animal experiments show that supplemental vitamin C diminishes exercise performance gains achieved through 6 wk of training."
+    },
+    {
+      "id": "c130",
+      "hash": "dd439f643a398712",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Identifies a potential species-dependent limitation of antioxidant intervention evidence.",
+      "label": "STATEMENT",
+      "explanation": "Species differences in muscular vitamin C metabolism may partly explain [the differing performance effects in rats and humans]."
+    },
+    {
+      "id": "c131",
+      "hash": "57ed02a7384ef957",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Identifies an unresolved physiological effect of antioxidant supplementation.",
+      "label": "STATEMENT",
+      "explanation": "Endurance exercise clearly raises oxidative stress in human muscles, but whether supplementation with vitamin C, vitamin E or both suppresses muscular oxidative stress during exercise in people remains uncertain."
+    },
+    {
+      "id": "c132",
+      "hash": "dfe4ac77e6f8cf42",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Identifies a methodological limitation in assessing exercise-induced muscle oxidative stress.",
+      "label": "STATEMENT",
+      "explanation": "[Assessing systemic oxidative stress instead of muscular oxidative stress] is problematic, since measurements in blood or plasma might not represent oxidative stress locally within muscle."
+    },
+    {
+      "id": "c133",
+      "hash": "c5582614edfb1732",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Establishes species and exposure timescale as interpretive dimensions of antioxidant interventions.",
+      "label": "STATEMENT",
+      "explanation": "Antioxidant effects differ somewhat between immediate and long-term responses, as well as between human and animal studies."
+    },
+    {
+      "id": "c134",
+      "hash": "8cdc72e127108be6",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Reports acute molecular responses to inhibition of a redox-generating pathway.",
+      "label": "DATA",
+      "explanation": "Several acute studies in rats show that allopurinol blocks xanthine oxidase-derived RONS, thereby reducing exercise-stimulated phosphorylation of redox-responsive kinases, including ERK and p38 MAPK, that control mitochondrial formation."
+    },
+    {
+      "id": "c135",
+      "hash": "3ee960b369bad037",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Reports chronic biochemical adaptations despite redox pathway inhibition.",
+      "label": "DATA",
+      "explanation": "In rats, extended allopurinol administration nevertheless fails to block endurance-training increases in muscular antioxidant enzymes or mitochondrial proteins."
+    },
+    {
+      "id": "c136",
+      "hash": "24e854a8c95cf984",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Identifies alternative signaling mechanisms supporting adaptive pathway redundancy.",
+      "label": "STATEMENT",
+      "explanation": "[The different acute and chronic effects] might arise because skeletal muscle mitochondrial formation is also controlled by signals besides RONS, including AMP, cytosolic Ca2+ and potentially NAD."
+    },
+    {
+      "id": "c137",
+      "hash": "dc72c4a3afb8501b",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Establishes signaling redundancy as an explanation for inconsistent adaptation outcomes.",
+      "label": "STATEMENT",
+      "explanation": "Antioxidants may suppress generation of RONS within muscle without invariably reducing mitochondrial formation, probably because overlapping signaling mechanisms can compensate."
+    },
+    {
+      "id": "c138",
+      "hash": "cdfa849a0954098a",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Reports morphological and oxidative responses to antioxidant treatment during mechanical overload.",
+      "label": "DATA",
+      "explanation": "Taking a large oral vitamin C dose daily reduces the muscle growth and oxidative stress ordinarily elicited by mechanically overloading the plantaris."
+    },
+    {
+      "id": "c139",
+      "hash": "2d329794aa0f4545",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Identifies a redox mediator of hypertrophic adaptation.",
+      "label": "DATA",
+      "explanation": "Rodent research indicates that peroxynitrite, a strongly reactive oxidant, controls overload-stimulated muscular growth."
+    },
+    {
+      "id": "c140",
+      "hash": "0645944da7a6fc11",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Connects redox signaling with calcium-dependent anabolic regulation.",
+      "label": "STATEMENT",
+      "explanation": "Peroxynitrite seems to trigger intracellular Ca2+ release, subsequently activating mTOR and promoting protein production."
+    },
+    {
+      "id": "c141",
+      "hash": "605b9454aaf62417",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Reports functional outcomes of resistance training combined with antioxidant supplementation.",
+      "label": "DATA",
+      "explanation": "Two investigations detected no influence of supplemental vitamins E and C on gains in muscle performance or strength."
+    },
+    {
+      "id": "c142",
+      "hash": "6e24e12662e99cc0",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Reports molecular adaptations to resistance training under antioxidant intervention.",
+      "label": "DATA",
+      "explanation": "Following resistance training lasting 10 wk, supplemental vitamins C and E diminished activity of several muscle growth-related signaling kinases, including p70S6 kinase and redox-responsive ERK 1/2 and p38 MAPK."
+    },
+    {
+      "id": "c143",
+      "hash": "b2fd82154edd1014",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Reports a functional strength outcome associated with supplementation.",
+      "label": "DATA",
+      "explanation": "After 10 wk of training, [vitamin C and E supplementation] also reduced bicep curl strength."
+    },
+    {
+      "id": "c144",
+      "hash": "27cd3780f3e3b262",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Reports anabolic and morphological outcomes associated with supplementation.",
+      "label": "DATA",
+      "explanation": "Conversely, [vitamin C and E supplementation] produced no change in posttraining protein synthesis or muscle growth."
+    },
+    {
+      "id": "c145",
+      "hash": "925e3349095a9735",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Synthesizes the distinction between molecular and functional resistance exercise outcomes.",
+      "label": "STATEMENT",
+      "explanation": "Some findings indicate that antioxidants weaken cellular signaling after resistance exercise, but their effects on muscular function are inconclusive."
+    },
+    {
+      "id": "c146",
+      "hash": "e60387420639faa6",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Establishes the review's synthesis of redox-dependent muscle adaptation.",
+      "label": "STATEMENT",
+      "explanation": "Oxidative stress substantially regulates skeletal muscle mitochondrial abundance and possibly the abundance of contractile proteins as well."
+    },
+    {
+      "id": "c147",
+      "hash": "e9ced7062dde61a3",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Summarizes molecular responses to antioxidant supplementation.",
+      "label": "DATA",
+      "explanation": "Some findings indicate supplemental vitamins C and E may prevent immediate increases in signaling that governs muscle growth and mitochondrial formation."
+    },
+    {
+      "id": "c148",
+      "hash": "28cbcc990623f70c",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Establishes adaptive redundancy across endurance and resistance training.",
+      "label": "STATEMENT",
+      "explanation": "[Antioxidant suppression of acute signaling] does not reliably reduce mitochondrial formation or muscle growth after sustained training. Apparently redundant muscular pathways may allow resistance or endurance training to stimulate those adaptations even when RONS-scavenging antioxidant levels are elevated."
+    },
+    {
+      "id": "c149",
+      "hash": "22467a262c5bc256",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Establishes the review's principal conclusion concerning antioxidant-mediated hormesis modulation.",
+      "label": "STATEMENT",
+      "explanation": "Overall, available findings indicate that supplementing vitamins E and C could weaken exercise-related hormesis, particularly at the cellular scale."
+    },
+    {
+      "id": "c150",
+      "hash": "164532dc0777fad9",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Identifies individual physiological context as a determinant of intervention efficacy.",
+      "label": "STATEMENT",
+      "explanation": "Whether supplemental antioxidants are needed and how effective they are may depend on a person's age and health."
+    },
+    {
+      "id": "c151",
+      "hash": "cc4830a2015846f6",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Introduces pharmacological inhibition of inflammatory signaling within the hormetic framework.",
+      "label": "STATEMENT",
+      "explanation": "Like antioxidant treatment, administering NSAIDs is a pharmacological means that could weaken hormesis from exercise."
+    },
+    {
+      "id": "c152",
+      "hash": "41071a225ce5476d",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Reports the temporal response of inflammatory pathways during exercise recovery.",
+      "label": "DATA",
+      "explanation": "In skeletal muscle, recovery after exercise involves temporary increases in the activity of COX-2 and COX-1 and in PG levels."
+    },
+    {
+      "id": "c153",
+      "hash": "1c4eac7ac869d44b",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Reports a systemic biochemical response to exercise.",
+      "label": "DATA",
+      "explanation": "Exercise also raises the concentration of PGs in plasma."
+    },
+    {
+      "id": "c154",
+      "hash": "2a106825846b1ad9",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Establishes an inflammatory signaling framework for exercise adaptation.",
+      "label": "STATEMENT",
+      "explanation": "[Postexercise increases in COX activity and PG concentrations] suggest the COX/PG pathway contributes substantially to adaptation to exercise."
+    },
+    {
+      "id": "c155",
+      "hash": "fa04341d6acf6ec4",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Provides the contrasting chronic-stress component of inflammatory hormesis.",
+      "label": "STATEMENT",
+      "explanation": "Conversely, persistently high PG levels accompany muscle wasting in chronic inflammatory conditions and might directly promote it."
+    },
+    {
+      "id": "c156",
+      "hash": "ddf6a584987c7d7d",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Reports pharmacological modulation of local and systemic exercise responses.",
+      "label": "DATA",
+      "explanation": "Conventional NSAIDs such as indomethacin and ibuprofen, at nonprescription dosage levels, effectively prevent the short-term rise in muscular and plasma PG concentrations following exercise."
+    },
+    {
+      "id": "c157",
+      "hash": "cfce2e1e6ee10c47",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Reports immune responses to exercise under pharmacological intervention.",
+      "label": "DATA",
+      "explanation": "Despite the anti-inflammatory properties of NSAIDs, research has unexpectedly found no influence on leukocyte reactions to exercise stress either systemically or within muscle."
+    },
+    {
+      "id": "c158",
+      "hash": "63c8c278fbd9bd18",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Reports inflammatory signaling responses following exercise and NSAID treatment.",
+      "label": "DATA",
+      "explanation": "Unexpectedly, brief NSAID administration seems to elevate postexercise plasma levels of cytokines, including monocyte chemotactic protein-1 and IL-6, as well as muscular expression of the COX-2 gene."
+    },
+    {
+      "id": "c159",
+      "hash": "f5c979a2f8788f50",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Reports pharmacological modulation of postexercise muscle anabolism.",
+      "label": "DATA",
+      "explanation": "In young men, taking nonselective NSAIDs such as acetaminophen or ibuprofen orally diminishes the rise in muscular protein production during recovery after exercise."
+    },
+    {
+      "id": "c160",
+      "hash": "33fcc212e6878673",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Provides population-specific contrasting evidence concerning the exercise recovery response.",
+      "label": "DATA",
+      "explanation": "However, ibuprofen administration to patients with knee osteoarthritis did not reproduce [the suppression of postexercise muscle protein synthesis]."
+    },
+    {
+      "id": "c161",
+      "hash": "ea3c7e0c300e318d",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Reports distinct cellular and anabolic responses to pharmacological intervention.",
+      "label": "DATA",
+      "explanation": "Indomethacin, another nonselective NSAID, prevented muscular satellite cell responses to a run of 36-km and maximal eccentric exercise without changing muscle protein production."
+    },
+    {
+      "id": "c162",
+      "hash": "efb3b37c5ecb36ca",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Identifies isoform-specific involvement in exercise-induced muscle adaptation.",
+      "label": "DATA",
+      "explanation": "Research indicates selective COX-2 inhibition leaves postexercise muscle protein production and satellite cell reactions unchanged, implying COX-1 may be the principal isoform governing exercise responses in human muscle."
+    },
+    {
+      "id": "c163",
+      "hash": "4bec4779de42ac51",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Connects pharmacological inhibition of inflammatory mediators with postexercise molecular signaling.",
+      "label": "DATA",
+      "explanation": "Taking ibuprofen orally prevented the usual elevation of serum PGs early in recovery (0–3 h) and reduced phosphorylation of muscular ERK and mTOR pathway components."
+    },
+    {
+      "id": "c164",
+      "hash": "0c28e57a0c1185c1",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Reports temporal changes in inflammatory mediator networks during exercise recovery.",
+      "label": "DATA",
+      "explanation": "Mass spectrometry analysis of serum sampled across recovery showed that ibuprofen suppressed lipid mediator pathways involved in both initial inflammation and subsequent anti-inflammatory and resolution processes."
+    },
+    {
+      "id": "c165",
+      "hash": "a42de85931cf1356",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Establishes inflammation resolution as a component of pharmacologically modulated exercise recovery.",
+      "label": "STATEMENT",
+      "explanation": "NSAIDs might therefore indirectly disrupt recovery from exercise by postponing or preventing inflammation from resolving promptly."
+    },
+    {
+      "id": "c166",
+      "hash": "4fa9b4efd4c93492",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Identifies uncertainty in translating acute pharmacological responses into chronic adaptations.",
+      "label": "STATEMENT",
+      "explanation": "Nonselective NSAIDs may weaken immediate human exercise responses, but whether [those acute responses] affect longer-term exercise adaptations is uncertain."
+    },
+    {
+      "id": "c167",
+      "hash": "fae2dd3fd40bd9fb",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Reports morphological and functional resistance training outcomes under a defined intervention.",
+      "label": "DATA",
+      "explanation": "In healthy young men, an oral dose of 400 mg/day of ibuprofen produced no change in strength or muscle growth after elbow-flexor resistance training for 6 wk."
+    },
+    {
+      "id": "c168",
+      "hash": "d78bf5e09418ab6c",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Reports contrasting evidence concerning inflammatory regulation of muscle growth and repair.",
+      "label": "DATA",
+      "explanation": "Conversely, animal research clearly indicates that NSAIDs impair sustained muscular regeneration and growth, particularly implicating the COX-2 isoform."
+    },
+    {
+      "id": "c169",
+      "hash": "35b7d68fdaa5d6f1",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Reports population-specific morphological and functional training adaptations under pharmacological intervention.",
+      "label": "DATA",
+      "explanation": "Older participants receiving 4 g/day of acetaminophen or 1,200 mg/day of ibuprofen during resistance training for 12 wk gained more muscle size and strength than placebo recipients."
+    },
+    {
+      "id": "c170",
+      "hash": "7cb90e6179629a52",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Reports differential functional, morphological, and cellular training outcomes.",
+      "label": "DATA",
+      "explanation": "Another investigation found that ibuprofen increased strength gains from training in older people, left muscle mass unchanged and tended to lower muscular satellite cell counts."
+    },
+    {
+      "id": "c171",
+      "hash": "874406738e1c03b7",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Provides comparative evidence concerning pharmacological dose and training outcomes.",
+      "label": "DATA",
+      "explanation": "Conversely, older men receiving 1,000 mg/day of acetaminophen showed no changes in muscular strength or fat-free mass following resistance training."
+    },
+    {
+      "id": "c172",
+      "hash": "d3f96ddde29d68d6",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Establishes a proposed mechanism of age-dependent intervention responsiveness.",
+      "label": "STATEMENT",
+      "explanation": "NSAIDs might benefit muscle by suppressing persistent mild inflammation associated with aging, thus interrupting processes leading to muscular wasting."
+    },
+    {
+      "id": "c173",
+      "hash": "f5a020a5ea01e603",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Reports molecular adaptations during resistance training combined with pharmacological treatment.",
+      "label": "DATA",
+      "explanation": "Supporting [the proposed reduction of age-related inflammation by NSAIDs], older adults taking ibuprofen during a 12 wk resistance program had sustained reductions in expression of muscle ring finger 1 and cytokine genes including IL-6 and IL-10."
+    },
+    {
+      "id": "c174",
+      "hash": "c9d482f3528f523e",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Establishes the review's synthesis of acute inflammatory signaling in muscle adaptation.",
+      "label": "STATEMENT",
+      "explanation": "The COX/PG pathway seems central to immediate recovery from exercise, while NSAIDs suppress apparently beneficial short-term muscular responses, including protein production and satellite cell multiplication."
+    },
+    {
+      "id": "c175",
+      "hash": "b7be33182b1695bc",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Establishes the contrasting chronic component of inflammatory hormesis.",
+      "label": "STATEMENT",
+      "explanation": "Conversely, sustained COX/PG pathway activation might harm muscle mass, and NSAIDs could effectively oppose those adverse consequences."
+    },
+    {
+      "id": "c176",
+      "hash": "7aff43f7f1e5d921",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Establishes context dependency as a principal finding concerning NSAID interventions.",
+      "label": "STATEMENT",
+      "explanation": "NSAIDs appear to have contrasting effects depending on context, including short versus sustained exposure and younger versus older participants."
+    },
+    {
+      "id": "c177",
+      "hash": "841e88834d96cedc",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Identifies biochemical and temporal determinants of pharmacological responsiveness.",
+      "label": "STATEMENT",
+      "explanation": "NSAID actions may be shaped by the relative amounts of PG forms with different biological activities, such as PGF2α and PGE2, or by whether inflammation is acute and resolves spontaneously or persists chronically."
+    },
+    {
+      "id": "c178",
+      "hash": "b44d5e36e69122be",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Identifies physiological targets of cooling interventions during recovery.",
+      "label": "STATEMENT",
+      "explanation": "The traditional rationale for cold treatment is pain relief, lowered tissue metabolic activity and altered vascular reactions that limit swelling."
+    },
+    {
+      "id": "c179",
+      "hash": "72fac6ac33318e59",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Identifies a secondary tissue injury mechanism relevant to muscle recovery.",
+      "label": "DEFINITION",
+      "explanation": "Immediate consequences of an initial muscle injury, including tissue necrosis and inflammation, can subsequently damage otherwise healthy cells spared by the original trauma."
+    },
+    {
+      "id": "c180",
+      "hash": "d08695c97564bbe4",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Identifies a proposed metabolic mechanism of cooling-mediated tissue protection.",
+      "label": "STATEMENT",
+      "explanation": "Cooling may slow metabolism in injured and surrounding tissues, shielding uninjured neighboring cells from ischemia immediately after injury and thus lowering their risk of further injury or death."
+    },
+    {
+      "id": "c181",
+      "hash": "29ecb2f73f18b7e3",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Reports microvascular and inflammatory responses to muscle cooling.",
+      "label": "DATA",
+      "explanation": "In rats with muscle contusions, superfusion using saline cooled to 3–8°C and lasting between 10 min and 6 h significantly decreased leukocyte rolling and attachment to venules in injured muscle for as long as 1 day postinjury."
+    },
+    {
+      "id": "c182",
+      "hash": "a46c19fa8be7ff94",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Reports a cellular inflammatory response during muscle recovery.",
+      "label": "DATA",
+      "explanation": "Immunohistochemical examination showed that [cold saline superfusion] lowered muscle neutrophil counts 1 day following injury."
+    },
+    {
+      "id": "c183",
+      "hash": "d27a228dfd5bdff4",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Reports a biochemical measure of inflammation following muscle cooling.",
+      "label": "DATA",
+      "explanation": "Consistent with earlier findings, icing rat muscles after strain injury markedly reduced neutrophil activation, evidenced by decreased myeloperoxidase activity 1 day postinjury."
+    },
+    {
+      "id": "c184",
+      "hash": "41cfac9acd1d5647",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Reports the temporal oxidative response to muscle cooling.",
+      "label": "DATA",
+      "explanation": "In rats, icing also limited RONS generation and lipid oxidation on days 1 and 5 and again on days 10 and 15 following injury."
+    },
+    {
+      "id": "c185",
+      "hash": "142fac910f676441",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Reports responses involving ion regulation and mitochondrial integrity during muscle recovery.",
+      "label": "DATA",
+      "explanation": "In rats with contused muscle, icing maintained Ca2+-ATPase and Na+-K+-ATPase activity and mitochondrial membrane permeability while decreasing mitochondrial swelling 1 day postinjury."
+    },
+    {
+      "id": "c186",
+      "hash": "b3b9d5426d4a84a4",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Identifies a limitation in connecting acute cooling responses with subsequent tissue regeneration.",
+      "label": "STATEMENT",
+      "explanation": "Because [these cryotherapy studies] did not examine subsequent weeks of muscular regeneration, whether cooling-induced suppression of neutrophil entry and activation improves injury healing is difficult to determine."
+    },
+    {
+      "id": "c187",
+      "hash": "60c12977def730c6",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Identifies a potential inflammatory mechanism of muscle protection.",
+      "label": "STATEMENT",
+      "explanation": "In theory, icing-induced reductions in neutrophil entry into muscle could be beneficial since activated neutrophils can injure skeletal muscle fibers."
+    },
+    {
+      "id": "c188",
+      "hash": "69147f3d78fedffa",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Reports adverse structural and regenerative responses to muscle cooling.",
+      "label": "DATA",
+      "explanation": "Other rat experiments show icing increases fibrosis and disrupts muscular regeneration following crush or contusion injuries."
+    },
+    {
+      "id": "c189",
+      "hash": "090f5181be13e196",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Reports the duration of a postinjury physiological response.",
+      "label": "DATA",
+      "explanation": "[Increased fibrosis and impaired regeneration] appear by 2 days postinjury and can remain for as long as 4 wk."
+    },
+    {
+      "id": "c190",
+      "hash": "edd5da5e3b387556",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Identifies cellular and molecular mechanisms potentially involved in impaired muscle regeneration.",
+      "label": "STATEMENT",
+      "explanation": "Possible explanations for [increased fibrosis and impaired regeneration] include delayed macrophage arrival, delayed muscular mRNA expression for IGF-I and transforming growth factor-β1, plus postponed or absent satellite cell activation."
+    },
+    {
+      "id": "c191",
+      "hash": "fc38a83939958779",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Identifies a candidate mechanism linking cooling with impaired tissue clearance.",
+      "label": "STATEMENT",
+      "explanation": "By limiting neutrophil entry, ice treatment might slow phagocytic removal of dead muscular tissue during the initial hours following injury."
+    },
+    {
+      "id": "c192",
+      "hash": "dac59755303ea0b7",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Identifies a temporal interaction between tissue damage and inflammatory cell recruitment.",
+      "label": "STATEMENT",
+      "explanation": "Continued necrosis could subsequently postpone macrophage arrival in injured muscle during the initial days of recovery."
+    },
+    {
+      "id": "c193",
+      "hash": "805b23e97f3376f8",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Connects inflammatory cell activity with regenerative signaling and satellite cell function.",
+      "label": "STATEMENT",
+      "explanation": "Finally, if icing postpones macrophage entry, these cells may be less able to generate necessary chemotactic agents and growth factors or induce satellite cell multiplication and differentiation."
+    },
+    {
+      "id": "c194",
+      "hash": "78213d97d887a006",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Establishes the review's synthesis concerning cooling and muscle regeneration.",
+      "label": "STATEMENT",
+      "explanation": "The small body of available research consequently indicates that cold treatment impairs postinjury muscle regeneration."
+    },
+    {
+      "id": "c195",
+      "hash": "cb2c71a9248ce189",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Reports chronic structural outcomes of exercise combined with postexercise cooling.",
+      "label": "DATA",
+      "explanation": "An early rat experiment found greater myofibrillar ultrastructural injury after exhausting running for 5 wk and moderate running for 7 wk when animals routinely received 5 min of postexercise immersion in 4°C water."
+    },
+    {
+      "id": "c196",
+      "hash": "0c9acfc7dae24b1e",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Reports evidence concerning chronic training adaptations under repeated cooling.",
+      "label": "DATA",
+      "explanation": "Later investigations in humans also indicate that routinely immersing in cold water following workouts diminishes muscular training adaptations."
+    },
+    {
+      "id": "c197",
+      "hash": "bae059ed7021e30a",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Identifies proposed vascular and anabolic mechanisms of cooling-mediated adaptation.",
+      "label": "STATEMENT",
+      "explanation": "The reduction in muscular circulation caused by cold-water immersion could theoretically diminish new blood vessel formation and muscle protein production during postexercise recovery."
+    },
+    {
+      "id": "c198",
+      "hash": "8b1908d061a3e27c",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Identifies potential functional consequences of altered postexercise recovery.",
+      "label": "STATEMENT",
+      "explanation": "[Reduced angiogenesis and protein synthesis] might consequently yield smaller improvements in muscle strength and endurance."
+    },
+    {
+      "id": "c199",
+      "hash": "fd07ad26a2b7fa66",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Establishes the acute recovery component of the review's cryotherapy framework.",
+      "label": "STATEMENT",
+      "explanation": "Cooling immediately following exercise or muscular injury could relieve soreness and limit subsequent tissue injury."
+    },
+    {
+      "id": "c200",
+      "hash": "5e691e0b9c6b970d",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Establishes the mechanistic basis for potentially detrimental effects of cooling on adaptation.",
+      "label": "STATEMENT",
+      "explanation": "However, cold treatment might suppress key muscular inflammatory reactions such as macrophage entry, thereby preventing the generation and release of growth factors and satellite cell activity needed for muscle healing and adaptation."
+    },
+    {
+      "id": "c201",
+      "hash": "ca99f9364bf5f392",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Establishes the review's acute-benefit versus chronic-adaptation trade-off for cryotherapy.",
+      "label": "STATEMENT",
+      "explanation": "Thus, possible long-term harms of cold treatment may outweigh its immediate benefits."
+    },
+    {
+      "id": "c202",
+      "hash": "b52904bb2509a9c5",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Explicitly states a principal finding of the review.",
+      "label": "STATEMENT",
+      "explanation": "Some interventions, including NSAIDs, antioxidants and carbohydrate limitation, appear to produce biochemical or molecular changes that do not fully correspond to changes in physical function or performance."
+    },
+    {
+      "id": "c203",
+      "hash": "e0693d6911dbdc5d",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Establishes independent adaptive signaling as a proposed explanation for outcome dissociation.",
+      "label": "STATEMENT",
+      "explanation": "Alternative signaling routes, either less affected by [these interventions] or still unidentified, could conceivably regulate training adaptation independently."
+    },
+    {
+      "id": "c204",
+      "hash": "9aa17aec8dc40031",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Establishes a regulatory role for signaling redundancy within the review's framework.",
+      "label": "STATEMENT",
+      "explanation": "[Overlapping signaling pathways] might enable more precise regulation of exercise-training adaptations."
+    },
+    {
+      "id": "c205",
+      "hash": "ef3a2e706da757ae",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Identifies a central limitation in the empirical basis of exercise-induced hormesis.",
+      "label": "STATEMENT",
+      "explanation": "Only a small subset of [the reviewed interventions] has been sufficiently studied to establish whether or how dosage affects muscular adaptation."
+    },
+    {
+      "id": "c206",
+      "hash": "3771336182ec4ede",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Establishes regulatory complexity as a qualification of the dose-response framework.",
+      "label": "STATEMENT",
+      "explanation": "If [dose-dependent effects on muscle adaptation] exist, their regulation is probably highly complex."
+    },
+    {
+      "id": "c207",
+      "hash": "b7b09f135447256b",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Introduces cross-tolerance within the review's integrative framework.",
+      "label": "STATEMENT",
+      "explanation": "Hormesis commonly involves a particular hormetic stimulus conferring resistance to other forms of stress in cells or organisms."
+    },
+    {
+      "id": "c208",
+      "hash": "8155f340e58b7eaf",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Explicitly extends cross-tolerance to exercise-related interventions.",
+      "label": "STATEMENT",
+      "explanation": "Cross-tolerance might apply to some of [the reviewed interventions]."
+    },
+    {
+      "id": "c209",
+      "hash": "beda0cc551113146",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Establishes molecular convergence among hormesis-modulating interventions.",
+      "label": "STATEMENT",
+      "explanation": "Multiple [interventions] affect shared proteins, kinases and transcription factors."
+    },
+    {
+      "id": "c210",
+      "hash": "f329b63f6e485081",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Provides comparative molecular evidence for the integrative intervention framework.",
+      "label": "DATA",
+      "explanation": "Heat exposure, carbohydrate limitation and restricted circulation increase expression of HSPs, AMPK, PGC-1α and p38 MAPK, while supplemental antioxidants reduce expression of most of them."
+    },
+    {
+      "id": "c211",
+      "hash": "780a2fee42f06cd8",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Provides comparative cellular and molecular evidence across thermal interventions.",
+      "label": "DATA",
+      "explanation": "Likewise, heating increases macrophage entry and expression of IGF-I and Pax7, whereas cooling prevents or delays these responses."
+    },
+    {
+      "id": "c212",
+      "hash": "679ff0fbdb07d1c1",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Establishes the unresolved relationship between intervention interactions and terminal adaptive outcomes.",
+      "label": "STATEMENT",
+      "explanation": "Whether [the reviewed interventions] reinforce or counteract one another, and whether those interactions suffice to change final adaptations including mitochondrial formation, substrate utilization or muscular healing and growth, remains unresolved."
+    },
+    {
+      "id": "c213",
+      "hash": "3a9372ea5bfb446c",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Establishes the adaptive threshold as a primary research problem.",
+      "label": "STATEMENT",
+      "explanation": "A central question is the dosage or exposure duration at which oxidative stress and inflammation change from beneficial to detrimental for muscular exercise adaptations."
+    },
+    {
+      "id": "c214",
+      "hash": "94a94f40f39a14c4",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Establishes initial physiological state as a determinant of the hormetic threshold.",
+      "label": "STATEMENT",
+      "explanation": "Identifying [the beneficial-to-harmful threshold] would be difficult because it probably varies with baseline oxidative stress and inflammation before exercise begins."
+    },
+    {
+      "id": "c215",
+      "hash": "a0b33efa3e809739",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Identifies contextual determinants of initial physiological state.",
+      "label": "STATEMENT",
+      "explanation": "[Baseline oxidative stress and inflammation] may themselves depend on how training and recovery are scheduled, as well as diet, health and age."
+    },
+    {
+      "id": "c216",
+      "hash": "9a0caaebdd590fff",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Establishes combined intervention effects as an unresolved dimension of exercise-induced hormesis.",
+      "label": "STATEMENT",
+      "explanation": "It is also uncertain whether combining strategies strengthens or weakens exercise hormesis, or which combinations might yield mutually reinforcing or additive advantages."
+    },
+    {
+      "id": "c217",
+      "hash": "188a7ace84838484",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Establishes age and training status as modifiers of intervention responsiveness.",
+      "label": "STATEMENT",
+      "explanation": "Certain interventions, including antioxidants and NSAIDs, affect younger and older people differently and also differ in their effects on trained and untrained people."
+    },
+    {
+      "id": "c218",
+      "hash": "89d090d3a88a01a7",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Introduces intervention periodization as a practical principle of hormesis modulation.",
+      "label": "STATEMENT",
+      "explanation": "The effectiveness of an intervention might ultimately depend on how well its use can be scheduled across distinct training phases."
+    },
+    {
+      "id": "c219",
+      "hash": "ff0117a9e51fb46e",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Applies intervention periodization to a specific training objective.",
+      "label": "STATEMENT",
+      "explanation": "For instance, in training aimed at muscular growth and strength, NSAIDs and cooling could weaken adaptations instead of improving them."
+    },
+    {
+      "id": "c220",
+      "hash": "5e1028dd51d62331",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Applies intervention periodization to a recovery-oriented objective.",
+      "label": "STATEMENT",
+      "explanation": "When frequent competition makes recovery especially important, however, [cryotherapy and NSAIDs] might be suitable for easing soreness and limiting subsequent tissue injury."
+    },
+    {
+      "id": "c221",
+      "hash": "779b1186fd8fbd85",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) States the review's overarching integrative principle of skeletal muscle adaptation.",
+      "label": "STATEMENT",
+      "explanation": "Skeletal muscle adaptations to exercise arise from interactions among mechanical, metabolic and physiological stresses and intricate cellular processes."
+    },
+    {
+      "id": "u01",
+      "hash": "bdc410ae2041a218",
+      "pick_tag": null,
+      "pick_reason": "Uncertain whether historical cardiac preconditioning evidence qualifies as exercise physiology data rather than conceptual background.",
+      "label": "DATA",
+      "explanation": "Conditioning was initially recognized when recurrent short exposures to oxygen deprivation were observed to substantially limit cardiac damage during a later myocardial infarction."
+    },
+    {
+      "id": "u02",
+      "hash": "4250d52b22b4b8bc",
+      "pick_tag": null,
+      "pick_reason": "Uncertain whether this terminological relationship constitutes a principle established by the review itself.",
+      "label": "DEFINITION",
+      "explanation": "Adaptation and conditioning are closely connected concepts that are treated as equivalent and frequently substituted for one another."
+    },
+    {
+      "id": "u03",
+      "hash": "f37bf2d9eae8de4c",
+      "pick_tag": null,
+      "pick_reason": "Uncertain whether this historical terminology independently meets criterion (1).",
+      "label": "DEFINITION",
+      "explanation": "[Protection against other stresses through heat preconditioning] is called cross-tolerance and exemplifies hormesis."
+    },
+    {
+      "id": "u04",
+      "hash": "5c26fb38bea661db",
+      "pick_tag": null,
+      "pick_reason": "Uncertain whether an absence of research qualifies as exercise physiology data.",
+      "label": "STATEMENT",
+      "explanation": "Research has not examined how repeated heating affects long-term muscular training adaptations."
+    },
+    {
+      "id": "u05",
+      "hash": "2193195c362df0be",
+      "pick_tag": null,
+      "pick_reason": "Uncertain whether this combination of research motivation and characterization of muscle damage independently meets either criterion.",
+      "label": "DEFINITION",
+      "explanation": "Recent work seeks the smallest stimulus that protects against muscle injury, generally identified by persistent (>1 day) reductions in muscle function and DOMS (delayed-onset muscle soreness)."
+    },
+    {
+      "id": "u06",
+      "hash": "2897a6505480ebec",
+      "pick_tag": null,
+      "pick_reason": "Uncertain whether this mechanistic knowledge gap qualifies as an established principle.",
+      "label": "STATEMENT",
+      "explanation": "How mechanical preloading produces muscular adaptation is not presently understood."
+    },
+    {
+      "id": "u07",
+      "hash": "cfe81e9907bd5cc7",
+      "pick_tag": null,
+      "pick_reason": "Uncertain whether a proposed research question qualifies as a principle established by the review.",
+      "label": "STATEMENT",
+      "explanation": "Future research could test whether effective muscular remodeling and growth still occur when training causes no muscular injury at any point."
+    },
+    {
+      "id": "u08",
+      "hash": "3942c89b539eb595",
+      "pick_tag": null,
+      "pick_reason": "Uncertain whether this analytical limitation is sufficiently specific to exercise physiology.",
+      "label": "STATEMENT",
+      "explanation": "Additional oxidative stress indicators, including malondialdehyde and thiobarbituric acid reactive substances, might lack sensitivity or specificity for antioxidant supplementation."
+    },
+    {
+      "id": "u09",
+      "hash": "85c368857be2c81f",
+      "pick_tag": null,
+      "pick_reason": "Uncertain whether general pharmacological pathway information qualifies independently as exercise physiology data.",
+      "label": "DEFINITION",
+      "explanation": "NSAIDs block the cyclooxygenase (COX) pathway, which transforms free arachidonic acid into thromboxane A2, PGD2, PGF2α, PGE2 and PGI2."
+    },
+    {
+      "id": "u10",
+      "hash": "9fca9d74e5a373ab",
+      "pick_tag": null,
+      "pick_reason": "Uncertain whether general inflammatory physiology independently meets the exercise-specific data criterion.",
+      "label": "DEFINITION",
+      "explanation": "PGs are lipid signals acting through autocrine or paracrine mechanisms that amplify injury-related inflammation by enhancing vascular permeability, circulation and directed leukocyte migration."
+    },
+    {
+      "id": "u11",
+      "hash": "6f8017e5e4dc83df",
+      "pick_tag": null,
+      "pick_reason": "Uncertain whether disease-related muscle physiology without an explicit exercise intervention meets criterion (2).",
+      "label": "DATA",
+      "explanation": "In animal models of persistent inflammatory conditions, including arthritis, cancer cachexia and aging, administering NSAIDs opposes skeletal muscle loss."
+    },
+    {
+      "id": "u12",
+      "hash": "a87b81215c37940e",
+      "pick_tag": null,
+      "pick_reason": "Uncertain whether a stated evidence gap independently qualifies as exercise physiology data.",
+      "label": "STATEMENT",
+      "explanation": "How cold treatment affects muscular inflammation in people remains unknown."
+    },
+    {
+      "id": "u13",
+      "hash": "105d94976ef37295",
+      "pick_tag": null,
+      "pick_reason": "Uncertain whether this mechanistic knowledge gap independently meets criterion (1) or (2).",
+      "label": "STATEMENT",
+      "explanation": "How repeated cold-water immersion reduced training adaptations in [these human studies] is not understood."
+    }
+  ]
+}

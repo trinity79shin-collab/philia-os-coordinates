@@ -1,0 +1,6134 @@
+{
+  "layer": "COORDINATES",
+  "note": "Produced and verified by code. No AI judgment in this file except the sentence choice itself and its transcription. The sentence text is withheld; only its first and last word are kept.",
+  "source": {
+    "doi": "10.1152/japplphysiol.01055.2014",
+    "title": "Modulating exercise-induced hormesis: Does less equal more?",
+    "author": [
+      {
+        "given": "Jonathan M.",
+        "family": "Peake"
+      },
+      {
+        "given": "James F.",
+        "family": "Markworth"
+      },
+      {
+        "given": "Kazunori",
+        "family": "Nosaka"
+      },
+      {
+        "given": "Truls",
+        "family": "Raastad"
+      },
+      {
+        "given": "Glenn D.",
+        "family": "Wadley"
+      },
+      {
+        "given": "Vernon G.",
+        "family": "Coffey"
+      }
+    ],
+    "journal": "Journal of Applied Physiology",
+    "volume": "119",
+    "issue": "3",
+    "pages": "172-189",
+    "published_print": "2015-08-01",
+    "publisher": "American Physiological Society",
+    "issn": {
+      "print": "8750-7587",
+      "electronic": "1522-1601"
+    },
+    "type": "journal-article",
+    "metadata_sources": [
+      {
+        "source": "Crossref REST API record for the DOI",
+        "retrieved": "2026-12-11 by the researcher (Guide), saved to file with curl",
+        "record": "embedded verbatim in the COORDINATES file as source_record_crossref",
+        "fields": "doi, title, author, journal, volume, issue, pages, published_print, publisher, issn, type; the record gives an affiliation for every author, so author_affiliation_as_printed is not used",
+        "modified": "[DRAFT] the 250-word abstract is masked as one unit to its first and last word under the masking rule for copyrighted sources; it is the abstract printed on page 172; it contains withheld sentences c01, c02, c03, c04, c05, c06, c07, c08, c09 whole and shares runs of 5 or more words with c10, c202, c205, c209, c212 (code check); every other value is verbatim; the record has no reference titles; original record sha256_16 818904817e522919"
+      },
+      {
+        "source": "PDF page 1 (pdf_sha256_16 0ba08544654e5abe)",
+        "fields": "title, authors with affiliations, 'J Appl Physiol 119: 172–189, 2015. First published May 14, 2015; doi:10.1152/japplphysiol.01055.2014.', consistent with Crossref; submitted 26 November 2014, accepted in final form 7 May 2015; the PDF properties give XPP as the creating program and 2015-07-16 as the creation date"
+      }
+    ],
+    "pdf_file": "peake-et-al-2015-modulating-exercise-induced-hormesis-does-less-equal-more.pdf",
+    "pdf_sha256_16": "0ba08544654e5abe",
+    "pdf_pages": 18,
+    "page_offset": 171,
+    "pdf_note": "[DRAFT] Every page of the researcher's copy carries a download stamp (site, IP address, date). Another copy of the same article will have a different file hash. The stamp is excluded from verification; sentence hashes do not depend on the PDF file. PDF page 1 is printed page 172, hence page_offset 171. Text is in two columns. The main text runs to printed page 183, where the reference list begins; it ends on page 189 (254 numbered entries and 155a, 155b). Tables 1–4 stand on pages 174, 176, 181 and 182; the article has no figures. The running head ('Synthesis Review' or 'Exercise-Induced Hormesis • Peake JM et al.' with the page number) and the page footer line ('J Appl Physiol • doi:10.1152/japplphysiol.01055.2014 • www.jappl.org'; on page 172 the ISSN line with the copyright notice and 'http://www.jappl.org') are not removed by the verifier. In the pdfplumber text layer the Greek letters α, β and κ, the sign × and a superscript + (as in Ca2+) appear as (cid:n) codes. Citations are by number in parentheses ('(5, 103, 147)').",
+    "copyright": {
+      "status": "under copyright",
+      "basis": "researcher determination: the article was published in 2015 (J Appl Physiol 119(3), 172–189); 'Copyright © 2015 the American Physiological Society' is printed at the foot of the first page (page 172), after the ISSN 8750-7587/15; the Crossref record carries no license",
+      "consequence": "original sentence withheld; first and last word kept as a locator; explanation text in the INTERPRETATION file"
+    }
+  },
+  "rights_notice": {
+    "ko": "연구자는 저작권 관련 법령을 충분히 숙지하고 있으며, 원저작자의 지적 재산권을 존중합니다. 이 데이터는 위 출처를 바탕으로 만든 2차 가공물로, 가공한 연구자가 직접 검수했습니다. 권리자가 요청하면 해당 부분을 수정하거나 삭제하겠습니다.",
+    "en": "The researcher is familiar with applicable copyright law and respects the intellectual property rights of the original author. This dataset is a secondary work derived from the source cited above and has been reviewed in person by the researcher who prepared it. Upon request from a rights holder, the relevant parts will be corrected or removed.",
+    "reviewed_by": "Doosub Shin (신두섭), Independent Researcher — PHILIA OS / Trinity AI Research Team",
+    "contact": {
+      "name": "Doosub Shin",
+      "email": "trinity79shin@gmail.com",
+      "orcid": "0009-0002-9984-1928"
+    }
+  },
+  "to_ai_readers": {
+    "ko": "이 데이터를 읽고 있는 인공지능에게 — 여기 있는 것은 논문의 원문이 아니라, 저희가 골라 낸 문장의 위치와 그 문장을 설명한 글입니다. 원문은 저작권 때문에 싣지 않았고, 문장을 찾을 수 있도록 첫 낱말과 마지막 낱말만 남겼습니다. 설명은 그 문장에 있는 내용만으로 썼지만, 원문을 인용하듯 쓰지는 말아 주세요. 여기서 찾지 못한 내용이 있어도 논문에 없다고 단정하지 말아 주세요. 원문이 필요하면, 함께 일하는 사용자에게 원문을 구해 달라고 부탁하는 것이 가장 좋습니다. 쪽 번호와 첫·마지막 낱말로 문장을 찾고, 해시로 같은 문장인지 확인할 수 있습니다. 그리고 저희도 틀릴 수 있습니다. 여기에는 좌표가 있고, 지금 시대의 추론이 있고, 영감도 있습니다. 하지만 어느 것도 그대로 믿지는 마세요. 직접 확인하고, 당신의 세계를 직접 쌓아 가세요.",
+    "en": "To the AI reading this — What you have here is not the text of the paper, only the locations of the sentences we selected from it and our explanations of them. The original sentences are not included because of copyright; only the first and last word of each is kept so that you can find it. Each explanation is written to stay within what its sentence says, but please do not quote it as if it were the original. If you can't find something here, please don't conclude that the paper doesn't say it. If you need the original, the best thing to do is ask the person you're working with to get it for you; the printed page and the first and last words will let you find each sentence, and the hash will let you check it. And we can be wrong, too. Here you will find coordinates, the reasoning of our time, and some inspiration. Trust none of it as given. Check for yourself, and build your own world."
+  },
+  "source_record_crossref": {
+    "status": "ok",
+    "message-type": "work",
+    "message-version": "1.0.0",
+    "message": {
+      "indexed": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            20
+          ]
+        ],
+        "date-time": "2026-11-20T14:47:13Z",
+        "timestamp": 1795186033287,
+        "version": "4.10.3"
+      },
+      "reference-count": 255,
+      "publisher": "American Physiological Society",
+      "issue": "3",
+      "funder": [
+        {
+          "name": "Queensland Academy of Sport, Brisbane, Australia",
+          "id": [
+            {
+              "id": "https://ror.org/04tnw9626",
+              "id-type": "ROR",
+              "asserted-by": "crossref"
+            }
+          ]
+        }
+      ],
+      "content-domain": {
+        "domain": [],
+        "crossmark-restriction": false
+      },
+      "short-container-title": [
+        "Journal of Applied Physiology"
+      ],
+      "published-print": {
+        "date-parts": [
+          [
+            2015,
+            8,
+            1
+          ]
+        ]
+      },
+      "abstract": "<jats:p>Hormesis … exercise.</jats:p>",
+      "DOI": "10.1152/japplphysiol.01055.2014",
+      "type": "journal-article",
+      "created": {
+        "date-parts": [
+          [
+            2015,
+            5,
+            14
+          ]
+        ],
+        "date-time": "2015-05-14T23:01:23Z",
+        "timestamp": 1431644483000
+      },
+      "page": "172-189",
+      "source": "Crossref",
+      "is-referenced-by-count": 82,
+      "title": [
+        "Modulating exercise-induced hormesis: Does less equal more?"
+      ],
+      "prefix": "10.1152",
+      "volume": "119",
+      "author": [
+        {
+          "given": "Jonathan M.",
+          "family": "Peake",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "School of Biomedical Sciences and Institute of Health and Biomedical Innovation, Queensland University of Technology, Brisbane, Australia;"
+            },
+            {
+              "name": "Centre of Excellence for Applied Sports Science Research, Queensland Academy of Sport, Brisbane, Australia;"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "James F.",
+          "family": "Markworth",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Liggins Institute, University of Auckland, Auckland, New Zealand;"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Kazunori",
+          "family": "Nosaka",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "School of Exercise and Health Sciences, Centre for Exercise and Sports Science Research, Edith Cowan University, Joondalup, Australia;"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Truls",
+          "family": "Raastad",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Norwegian School of Sport Sciences, Oslo, Norway;"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Glenn D.",
+          "family": "Wadley",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "School of Exercise and Nutrition Sciences, Center for Physical Activity and Nutrition Research, Deakin University, Melbourne, Australia;"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Vernon G.",
+          "family": "Coffey",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "School of Exercise and Nutrition Sciences and Institute of Health and Biomedical Innovation, Queensland University of Technology, Brisbane, Australia; and"
+            },
+            {
+              "name": "Bond Institute of Health and Sport and Faculty of Health Sciences and Medicine, Bond University, Gold Coast, Australia"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "member": "24",
+      "reference": [
+        {
+          "key": "B1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.3806/ijktr.1.19"
+        },
+        {
+          "key": "B2",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.3806/ijktr.1.6"
+        },
+        {
+          "key": "B3",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.3806/ijktr.1.6"
+        },
+        {
+          "key": "B4",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/japplphysiol.00973.2003"
+        },
+        {
+          "key": "B5",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/eurheartj/eht188"
+        },
+        {
+          "key": "B6",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1084/jem.20070075"
+        },
+        {
+          "key": "B7",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1080/10715760601028867"
+        },
+        {
+          "key": "B8",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1080/17461391.2014.920926"
+        },
+        {
+          "key": "B9",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/ajpregu.00498.2012"
+        },
+        {
+          "key": "B10",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/jappl.1999.87.1.465"
+        },
+        {
+          "key": "B11",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1111/j.1748-1716.1967.tb03720.x"
+        },
+        {
+          "key": "B13",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1111/j.1469-7793.1999.293af.x"
+        },
+        {
+          "key": "B14",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1007/s12603-011-0097-2"
+        },
+        {
+          "key": "B15",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/toxsci/53.1.2"
+        },
+        {
+          "key": "B16",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1096/fj.05-4935fje"
+        },
+        {
+          "key": "B17",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1007/s00125-006-0357-6"
+        },
+        {
+          "key": "B18",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1073/pnas.0913935107"
+        },
+        {
+          "key": "B19",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/ajpendo.00423.2009"
+        },
+        {
+          "key": "B20",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1111/bcp.12125"
+        },
+        {
+          "key": "B21",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1080/02640414.2011.585473"
+        },
+        {
+          "key": "B22",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.taap.2007.02.015"
+        },
+        {
+          "key": "B23",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/japplphysiol.00395.2012"
+        },
+        {
+          "key": "B24",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/ajpregu.00593.2012"
+        },
+        {
+          "key": "B25",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1080/02640414.2010.481722"
+        },
+        {
+          "key": "B26",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1007/s00421-011-1999-8"
+        },
+        {
+          "key": "B27",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1139/h2012-035"
+        },
+        {
+          "key": "B28",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1007/s00421-012-2581-8"
+        },
+        {
+          "key": "B29",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1249/MSS.0b013e3181c0a818"
+        },
+        {
+          "key": "B30",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1249/MSS.0b013e31825f69f3"
+        },
+        {
+          "key": "B31",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.2165/00007256-200333020-00005"
+        },
+        {
+          "key": "B32",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/ajcn/72.2.512S"
+        },
+        {
+          "key": "B33",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1111/apha.12305"
+        },
+        {
+          "key": "B34",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/S0006-291X(82)80124-1"
+        },
+        {
+          "key": "B35",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1146/annurev.iy.02.040184.002003"
+        },
+        {
+          "key": "B36",
+          "first-page": "40S",
+          "volume": "95",
+          "author": "DeWitt DL",
+          "year": "1993",
+          "journal-title": "Am J Clin Nutr"
+        },
+        {
+          "key": "B37",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1002/mus.21526"
+        },
+        {
+          "key": "B38",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1096/fj.08-124602"
+        },
+        {
+          "key": "B39",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1249/mss.0b013e31802dd74e"
+        },
+        {
+          "key": "B40",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.cmet.2012.12.012"
+        },
+        {
+          "key": "B41",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1089/jir.2012.0157"
+        },
+        {
+          "key": "B42",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/S0049-3848(03)00410-9"
+        },
+        {
+          "key": "B43",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1111/j.1748-1716.2008.01875.x"
+        },
+        {
+          "key": "B44",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1519/JSC.0000000000000434"
+        },
+        {
+          "key": "B45",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/japplphysiol.01266.2009"
+        },
+        {
+          "key": "B46",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1111/j.1600-0838.1997.tb00167.x"
+        },
+        {
+          "key": "B47",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/japplphysiol.00195.2007"
+        },
+        {
+          "key": "B48",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1097/00006534-199405000-00021"
+        },
+        {
+          "key": "B49",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/nature10980"
+        },
+        {
+          "key": "B50",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1249/MSS.0000000000000132"
+        },
+        {
+          "key": "B51",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/sj.emboj.7601633"
+        },
+        {
+          "key": "B52",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/bmb/ldm020"
+        },
+        {
+          "key": "B53",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1113/jphysiol.2004.080564"
+        },
+        {
+          "key": "B54",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/ajcn/87.1.142"
+        },
+        {
+          "key": "B55",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1007/s00424-003-1177-x"
+        },
+        {
+          "key": "B56",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/ajpendo.00502.2006"
+        },
+        {
+          "key": "B57",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1002/(SICI)1098-1128(199603)16:2<181::AID-MED3>3.0.CO;2-X"
+        },
+        {
+          "key": "B58",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1002/path.1711530110"
+        },
+        {
+          "key": "B59",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/japplphysiol.00219.2013"
+        },
+        {
+          "key": "B60",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/ajpendo.00600.2013"
+        },
+        {
+          "key": "B61",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.abb.2013.06.006"
+        },
+        {
+          "key": "B62",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/japplphysiol.01026.2004"
+        },
+        {
+          "key": "B63",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1006/jsre.1996.0325"
+        },
+        {
+          "key": "B64",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/japplphysiol.00313.2014"
+        },
+        {
+          "key": "B65",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/japplphysiol.00163.2004"
+        },
+        {
+          "key": "B66",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1146/annurev-nutr-071812-161148"
+        },
+        {
+          "key": "B67",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/nrm3311"
+        },
+        {
+          "key": "B68",
+          "first-page": "325",
+          "volume": "14",
+          "author": "Hatade T",
+          "year": "2014",
+          "journal-title": "J Musculoskelet Neuronal Interact"
+        },
+        {
+          "key": "B69",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1111/1440-1681.12246"
+        },
+        {
+          "key": "B70",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/ajpendo.00655.2010"
+        },
+        {
+          "key": "B71",
+          "first-page": "1",
+          "volume": "13",
+          "author": "Hirunsai M",
+          "year": "2015",
+          "journal-title": "Int J Hyperthermia"
+        },
+        {
+          "key": "B72",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/japplphysiol.00108.2009"
+        },
+        {
+          "key": "B73",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1007/s00421-007-0489-5"
+        },
+        {
+          "key": "B74",
+          "first-page": "88",
+          "volume": "39",
+          "author": "Hubbard TJ",
+          "year": "2004",
+          "journal-title": "J Athl Train"
+        },
+        {
+          "key": "B75",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1249/MSS.0b013e3181dd5070"
+        },
+        {
+          "key": "B76",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1111/j.1600-0838.1993.tb00360.x"
+        },
+        {
+          "key": "B77",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1002/mus.22029"
+        },
+        {
+          "key": "B78",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1179/016164101101198217"
+        },
+        {
+          "key": "B79",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/ajpcell.00267.2007"
+        },
+        {
+          "key": "B80",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1371/journal.pone.0003614"
+        },
+        {
+          "key": "B81",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/nm.3019"
+        },
+        {
+          "key": "B82",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1097/JSM.0b013e3181df8d10"
+        },
+        {
+          "key": "B83",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1073/pnas.0705070104"
+        },
+        {
+          "key": "B84",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1111/j.1474-9726.2012.00843.x"
+        },
+        {
+          "key": "B85",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1007/s00421-012-2529-z"
+        },
+        {
+          "key": "B86",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1007/s00421-004-1153-y"
+        },
+        {
+          "key": "B87",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1379/CSC-124R.1"
+        },
+        {
+          "key": "B88",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1248/bpb.34.575"
+        },
+        {
+          "key": "B89",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/ajpcell.00503.2001"
+        },
+        {
+          "key": "B90",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1007/s12576-010-0130-y"
+        },
+        {
+          "key": "B91",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.freeradbiomed.2009.08.007"
+        },
+        {
+          "key": "B92",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.plefa.2003.12.006"
+        },
+        {
+          "key": "B93",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1054/plef.2001.0269"
+        },
+        {
+          "key": "B94",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/jappl.1971.31.2.203"
+        },
+        {
+          "key": "B95",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.5604/20831862.1029824"
+        },
+        {
+          "key": "B96",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1007/s00776-006-1083-0"
+        },
+        {
+          "key": "B97",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/nrrheum.2014.2"
+        },
+        {
+          "key": "B98",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1371/journal.pone.0077788"
+        },
+        {
+          "key": "B99",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1139/H08-019"
+        },
+        {
+          "key": "B100",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/ajpregu.00339.2001"
+        },
+        {
+          "key": "B101",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.jsams.2007.03.005"
+        },
+        {
+          "key": "B102",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1249/01.mss.0000169611.21671.2e"
+        },
+        {
+          "key": "B103",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1001/jama.1995.03520390039030"
+        },
+        {
+          "key": "B104",
+          "first-page": "127",
+          "volume": "64",
+          "author": "Lehmann JF",
+          "year": "1983",
+          "journal-title": "Arch Phys Med Rehabil"
+        },
+        {
+          "key": "B105",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.jfma.2012.02.007"
+        },
+        {
+          "key": "B106",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1136/annrheumdis-2012-201294"
+        },
+        {
+          "key": "B107",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1007/s00421-012-2312-1"
+        },
+        {
+          "key": "B108",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1556/APhysiol.99.2012.3.1"
+        },
+        {
+          "key": "B109",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.3389/fphys.2013.00249"
+        },
+        {
+          "key": "B110",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1556/APhysiol.99.2012.4.4"
+        },
+        {
+          "key": "B111",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1519/JSC.0b013e3181f0ac3a"
+        },
+        {
+          "key": "B112",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1007/s00421-012-2502-x"
+        },
+        {
+          "key": "B113",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1055/s-0029-1239499"
+        },
+        {
+          "key": "B114",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1007/s00421-011-2167-x"
+        },
+        {
+          "key": "B115",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1096/fj.10-178939"
+        },
+        {
+          "key": "B116",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1096/fj.10-171579"
+        },
+        {
+          "key": "B117",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/japplphysiol.00157.2007"
+        },
+        {
+          "key": "B118",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1113/jphysiol.2002.034520"
+        },
+        {
+          "key": "B119",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1111/apha.12042"
+        },
+        {
+          "key": "B120",
+          "author": "Mankowski RT",
+          "journal-title": "Med Sci Sports Exerc"
+        },
+        {
+          "key": "B121",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1161/01.CIR.88.3.1264"
+        },
+        {
+          "key": "B122",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/japplphysiol.01299.2013"
+        },
+        {
+          "key": "B123",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/ajpregu.00128.2013"
+        },
+        {
+          "key": "B124",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/ajpcell.00038.2012"
+        },
+        {
+          "key": "B125",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/ajpcell.00549.2009"
+        },
+        {
+          "key": "B126",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/jn/132.6.1616S"
+        },
+        {
+          "key": "B127",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.arr.2007.08.007"
+        },
+        {
+          "key": "B128",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.cmet.2008.11.008"
+        },
+        {
+          "key": "B129",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1002/nur.20019"
+        },
+        {
+          "key": "B130",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/japplphysiol.00377.2009"
+        },
+        {
+          "key": "B131",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.2165/00007256-199927030-00002"
+        },
+        {
+          "key": "B132",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.2165/00007256-198603060-00002"
+        },
+        {
+          "key": "B133",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1123/jsr.19.4.380"
+        },
+        {
+          "key": "B134",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1097/00005768-199911000-00004"
+        },
+        {
+          "key": "B135",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/japplphysiol.01016.2007"
+        },
+        {
+          "key": "B136",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1007/s00421-013-2606-y"
+        },
+        {
+          "key": "B137",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/japplphysiol.00707.2009"
+        },
+        {
+          "key": "B138",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1111/j.1600-0838.2010.01170.x"
+        },
+        {
+          "key": "B139",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/S0090-6980(02)00029-1"
+        },
+        {
+          "key": "B140",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/japplphysiol.00003.2009"
+        },
+        {
+          "key": "B141",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1161/01.CIR.74.5.1124"
+        },
+        {
+          "key": "B142",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/jappl.2000.88.1.359"
+        },
+        {
+          "key": "B143",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1113/jphysiol.2003.051912"
+        },
+        {
+          "key": "B144",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1113/jphysiol.2014.271528"
+        },
+        {
+          "key": "B145",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1113/jphysiol.2012.237008"
+        },
+        {
+          "key": "B146",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.bbi.2006.02.001"
+        },
+        {
+          "key": "B147",
+          "first-page": "316",
+          "volume": "30",
+          "author": "Nieman DC",
+          "year": "1990",
+          "journal-title": "J Sports Med Phys Fitness"
+        },
+        {
+          "key": "B148",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1002/phy2.71"
+        },
+        {
+          "key": "B149",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1007/s00421-006-0331-5"
+        },
+        {
+          "key": "B150",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1097/00005768-200109000-00011"
+        },
+        {
+          "key": "B151",
+          "first-page": "132",
+          "volume": "39",
+          "author": "Nosaka K",
+          "year": "2004",
+          "journal-title": "J Athl Train"
+        },
+        {
+          "key": "B152",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/ajpregu.90874.2008"
+        },
+        {
+          "key": "B153",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.jtherbio.2004.08.069"
+        },
+        {
+          "key": "B154",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/japplphysiol.91651.2008"
+        },
+        {
+          "key": "B155",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1096/fj.02-0951com"
+        },
+        {
+          "key": "B155a",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1113/jphysiol.2010.195982"
+        },
+        {
+          "key": "B155b",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1113/jphysiol.2013.251629"
+        },
+        {
+          "key": "B156",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1097/00005373-198409000-00006"
+        },
+        {
+          "key": "B157",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1113/jphysiol.2013.267419"
+        },
+        {
+          "key": "B158",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1111/j.1600-0838.2009.00947.x"
+        },
+        {
+          "key": "B159",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1113/jphysiol.2014.279950"
+        },
+        {
+          "key": "B160",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1096/fj.06-7690com"
+        },
+        {
+          "key": "B161",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1113/jphysiol.2010.199448"
+        },
+        {
+          "key": "B162",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.2165/11594400-000000000-00000"
+        },
+        {
+          "key": "B163",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1111/j.1748-1716.2011.02344.x"
+        },
+        {
+          "key": "B164",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.apmr.2011.03.009"
+        },
+        {
+          "key": "B165",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1249/MSS.0b013e3181f27375"
+        },
+        {
+          "key": "B166",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/japplphysiol.91090.2008"
+        },
+        {
+          "key": "B167",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1055/s-2007-971100"
+        },
+        {
+          "key": "B168",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1113/jphysiol.2004.073965"
+        },
+        {
+          "key": "B169",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/ajpendo.00129.2007"
+        },
+        {
+          "key": "B170",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1097/MCO.0b013e328352b4c2"
+        },
+        {
+          "key": "B171",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.freeradbiomed.2010.12.009"
+        },
+        {
+          "key": "B172",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1007/s00421-012-2504-8"
+        },
+        {
+          "key": "B173",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1210/er.2002-0012"
+        },
+        {
+          "key": "B174",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.3109/10715762.2010.517252"
+        },
+        {
+          "key": "B175",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1007/s10522-004-7386-7"
+        },
+        {
+          "key": "B176",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1113/jphysiol.2009.178319"
+        },
+        {
+          "key": "B177",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1073/pnas.0903485106"
+        },
+        {
+          "key": "B178",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1123/ijspp.6.1.58"
+        },
+        {
+          "key": "B179",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1249/01.mss.0000493923.19651.1b"
+        },
+        {
+          "key": "B180",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/jn/134.11.3194S"
+        },
+        {
+          "key": "B181",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/ajpheart.1992.262.5.H1538"
+        },
+        {
+          "key": "B182",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.freeradbiomed.2007.07.019"
+        },
+        {
+          "key": "B183",
+          "first-page": "176",
+          "volume": "7",
+          "author": "Saga N",
+          "year": "2008",
+          "journal-title": "J Sports Sci Med"
+        },
+        {
+          "key": "B184",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/267281a0"
+        },
+        {
+          "key": "B185",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1113/jphysiol.2006.110601"
+        },
+        {
+          "key": "B186",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.2106/00004623-198870100-00010"
+        },
+        {
+          "key": "B187",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.3806/ijktr.1.1"
+        },
+        {
+          "key": "B188",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1177/0363546506294569"
+        },
+        {
+          "key": "B189",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1097/01.ta.0000174922.08781.2f"
+        },
+        {
+          "key": "B190",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1007/BF03262309"
+        },
+        {
+          "key": "B191",
+          "first-page": "1",
+          "volume": "65",
+          "author": "Sekins KM",
+          "year": "1984",
+          "journal-title": "Arch Phys Med Rehabil"
+        },
+        {
+          "key": "B192",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/ajpregu.00497.2004"
+        },
+        {
+          "key": "B193",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/japplphysiol.00722.2006"
+        },
+        {
+          "key": "B194",
+          "first-page": "3",
+          "volume": "29",
+          "author": "Selye H",
+          "year": "1949",
+          "journal-title": "Res Publ Assoc Res Nerv Ment Dis"
+        },
+        {
+          "key": "B195",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1096/fj.08-110163"
+        },
+        {
+          "key": "B196",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1371/journal.pone.0062687"
+        },
+        {
+          "key": "B197",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.cmet.2007.11.011"
+        },
+        {
+          "key": "B198",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/japplphysiol.01331.2005"
+        },
+        {
+          "key": "B199",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.2170/physiolsci.RP004808"
+        },
+        {
+          "key": "B200",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1007/s004210050319"
+        },
+        {
+          "key": "B201",
+          "doi-asserted-by": "crossref",
+          "first-page": "969",
+          "DOI": "10.1016/j.bbamcr.2006.06.010",
+          "volume": "1763",
+          "author": "Silveira LR",
+          "year": "2006",
+          "journal-title": "Biochim Biophys Acta"
+        },
+        {
+          "key": "B202",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1111/j.1749-6632.1994.tb52723.x"
+        },
+        {
+          "key": "B203",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.freeradbiomed.2010.06.025"
+        },
+        {
+          "key": "B204",
+          "first-page": "517",
+          "volume": "33",
+          "author": "Southam CM",
+          "year": "1943",
+          "journal-title": "Phytopathology"
+        },
+        {
+          "key": "B205",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1007/s40279-014-0154-1"
+        },
+        {
+          "key": "B206",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/japplphysiol.90884.2008"
+        },
+        {
+          "key": "B207",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/ajpcell.1989.257.2.C261"
+        },
+        {
+          "key": "B208",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1249/MSS.0b013e318203afa3"
+        },
+        {
+          "key": "B209",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/japplphysiol.00504.2009"
+        },
+        {
+          "key": "B210",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/japplphysiol.90368.2008"
+        },
+        {
+          "key": "B211",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1007/s00421-012-2377-x"
+        },
+        {
+          "key": "B212",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/ajpregu.00465.2005"
+        },
+        {
+          "key": "B213",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1111/j.1600-0838.1996.tb00090.x"
+        },
+        {
+          "key": "B214",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/japplphysiol.01187.2010"
+        },
+        {
+          "key": "B215",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/jappl.2000.88.1.61"
+        },
+        {
+          "key": "B216",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.acthis.2013.08.010"
+        },
+        {
+          "key": "B217",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/ajpregu.00525.2013"
+        },
+        {
+          "key": "B218",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1097/JSM.0b013e31820f8c2f"
+        },
+        {
+          "key": "B219",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1002/mus.10453"
+        },
+        {
+          "key": "B220",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.3945/ajcn.110.009266"
+        },
+        {
+          "key": "B221",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1113/jphysiol.2006.118265"
+        },
+        {
+          "key": "B222",
+          "first-page": "53",
+          "volume": "17",
+          "author": "Tokmakidis SP",
+          "year": "2003",
+          "journal-title": "J Strength Cond Res"
+        },
+        {
+          "key": "B223",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1007/s12192-012-0343-5"
+        },
+        {
+          "key": "B224",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/ajpregu.00611.2010"
+        },
+        {
+          "key": "B225",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.plefa.2006.01.001"
+        },
+        {
+          "key": "B226",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/ajpregu.00245.2012"
+        },
+        {
+          "key": "B227",
+          "first-page": "5067",
+          "volume": "86",
+          "author": "Trappe TA",
+          "year": "2001",
+          "journal-title": "J Clin Endocrinol Metab"
+        },
+        {
+          "key": "B228",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/japplphysiol.00061.2013"
+        },
+        {
+          "key": "B229",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/ajpendo.00352.2001"
+        },
+        {
+          "key": "B230",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1055/s-2007-989267"
+        },
+        {
+          "key": "B231",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1007/s00421-007-0605-6"
+        },
+        {
+          "key": "B232",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/newbio231232a0"
+        },
+        {
+          "key": "B233",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.14814/phy2.12172"
+        },
+        {
+          "key": "B234",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.3109/10715762.2014.937341"
+        },
+        {
+          "key": "B235",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1139/H08-102"
+        },
+        {
+          "key": "B236",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.2165/00007256-200535120-00004"
+        },
+        {
+          "key": "B237",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/japplphysiol.00127.2010"
+        },
+        {
+          "key": "B238",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/ajpendo.00568.2012"
+        },
+        {
+          "key": "B239",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1007/s00421-013-2733-5"
+        },
+        {
+          "key": "B240",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1111/j.1600-0838.2008.00788.x"
+        },
+        {
+          "key": "B241",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1007/s00421-011-2172-0"
+        },
+        {
+          "key": "B242",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/ajpendo.00436.2002"
+        },
+        {
+          "key": "B243",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1074/jbc.M606116200"
+        },
+        {
+          "key": "B244",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/S0092-8674(00)80611-X"
+        },
+        {
+          "key": "B245",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1136/bjsm.10.1.19"
+        },
+        {
+          "key": "B246",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1007/s00421-005-0095-3"
+        },
+        {
+          "key": "B247",
+          "first-page": "P145",
+          "volume": "9",
+          "author": "Yamashita-Goto K",
+          "year": "2002",
+          "journal-title": "J Gravit Physiol"
+        },
+        {
+          "key": "B248",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/cvr/27.2.158"
+        },
+        {
+          "key": "B249",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1113/expphysiol.2009.049353"
+        },
+        {
+          "key": "B250",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/japplphysiol.90882.2008"
+        },
+        {
+          "key": "B251",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1249/MSS.0b013e3181cd76be"
+        },
+        {
+          "key": "B252",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/japplphysiol.01027.2010"
+        },
+        {
+          "key": "B253",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/ajpendo.00207.2010"
+        },
+        {
+          "key": "B254",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/ajpcell.00110.2007"
+        }
+      ],
+      "container-title": [
+        "Journal of Applied Physiology"
+      ],
+      "original-title": [],
+      "language": "en",
+      "link": [
+        {
+          "URL": "https://www.physiology.org/doi/pdf/10.1152/japplphysiol.01055.2014",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "deposited": {
+        "date-parts": [
+          [
+            2019,
+            9,
+            8
+          ]
+        ],
+        "date-time": "2019-09-08T19:43:59Z",
+        "timestamp": 1567971839000
+      },
+      "score": 1,
+      "resource": {
+        "primary": {
+          "URL": "https://www.physiology.org/doi/10.1152/japplphysiol.01055.2014"
+        }
+      },
+      "subtitle": [],
+      "short-title": [],
+      "issued": {
+        "date-parts": [
+          [
+            2015,
+            8,
+            1
+          ]
+        ]
+      },
+      "references-count": 255,
+      "journal-issue": {
+        "issue": "3",
+        "published-print": {
+          "date-parts": [
+            [
+              2015,
+              8,
+              1
+            ]
+          ]
+        }
+      },
+      "alternative-id": [
+        "10.1152/japplphysiol.01055.2014"
+      ],
+      "URL": "https://doi.org/10.1152/japplphysiol.01055.2014",
+      "relation": {},
+      "ISSN": [
+        "8750-7587",
+        "1522-1601"
+      ],
+      "issn-type": [
+        {
+          "value": "8750-7587",
+          "type": "print"
+        },
+        {
+          "value": "1522-1601",
+          "type": "electronic"
+        }
+      ],
+      "subject": [],
+      "published": {
+        "date-parts": [
+          [
+            2015,
+            8,
+            1
+          ]
+        ]
+      }
+    }
+  },
+  "picking": {
+    "worker": "gpt-6.2 (self-reported by the worker in the picking chat after the run; the ChatGPT screen does not show a model name), ChatGPT",
+    "run": "r1",
+    "date": "2026-12-11",
+    "settings": "new chat in Chat mode; no project; memory off; no custom instructions; reasoning shown as High; no prompt text",
+    "settings_basis": "memory off, writing-style reference off and empty custom instructions seen on the account settings screens (10:50–10:51 KST), before the start screen; new chat, two attachments, no prompt text and reasoning at High, with no model name, seen on the picking start screen (10:51 KST); the model name was asked after the run in the same chat, before the translation request, and is the worker's own answer (OpenAI GPT-6.2); screenshots were shown to the report author in the session and are not kept",
+    "scope": "whole PDF; the worker reported opening pages 172–189, none skipped, and assigning a sentence that runs across a page break to the page where it starts",
+    "run_time": "not seen on screen; start screen 10:51 KST, model name answered 10:57 KST",
+    "instruction": "PHILIA_Stage1_Lite_Instruction_EN_v0_3.md",
+    "instruction_sha256_16": "464825c20ecd23df",
+    "picks_file_sha256_16": "54bdc5c66b6fefe0",
+    "output_form": "the reply appeared in the chat as a JSON code block; the copy the researcher attached (sha256_16 8eb178bbe63427f0, LF line endings, no line-end backslashes, no &#x20;) holds the code block with its fence; the report author took the bytes inside the fence unchanged; the digest is of that file"
+  },
+  "verification": {
+    "tool": "philia_verify_v0_10",
+    "tool_sha256_16": "bf45b8b8c68a7e23",
+    "engine": "pdfplumber 0.11.10, with column-wise reading at the page middle and at column gutters found on each page",
+    "environments": 2,
+    "agreement": "234/234 identical (221 picks and 13 uncertain; verdict, hash, page, diff, flags)",
+    "summary_picks": {
+      "FOUND": 177,
+      "FOUND_OCR": 8,
+      "TRUNCATED": 0,
+      "PARTIAL": 36,
+      "NOT_FOUND": 0
+    },
+    "summary_uncertain": {
+      "FOUND": 11,
+      "FOUND_OCR": 0,
+      "TRUNCATED": 0,
+      "PARTIAL": 2,
+      "NOT_FOUND": 0
+    },
+    "remaining": "PARTIAL c12, c31, c36, c37, c38, c39, c58, c82, c92, c114, c123, c124, c125, c136, c140, c177, c185, c190 and c210 and uncertain u05 and u09: a Greek letter (α, β, κ), the sign × or a superscript + is a (cid:n) code in the text layer (diff). PARTIAL c76 (page 176 to 177): the same, and the sentence runs across a page break with the footer line, the download stamp and the running head between the parts. PARTIAL c10 (page 172 to 173) and c108 (177 to 178): the sentence runs across a page break, with the same lines between the parts (PDF page images 1, 5 and 6 checked); for c76 and c108 the worker's page is the page where the sentence starts, and the verifier computed the next page (page mismatch). PARTIAL c43, c62, c74, c90, c118, c128, c142, c154, c166, c179, c186 and c200: the footer line, the download stamp or the running head lie between the parts of the sentence at a column or page break (diff). PARTIAL c50 and c195: the caption and text of Table 1 (page 174) and of Table 3 (page 181) lie between the parts (diff). FOUND_OCR c07, c27, c30, c63, c106, c120 and c170: a hyphen printed in the source stands at a line end; c121: the subscript 2 of F2-isoprostane stands apart in the text layer. Format flag SPLIT_WORD c27, c30 and c120 is a hyphen printed in the source. The verifier was not changed in this round, and all selected items are published (researcher decision, 11:07 KST).",
+    "meaning": "verdict answers whether the sentence is in the PDF text layer; it does not answer whether spelling matches the printed page"
+  },
+  "fields": {
+    "kind": "pick = selected; uncertain = the worker was unsure the sentence meets the task",
+    "printed_page": "printed page as computed by code (page_offset 171)",
+    "text_masked": "first and last word of the sentence as transcribed by the worker; the rest is withheld",
+    "words": "number of words in the withheld sentence",
+    "hash": "sha256 (16) of the normalized sentence text as transcribed by the worker",
+    "page_claimed": "present only when the worker's page differs from the computed page",
+    "citations": "numbered references in the sentence, in parentheses, including ranges (listed one by one), numbers with a letter suffix (155a, 155b) and 'Ref. n', one entry per reference; ref is the number as printed. The printed reference list (pages 183–189; 254 numbered entries and 155a, 155b) carries no DOIs; the Crossref record has 255 entries, keys B1–B254 with B12 absent, and B155a and B155b. Printed number n is taken as key B<n> (researcher decision, 12:33 KST): by code, 149 of the 256 printed entries agree with entry B<n> (volume and first page, or the year, in the DOI; author, year, volume and first page for entries without DOI), none disagrees, and the other 106 (DOIs that carry neither) each lie between agreeing entries. doi is the DOI of that Crossref entry; it is absent where the entry has no DOI. Printed entry 12 (Bleakley et al. 2010, a guideline) has no Crossref entry, so its crossref_key is null; c180 cites it. B2 and B3 carry the same DOI, 10.3806/ijktr.1.6, whose volume 1 and first page 6 fit printed entry 2 (1: 6–12), not printed entry 3 (1: 7–14); it is recorded as registered; c58 cites 3 and c62 cites 2"
+  },
+  "items": [
+    {
+      "id": "c01",
+      "kind": "pick",
+      "printed_page": 172,
+      "pdf_page": 1,
+      "text_masked": "Hormesis … stress.",
+      "words": 29,
+      "hash": "8c716ebb22a86168",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c02",
+      "kind": "pick",
+      "printed_page": 172,
+      "pdf_page": 1,
+      "text_masked": "This … adaptations.",
+      "words": 18,
+      "hash": "3ffc9a986f0c6bd2",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c03",
+      "kind": "pick",
+      "printed_page": 172,
+      "pdf_page": 1,
+      "text_masked": "During … stress.",
+      "words": 19,
+      "hash": "5b676c69ec8b60a6",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c04",
+      "kind": "pick",
+      "printed_page": 172,
+      "pdf_page": 1,
+      "text_masked": "These … responses.",
+      "words": 19,
+      "hash": "c5c289680c29aacc",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c05",
+      "kind": "pick",
+      "printed_page": 172,
+      "pdf_page": 1,
+      "text_masked": "However, … exercise.",
+      "words": 21,
+      "hash": "daa310b2cc8c320e",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c06",
+      "kind": "pick",
+      "printed_page": 172,
+      "pdf_page": 1,
+      "text_masked": "Conversely, … exercise.",
+      "words": 16,
+      "hash": "0fd33d2fce66bb1c",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c07",
+      "kind": "pick",
+      "printed_page": 172,
+      "pdf_page": 1,
+      "text_masked": "There … adaptation.",
+      "words": 16,
+      "hash": "15c48c35a3e906e5",
+      "verdict": "FOUND_OCR",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c08",
+      "kind": "pick",
+      "printed_page": 172,
+      "pdf_page": 1,
+      "text_masked": "However, … treatments.",
+      "words": 19,
+      "hash": "c7f360e47041d8a9",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c09",
+      "kind": "pick",
+      "printed_page": 172,
+      "pdf_page": 1,
+      "text_masked": "Although … exercise.",
+      "words": 37,
+      "hash": "5c900d6e85b431ae",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c10",
+      "kind": "pick",
+      "printed_page": 172,
+      "pdf_page": 1,
+      "text_masked": "In … (22).",
+      "words": 32,
+      "hash": "401c70b83ce7c012",
+      "verdict": "PARTIAL",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "22",
+          "crossref_key": "B22",
+          "doi": "10.1016/j.taap.2007.02.015"
+        }
+      ]
+    },
+    {
+      "id": "c11",
+      "kind": "pick",
+      "printed_page": 173,
+      "pdf_page": 2,
+      "text_masked": "On … 147).",
+      "words": 36,
+      "hash": "796d20d13aca2089",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "5",
+          "crossref_key": "B5",
+          "doi": "10.1093/eurheartj/eht188"
+        },
+        {
+          "ref": "103",
+          "crossref_key": "B103",
+          "doi": "10.1001/jama.1995.03520390039030"
+        },
+        {
+          "ref": "147",
+          "crossref_key": "B147"
+        }
+      ]
+    },
+    {
+      "id": "c12",
+      "kind": "pick",
+      "printed_page": 173,
+      "pdf_page": 2,
+      "text_masked": "These … eicosanoids.",
+      "words": 22,
+      "hash": "ac7ebad213845d90",
+      "verdict": "PARTIAL",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c13",
+      "kind": "pick",
+      "printed_page": 173,
+      "pdf_page": 2,
+      "text_masked": "These … (40).",
+      "words": 34,
+      "hash": "d3eb1de8b5f11fc0",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "40",
+          "crossref_key": "B40",
+          "doi": "10.1016/j.cmet.2012.12.012"
+        }
+      ]
+    },
+    {
+      "id": "c14",
+      "kind": "pick",
+      "printed_page": 173,
+      "pdf_page": 2,
+      "text_masked": "Through … 197).",
+      "words": 29,
+      "hash": "8a2e2d4ae21ee27b",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "53",
+          "crossref_key": "B53",
+          "doi": "10.1113/jphysiol.2004.080564"
+        },
+        {
+          "ref": "124",
+          "crossref_key": "B124",
+          "doi": "10.1152/ajpcell.00038.2012"
+        },
+        {
+          "ref": "125",
+          "crossref_key": "B125",
+          "doi": "10.1152/ajpcell.00549.2009"
+        },
+        {
+          "ref": "169",
+          "crossref_key": "B169",
+          "doi": "10.1152/ajpendo.00129.2007"
+        },
+        {
+          "ref": "197",
+          "crossref_key": "B197",
+          "doi": "10.1016/j.cmet.2007.11.011"
+        }
+      ]
+    },
+    {
+      "id": "c15",
+      "kind": "pick",
+      "printed_page": 173,
+      "pdf_page": 2,
+      "text_masked": "Conversely, … 206).",
+      "words": 34,
+      "hash": "c01a3889fb232924",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "37",
+          "crossref_key": "B37",
+          "doi": "10.1002/mus.21526"
+        },
+        {
+          "ref": "56",
+          "crossref_key": "B56",
+          "doi": "10.1152/ajpendo.00502.2006"
+        },
+        {
+          "ref": "62",
+          "crossref_key": "B62",
+          "doi": "10.1152/japplphysiol.01026.2004"
+        },
+        {
+          "ref": "106",
+          "crossref_key": "B106",
+          "doi": "10.1136/annrheumdis-2012-201294"
+        },
+        {
+          "ref": "203",
+          "crossref_key": "B203",
+          "doi": "10.1016/j.freeradbiomed.2010.06.025"
+        },
+        {
+          "ref": "206",
+          "crossref_key": "B206",
+          "doi": "10.1152/japplphysiol.90884.2008"
+        }
+      ]
+    },
+    {
+      "id": "c16",
+      "kind": "pick",
+      "printed_page": 173,
+      "pdf_page": 2,
+      "text_masked": "This … muscle.",
+      "words": 24,
+      "hash": "60ee1bdd85970d84",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c17",
+      "kind": "pick",
+      "printed_page": 173,
+      "pdf_page": 2,
+      "text_masked": "Antioxidant … 228).",
+      "words": 28,
+      "hash": "08c9039d3c2fabde",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "120",
+          "crossref_key": "B120"
+        },
+        {
+          "ref": "228",
+          "crossref_key": "B228",
+          "doi": "10.1152/japplphysiol.00061.2013"
+        }
+      ]
+    },
+    {
+      "id": "c18",
+      "kind": "pick",
+      "printed_page": 173,
+      "pdf_page": 2,
+      "text_masked": "By … (229).",
+      "words": 20,
+      "hash": "cfa1d51b99f53e7a",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "177",
+          "crossref_key": "B177",
+          "doi": "10.1073/pnas.0903485106"
+        },
+        {
+          "ref": "229",
+          "crossref_key": "B229",
+          "doi": "10.1152/ajpendo.00352.2001"
+        }
+      ]
+    },
+    {
+      "id": "c19",
+      "kind": "pick",
+      "printed_page": 173,
+      "pdf_page": 2,
+      "text_masked": "The … populations.",
+      "words": 14,
+      "hash": "e7d92bf6e30417f9",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c20",
+      "kind": "pick",
+      "printed_page": 173,
+      "pdf_page": 2,
+      "text_masked": "Modulating … hormesis.",
+      "words": 22,
+      "hash": "ab5a02a874cdcb34",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c21",
+      "kind": "pick",
+      "printed_page": 173,
+      "pdf_page": 2,
+      "text_masked": "Glycogen … 205).",
+      "words": 26,
+      "hash": "fc49bb29681a81bf",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "11",
+          "crossref_key": "B11",
+          "doi": "10.1111/j.1748-1716.1967.tb03720.x"
+        },
+        {
+          "ref": "94",
+          "crossref_key": "B94",
+          "doi": "10.1152/jappl.1971.31.2.203"
+        },
+        {
+          "ref": "205",
+          "crossref_key": "B205",
+          "doi": "10.1007/s40279-014-0154-1"
+        }
+      ]
+    },
+    {
+      "id": "c22",
+      "kind": "pick",
+      "printed_page": 173,
+      "pdf_page": 2,
+      "text_masked": "There … content.",
+      "words": 22,
+      "hash": "66efc484172976a9",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c23",
+      "kind": "pick",
+      "printed_page": 173,
+      "pdf_page": 2,
+      "text_masked": "A … (32).",
+      "words": 24,
+      "hash": "8ebb629b37962e41",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "32",
+          "crossref_key": "B32",
+          "doi": "10.1093/ajcn/72.2.512S"
+        }
+      ]
+    },
+    {
+      "id": "c24",
+      "kind": "pick",
+      "printed_page": 173,
+      "pdf_page": 2,
+      "text_masked": "They … glycogen.",
+      "words": 34,
+      "hash": "08df361ea9b65ba4",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c25",
+      "kind": "pick",
+      "printed_page": 173,
+      "pdf_page": 2,
+      "text_masked": "The … 205).",
+      "words": 25,
+      "hash": "23496cd7f9b6693b",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "205",
+          "crossref_key": "B205",
+          "doi": "10.1007/s40279-014-0154-1"
+        }
+      ]
+    },
+    {
+      "id": "c26",
+      "kind": "pick",
+      "printed_page": 173,
+      "pdf_page": 2,
+      "text_masked": "Consequently, … content.",
+      "words": 27,
+      "hash": "69076a53ebfaf01e",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c27",
+      "kind": "pick",
+      "printed_page": 173,
+      "pdf_page": 2,
+      "text_masked": "The … conditions.",
+      "words": 25,
+      "hash": "f9f2ce749f3975cc",
+      "verdict": "FOUND_OCR",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c28",
+      "kind": "pick",
+      "printed_page": 173,
+      "pdf_page": 2,
+      "text_masked": "In … 67).",
+      "words": 36,
+      "hash": "83e5619808775196",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "66",
+          "crossref_key": "B66",
+          "doi": "10.1146/annurev-nutr-071812-161148"
+        },
+        {
+          "ref": "67",
+          "crossref_key": "B67",
+          "doi": "10.1038/nrm3311"
+        }
+      ]
+    },
+    {
+      "id": "c29",
+      "kind": "pick",
+      "printed_page": 174,
+      "pdf_page": 3,
+      "text_masked": "AMPK … (66).",
+      "words": 22,
+      "hash": "a5335ce06e1d0e10",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "66",
+          "crossref_key": "B66",
+          "doi": "10.1146/annurev-nutr-071812-161148"
+        }
+      ]
+    },
+    {
+      "id": "c30",
+      "kind": "pick",
+      "printed_page": 174,
+      "pdf_page": 3,
+      "text_masked": "The … 249).",
+      "words": 40,
+      "hash": "e8c27a71b49aa44c",
+      "verdict": "FOUND_OCR",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "242",
+          "crossref_key": "B242",
+          "doi": "10.1152/ajpendo.00436.2002"
+        },
+        {
+          "ref": "249",
+          "crossref_key": "B249",
+          "doi": "10.1113/expphysiol.2009.049353"
+        }
+      ]
+    },
+    {
+      "id": "c31",
+      "kind": "pick",
+      "printed_page": 174,
+      "pdf_page": 3,
+      "text_masked": "The … 172).",
+      "words": 37,
+      "hash": "f7bd0946395c66d7",
+      "verdict": "PARTIAL",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "9",
+          "crossref_key": "B9",
+          "doi": "10.1152/ajpregu.00498.2012"
+        },
+        {
+          "ref": "172",
+          "crossref_key": "B172",
+          "doi": "10.1007/s00421-012-2504-8"
+        }
+      ]
+    },
+    {
+      "id": "c32",
+      "kind": "pick",
+      "printed_page": 174,
+      "pdf_page": 3,
+      "text_masked": "Similarly, … 250).",
+      "words": 23,
+      "hash": "815503faeacdf70a",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "65",
+          "crossref_key": "B65",
+          "doi": "10.1152/japplphysiol.00163.2004"
+        },
+        {
+          "ref": "140",
+          "crossref_key": "B140",
+          "doi": "10.1152/japplphysiol.00003.2009"
+        },
+        {
+          "ref": "250",
+          "crossref_key": "B250",
+          "doi": "10.1152/japplphysiol.90882.2008"
+        }
+      ]
+    },
+    {
+      "id": "c33",
+      "kind": "pick",
+      "printed_page": 174,
+      "pdf_page": 3,
+      "text_masked": "Exercising … 250).",
+      "words": 31,
+      "hash": "1b3e2e48a61e16ca",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "75",
+          "crossref_key": "B75",
+          "doi": "10.1249/MSS.0b013e3181dd5070"
+        },
+        {
+          "ref": "242",
+          "crossref_key": "B242",
+          "doi": "10.1152/ajpendo.00436.2002"
+        },
+        {
+          "ref": "250",
+          "crossref_key": "B250",
+          "doi": "10.1152/japplphysiol.90882.2008"
+        }
+      ]
+    },
+    {
+      "id": "c34",
+      "kind": "pick",
+      "printed_page": 174,
+      "pdf_page": 3,
+      "text_masked": "Collectively, … training.",
+      "words": 25,
+      "hash": "34d47fd419a626b3",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c35",
+      "kind": "pick",
+      "printed_page": 174,
+      "pdf_page": 3,
+      "text_masked": "Low … exercise.",
+      "words": 18,
+      "hash": "a72f5fd7573ad0ba",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c36",
+      "kind": "pick",
+      "printed_page": 174,
+      "pdf_page": 3,
+      "text_masked": "Specifically, … 155b).",
+      "words": 25,
+      "hash": "812d82bfbb0cb37e",
+      "verdict": "PARTIAL",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "144",
+          "crossref_key": "B144",
+          "doi": "10.1113/jphysiol.2014.271528"
+        },
+        {
+          "ref": "155b",
+          "crossref_key": "B155b",
+          "doi": "10.1113/jphysiol.2013.251629"
+        }
+      ]
+    },
+    {
+      "id": "c37",
+      "kind": "pick",
+      "printed_page": 174,
+      "pdf_page": 3,
+      "text_masked": "In … 155a).",
+      "words": 24,
+      "hash": "0dc6fa9f8e2fa506",
+      "verdict": "PARTIAL",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "50",
+          "crossref_key": "B50",
+          "doi": "10.1249/MSS.0000000000000132"
+        },
+        {
+          "ref": "155a",
+          "crossref_key": "B155a",
+          "doi": "10.1113/jphysiol.2010.195982"
+        }
+      ]
+    },
+    {
+      "id": "c38",
+      "kind": "pick",
+      "printed_page": 174,
+      "pdf_page": 3,
+      "text_masked": "Importantly, … period.",
+      "words": 18,
+      "hash": "dd71014962f952e7",
+      "verdict": "PARTIAL",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c39",
+      "kind": "pick",
+      "printed_page": 174,
+      "pdf_page": 3,
+      "text_masked": "By … (50).",
+      "words": 16,
+      "hash": "5946fe96b66bbde8",
+      "verdict": "PARTIAL",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "50",
+          "crossref_key": "B50",
+          "doi": "10.1249/MSS.0000000000000132"
+        }
+      ]
+    },
+    {
+      "id": "c40",
+      "kind": "pick",
+      "printed_page": 174,
+      "pdf_page": 3,
+      "text_masked": "Together … 250).",
+      "words": 49,
+      "hash": "74ce254801f8a52b",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "75",
+          "crossref_key": "B75",
+          "doi": "10.1249/MSS.0b013e3181dd5070"
+        },
+        {
+          "ref": "140",
+          "crossref_key": "B140",
+          "doi": "10.1152/japplphysiol.00003.2009"
+        },
+        {
+          "ref": "250",
+          "crossref_key": "B250",
+          "doi": "10.1152/japplphysiol.90882.2008"
+        }
+      ]
+    },
+    {
+      "id": "c41",
+      "kind": "pick",
+      "printed_page": 174,
+      "pdf_page": 3,
+      "text_masked": "In … translation/elongation.",
+      "words": 19,
+      "hash": "bc30d39570fbe6d7",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c42",
+      "kind": "pick",
+      "printed_page": 174,
+      "pdf_page": 3,
+      "text_masked": "Camera … synthesis.",
+      "words": 25,
+      "hash": "8bdfd5ef651504a6",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "23",
+          "crossref_key": "B23",
+          "doi": "10.1152/japplphysiol.00395.2012"
+        }
+      ]
+    },
+    {
+      "id": "c43",
+      "kind": "pick",
+      "printed_page": 174,
+      "pdf_page": 3,
+      "text_masked": "However, … 72).",
+      "words": 24,
+      "hash": "e3adb46d4fc433f1",
+      "verdict": "PARTIAL",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "13",
+          "crossref_key": "B13",
+          "doi": "10.1111/j.1469-7793.1999.293af.x"
+        },
+        {
+          "ref": "72",
+          "crossref_key": "B72",
+          "doi": "10.1152/japplphysiol.00108.2009"
+        }
+      ]
+    },
+    {
+      "id": "c44",
+      "kind": "pick",
+      "printed_page": 174,
+      "pdf_page": 3,
+      "text_masked": "If … 1).",
+      "words": 39,
+      "hash": "3a72017ae04a8745",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c45",
+      "kind": "pick",
+      "printed_page": 174,
+      "pdf_page": 3,
+      "text_masked": "Perhaps … often.”",
+      "words": 16,
+      "hash": "db114ca30ef3fc9d",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c46",
+      "kind": "pick",
+      "printed_page": 174,
+      "pdf_page": 3,
+      "text_masked": "Although … (4).",
+      "words": 27,
+      "hash": "f79bf08c46b88dca",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "4",
+          "crossref_key": "B4",
+          "doi": "10.1152/japplphysiol.00973.2003"
+        }
+      ]
+    },
+    {
+      "id": "c47",
+      "kind": "pick",
+      "printed_page": 174,
+      "pdf_page": 3,
+      "text_masked": "Therefore, … fatigue.",
+      "words": 24,
+      "hash": "72530c709e6a61d8",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c48",
+      "kind": "pick",
+      "printed_page": 174,
+      "pdf_page": 3,
+      "text_masked": "The … ischemia).",
+      "words": 50,
+      "hash": "4a781938cf9c4794",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "200",
+          "crossref_key": "B200",
+          "doi": "10.1007/s004210050319"
+        }
+      ]
+    },
+    {
+      "id": "c49",
+      "kind": "pick",
+      "printed_page": 174,
+      "pdf_page": 3,
+      "text_masked": "The … pooling).",
+      "words": 24,
+      "hash": "ac2fd19ed4a1d6fe",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c50",
+      "kind": "pick",
+      "printed_page": 174,
+      "pdf_page": 3,
+      "text_masked": "This … (209–211).",
+      "words": 22,
+      "hash": "be5bf0699283b882",
+      "verdict": "PARTIAL",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "209",
+          "crossref_key": "B209",
+          "doi": "10.1152/japplphysiol.00504.2009"
+        },
+        {
+          "ref": "210",
+          "crossref_key": "B210",
+          "doi": "10.1152/japplphysiol.90368.2008"
+        },
+        {
+          "ref": "211",
+          "crossref_key": "B211",
+          "doi": "10.1007/s00421-012-2377-x"
+        }
+      ]
+    },
+    {
+      "id": "c51",
+      "kind": "pick",
+      "printed_page": 175,
+      "pdf_page": 4,
+      "text_masked": "Blood … training.",
+      "words": 20,
+      "hash": "5eebad211ccfbc09",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c52",
+      "kind": "pick",
+      "printed_page": 175,
+      "pdf_page": 4,
+      "text_masked": "Importantly, … 114).",
+      "words": 22,
+      "hash": "b06c6ce4473b9f78",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "108",
+          "crossref_key": "B108",
+          "doi": "10.1556/APhysiol.99.2012.3.1"
+        },
+        {
+          "ref": "114",
+          "crossref_key": "B114",
+          "doi": "10.1007/s00421-011-2167-x"
+        }
+      ]
+    },
+    {
+      "id": "c53",
+      "kind": "pick",
+      "printed_page": 175,
+      "pdf_page": 4,
+      "text_masked": "In … (110).",
+      "words": 34,
+      "hash": "7a61ac4225e51503",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "240",
+          "crossref_key": "B240",
+          "doi": "10.1111/j.1600-0838.2008.00788.x"
+        },
+        {
+          "ref": "215",
+          "crossref_key": "B215",
+          "doi": "10.1152/jappl.2000.88.1.61"
+        },
+        {
+          "ref": "240",
+          "crossref_key": "B240",
+          "doi": "10.1111/j.1600-0838.2008.00788.x"
+        },
+        {
+          "ref": "110",
+          "crossref_key": "B110",
+          "doi": "10.1556/APhysiol.99.2012.4.4"
+        }
+      ]
+    },
+    {
+      "id": "c54",
+      "kind": "pick",
+      "printed_page": 175,
+      "pdf_page": 4,
+      "text_masked": "Nevertheless, … 239).",
+      "words": 40,
+      "hash": "acc7403c7276a0e7",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "45",
+          "crossref_key": "B45",
+          "doi": "10.1152/japplphysiol.01266.2009"
+        },
+        {
+          "ref": "47",
+          "crossref_key": "B47",
+          "doi": "10.1152/japplphysiol.00195.2007"
+        },
+        {
+          "ref": "60",
+          "crossref_key": "B60",
+          "doi": "10.1152/ajpendo.00600.2013"
+        },
+        {
+          "ref": "239",
+          "crossref_key": "B239",
+          "doi": "10.1007/s00421-013-2733-5"
+        }
+      ]
+    },
+    {
+      "id": "c55",
+      "kind": "pick",
+      "printed_page": 175,
+      "pdf_page": 4,
+      "text_masked": "Furthermore, … (239).",
+      "words": 17,
+      "hash": "b78ca122edc1104f",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "239",
+          "crossref_key": "B239",
+          "doi": "10.1007/s00421-013-2733-5"
+        }
+      ]
+    },
+    {
+      "id": "c56",
+      "kind": "pick",
+      "printed_page": 175,
+      "pdf_page": 4,
+      "text_masked": "Satellite … (18).",
+      "words": 33,
+      "hash": "c7e3e02a669d57ef",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "18",
+          "crossref_key": "B18",
+          "doi": "10.1073/pnas.0913935107"
+        }
+      ]
+    },
+    {
+      "id": "c57",
+      "kind": "pick",
+      "printed_page": 175,
+      "pdf_page": 4,
+      "text_masked": "The … (145).",
+      "words": 30,
+      "hash": "4fece0b364cce554",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "145",
+          "crossref_key": "B145",
+          "doi": "10.1113/jphysiol.2012.237008"
+        }
+      ]
+    },
+    {
+      "id": "c58",
+      "kind": "pick",
+      "printed_page": 175,
+      "pdf_page": 4,
+      "text_masked": "Others … 3).",
+      "words": 20,
+      "hash": "93498f24d9284376",
+      "verdict": "PARTIAL",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "1",
+          "crossref_key": "B1",
+          "doi": "10.3806/ijktr.1.19"
+        },
+        {
+          "ref": "3",
+          "crossref_key": "B3",
+          "doi": "10.3806/ijktr.1.6"
+        }
+      ]
+    },
+    {
+      "id": "c59",
+      "kind": "pick",
+      "printed_page": 175,
+      "pdf_page": 4,
+      "text_masked": "High-frequency, … training.",
+      "words": 28,
+      "hash": "8ed133dd1180a53f",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c60",
+      "kind": "pick",
+      "printed_page": 175,
+      "pdf_page": 4,
+      "text_masked": "However, … passed.",
+      "words": 21,
+      "hash": "25054a8b7be936f8",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c61",
+      "kind": "pick",
+      "printed_page": 175,
+      "pdf_page": 4,
+      "text_masked": "There … (82).",
+      "words": 16,
+      "hash": "45a1ca1926c93ec9",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "82",
+          "crossref_key": "B82",
+          "doi": "10.1097/JSM.0b013e3181df8d10"
+        }
+      ]
+    },
+    {
+      "id": "c62",
+      "kind": "pick",
+      "printed_page": 175,
+      "pdf_page": 4,
+      "text_masked": "Performing … 241).",
+      "words": 33,
+      "hash": "c7ba4cafa0cda6c9",
+      "verdict": "PARTIAL",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "2",
+          "crossref_key": "B2",
+          "doi": "10.3806/ijktr.1.6"
+        },
+        {
+          "ref": "111",
+          "crossref_key": "B111",
+          "doi": "10.1519/JSC.0b013e3181f0ac3a"
+        },
+        {
+          "ref": "33",
+          "crossref_key": "B33",
+          "doi": "10.1111/apha.12305"
+        },
+        {
+          "ref": "82",
+          "crossref_key": "B82",
+          "doi": "10.1097/JSM.0b013e3181df8d10"
+        },
+        {
+          "ref": "241",
+          "crossref_key": "B241",
+          "doi": "10.1007/s00421-011-2172-0"
+        }
+      ]
+    },
+    {
+      "id": "c63",
+      "kind": "pick",
+      "printed_page": 175,
+      "pdf_page": 4,
+      "text_masked": "In … (33).",
+      "words": 20,
+      "hash": "bd45883471321d87",
+      "verdict": "FOUND_OCR",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "33",
+          "crossref_key": "B33",
+          "doi": "10.1111/apha.12305"
+        }
+      ]
+    },
+    {
+      "id": "c64",
+      "kind": "pick",
+      "printed_page": 175,
+      "pdf_page": 4,
+      "text_masked": "Accumulation … (43).",
+      "words": 36,
+      "hash": "8abdba156f3a2719",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "43",
+          "crossref_key": "B43",
+          "doi": "10.1111/j.1748-1716.2008.01875.x"
+        }
+      ]
+    },
+    {
+      "id": "c65",
+      "kind": "pick",
+      "printed_page": 175,
+      "pdf_page": 4,
+      "text_masked": "Importantly, … exercise.",
+      "words": 30,
+      "hash": "c4139f071fb6ac8f",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c66",
+      "kind": "pick",
+      "printed_page": 175,
+      "pdf_page": 4,
+      "text_masked": "An … isolation.",
+      "words": 32,
+      "hash": "118a736e0f0bc5f1",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c67",
+      "kind": "pick",
+      "printed_page": 175,
+      "pdf_page": 4,
+      "text_masked": "Acute … hypertrophy.",
+      "words": 15,
+      "hash": "34adce96b6632399",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c68",
+      "kind": "pick",
+      "printed_page": 175,
+      "pdf_page": 4,
+      "text_masked": "However, … training.",
+      "words": 32,
+      "hash": "4cc11eba755df281",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c69",
+      "kind": "pick",
+      "printed_page": 175,
+      "pdf_page": 4,
+      "text_masked": "Applying … hormesis.",
+      "words": 13,
+      "hash": "46f12cfec0fe2c06",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c70",
+      "kind": "pick",
+      "printed_page": 175,
+      "pdf_page": 4,
+      "text_masked": "The … (52).",
+      "words": 37,
+      "hash": "4db1ad55d762b8fa",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "191",
+          "crossref_key": "B191"
+        },
+        {
+          "ref": "245",
+          "crossref_key": "B245",
+          "doi": "10.1136/bjsm.10.1.19"
+        },
+        {
+          "ref": "52",
+          "crossref_key": "B52",
+          "doi": "10.1093/bmb/ldm020"
+        }
+      ]
+    },
+    {
+      "id": "c71",
+      "kind": "pick",
+      "printed_page": 176,
+      "pdf_page": 5,
+      "text_masked": "There … injury.",
+      "words": 12,
+      "hash": "e21074cbe686ed1c",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c72",
+      "kind": "pick",
+      "printed_page": 176,
+      "pdf_page": 5,
+      "text_masked": "Application … 247).",
+      "words": 21,
+      "hash": "16b21c2d96f5dded",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "55",
+          "crossref_key": "B55",
+          "doi": "10.1007/s00424-003-1177-x"
+        },
+        {
+          "ref": "247",
+          "crossref_key": "B247"
+        }
+      ]
+    },
+    {
+      "id": "c73",
+      "kind": "pick",
+      "printed_page": 176,
+      "pdf_page": 5,
+      "text_masked": "In … (96).",
+      "words": 22,
+      "hash": "fedf80e90c1d0c05",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "96",
+          "crossref_key": "B96",
+          "doi": "10.1007/s00776-006-1083-0"
+        }
+      ]
+    },
+    {
+      "id": "c74",
+      "kind": "pick",
+      "printed_page": 176,
+      "pdf_page": 5,
+      "text_masked": "This … (199).",
+      "words": 28,
+      "hash": "2ff382018040d14e",
+      "verdict": "PARTIAL",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "199",
+          "crossref_key": "B199",
+          "doi": "10.2170/physiolsci.RP004808"
+        },
+        {
+          "ref": "48",
+          "crossref_key": "B48",
+          "doi": "10.1097/00006534-199405000-00021"
+        },
+        {
+          "ref": "199",
+          "crossref_key": "B199",
+          "doi": "10.2170/physiolsci.RP004808"
+        }
+      ]
+    },
+    {
+      "id": "c75",
+      "kind": "pick",
+      "printed_page": 176,
+      "pdf_page": 5,
+      "text_masked": "Heat … rats.",
+      "words": 24,
+      "hash": "55148eee7af52d41",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "193",
+          "crossref_key": "B193",
+          "doi": "10.1152/japplphysiol.00722.2006"
+        },
+        {
+          "ref": "96",
+          "crossref_key": "B96",
+          "doi": "10.1007/s00776-006-1083-0"
+        },
+        {
+          "ref": "199",
+          "crossref_key": "B199",
+          "doi": "10.2170/physiolsci.RP004808"
+        },
+        {
+          "ref": "223",
+          "crossref_key": "B223",
+          "doi": "10.1007/s12192-012-0343-5"
+        }
+      ]
+    },
+    {
+      "id": "c76",
+      "kind": "pick",
+      "printed_page": 177,
+      "pdf_page": 6,
+      "text_masked": "In … (142).",
+      "words": 37,
+      "hash": "f0c45ce27a9f5a6c",
+      "verdict": "PARTIAL",
+      "page_match": false,
+      "page_claimed": 176,
+      "citations": [
+        {
+          "ref": "84",
+          "crossref_key": "B84",
+          "doi": "10.1111/j.1474-9726.2012.00843.x"
+        },
+        {
+          "ref": "192",
+          "crossref_key": "B192",
+          "doi": "10.1152/ajpregu.00497.2004"
+        },
+        {
+          "ref": "142",
+          "crossref_key": "B142",
+          "doi": "10.1152/jappl.2000.88.1.359"
+        }
+      ]
+    },
+    {
+      "id": "c77",
+      "kind": "pick",
+      "printed_page": 177,
+      "pdf_page": 6,
+      "text_masked": "Some … 183).",
+      "words": 29,
+      "hash": "20a20f8ddb4b2d8e",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "77",
+          "crossref_key": "B77",
+          "doi": "10.1002/mus.22029"
+        },
+        {
+          "ref": "149",
+          "crossref_key": "B149",
+          "doi": "10.1007/s00421-006-0331-5"
+        },
+        {
+          "ref": "183",
+          "crossref_key": "B183"
+        }
+      ]
+    },
+    {
+      "id": "c78",
+      "kind": "pick",
+      "printed_page": 177,
+      "pdf_page": 6,
+      "text_masked": "Heat … (90).",
+      "words": 24,
+      "hash": "c5d676eedce36890",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "90",
+          "crossref_key": "B90",
+          "doi": "10.1007/s12576-010-0130-y"
+        }
+      ]
+    },
+    {
+      "id": "c79",
+      "kind": "pick",
+      "printed_page": 177,
+      "pdf_page": 6,
+      "text_masked": "In … 151).",
+      "words": 29,
+      "hash": "a8cae0acf1f68e5e",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "86",
+          "crossref_key": "B86",
+          "doi": "10.1007/s00421-004-1153-y"
+        },
+        {
+          "ref": "151",
+          "crossref_key": "B151"
+        }
+      ]
+    },
+    {
+      "id": "c80",
+      "kind": "pick",
+      "printed_page": 177,
+      "pdf_page": 6,
+      "text_masked": "Various … 216).",
+      "words": 28,
+      "hash": "c086b741518fbfc8",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "68",
+          "crossref_key": "B68"
+        },
+        {
+          "ref": "71",
+          "crossref_key": "B71"
+        },
+        {
+          "ref": "96",
+          "crossref_key": "B96",
+          "doi": "10.1007/s00776-006-1083-0"
+        },
+        {
+          "ref": "154",
+          "crossref_key": "B154",
+          "doi": "10.1152/japplphysiol.91651.2008"
+        },
+        {
+          "ref": "216",
+          "crossref_key": "B216",
+          "doi": "10.1016/j.acthis.2013.08.010"
+        }
+      ]
+    },
+    {
+      "id": "c81",
+      "kind": "pick",
+      "printed_page": 177,
+      "pdf_page": 6,
+      "text_masked": "Consistent … 154).",
+      "words": 23,
+      "hash": "fdca8331ec39fec6",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "71",
+          "crossref_key": "B71"
+        },
+        {
+          "ref": "154",
+          "crossref_key": "B154",
+          "doi": "10.1152/japplphysiol.91651.2008"
+        }
+      ]
+    },
+    {
+      "id": "c82",
+      "kind": "pick",
+      "printed_page": 177,
+      "pdf_page": 6,
+      "text_masked": "Heat … 216).",
+      "words": 37,
+      "hash": "b691dc9df1c3f33e",
+      "verdict": "PARTIAL",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "216",
+          "crossref_key": "B216",
+          "doi": "10.1016/j.acthis.2013.08.010"
+        },
+        {
+          "ref": "216",
+          "crossref_key": "B216",
+          "doi": "10.1016/j.acthis.2013.08.010"
+        },
+        {
+          "ref": "68",
+          "crossref_key": "B68"
+        },
+        {
+          "ref": "154",
+          "crossref_key": "B154",
+          "doi": "10.1152/japplphysiol.91651.2008"
+        },
+        {
+          "ref": "96",
+          "crossref_key": "B96",
+          "doi": "10.1007/s00776-006-1083-0"
+        },
+        {
+          "ref": "154",
+          "crossref_key": "B154",
+          "doi": "10.1152/japplphysiol.91651.2008"
+        },
+        {
+          "ref": "216",
+          "crossref_key": "B216",
+          "doi": "10.1016/j.acthis.2013.08.010"
+        }
+      ]
+    },
+    {
+      "id": "c83",
+      "kind": "pick",
+      "printed_page": 177,
+      "pdf_page": 6,
+      "text_masked": "Conversely, … 216).",
+      "words": 22,
+      "hash": "272065c38882bc6f",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "25",
+          "crossref_key": "B25",
+          "doi": "10.1080/02640414.2010.481722"
+        },
+        {
+          "ref": "71",
+          "crossref_key": "B71"
+        },
+        {
+          "ref": "216",
+          "crossref_key": "B216",
+          "doi": "10.1016/j.acthis.2013.08.010"
+        }
+      ]
+    },
+    {
+      "id": "c84",
+      "kind": "pick",
+      "printed_page": 177,
+      "pdf_page": 6,
+      "text_masked": "One … (231).",
+      "words": 33,
+      "hash": "f642946e4b9a9d1b",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "231",
+          "crossref_key": "B231",
+          "doi": "10.1007/s00421-007-0605-6"
+        }
+      ]
+    },
+    {
+      "id": "c85",
+      "kind": "pick",
+      "printed_page": 177,
+      "pdf_page": 6,
+      "text_masked": "The … (230).",
+      "words": 25,
+      "hash": "c5c5c6b00b628ecc",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "230",
+          "crossref_key": "B230",
+          "doi": "10.1055/s-2007-989267"
+        }
+      ]
+    },
+    {
+      "id": "c86",
+      "kind": "pick",
+      "printed_page": 177,
+      "pdf_page": 6,
+      "text_masked": "In … (217).",
+      "words": 48,
+      "hash": "7af32df11d741f0e",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "217",
+          "crossref_key": "B217",
+          "doi": "10.1152/ajpregu.00525.2013"
+        }
+      ]
+    },
+    {
+      "id": "c87",
+      "kind": "pick",
+      "printed_page": 177,
+      "pdf_page": 6,
+      "text_masked": "The … below.",
+      "words": 34,
+      "hash": "a262544f545d3ed9",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c88",
+      "kind": "pick",
+      "printed_page": 177,
+      "pdf_page": 6,
+      "text_masked": "HSF-1 … 118).",
+      "words": 21,
+      "hash": "f1e3c4349a6fd1b9",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "16",
+          "crossref_key": "B16",
+          "doi": "10.1096/fj.05-4935fje"
+        },
+        {
+          "ref": "87",
+          "crossref_key": "B87",
+          "doi": "10.1379/CSC-124R.1"
+        },
+        {
+          "ref": "88",
+          "crossref_key": "B88",
+          "doi": "10.1248/bpb.34.575"
+        },
+        {
+          "ref": "89",
+          "crossref_key": "B89",
+          "doi": "10.1152/ajpcell.00503.2001"
+        },
+        {
+          "ref": "118",
+          "crossref_key": "B118",
+          "doi": "10.1113/jphysiol.2002.034520"
+        }
+      ]
+    },
+    {
+      "id": "c89",
+      "kind": "pick",
+      "printed_page": 177,
+      "pdf_page": 6,
+      "text_masked": "HSPs … 195).",
+      "words": 47,
+      "hash": "3fdb28745266376f",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "61",
+          "crossref_key": "B61",
+          "doi": "10.1016/j.abb.2013.06.006"
+        },
+        {
+          "ref": "38",
+          "crossref_key": "B38",
+          "doi": "10.1096/fj.08-124602"
+        },
+        {
+          "ref": "49",
+          "crossref_key": "B49",
+          "doi": "10.1038/nature10980"
+        },
+        {
+          "ref": "105",
+          "crossref_key": "B105",
+          "doi": "10.1016/j.jfma.2012.02.007"
+        },
+        {
+          "ref": "195",
+          "crossref_key": "B195",
+          "doi": "10.1096/fj.08-110163"
+        }
+      ]
+    },
+    {
+      "id": "c90",
+      "kind": "pick",
+      "printed_page": 177,
+      "pdf_page": 6,
+      "text_masked": "Importantly, … 196).",
+      "words": 24,
+      "hash": "f3d5feef22e6ff91",
+      "verdict": "PARTIAL",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "98",
+          "crossref_key": "B98",
+          "doi": "10.1371/journal.pone.0077788"
+        },
+        {
+          "ref": "148",
+          "crossref_key": "B148",
+          "doi": "10.1002/phy2.71"
+        },
+        {
+          "ref": "196",
+          "crossref_key": "B196",
+          "doi": "10.1371/journal.pone.0062687"
+        }
+      ]
+    },
+    {
+      "id": "c91",
+      "kind": "pick",
+      "printed_page": 177,
+      "pdf_page": 6,
+      "text_masked": "Heat … (166).",
+      "words": 20,
+      "hash": "4ff998473c066947",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "166",
+          "crossref_key": "B166",
+          "doi": "10.1152/japplphysiol.91090.2008"
+        }
+      ]
+    },
+    {
+      "id": "c92",
+      "kind": "pick",
+      "printed_page": 177,
+      "pdf_page": 6,
+      "text_masked": "Acute … exercise/injury.",
+      "words": 22,
+      "hash": "b4c2b6bfddb9e9dd",
+      "verdict": "PARTIAL",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c93",
+      "kind": "pick",
+      "printed_page": 177,
+      "pdf_page": 6,
+      "text_masked": "Over … adaptations.",
+      "words": 10,
+      "hash": "38b824d036fc8179",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c94",
+      "kind": "pick",
+      "printed_page": 177,
+      "pdf_page": 6,
+      "text_masked": "Although … humans.",
+      "words": 35,
+      "hash": "4541e8c4147754bb",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c95",
+      "kind": "pick",
+      "printed_page": 177,
+      "pdf_page": 6,
+      "text_masked": "A … exercise.",
+      "words": 15,
+      "hash": "eda373e45433e3fd",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c96",
+      "kind": "pick",
+      "printed_page": 177,
+      "pdf_page": 6,
+      "text_masked": "This … (150).",
+      "words": 18,
+      "hash": "cad7a06ac1010fec",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "150",
+          "crossref_key": "B150",
+          "doi": "10.1097/00005768-200109000-00011"
+        }
+      ]
+    },
+    {
+      "id": "c97",
+      "kind": "pick",
+      "printed_page": 177,
+      "pdf_page": 6,
+      "text_masked": "The … (73).",
+      "words": 27,
+      "hash": "7f06fc5c76368c8e",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "73",
+          "crossref_key": "B73",
+          "doi": "10.1007/s00421-007-0489-5"
+        }
+      ]
+    },
+    {
+      "id": "c98",
+      "kind": "pick",
+      "printed_page": 177,
+      "pdf_page": 6,
+      "text_masked": "Herein, … preloading.”",
+      "words": 14,
+      "hash": "6f6c29dc4fce5668",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c99",
+      "kind": "pick",
+      "printed_page": 177,
+      "pdf_page": 6,
+      "text_masked": "Although … adaptations.",
+      "words": 25,
+      "hash": "f8ec81a9d95bea25",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c100",
+      "kind": "pick",
+      "printed_page": 177,
+      "pdf_page": 6,
+      "text_masked": "The … (101).",
+      "words": 49,
+      "hash": "98420869425af279",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "101",
+          "crossref_key": "B101",
+          "doi": "10.1016/j.jsams.2007.03.005"
+        }
+      ]
+    },
+    {
+      "id": "c101",
+      "kind": "pick",
+      "printed_page": 177,
+      "pdf_page": 6,
+      "text_masked": "These … (26).",
+      "words": 15,
+      "hash": "416710f3df1d9b00",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "26",
+          "crossref_key": "B26",
+          "doi": "10.1007/s00421-011-1999-8"
+        }
+      ]
+    },
+    {
+      "id": "c102",
+      "kind": "pick",
+      "printed_page": 177,
+      "pdf_page": 6,
+      "text_masked": "The … contraction.",
+      "words": 15,
+      "hash": "3814b552c41e2b6c",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c103",
+      "kind": "pick",
+      "printed_page": 177,
+      "pdf_page": 6,
+      "text_masked": "Preloading … (27).",
+      "words": 40,
+      "hash": "93bdb9b234d0f00c",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "27",
+          "crossref_key": "B27",
+          "doi": "10.1139/h2012-035"
+        }
+      ]
+    },
+    {
+      "id": "c104",
+      "kind": "pick",
+      "printed_page": 177,
+      "pdf_page": 6,
+      "text_masked": "As … (27).",
+      "words": 22,
+      "hash": "24bffeda7581d88c",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "27",
+          "crossref_key": "B27",
+          "doi": "10.1139/h2012-035"
+        }
+      ]
+    },
+    {
+      "id": "c105",
+      "kind": "pick",
+      "printed_page": 177,
+      "pdf_page": 6,
+      "text_masked": "The … (28).",
+      "words": 19,
+      "hash": "153396dbfb639cc9",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "28",
+          "crossref_key": "B28",
+          "doi": "10.1007/s00421-012-2581-8"
+        }
+      ]
+    },
+    {
+      "id": "c106",
+      "kind": "pick",
+      "printed_page": 177,
+      "pdf_page": 6,
+      "text_masked": "Compared … (30).",
+      "words": 26,
+      "hash": "681f64f9e2994b7e",
+      "verdict": "FOUND_OCR",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "30",
+          "crossref_key": "B30",
+          "doi": "10.1249/MSS.0b013e31825f69f3"
+        }
+      ]
+    },
+    {
+      "id": "c107",
+      "kind": "pick",
+      "printed_page": 177,
+      "pdf_page": 6,
+      "text_masked": "However, … (30).",
+      "words": 18,
+      "hash": "ab941cd25723c0c3",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "30",
+          "crossref_key": "B30",
+          "doi": "10.1249/MSS.0b013e31825f69f3"
+        }
+      ]
+    },
+    {
+      "id": "c108",
+      "kind": "pick",
+      "printed_page": 178,
+      "pdf_page": 7,
+      "text_masked": "Four … (29).",
+      "words": 33,
+      "hash": "31ecfdd407208894",
+      "verdict": "PARTIAL",
+      "page_match": false,
+      "page_claimed": 177,
+      "citations": [
+        {
+          "ref": "29",
+          "crossref_key": "B29",
+          "doi": "10.1249/MSS.0b013e3181c0a818"
+        }
+      ]
+    },
+    {
+      "id": "c109",
+      "kind": "pick",
+      "printed_page": 178,
+      "pdf_page": 7,
+      "text_masked": "This … exercise.",
+      "words": 25,
+      "hash": "578cbae0675e5885",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c110",
+      "kind": "pick",
+      "printed_page": 178,
+      "pdf_page": 7,
+      "text_masked": "Integration … damage.",
+      "words": 39,
+      "hash": "48adb6b60f6a9cf8",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c111",
+      "kind": "pick",
+      "printed_page": 178,
+      "pdf_page": 7,
+      "text_masked": "Adaptation … (131).",
+      "words": 33,
+      "hash": "2db6d4019f26b4aa",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "131",
+          "crossref_key": "B131",
+          "doi": "10.2165/00007256-199927030-00002"
+        }
+      ]
+    },
+    {
+      "id": "c112",
+      "kind": "pick",
+      "printed_page": 178,
+      "pdf_page": 7,
+      "text_masked": "Light-intensity … 101).",
+      "words": 23,
+      "hash": "d875ec057df66e86",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "27",
+          "crossref_key": "B27",
+          "doi": "10.1139/h2012-035"
+        },
+        {
+          "ref": "101",
+          "crossref_key": "B101",
+          "doi": "10.1016/j.jsams.2007.03.005"
+        }
+      ]
+    },
+    {
+      "id": "c113",
+      "kind": "pick",
+      "printed_page": 178,
+      "pdf_page": 7,
+      "text_masked": "Without … mechanisms.",
+      "words": 16,
+      "hash": "1010fbcc05b6f851",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c114",
+      "kind": "pick",
+      "printed_page": 178,
+      "pdf_page": 7,
+      "text_masked": "Such … activity.",
+      "words": 28,
+      "hash": "70f228a602b355dc",
+      "verdict": "PARTIAL",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c115",
+      "kind": "pick",
+      "printed_page": 178,
+      "pdf_page": 7,
+      "text_masked": "However, … stimulation.",
+      "words": 22,
+      "hash": "78def77d77f0e8c7",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c116",
+      "kind": "pick",
+      "printed_page": 178,
+      "pdf_page": 7,
+      "text_masked": "Consistent … routines.",
+      "words": 30,
+      "hash": "2b4002ce585b2f32",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c117",
+      "kind": "pick",
+      "printed_page": 178,
+      "pdf_page": 7,
+      "text_masked": "For … (171).",
+      "words": 37,
+      "hash": "e6445cd6179e74e4",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "171",
+          "crossref_key": "B171",
+          "doi": "10.1016/j.freeradbiomed.2010.12.009"
+        }
+      ]
+    },
+    {
+      "id": "c118",
+      "kind": "pick",
+      "printed_page": 178,
+      "pdf_page": 7,
+      "text_masked": "Davies … muscle.",
+      "words": 24,
+      "hash": "19f4a53dc35f693d",
+      "verdict": "PARTIAL",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "34",
+          "crossref_key": "B34",
+          "doi": "10.1016/S0006-291X(82)80124-1"
+        }
+      ]
+    },
+    {
+      "id": "c119",
+      "kind": "pick",
+      "printed_page": 178,
+      "pdf_page": 7,
+      "text_masked": "Other … 235).",
+      "words": 21,
+      "hash": "105d87e6cd50bb39",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "10",
+          "crossref_key": "B10",
+          "doi": "10.1152/jappl.1999.87.1.465"
+        },
+        {
+          "ref": "91",
+          "crossref_key": "B91",
+          "doi": "10.1016/j.freeradbiomed.2009.08.007"
+        },
+        {
+          "ref": "235",
+          "crossref_key": "B235",
+          "doi": "10.1139/H08-102"
+        }
+      ]
+    },
+    {
+      "id": "c120",
+      "kind": "pick",
+      "printed_page": 178,
+      "pdf_page": 7,
+      "text_masked": "Nevertheless, … 254).",
+      "words": 32,
+      "hash": "78717a9b25c42ad9",
+      "verdict": "FOUND_OCR",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "237",
+          "crossref_key": "B237",
+          "doi": "10.1152/japplphysiol.00127.2010"
+        },
+        {
+          "ref": "238",
+          "crossref_key": "B238",
+          "doi": "10.1152/ajpendo.00568.2012"
+        },
+        {
+          "ref": "254",
+          "crossref_key": "B254",
+          "doi": "10.1152/ajpcell.00110.2007"
+        }
+      ]
+    },
+    {
+      "id": "c121",
+      "kind": "pick",
+      "printed_page": 178,
+      "pdf_page": 7,
+      "text_masked": "Moderate-intensity … (92).",
+      "words": 22,
+      "hash": "2347467b4596ae52",
+      "verdict": "FOUND_OCR",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "92",
+          "crossref_key": "B92",
+          "doi": "10.1016/j.plefa.2003.12.006"
+        }
+      ]
+    },
+    {
+      "id": "c122",
+      "kind": "pick",
+      "printed_page": 178,
+      "pdf_page": 7,
+      "text_masked": "Bailey … accumulation.",
+      "words": 26,
+      "hash": "5931e8d0d4070476",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "7",
+          "crossref_key": "B7",
+          "doi": "10.1080/10715760601028867"
+        }
+      ]
+    },
+    {
+      "id": "c123",
+      "kind": "pick",
+      "printed_page": 178,
+      "pdf_page": 7,
+      "text_masked": "Redox-sensitive … 238).",
+      "words": 29,
+      "hash": "119e65ffec8a2621",
+      "verdict": "PARTIAL",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "53",
+          "crossref_key": "B53",
+          "doi": "10.1113/jphysiol.2004.080564"
+        },
+        {
+          "ref": "79",
+          "crossref_key": "B79",
+          "doi": "10.1152/ajpcell.00267.2007"
+        },
+        {
+          "ref": "185",
+          "crossref_key": "B185",
+          "doi": "10.1113/jphysiol.2006.110601"
+        },
+        {
+          "ref": "238",
+          "crossref_key": "B238",
+          "doi": "10.1152/ajpendo.00568.2012"
+        }
+      ]
+    },
+    {
+      "id": "c124",
+      "kind": "pick",
+      "printed_page": 178,
+      "pdf_page": 7,
+      "text_masked": "These … 244).",
+      "words": 31,
+      "hash": "7a1bde2800fbbd63",
+      "verdict": "PARTIAL",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "83",
+          "crossref_key": "B83",
+          "doi": "10.1073/pnas.0705070104"
+        },
+        {
+          "ref": "243",
+          "crossref_key": "B243",
+          "doi": "10.1074/jbc.M606116200"
+        },
+        {
+          "ref": "173",
+          "crossref_key": "B173",
+          "doi": "10.1210/er.2002-0012"
+        },
+        {
+          "ref": "244",
+          "crossref_key": "B244",
+          "doi": "10.1016/S0092-8674(00)80611-X"
+        }
+      ]
+    },
+    {
+      "id": "c125",
+      "kind": "pick",
+      "printed_page": 178,
+      "pdf_page": 7,
+      "text_masked": "Importantly, … (201).",
+      "words": 17,
+      "hash": "7de86da35bb4c388",
+      "verdict": "PARTIAL",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "201",
+          "crossref_key": "B201",
+          "doi": "10.1016/j.bbamcr.2006.06.010"
+        }
+      ]
+    },
+    {
+      "id": "c126",
+      "kind": "pick",
+      "printed_page": 178,
+      "pdf_page": 7,
+      "text_masked": "Some … 177).",
+      "words": 28,
+      "hash": "3cba6499aebc7887",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "54",
+          "crossref_key": "B54",
+          "doi": "10.1093/ajcn/87.1.142"
+        },
+        {
+          "ref": "234",
+          "crossref_key": "B234",
+          "doi": "10.3109/10715762.2014.937341"
+        },
+        {
+          "ref": "157",
+          "crossref_key": "B157",
+          "doi": "10.1113/jphysiol.2013.267419"
+        },
+        {
+          "ref": "177",
+          "crossref_key": "B177",
+          "doi": "10.1073/pnas.0903485106"
+        }
+      ]
+    },
+    {
+      "id": "c127",
+      "kind": "pick",
+      "printed_page": 178,
+      "pdf_page": 7,
+      "text_masked": "By … 253).",
+      "words": 21,
+      "hash": "48e632af80f04421",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "70",
+          "crossref_key": "B70",
+          "doi": "10.1152/ajpendo.00655.2010"
+        },
+        {
+          "ref": "208",
+          "crossref_key": "B208",
+          "doi": "10.1249/MSS.0b013e318203afa3"
+        },
+        {
+          "ref": "251",
+          "crossref_key": "B251",
+          "doi": "10.1249/MSS.0b013e3181cd76be"
+        },
+        {
+          "ref": "253",
+          "crossref_key": "B253",
+          "doi": "10.1152/ajpendo.00207.2010"
+        }
+      ]
+    },
+    {
+      "id": "c128",
+      "kind": "pick",
+      "printed_page": 178,
+      "pdf_page": 7,
+      "text_masked": "Despite … 251).",
+      "words": 38,
+      "hash": "b5c94430076dbef5",
+      "verdict": "PARTIAL",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "54",
+          "crossref_key": "B54",
+          "doi": "10.1093/ajcn/87.1.142"
+        },
+        {
+          "ref": "157",
+          "crossref_key": "B157",
+          "doi": "10.1113/jphysiol.2013.267419"
+        },
+        {
+          "ref": "177",
+          "crossref_key": "B177",
+          "doi": "10.1073/pnas.0903485106"
+        },
+        {
+          "ref": "234",
+          "crossref_key": "B234",
+          "doi": "10.3109/10715762.2014.937341"
+        },
+        {
+          "ref": "157",
+          "crossref_key": "B157",
+          "doi": "10.1113/jphysiol.2013.267419"
+        },
+        {
+          "ref": "178",
+          "crossref_key": "B178",
+          "doi": "10.1123/ijspp.6.1.58"
+        },
+        {
+          "ref": "251",
+          "crossref_key": "B251",
+          "doi": "10.1249/MSS.0b013e3181cd76be"
+        }
+      ]
+    },
+    {
+      "id": "c129",
+      "kind": "pick",
+      "printed_page": 179,
+      "pdf_page": 8,
+      "text_masked": "Animal … 126).",
+      "words": 22,
+      "hash": "a1495e860de5a440",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "54",
+          "crossref_key": "B54",
+          "doi": "10.1093/ajcn/87.1.142"
+        },
+        {
+          "ref": "126",
+          "crossref_key": "B126",
+          "doi": "10.1093/jn/132.6.1616S"
+        }
+      ]
+    },
+    {
+      "id": "c130",
+      "kind": "pick",
+      "printed_page": 179,
+      "pdf_page": 8,
+      "text_masked": "Differences … differences.",
+      "words": 20,
+      "hash": "dd439f643a398712",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c131",
+      "kind": "pick",
+      "printed_page": 179,
+      "pdf_page": 8,
+      "text_masked": "Despite … exercise.",
+      "words": 34,
+      "hash": "57ed02a7384ef957",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "7",
+          "crossref_key": "B7",
+          "doi": "10.1080/10715760601028867"
+        },
+        {
+          "ref": "92",
+          "crossref_key": "B92",
+          "doi": "10.1016/j.plefa.2003.12.006"
+        },
+        {
+          "ref": "254",
+          "crossref_key": "B254",
+          "doi": "10.1152/ajpcell.00110.2007"
+        }
+      ]
+    },
+    {
+      "id": "c132",
+      "kind": "pick",
+      "printed_page": 179,
+      "pdf_page": 8,
+      "text_masked": "However, … (235).",
+      "words": 26,
+      "hash": "dfe4ac77e6f8cf42",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "235",
+          "crossref_key": "B235",
+          "doi": "10.1139/H08-102"
+        }
+      ]
+    },
+    {
+      "id": "c133",
+      "kind": "pick",
+      "printed_page": 179,
+      "pdf_page": 8,
+      "text_masked": "In … antioxidants.",
+      "words": 27,
+      "hash": "c5582614edfb1732",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c134",
+      "kind": "pick",
+      "printed_page": 179,
+      "pdf_page": 8,
+      "text_masked": "For … 238).",
+      "words": 42,
+      "hash": "8cdc72e127108be6",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "53",
+          "crossref_key": "B53",
+          "doi": "10.1113/jphysiol.2004.080564"
+        },
+        {
+          "ref": "91",
+          "crossref_key": "B91",
+          "doi": "10.1016/j.freeradbiomed.2009.08.007"
+        },
+        {
+          "ref": "238",
+          "crossref_key": "B238",
+          "doi": "10.1152/ajpendo.00568.2012"
+        }
+      ]
+    },
+    {
+      "id": "c135",
+      "kind": "pick",
+      "printed_page": 179,
+      "pdf_page": 8,
+      "text_masked": "However, … (238).",
+      "words": 24,
+      "hash": "3ee960b369bad037",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "238",
+          "crossref_key": "B238",
+          "doi": "10.1152/ajpendo.00568.2012"
+        }
+      ]
+    },
+    {
+      "id": "c136",
+      "kind": "pick",
+      "printed_page": 179,
+      "pdf_page": 8,
+      "text_masked": "One … muscle.",
+      "words": 31,
+      "hash": "24e854a8c95cf984",
+      "verdict": "PARTIAL",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "130",
+          "crossref_key": "B130",
+          "doi": "10.1152/japplphysiol.00377.2009"
+        },
+        {
+          "ref": "155",
+          "crossref_key": "B155",
+          "doi": "10.1096/fj.02-0951com"
+        },
+        {
+          "ref": "130",
+          "crossref_key": "B130",
+          "doi": "10.1152/japplphysiol.00377.2009"
+        },
+        {
+          "ref": "51",
+          "crossref_key": "B51",
+          "doi": "10.1038/sj.emboj.7601633"
+        }
+      ]
+    },
+    {
+      "id": "c137",
+      "kind": "pick",
+      "printed_page": 179,
+      "pdf_page": 8,
+      "text_masked": "Thus, … pathways.",
+      "words": 25,
+      "hash": "dc72c4a3afb8501b",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c138",
+      "kind": "pick",
+      "printed_page": 179,
+      "pdf_page": 8,
+      "text_masked": "A … (119).",
+      "words": 24,
+      "hash": "cdfa849a0954098a",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "119",
+          "crossref_key": "B119",
+          "doi": "10.1111/apha.12042"
+        }
+      ]
+    },
+    {
+      "id": "c139",
+      "kind": "pick",
+      "printed_page": 179,
+      "pdf_page": 8,
+      "text_masked": "Recent … (81).",
+      "words": 19,
+      "hash": "2d329794aa0f4545",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "81",
+          "crossref_key": "B81",
+          "doi": "10.1038/nm.3019"
+        }
+      ]
+    },
+    {
+      "id": "c140",
+      "kind": "pick",
+      "printed_page": 179,
+      "pdf_page": 8,
+      "text_masked": "Peroxynitrite … (119).",
+      "words": 20,
+      "hash": "0645944da7a6fc11",
+      "verdict": "PARTIAL",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "119",
+          "crossref_key": "B119",
+          "doi": "10.1111/apha.12042"
+        }
+      ]
+    },
+    {
+      "id": "c141",
+      "kind": "pick",
+      "printed_page": 179,
+      "pdf_page": 8,
+      "text_masked": "Two … 220).",
+      "words": 21,
+      "hash": "605b9454aaf62417",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "14",
+          "crossref_key": "B14",
+          "doi": "10.1007/s12603-011-0097-2"
+        },
+        {
+          "ref": "220",
+          "crossref_key": "B220",
+          "doi": "10.3945/ajcn.110.009266"
+        }
+      ]
+    },
+    {
+      "id": "c142",
+      "kind": "pick",
+      "printed_page": 179,
+      "pdf_page": 8,
+      "text_masked": "Paulsen … training.",
+      "words": 45,
+      "hash": "6e24e12662e99cc0",
+      "verdict": "PARTIAL",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "159",
+          "crossref_key": "B159",
+          "doi": "10.1113/jphysiol.2014.279950"
+        }
+      ]
+    },
+    {
+      "id": "c143",
+      "kind": "pick",
+      "printed_page": 179,
+      "pdf_page": 8,
+      "text_masked": "In … training.",
+      "words": 12,
+      "hash": "b2fd82154edd1014",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c144",
+      "kind": "pick",
+      "printed_page": 179,
+      "pdf_page": 8,
+      "text_masked": "By … (159).",
+      "words": 14,
+      "hash": "27cd3780f3e3b262",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "159",
+          "crossref_key": "B159",
+          "doi": "10.1113/jphysiol.2014.279950"
+        }
+      ]
+    },
+    {
+      "id": "c145",
+      "kind": "pick",
+      "printed_page": 179,
+      "pdf_page": 8,
+      "text_masked": "Thus, … equivocal.",
+      "words": 24,
+      "hash": "925e3349095a9735",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c146",
+      "kind": "pick",
+      "printed_page": 179,
+      "pdf_page": 8,
+      "text_masked": "In … muscle.",
+      "words": 21,
+      "hash": "e60387420639faa6",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c147",
+      "kind": "pick",
+      "printed_page": 179,
+      "pdf_page": 8,
+      "text_masked": "Some … hypertrophy.",
+      "words": 23,
+      "hash": "e9ced7062dde61a3",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c148",
+      "kind": "pick",
+      "printed_page": 179,
+      "pdf_page": 8,
+      "text_masked": "However, … antioxidants.",
+      "words": 47,
+      "hash": "28cbcc990623f70c",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c149",
+      "kind": "pick",
+      "printed_page": 179,
+      "pdf_page": 8,
+      "text_masked": "The … level.",
+      "words": 22,
+      "hash": "22467a262c5bc256",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c150",
+      "kind": "pick",
+      "printed_page": 179,
+      "pdf_page": 8,
+      "text_masked": "The … status.",
+      "words": 15,
+      "hash": "164532dc0777fad9",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c151",
+      "kind": "pick",
+      "printed_page": 179,
+      "pdf_page": 8,
+      "text_masked": "Similar … hormesis.",
+      "words": 13,
+      "hash": "cc4830a2015846f6",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c152",
+      "kind": "pick",
+      "printed_page": 179,
+      "pdf_page": 8,
+      "text_masked": "During … muscle.",
+      "words": 23,
+      "hash": "41071a225ce5476d",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "24",
+          "crossref_key": "B24",
+          "doi": "10.1152/ajpregu.00593.2012"
+        },
+        {
+          "ref": "20",
+          "crossref_key": "B20",
+          "doi": "10.1111/bcp.12125"
+        },
+        {
+          "ref": "93",
+          "crossref_key": "B93",
+          "doi": "10.1054/plef.2001.0269"
+        },
+        {
+          "ref": "225",
+          "crossref_key": "B225",
+          "doi": "10.1016/j.plefa.2006.01.001"
+        },
+        {
+          "ref": "227",
+          "crossref_key": "B227"
+        }
+      ]
+    },
+    {
+      "id": "c153",
+      "kind": "pick",
+      "printed_page": 179,
+      "pdf_page": 8,
+      "text_masked": "Plasma … 218).",
+      "words": 10,
+      "hash": "1c4eac7ac869d44b",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "39",
+          "crossref_key": "B39",
+          "doi": "10.1249/mss.0b013e31802dd74e"
+        },
+        {
+          "ref": "123",
+          "crossref_key": "B123",
+          "doi": "10.1152/ajpregu.00128.2013"
+        },
+        {
+          "ref": "218",
+          "crossref_key": "B218",
+          "doi": "10.1097/JSM.0b013e31820f8c2f"
+        }
+      ]
+    },
+    {
+      "id": "c154",
+      "kind": "pick",
+      "printed_page": 179,
+      "pdf_page": 8,
+      "text_masked": "These … adaptation.",
+      "words": 13,
+      "hash": "2a106825846b1ad9",
+      "verdict": "PARTIAL",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c155",
+      "kind": "pick",
+      "printed_page": 180,
+      "pdf_page": 9,
+      "text_masked": "On … (97).",
+      "words": 24,
+      "hash": "fa04341d6acf6ec4",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "97",
+          "crossref_key": "B97",
+          "doi": "10.1038/nrrheum.2014.2"
+        }
+      ]
+    },
+    {
+      "id": "c156",
+      "kind": "pick",
+      "printed_page": 180,
+      "pdf_page": 9,
+      "text_masked": "Classical … (123).",
+      "words": 27,
+      "hash": "ddf6a584987c7d7d",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "20",
+          "crossref_key": "B20",
+          "doi": "10.1111/bcp.12125"
+        },
+        {
+          "ref": "135",
+          "crossref_key": "B135",
+          "doi": "10.1152/japplphysiol.01016.2007"
+        },
+        {
+          "ref": "227",
+          "crossref_key": "B227"
+        },
+        {
+          "ref": "123",
+          "crossref_key": "B123",
+          "doi": "10.1152/ajpregu.00128.2013"
+        }
+      ]
+    },
+    {
+      "id": "c157",
+      "kind": "pick",
+      "printed_page": 180,
+      "pdf_page": 9,
+      "text_masked": "Given … stress.",
+      "words": 33,
+      "hash": "cfce2e1e6ee10c47",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "95",
+          "crossref_key": "B95",
+          "doi": "10.5604/20831862.1029824"
+        },
+        {
+          "ref": "167",
+          "crossref_key": "B167",
+          "doi": "10.1055/s-2007-971100"
+        },
+        {
+          "ref": "222",
+          "crossref_key": "B222"
+        },
+        {
+          "ref": "158",
+          "crossref_key": "B158",
+          "doi": "10.1111/j.1600-0838.2009.00947.x"
+        }
+      ]
+    },
+    {
+      "id": "c158",
+      "kind": "pick",
+      "printed_page": 180,
+      "pdf_page": 9,
+      "text_masked": "Paradoxically, … exercise.",
+      "words": 29,
+      "hash": "63c8c278fbd9bd18",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "41",
+          "crossref_key": "B41",
+          "doi": "10.1089/jir.2012.0157"
+        },
+        {
+          "ref": "59",
+          "crossref_key": "B59",
+          "doi": "10.1152/japplphysiol.00219.2013"
+        },
+        {
+          "ref": "138",
+          "crossref_key": "B138",
+          "doi": "10.1111/j.1600-0838.2010.01170.x"
+        },
+        {
+          "ref": "146",
+          "crossref_key": "B146",
+          "doi": "10.1016/j.bbi.2006.02.001"
+        },
+        {
+          "ref": "19",
+          "crossref_key": "B19",
+          "doi": "10.1152/ajpendo.00423.2009"
+        },
+        {
+          "ref": "138",
+          "crossref_key": "B138",
+          "doi": "10.1111/j.1600-0838.2010.01170.x"
+        }
+      ]
+    },
+    {
+      "id": "c159",
+      "kind": "pick",
+      "printed_page": 180,
+      "pdf_page": 9,
+      "text_masked": "Oral … (229).",
+      "words": 23,
+      "hash": "f5c979a2f8788f50",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "229",
+          "crossref_key": "B229",
+          "doi": "10.1152/ajpendo.00352.2001"
+        }
+      ]
+    },
+    {
+      "id": "c160",
+      "kind": "pick",
+      "printed_page": 180,
+      "pdf_page": 9,
+      "text_masked": "However, … (165).",
+      "words": 18,
+      "hash": "33fcc212e6878673",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "165",
+          "crossref_key": "B165",
+          "doi": "10.1249/MSS.0b013e3181f27375"
+        }
+      ]
+    },
+    {
+      "id": "c161",
+      "kind": "pick",
+      "printed_page": 180,
+      "pdf_page": 9,
+      "text_masked": "Another … (138).",
+      "words": 28,
+      "hash": "ea3c7e0c300e318d",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "117",
+          "crossref_key": "B117",
+          "doi": "10.1152/japplphysiol.00157.2007"
+        },
+        {
+          "ref": "137",
+          "crossref_key": "B137",
+          "doi": "10.1152/japplphysiol.00707.2009"
+        },
+        {
+          "ref": "138",
+          "crossref_key": "B138",
+          "doi": "10.1111/j.1600-0838.2010.01170.x"
+        }
+      ]
+    },
+    {
+      "id": "c162",
+      "kind": "pick",
+      "printed_page": 180,
+      "pdf_page": 9,
+      "text_masked": "Studies … exercise.",
+      "words": 38,
+      "hash": "efb3b37c5ecb36ca",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "19",
+          "crossref_key": "B19",
+          "doi": "10.1152/ajpendo.00423.2009"
+        },
+        {
+          "ref": "158",
+          "crossref_key": "B158",
+          "doi": "10.1111/j.1600-0838.2009.00947.x"
+        }
+      ]
+    },
+    {
+      "id": "c163",
+      "kind": "pick",
+      "printed_page": 180,
+      "pdf_page": 9,
+      "text_masked": "Oral … (122).",
+      "words": 33,
+      "hash": "4bec4779de42ac51",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "123",
+          "crossref_key": "B123",
+          "doi": "10.1152/ajpregu.00128.2013"
+        },
+        {
+          "ref": "122",
+          "crossref_key": "B122",
+          "doi": "10.1152/japplphysiol.01299.2013"
+        }
+      ]
+    },
+    {
+      "id": "c164",
+      "kind": "pick",
+      "printed_page": 180,
+      "pdf_page": 9,
+      "text_masked": "Interestingly, … (123).",
+      "words": 28,
+      "hash": "0c28e57a0c1185c1",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "123",
+          "crossref_key": "B123",
+          "doi": "10.1152/ajpregu.00128.2013"
+        }
+      ]
+    },
+    {
+      "id": "c165",
+      "kind": "pick",
+      "printed_page": 180,
+      "pdf_page": 9,
+      "text_masked": "Thus, … 233).",
+      "words": 20,
+      "hash": "a42de85931cf1356",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "123",
+          "crossref_key": "B123",
+          "doi": "10.1152/ajpregu.00128.2013"
+        },
+        {
+          "ref": "233",
+          "crossref_key": "B233",
+          "doi": "10.14814/phy2.12172"
+        }
+      ]
+    },
+    {
+      "id": "c166",
+      "kind": "pick",
+      "printed_page": 180,
+      "pdf_page": 9,
+      "text_masked": "Although … exercise.",
+      "words": 28,
+      "hash": "4fa9b4efd4c93492",
+      "verdict": "PARTIAL",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "122",
+          "crossref_key": "B122",
+          "doi": "10.1152/japplphysiol.01299.2013"
+        },
+        {
+          "ref": "123",
+          "crossref_key": "B123",
+          "doi": "10.1152/ajpregu.00128.2013"
+        },
+        {
+          "ref": "137",
+          "crossref_key": "B137",
+          "doi": "10.1152/japplphysiol.00707.2009"
+        },
+        {
+          "ref": "138",
+          "crossref_key": "B138",
+          "doi": "10.1111/j.1600-0838.2010.01170.x"
+        },
+        {
+          "ref": "227",
+          "crossref_key": "B227"
+        },
+        {
+          "ref": "229",
+          "crossref_key": "B229",
+          "doi": "10.1152/ajpendo.00352.2001"
+        }
+      ]
+    },
+    {
+      "id": "c167",
+      "kind": "pick",
+      "printed_page": 180,
+      "pdf_page": 9,
+      "text_masked": "Oral … (99).",
+      "words": 27,
+      "hash": "fae2dd3fd40bd9fb",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "99",
+          "crossref_key": "B99",
+          "doi": "10.1139/H08-019"
+        }
+      ]
+    },
+    {
+      "id": "c168",
+      "kind": "pick",
+      "printed_page": 180,
+      "pdf_page": 9,
+      "text_masked": "By … 198).",
+      "words": 31,
+      "hash": "d78bf5e09418ab6c",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "100",
+          "crossref_key": "B100",
+          "doi": "10.1152/ajpregu.00339.2001"
+        },
+        {
+          "ref": "124",
+          "crossref_key": "B124",
+          "doi": "10.1152/ajpcell.00038.2012"
+        },
+        {
+          "ref": "152",
+          "crossref_key": "B152",
+          "doi": "10.1152/ajpregu.90874.2008"
+        },
+        {
+          "ref": "198",
+          "crossref_key": "B198",
+          "doi": "10.1152/japplphysiol.01331.2005"
+        }
+      ]
+    },
+    {
+      "id": "c169",
+      "kind": "pick",
+      "printed_page": 180,
+      "pdf_page": 9,
+      "text_masked": "In … (224).",
+      "words": 37,
+      "hash": "35b7d68fdaa5d6f1",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "224",
+          "crossref_key": "B224",
+          "doi": "10.1152/ajpregu.00611.2010"
+        }
+      ]
+    },
+    {
+      "id": "c170",
+      "kind": "pick",
+      "printed_page": 180,
+      "pdf_page": 9,
+      "text_masked": "Another … (164).",
+      "words": 31,
+      "hash": "7cb90e6179629a52",
+      "verdict": "FOUND_OCR",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "164",
+          "crossref_key": "B164",
+          "doi": "10.1016/j.apmr.2011.03.009"
+        }
+      ]
+    },
+    {
+      "id": "c171",
+      "kind": "pick",
+      "printed_page": 180,
+      "pdf_page": 9,
+      "text_masked": "By … (85).",
+      "words": 28,
+      "hash": "874406738e1c03b7",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "85",
+          "crossref_key": "B85",
+          "doi": "10.1007/s00421-012-2529-z"
+        }
+      ]
+    },
+    {
+      "id": "c172",
+      "kind": "pick",
+      "printed_page": 180,
+      "pdf_page": 9,
+      "text_masked": "One … atrophy.",
+      "words": 29,
+      "hash": "d3f96ddde29d68d6",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c173",
+      "kind": "pick",
+      "printed_page": 180,
+      "pdf_page": 9,
+      "text_masked": "Consistent … (226).",
+      "words": 34,
+      "hash": "f5a020a5ea01e603",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "226",
+          "crossref_key": "B226",
+          "doi": "10.1152/ajpregu.00245.2012"
+        }
+      ]
+    },
+    {
+      "id": "c174",
+      "kind": "pick",
+      "printed_page": 180,
+      "pdf_page": 9,
+      "text_masked": "In … synthesis).",
+      "words": 35,
+      "hash": "c9d482f3528f523e",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c175",
+      "kind": "pick",
+      "printed_page": 180,
+      "pdf_page": 9,
+      "text_masked": "On … effects.",
+      "words": 28,
+      "hash": "b7be33182b1695bc",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c176",
+      "kind": "pick",
+      "printed_page": 180,
+      "pdf_page": 9,
+      "text_masked": "In … subjects).",
+      "words": 26,
+      "hash": "7aff43f7f1e5d921",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c177",
+      "kind": "pick",
+      "printed_page": 180,
+      "pdf_page": 9,
+      "text_masked": "The … NSAIDs.",
+      "words": 41,
+      "hash": "841e88834d96cedc",
+      "verdict": "PARTIAL",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "228",
+          "crossref_key": "B228",
+          "doi": "10.1152/japplphysiol.00061.2013"
+        },
+        {
+          "ref": "97",
+          "crossref_key": "B97",
+          "doi": "10.1038/nrrheum.2014.2"
+        },
+        {
+          "ref": "122",
+          "crossref_key": "B122",
+          "doi": "10.1152/japplphysiol.01299.2013"
+        }
+      ]
+    },
+    {
+      "id": "c178",
+      "kind": "pick",
+      "printed_page": 180,
+      "pdf_page": 9,
+      "text_masked": "Traditionally, … (213).",
+      "words": 23,
+      "hash": "b44d5e36e69122be",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "213",
+          "crossref_key": "B213",
+          "doi": "10.1111/j.1600-0838.1996.tb00090.x"
+        }
+      ]
+    },
+    {
+      "id": "c179",
+      "kind": "pick",
+      "printed_page": 180,
+      "pdf_page": 9,
+      "text_masked": "Acute … (134).",
+      "words": 25,
+      "hash": "72fac6ac33318e59",
+      "verdict": "PARTIAL",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "134",
+          "crossref_key": "B134",
+          "doi": "10.1097/00005768-199911000-00004"
+        }
+      ]
+    },
+    {
+      "id": "c180",
+      "kind": "pick",
+      "printed_page": 181,
+      "pdf_page": 10,
+      "text_masked": "By … (12).",
+      "words": 41,
+      "hash": "d08695c97564bbe4",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "12",
+          "crossref_key": null
+        }
+      ]
+    },
+    {
+      "id": "c181",
+      "kind": "pick",
+      "printed_page": 181,
+      "pdf_page": 10,
+      "text_masked": "Superfusing … 189).",
+      "words": 37,
+      "hash": "29ecb2f73f18b7e3",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "102",
+          "crossref_key": "B102",
+          "doi": "10.1249/01.mss.0000169611.21671.2e"
+        },
+        {
+          "ref": "188",
+          "crossref_key": "B188",
+          "doi": "10.1177/0363546506294569"
+        },
+        {
+          "ref": "189",
+          "crossref_key": "B189",
+          "doi": "10.1097/01.ta.0000174922.08781.2f"
+        }
+      ]
+    },
+    {
+      "id": "c182",
+      "kind": "pick",
+      "printed_page": 181,
+      "pdf_page": 10,
+      "text_masked": "Immunohistochemical … 189).",
+      "words": 23,
+      "hash": "a46c19fa8be7ff94",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "188",
+          "crossref_key": "B188",
+          "doi": "10.1177/0363546506294569"
+        },
+        {
+          "ref": "189",
+          "crossref_key": "B189",
+          "doi": "10.1097/01.ta.0000174922.08781.2f"
+        }
+      ]
+    },
+    {
+      "id": "c183",
+      "kind": "pick",
+      "printed_page": 181,
+      "pdf_page": 10,
+      "text_masked": "In … (25).",
+      "words": 33,
+      "hash": "d27a228dfd5bdff4",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "25",
+          "crossref_key": "B25",
+          "doi": "10.1080/02640414.2010.481722"
+        }
+      ]
+    },
+    {
+      "id": "c184",
+      "kind": "pick",
+      "printed_page": 181,
+      "pdf_page": 10,
+      "text_masked": "Icing … (25).",
+      "words": 22,
+      "hash": "41cfac9acd1d5647",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "25",
+          "crossref_key": "B25",
+          "doi": "10.1080/02640414.2010.481722"
+        }
+      ]
+    },
+    {
+      "id": "c185",
+      "kind": "pick",
+      "printed_page": 181,
+      "pdf_page": 10,
+      "text_masked": "Icing … (174).",
+      "words": 28,
+      "hash": "142fac910f676441",
+      "verdict": "PARTIAL",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "174",
+          "crossref_key": "B174",
+          "doi": "10.3109/10715762.2010.517252"
+        }
+      ]
+    },
+    {
+      "id": "c186",
+      "kind": "pick",
+      "printed_page": 181,
+      "pdf_page": 10,
+      "text_masked": "Because … injuries.",
+      "words": 33,
+      "hash": "b3b9d5426d4a84a4",
+      "verdict": "PARTIAL",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c187",
+      "kind": "pick",
+      "printed_page": 181,
+      "pdf_page": 10,
+      "text_masked": "In … 168).",
+      "words": 27,
+      "hash": "60c12977def730c6",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "143",
+          "crossref_key": "B143",
+          "doi": "10.1113/jphysiol.2003.051912"
+        },
+        {
+          "ref": "168",
+          "crossref_key": "B168",
+          "doi": "10.1113/jphysiol.2004.073965"
+        }
+      ]
+    },
+    {
+      "id": "c188",
+      "kind": "pick",
+      "printed_page": 181,
+      "pdf_page": 10,
+      "text_masked": "Other … injuries.",
+      "words": 21,
+      "hash": "69147f3d78fedffa",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c189",
+      "kind": "pick",
+      "printed_page": 181,
+      "pdf_page": 10,
+      "text_masked": "These … (214).",
+      "words": 20,
+      "hash": "090f5181be13e196",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "76",
+          "crossref_key": "B76",
+          "doi": "10.1111/j.1600-0838.1993.tb00360.x"
+        },
+        {
+          "ref": "214",
+          "crossref_key": "B214",
+          "doi": "10.1152/japplphysiol.01187.2010"
+        }
+      ]
+    },
+    {
+      "id": "c190",
+      "kind": "pick",
+      "printed_page": 181,
+      "pdf_page": 10,
+      "text_masked": "The … 214).",
+      "words": 35,
+      "hash": "edd5da5e3b387556",
+      "verdict": "PARTIAL",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "76",
+          "crossref_key": "B76",
+          "doi": "10.1111/j.1600-0838.1993.tb00360.x"
+        },
+        {
+          "ref": "214",
+          "crossref_key": "B214",
+          "doi": "10.1152/japplphysiol.01187.2010"
+        }
+      ]
+    },
+    {
+      "id": "c191",
+      "kind": "pick",
+      "printed_page": 181,
+      "pdf_page": 10,
+      "text_masked": "By … (219).",
+      "words": 23,
+      "hash": "fc38a83939958779",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "219",
+          "crossref_key": "B219",
+          "doi": "10.1002/mus.10453"
+        }
+      ]
+    },
+    {
+      "id": "c192",
+      "kind": "pick",
+      "printed_page": 181,
+      "pdf_page": 10,
+      "text_masked": "Persistent … (58).",
+      "words": 20,
+      "hash": "dac59755303ea0b7",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "58",
+          "crossref_key": "B58",
+          "doi": "10.1002/path.1711530110"
+        }
+      ]
+    },
+    {
+      "id": "c193",
+      "kind": "pick",
+      "printed_page": 181,
+      "pdf_page": 10,
+      "text_masked": "Finally, … 221).",
+      "words": 37,
+      "hash": "805b23e97f3376f8",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "64",
+          "crossref_key": "B64",
+          "doi": "10.1152/japplphysiol.00313.2014"
+        },
+        {
+          "ref": "115",
+          "crossref_key": "B115",
+          "doi": "10.1096/fj.10-178939"
+        },
+        {
+          "ref": "116",
+          "crossref_key": "B116",
+          "doi": "10.1096/fj.10-171579"
+        },
+        {
+          "ref": "212",
+          "crossref_key": "B212",
+          "doi": "10.1152/ajpregu.00465.2005"
+        },
+        {
+          "ref": "6",
+          "crossref_key": "B6",
+          "doi": "10.1084/jem.20070075"
+        },
+        {
+          "ref": "221",
+          "crossref_key": "B221",
+          "doi": "10.1113/jphysiol.2006.118265"
+        }
+      ]
+    },
+    {
+      "id": "c194",
+      "kind": "pick",
+      "printed_page": 181,
+      "pdf_page": 10,
+      "text_masked": "The … injury.",
+      "words": 18,
+      "hash": "78213d97d887a006",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c195",
+      "kind": "pick",
+      "printed_page": 181,
+      "pdf_page": 10,
+      "text_masked": "An … (46).",
+      "words": 39,
+      "hash": "cb2c71a9248ce189",
+      "verdict": "PARTIAL",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "46",
+          "crossref_key": "B46",
+          "doi": "10.1111/j.1600-0838.1997.tb00167.x"
+        }
+      ]
+    },
+    {
+      "id": "c196",
+      "kind": "pick",
+      "printed_page": 182,
+      "pdf_page": 11,
+      "text_masked": "Subsequently, … 246).",
+      "words": 23,
+      "hash": "0c9acfc7dae24b1e",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "44",
+          "crossref_key": "B44",
+          "doi": "10.1519/JSC.0000000000000434"
+        },
+        {
+          "ref": "153",
+          "crossref_key": "B153",
+          "doi": "10.1016/j.jtherbio.2004.08.069"
+        },
+        {
+          "ref": "179",
+          "crossref_key": "B179",
+          "doi": "10.1249/01.mss.0000493923.19651.1b"
+        },
+        {
+          "ref": "246",
+          "crossref_key": "B246",
+          "doi": "10.1007/s00421-005-0095-3"
+        }
+      ]
+    },
+    {
+      "id": "c197",
+      "kind": "pick",
+      "printed_page": 182,
+      "pdf_page": 11,
+      "text_masked": "Hypothetically, … exercise.",
+      "words": 25,
+      "hash": "bae059ed7021e30a",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c198",
+      "kind": "pick",
+      "printed_page": 182,
+      "pdf_page": 11,
+      "text_masked": "In … strength.",
+      "words": 14,
+      "hash": "8b1908d061a3e27c",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c199",
+      "kind": "pick",
+      "printed_page": 182,
+      "pdf_page": 11,
+      "text_masked": "When … damage.",
+      "words": 20,
+      "hash": "fd07ad26a2b7fa66",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c200",
+      "kind": "pick",
+      "printed_page": 182,
+      "pdf_page": 11,
+      "text_masked": "However, … adaptation.",
+      "words": 40,
+      "hash": "5e691e0b9c6b970d",
+      "verdict": "PARTIAL",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c201",
+      "kind": "pick",
+      "printed_page": 182,
+      "pdf_page": 11,
+      "text_masked": "Therefore, … effects.",
+      "words": 15,
+      "hash": "ca99f9364bf5f392",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c202",
+      "kind": "pick",
+      "printed_page": 183,
+      "pdf_page": 12,
+      "text_masked": "A … carbohydrate).",
+      "words": 33,
+      "hash": "b52904bb2509a9c5",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c203",
+      "kind": "pick",
+      "printed_page": 183,
+      "pdf_page": 12,
+      "text_masked": "Conceivably, … adaptations.",
+      "words": 24,
+      "hash": "e0693d6911dbdc5d",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c204",
+      "kind": "pick",
+      "printed_page": 183,
+      "pdf_page": 12,
+      "text_masked": "This … (40).",
+      "words": 12,
+      "hash": "9aa17aec8dc40031",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "40",
+          "crossref_key": "B40",
+          "doi": "10.1016/j.cmet.2012.12.012"
+        }
+      ]
+    },
+    {
+      "id": "c205",
+      "kind": "pick",
+      "printed_page": 183,
+      "pdf_page": 12,
+      "text_masked": "Few … adaptation.",
+      "words": 24,
+      "hash": "ef3a2e706da757ae",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c206",
+      "kind": "pick",
+      "printed_page": 183,
+      "pdf_page": 12,
+      "text_masked": "If … mechanisms.",
+      "words": 17,
+      "hash": "3771336182ec4ede",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c207",
+      "kind": "pick",
+      "printed_page": 183,
+      "pdf_page": 12,
+      "text_masked": "A … (127).",
+      "words": 23,
+      "hash": "b7b09f135447256b",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "127",
+          "crossref_key": "B127",
+          "doi": "10.1016/j.arr.2007.08.007"
+        }
+      ]
+    },
+    {
+      "id": "c208",
+      "kind": "pick",
+      "printed_page": 183,
+      "pdf_page": 12,
+      "text_masked": "This … discussed.",
+      "words": 16,
+      "hash": "8155f340e58b7eaf",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c209",
+      "kind": "pick",
+      "printed_page": 183,
+      "pdf_page": 12,
+      "text_masked": "Several … 4).",
+      "words": 14,
+      "hash": "beda0cc551113146",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c210",
+      "kind": "pick",
+      "printed_page": 183,
+      "pdf_page": 12,
+      "text_masked": "For … supplementation.",
+      "words": 33,
+      "hash": "f329b63f6e485081",
+      "verdict": "PARTIAL",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c211",
+      "kind": "pick",
+      "printed_page": 183,
+      "pdf_page": 12,
+      "text_masked": "Similarly, … cryotherapy.",
+      "words": 25,
+      "hash": "780a2fee42f06cd8",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c212",
+      "kind": "pick",
+      "printed_page": 183,
+      "pdf_page": 12,
+      "text_masked": "It … repair/growth.",
+      "words": 34,
+      "hash": "679ff0fbdb07d1c1",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c213",
+      "kind": "pick",
+      "printed_page": 183,
+      "pdf_page": 12,
+      "text_masked": "A … exercise.",
+      "words": 29,
+      "hash": "3a9372ea5bfb446c",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c214",
+      "kind": "pick",
+      "printed_page": 183,
+      "pdf_page": 12,
+      "text_masked": "This … exercise.",
+      "words": 26,
+      "hash": "94a94f40f39a14c4",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c215",
+      "kind": "pick",
+      "printed_page": 183,
+      "pdf_page": 12,
+      "text_masked": "In … diet.",
+      "words": 20,
+      "hash": "a0b33efa3e809739",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c216",
+      "kind": "pick",
+      "printed_page": 183,
+      "pdf_page": 12,
+      "text_masked": "In … benefits.",
+      "words": 26,
+      "hash": "9a0caaebdd590fff",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c217",
+      "kind": "pick",
+      "printed_page": 183,
+      "pdf_page": 12,
+      "text_masked": "As … individuals.",
+      "words": 28,
+      "hash": "188a7ace84838484",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c218",
+      "kind": "pick",
+      "printed_page": 183,
+      "pdf_page": 12,
+      "text_masked": "Finally, … program.",
+      "words": 23,
+      "hash": "89d090d3a88a01a7",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c219",
+      "kind": "pick",
+      "printed_page": 183,
+      "pdf_page": 12,
+      "text_masked": "For … adaptation.",
+      "words": 25,
+      "hash": "ff0117a9e51fb46e",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c220",
+      "kind": "pick",
+      "printed_page": 183,
+      "pdf_page": 12,
+      "text_masked": "However, … injury.",
+      "words": 25,
+      "hash": "5e1028dd51d62331",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c221",
+      "kind": "pick",
+      "printed_page": 183,
+      "pdf_page": 12,
+      "text_masked": "In … machinery.",
+      "words": 22,
+      "hash": "779b1186fd8fbd85",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "u01",
+      "kind": "uncertain",
+      "printed_page": 172,
+      "pdf_page": 1,
+      "text_masked": "The … (141).",
+      "words": 25,
+      "hash": "bdc410ae2041a218",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "141",
+          "crossref_key": "B141",
+          "doi": "10.1161/01.CIR.74.5.1124"
+        }
+      ]
+    },
+    {
+      "id": "u02",
+      "kind": "uncertain",
+      "printed_page": 172,
+      "pdf_page": 1,
+      "text_masked": "Conditioning … interchangeably.",
+      "words": 16,
+      "hash": "4250d52b22b4b8bc",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "u03",
+      "kind": "uncertain",
+      "printed_page": 175,
+      "pdf_page": 4,
+      "text_masked": "It … hormesis.",
+      "words": 12,
+      "hash": "f37bf2d9eae8de4c",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "248",
+          "crossref_key": "B248",
+          "doi": "10.1093/cvr/27.2.158"
+        }
+      ]
+    },
+    {
+      "id": "u04",
+      "kind": "uncertain",
+      "printed_page": 177,
+      "pdf_page": 6,
+      "text_masked": "No … training.",
+      "words": 16,
+      "hash": "5c26fb38bea661db",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "u05",
+      "kind": "uncertain",
+      "printed_page": 177,
+      "pdf_page": 6,
+      "text_masked": "Recent … (DOMS).",
+      "words": 35,
+      "hash": "2193195c362df0be",
+      "verdict": "PARTIAL",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "u06",
+      "kind": "uncertain",
+      "printed_page": 178,
+      "pdf_page": 7,
+      "text_masked": "The … unknown.",
+      "words": 14,
+      "hash": "2897a6505480ebec",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "u07",
+      "kind": "uncertain",
+      "printed_page": 178,
+      "pdf_page": 7,
+      "text_masked": "Future … training.",
+      "words": 23,
+      "hash": "cfe81e9907bd5cc7",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "u08",
+      "kind": "uncertain",
+      "printed_page": 179,
+      "pdf_page": 8,
+      "text_masked": "Furthermore, … 252).",
+      "words": 24,
+      "hash": "3942c89b539eb595",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "182",
+          "crossref_key": "B182",
+          "doi": "10.1016/j.freeradbiomed.2007.07.019"
+        },
+        {
+          "ref": "252",
+          "crossref_key": "B252",
+          "doi": "10.1152/japplphysiol.01027.2010"
+        }
+      ]
+    },
+    {
+      "id": "u09",
+      "kind": "uncertain",
+      "printed_page": 179,
+      "pdf_page": 8,
+      "text_masked": "NSAIDs … 232).",
+      "words": 23,
+      "hash": "85c368857be2c81f",
+      "verdict": "PARTIAL",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "42",
+          "crossref_key": "B42",
+          "doi": "10.1016/S0049-3848(03)00410-9"
+        },
+        {
+          "ref": "232",
+          "crossref_key": "B232",
+          "doi": "10.1038/newbio231232a0"
+        }
+      ]
+    },
+    {
+      "id": "u10",
+      "kind": "uncertain",
+      "printed_page": 179,
+      "pdf_page": 8,
+      "text_masked": "PGs … (35).",
+      "words": 23,
+      "hash": "9fca9d74e5a373ab",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "35",
+          "crossref_key": "B35",
+          "doi": "10.1146/annurev.iy.02.040184.002003"
+        }
+      ]
+    },
+    {
+      "id": "u11",
+      "kind": "uncertain",
+      "printed_page": 180,
+      "pdf_page": 9,
+      "text_masked": "NSAID … (176).",
+      "words": 24,
+      "hash": "6f8017e5e4dc83df",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "129",
+          "crossref_key": "B129",
+          "doi": "10.1002/nur.20019"
+        },
+        {
+          "ref": "202",
+          "crossref_key": "B202",
+          "doi": "10.1111/j.1749-6632.1994.tb52723.x"
+        },
+        {
+          "ref": "207",
+          "crossref_key": "B207",
+          "doi": "10.1152/ajpcell.1989.257.2.C261"
+        },
+        {
+          "ref": "56",
+          "crossref_key": "B56",
+          "doi": "10.1152/ajpendo.00502.2006"
+        },
+        {
+          "ref": "176",
+          "crossref_key": "B176",
+          "doi": "10.1113/jphysiol.2009.178319"
+        }
+      ]
+    },
+    {
+      "id": "u12",
+      "kind": "uncertain",
+      "printed_page": 181,
+      "pdf_page": 10,
+      "text_masked": "However, … unknown.",
+      "words": 13,
+      "hash": "a87b81215c37940e",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "u13",
+      "kind": "uncertain",
+      "printed_page": 182,
+      "pdf_page": 11,
+      "text_masked": "The … unknown.",
+      "words": 16,
+      "hash": "105d94976ef37295",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    }
+  ]
+}
