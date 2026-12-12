@@ -737,6 +737,34 @@
           "bytes": 106737
         }
       }
+    },
+    {
+      "doi": "10.14814/phy2.16083",
+      "title": "Heat acclimation improves exercise performance in hot conditions and increases heat shock protein 70 and 90 of skeletal muscles in Thoroughbred horses",
+      "author": "Yusaku Ebisuda, Kazutaka Mukai, Yuji Takahashi, Toshinobu Yoshida, Tsubasa Matsuhashi, Aoto Kawano, Hirofumi Miyata, Masayoshi Kuwahara, Hajime Ohmura",
+      "published_print": "2024-05",
+      "worker": "claude-fable-5-1",
+      "run_date": "2026-12-12",
+      "items": 36,
+      "pdf_sha256_16": "58c1365a7f38967b",
+      "copyright": "under copyright: sentence text withheld (first and last word kept); explanations in the interpretation file",
+      "floor": 3,
+      "connects": [
+        "10.1152/physrev.00054.2021",
+        "10.1152/japplphysiol.00495.2010"
+      ],
+      "files": {
+        "coordinates": {
+          "path": "data/ebisuda2024-horse-heat-acclimation__10.14814-phy2.16083__coordinates__fable5.1-20261212.json",
+          "sha256": "31df07bb666b6852f131f8a1369b13142f7b06bd8d8605abd44c2e67172dc067",
+          "bytes": 43315
+        },
+        "interpretation": {
+          "path": "data/ebisuda2024-horse-heat-acclimation__10.14814-phy2.16083__interpretation__fable5.1-20261212.json",
+          "sha256": "f4b51dcc967e65101403aae80845e33eef9d41a85c8c8e50cb0269d9ead63f99",
+          "bytes": 35407
+        }
+      }
     }
   ],
   "file_naming": "<author+year>-<keyword>__<DOI with / as ->__<layer>__<worker>-<run date>.json; for a source with no DOI, pmid-<PMID> stands in place of the DOI",
