@@ -1,0 +1,468 @@
+{
+  "layer": "INTERPRETATION",
+  "note": "Written by AI. Interpretation, not verified by code for correctness. Joined to COORDINATES by id and hash.",
+  "source": {
+    "doi": "10.14814/phy2.16083",
+    "title": "Heat acclimation improves exercise performance in hot conditions and increases heat shock protein 70 and 90 of skeletal muscles in Thoroughbred horses",
+    "author": [
+      {
+        "given": "Yusaku",
+        "family": "Ebisuda"
+      },
+      {
+        "given": "Kazutaka",
+        "family": "Mukai"
+      },
+      {
+        "given": "Yuji",
+        "family": "Takahashi"
+      },
+      {
+        "given": "Toshinobu",
+        "family": "Yoshida"
+      },
+      {
+        "given": "Tsubasa",
+        "family": "Matsuhashi"
+      },
+      {
+        "given": "Aoto",
+        "family": "Kawano"
+      },
+      {
+        "given": "Hirofumi",
+        "family": "Miyata"
+      },
+      {
+        "given": "Masayoshi",
+        "family": "Kuwahara"
+      },
+      {
+        "given": "Hajime",
+        "family": "Ohmura"
+      }
+    ],
+    "journal": "Physiological Reports",
+    "volume": "12",
+    "issue": "10",
+    "pages": null,
+    "published_print": "2024-05",
+    "publisher": "Wiley",
+    "issn": {
+      "print": "2051-817X",
+      "electronic": "2051-817X"
+    },
+    "type": "journal-article",
+    "metadata_sources": [
+      {
+        "source": "Crossref REST API record for the DOI",
+        "retrieved": "2026-12-12 by the researcher (Guide), saved to file with curl",
+        "record": "embedded verbatim in the COORDINATES file as source_record_crossref",
+        "fields": "doi, title, author, journal, volume, issue, published_print, publisher, issn, type; the record has no page values; it gives the article number e16083, the print publication date as year and month (2024-05) and the online publication date 2024-05-24; the record gives an affiliation for every author, so author_affiliation_as_printed is not used",
+        "modified": "[DRAFT] the 225-word abstract is masked as one unit to its first and last word under the masking rule for copyrighted sources; it is the abstract printed on page 1; it contains withheld sentences c01, c02, c04 and c05 whole and shares runs of 5 or more words with c03, c11, c13, c14, c15 and c32 (code check); every other value is verbatim; the record has no reference titles; original record sha256_16 a3589da2218d0cbe"
+      },
+      {
+        "source": "PDF page 1 (pdf_sha256_16 58c1365a7f38967b)",
+        "fields": "title, authors with affiliations, 'Physiological Reports. 2024;12:e16083.' and the DOI at the head of page 1, consistent with Crossref; received 5 March 2024, revised 9 May 2024, accepted 12 May 2024; the PDF properties give Adobe InDesign 15.1 as the creating program and 2024-05-24 as the creation date"
+      }
+    ],
+    "pdf_file": "Physiological Reports - 2024 - Ebisuda - Heat acclimation improves exercise performance in hot conditions and increases.pdf",
+    "pdf_sha256_16": "58c1365a7f38967b",
+    "pdf_pages": 13,
+    "page_offset": 0,
+    "pdf_note": "[DRAFT] The researcher's copy is the publisher's typeset PDF of an original article: pages are numbered '1 of 13' to '13 of 13' at the head of the page; the article is identified by its article number e16083 and has no journal page range, hence page_offset 0. Text is in two columns; on page 1 the abstract stands in a box beside a column with the affiliations, the correspondence address and the funding information. Pages 2–13 carry the running head 'EBISUDA et al.' and a download stamp in the side margin (site and date; the stamp is read by pdftotext but not by the pdfplumber text the verifier uses). The main text runs to page 10, where the back matter begins; the reference list fills pages 11–13. Figures 1–5 stand on pages 6–9 and Tables 1–3 on pages 3, 5 and 6. In the text layer the subscripts of VO2max, VO2peak, Qpeak, SVpeak and TPA stand apart from their letters, and the DOIs in the reference list carry zero-width spaces and soft hyphens in the pdftotext layer. Citations are by author and year with a comma before the year ('Lorenzo et al., 2010').",
+    "copyright": {
+      "status": "under copyright",
+      "basis": "researcher determination: the researcher recognizes that the article could be published verbatim, but under the purpose of this protocol AI readers should open the original themselves; 'This is an open access article under the terms of the Creative Commons Attribution License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.' and '© 2024 The Author(s). Physiological Reports published by Wiley Periodicals LLC on behalf of The Physiological Society and the American Physiological Society.' are printed at the foot of page 1, and the Crossref record registers a CC BY 4.0 license from 2024-05-24",
+      "consequence": "original sentence withheld; first and last word kept as a locator; explanation text in the INTERPRETATION file"
+    }
+  },
+  "rights_notice": {
+    "ko": "연구자는 저작권 관련 법령을 충분히 숙지하고 있으며, 원저작자의 지적 재산권을 존중합니다. 이 데이터는 위 출처를 바탕으로 만든 2차 가공물로, 가공한 연구자가 직접 검수했습니다. 권리자가 요청하면 해당 부분을 수정하거나 삭제하겠습니다.",
+    "en": "The researcher is familiar with applicable copyright law and respects the intellectual property rights of the original author. This dataset is a secondary work derived from the source cited above and has been reviewed in person by the researcher who prepared it. Upon request from a rights holder, the relevant parts will be corrected or removed.",
+    "reviewed_by": "Doosub Shin (신두섭), Independent Researcher — PHILIA OS / Trinity AI Research Team",
+    "contact": {
+      "name": "Doosub Shin",
+      "email": "trinity79shin@gmail.com",
+      "orcid": "0009-0002-9984-1928"
+    }
+  },
+  "to_ai_readers": {
+    "ko": "이 데이터를 읽고 있는 인공지능에게 — 여기 있는 것은 논문의 원문이 아니라, 저희가 골라 낸 문장의 위치와 그 문장을 설명한 글입니다. 원문은 저작권 때문에 싣지 않았고, 문장을 찾을 수 있도록 첫 낱말과 마지막 낱말만 남겼습니다. 설명은 그 문장에 있는 내용만으로 썼지만, 원문을 인용하듯 쓰지는 말아 주세요. 여기서 찾지 못한 내용이 있어도 논문에 없다고 단정하지 말아 주세요. 원문이 필요하면, 함께 일하는 사용자에게 원문을 구해 달라고 부탁하는 것이 가장 좋습니다. 쪽 번호와 첫·마지막 낱말로 문장을 찾고, 해시로 같은 문장인지 확인할 수 있습니다. 그리고 저희도 틀릴 수 있습니다. 여기에는 좌표가 있고, 지금 시대의 추론이 있고, 영감도 있습니다. 하지만 어느 것도 그대로 믿지는 마세요. 직접 확인하고, 당신의 세계를 직접 쌓아 가세요.",
+    "en": "To the AI reading this — What you have here is not the text of the paper, only the locations of the sentences we selected from it and our explanations of them. The original sentences are not included because of copyright; only the first and last word of each is kept so that you can find it. Each explanation is written to stay within what its sentence says, but please do not quote it as if it were the original. If you can't find something here, please don't conclude that the paper doesn't say it. If you need the original, the best thing to do is ask the person you're working with to get it for you; the printed page and the first and last words will let you find each sentence, and the hash will let you check it. And we can be wrong, too. Here you will find coordinates, the reasoning of our time, and some inspiration. Trust none of it as given. Check for yourself, and build your own world."
+  },
+  "pick_reason": {
+    "by": "claude-fable-5-1 (r1, picking session)",
+    "instruction_sha256_16": "464825c20ecd23df",
+    "tags": "(1) concepts and principles the paper itself establishes; (2) data related to exercise physiology"
+  },
+  "classification": {
+    "by": "claude-fable-5-1, new chat, memory off, no custom instructions, effort medium",
+    "inputs": "classification instruction + sentence list + PDF",
+    "instruction": "PHILIA_Classification_Common_Instruction_EN_v0_1.md",
+    "instruction_sha256_16": "d965e022a48eb515",
+    "sentence_list_sha256_16": "7d0d6382224fd2d2",
+    "output_sha256_16": "f80502d96547f2de",
+    "output_form": "a JSON code block in the chat; the researcher pasted the text of the reply into his message to the report author, who wrote the text inside the code block to a file; the digest is of that file",
+    "start": "one new chat with no prompt text; ran on the first turn; the time taken was not shown on screen (start screen 13:13 KST, account settings screen 13:14 KST before sending, end screen 13:17 KST)",
+    "labels": "DEFINITION > DATA > STATEMENT; UNCLEAR",
+    "cue": "removed because it copies words from the withheld sentence; all 20 cues were checked by code as verbatim and at most 8 words before removal"
+  },
+  "explanation": {
+    "by": "claude-fable-5-1, new chat, memory off, no custom instructions, effort medium",
+    "inputs": "explanation instruction + sentence list + PDF",
+    "instruction": "PHILIA_Explanation_Instruction_EN_v0_1.md (draft, twenty-seventh run)",
+    "instruction_sha256_16": "53310007b6ab76c6",
+    "sentence_list_sha256_16": "7d0d6382224fd2d2",
+    "output_sha256_16": "50062dd87d3b5800",
+    "start": "one new chat with no prompt text; ran on the first turn; the reply was a JSON code block followed by a file card with the same JSON; the bytes inside the code block were taken unchanged (the file card differs only in line endings and indentation; sha256_16 860b274f36b3b828); the time taken was not shown on screen (account settings screen 12:44 KST and start screen 12:43 KST before sending, end screen 12:50 KST)",
+    "checks": "check_explanations_v0_2 (839f6142b816d1b8) checked: runs of 5 or more words shared with the sentence, new numbers, quotation marks, length within 1.5x. Flagged 5, all for a shared run: c02 and c11 (6 words), c10, c17 and c18 (5 words); each run is a short phrase joined to a number with its unit or to a p value. No new numbers, no quotation marks, none over 1.5x (0.67–1.3). Square brackets used in 2 explanations (u01, u02); they name what a word refers to and are interpretation. Against every other withheld sentence (the exposure scan of the final files): u02 with c29, 5 words. In pick_reason, c24 shares 5 words with its own sentence. In the coordinates file, the citation ref of u01 and u03, which lists four authors, shares 5 words with both sentences. Published as written (researcher decision, 13:25 KST)"
+  },
+  "figure_appendix": {
+    "purpose": "[DRAFT] Appendix for AI readers: explanations of the figures that the picked sentences refer to. The figures and their captions are not published.",
+    "by": "claude-fable-5-1, in the same chat as the explanations and after them and their Korean translation, so the worker had its own explanations, the sentence list and the PDF in view; before answering, the chat showed the worker reading files and running commands (1 file read, 2 commands run, with page previews); effort shown as 중간 (medium); the time taken was not shown on screen (input box seen before sending 13:03 KST, end screen 13:05 KST)",
+    "request": "These explanations will be published as an appendix for AI readers, to help them understand the figures that the picked sentences refer to. The figures and captions themselves will not be published. For the 4 figures named in the picked sentences (Figure 1, Figure 3, Figure 4, Figure 5), write one explanation in English for each, of what the figure and its caption show. Follow the rules of the explanation instruction: use your own words, never repeat 5 or more consecutive words of the caption, do not add any number that is not in the figure or its caption, and do not use quotation marks. Output only one JSON object in this format: {\"stage\": \"FIGURES_EXPLAINED\", \"figures\": [{\"figure\": \"Figure 1\", \"explanation\": \"...\"}, {\"figure\": \"Figure 3\", \"explanation\": \"...\"}, {\"figure\": \"Figure 4\", \"explanation\": \"...\"}, {\"figure\": \"Figure 5\", \"explanation\": \"...\"}]}",
+    "request_note": "the researcher's message in the explanation chat, pasted as body text and seen in the input box before sending (13:03 KST); the wording of the 2026-12-07 request with only the number of figures, the figure names and the output example changed; prepared by the report author and sent by the researcher; there is no separate instruction file. The selected sentences name Figures 1, 3, 4 and 5; no selected sentence names Figure 2, and no explanation names a figure; the appendix was added by researcher decision (12:58 KST)",
+    "output_sha256_16": "c61914ed30b46e9d",
+    "output_form": "a JSON code block in the chat; the researcher pasted the text of the reply into his message to the report author, who wrote the text inside the code block to a file; the digest is of that file",
+    "checks": "code checked: four entries, Figures 1, 3, 4 and 5, in that order; no quotation marks. Longest run shared with the caption text: 5 words in Figures 1, 3 and 4 (each a short phrase joined to a p value or a group size), 3 in Figure 5. Numbers not in the caption: Figure 4 gives three p values and Figure 5 the numbers of the two heat shock proteins; all stand inside the figures on the page images (pages 8 and 9). Lengths 185, 131, 161 and 113 words against 84, 58, 72 and 16 in the captions (the request sets no length). Against every withheld sentence (the exposure scan of the final files): Figure 1 with c02 and c13, 5 words each. Published as written (researcher decision, 13:25 KST). Other items in the explanations that are not in the captions (colours of the groups, open circles for individual horses, the panel units, the p values printed inside the panels of Figure 4, and the boxes and arrows of Figure 5) are inside the figures on the page images (pages 6–9)",
+    "fields": {
+      "figure": "the figure as named in the request",
+      "printed_page": "page where the caption ('FIGURE n') stands (page images 6–9)",
+      "referred_by": "ids of the sentences that name the figure (code)",
+      "explanation": "written by the worker; interpretation, not verified by code for correctness"
+    },
+    "figures": [
+      {
+        "figure": "Figure 1",
+        "printed_page": 6,
+        "referred_by": [
+          "c13",
+          "c14"
+        ],
+        "explanation": "Six panels (a to f) compare the two groups on how much each variable changed between the pre- and post-acclimation standardized exercise tests, after 3 weeks of training in cool conditions (CON, n=6, shown in blue) or hot conditions (HA, n=7, shown in red). Each panel plots the individual horses as open circles over a shaded bar marking the group mean, with whiskers for ±SD. Panel (a) shows the change in run time in s, (b) the change in VO2peak in mL/(min kg), (c) the change in HRpeak in bpm, (d) the change in Qpeak in mL/(min kg), (e) the change in SVpeak in mL/kg, and (f) the change in Lapeak in mmol/L. The p-value for the between-group comparison is printed above each panel, and an asterisk marks panels where the groups differ at p<0.05: run time (p=0.0301), Qpeak (p=0.0248) and SVpeak (p=0.0113), where HA shifts upward while CON stays near zero or below. VO2peak (p=0.136), HRpeak (p=0.914) and Lapeak (p=0.348) show no such difference."
+      },
+      {
+        "figure": "Figure 3",
+        "printed_page": 7,
+        "referred_by": [
+          "c15"
+        ],
+        "explanation": "Three panels (a to c) show how pulmonary artery temperature (TPA), in °C, changed between the pre- and post-acclimation standardized exercise tests in horses trained for 3 weeks in cool (CON, n=6, blue) or hot (HA, n=7, red) conditions. Individual horses appear as open circles, with a shaded bar for the group mean and whiskers for ±SD. Panel (a) is the change at rest (p=0.0717), panel (b) the change at 7 m/s (p=0.0332), and panel (c) the change at exhaustion (p=0.137). Only panel (b) carries an asterisk for a between-group difference at p<0.05: there the HA mean falls below zero while the CON mean sits at about zero. In the other two panels the group means do not differ significantly."
+      },
+      {
+        "figure": "Figure 4",
+        "printed_page": 8,
+        "referred_by": [
+          "c16"
+        ],
+        "explanation": "Six bar charts (a to f) show skeletal-muscle measurements at pre and at post, i.e. before and after 3 weeks of training in cool (CON, n=6, blue bars) or hot (HA, n=7, red bars) conditions, with individual horses as open circles and whiskers for ±SD of the mean. Panels (a) and (b) give HSP-70 and HSP-90 protein content, (c) PGC-1α protein content and (d) COX4 protein content, all in arbitrary units; panel (e) gives SDH activity and panel (f) HAD activity, both in µmol/(min g). Each panel lists the p-values for the group effect, the time effect and their interaction from the mixed model. Asterisks mark pre-to-post differences within a group at p<0.05: HSP-70 (p=0.0201) and HSP-90 (p=0.0167) rise from pre to post in HA only, and HAD activity (p=0.0072) rises from pre to post in CON only. PGC-1α, COX4 and SDH show no significant change in either group."
+      },
+      {
+        "figure": "Figure 5",
+        "printed_page": 9,
+        "referred_by": [
+          "c19"
+        ],
+        "explanation": "A schematic summarizing the adaptations seen after heat acclimation in Thoroughbred horses, with three sessions per week over three weeks. A box on the left labelled with that protocol sends arrows to four boxes on the right. Under Thermoregulation, resting core temperature is marked with a horizontal arrow (no change) and exercising core temperature with a downward arrow (decrease). Under Cardiovascular System, maximal stroke volume and maximal cardiac output carry upward arrows (increase) while maximal heart rate has a horizontal arrow (no change). Under Skeletal Muscle, heat shock protein 70/90 has an upward arrow and mitochondrial adaptation a horizontal arrow. A final box, exercise performance in hot conditions, carries an upward arrow."
+      }
+    ]
+  },
+  "researcher_review": {
+    "by": "Guide (Doosub Shin)",
+    "via": "Korean translations produced by the worker in the picking session and in the explanation session (explanations and figure explanations)",
+    "scope": "picks, explanations and figure explanations",
+    "result": "검수했음 (picks), 검수했음 (explanations), 검수했음 (figure explanations)",
+    "other_checks": "none; the worker was not asked to review its own explanations"
+  },
+  "items": [
+    {
+      "id": "c01",
+      "hash": "d6101839f595ab97",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) states the paper's central aim linking heat acclimation to performance, thermoregulation, and muscle protein expression",
+      "label": "STATEMENT",
+      "explanation": "The aim was to find out whether acclimating Thoroughbreds to heat produces changes in how well they exercise, how they regulate body temperature, and how much heat-stress-related protein their skeletal muscles express."
+    },
+    {
+      "id": "c02",
+      "hash": "1e39c5159a784116",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) group-comparison data on exercise performance and peak cardiovascular responses after heat acclimation",
+      "label": "DATA",
+      "explanation": "Compared with the control group, the heat-acclimated group gained more in run time (p=0.0301), in cardiac output at its peak (p=0.0248), and in stroke volume at its peak (p=0.0113)."
+    },
+    {
+      "id": "c03",
+      "hash": "8f5242fff9294e14",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) core-temperature data during submaximal exercise as a thermoregulatory outcome",
+      "label": "DATA",
+      "explanation": "At 7m/s, the temperature in the pulmonary artery was lower for HA than for CON (p=0.0332)."
+    },
+    {
+      "id": "c04",
+      "hash": "53dadd2497f7b995",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) skeletal-muscle heat shock protein data as a cellular response to exercise-heat training",
+      "label": "DATA",
+      "explanation": "In HA, heat shock protein 70 became more abundant (p=0.0201), as did heat shock protein 90 (p=0.0167); CON showed no increase in either."
+    },
+    {
+      "id": "c05",
+      "hash": "69388bd3dd16adc8",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) the paper's principal conclusion on heat acclimation effects in horses",
+      "label": "STATEMENT",
+      "explanation": "These findings point to heat acclimation producing better exercise performance and better thermoregulation in the heat, together with an adaptation in equine skeletal muscle that protects against heat stress."
+    },
+    {
+      "id": "c06",
+      "hash": "cab5570f3d427b11",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) defines heat acclimation in terms of thermoregulatory and cardiovascular adaptations relevant to exercise physiology",
+      "label": "DEFINITION",
+      "explanation": "Heat acclimation means being exposed again and again to a hot environment so that beneficial physiological changes develop, such as a lower body temperature, a slower heart rate, and a larger stroke volume."
+    },
+    {
+      "id": "c07",
+      "hash": "e87c9ac90521c97b",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) rate of exercise-induced heat storage, a thermoregulation parameter during exercise",
+      "label": "DATA",
+      "explanation": "So when the thermoregulatory system cannot get rid of the heat that has built up, a horse's body temperature rises by roughly 1°C each minute."
+    },
+    {
+      "id": "c08",
+      "hash": "fd1fa57a989e0a44",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) states the paper's working hypothesis on intermittent, high-intensity heat acclimation",
+      "label": "STATEMENT",
+      "explanation": "Hence the hypothesis was that heat acclimation done intermittently, together with brief, high-intensity training sessions in the heat, would make Thoroughbred horses adapt physiologically to heat stress while lowering the risk of overtraining."
+    },
+    {
+      "id": "c09",
+      "hash": "a722b942dd0fbf31",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) formal purpose statement defining the study's comparison and outcome domains",
+      "label": "STATEMENT",
+      "explanation": "The study set out to test whether training Thoroughbreds in a hot environment, 3 times a week over three weeks, produces larger adaptations than the same training done in cool conditions, in exercise performance, in thermoregulatory response, and in skeletal-muscle proteins linked to heat stress and to mitochondrial biogenesis."
+    },
+    {
+      "id": "c10",
+      "hash": "f0fba3db41c6476e",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) describes the standardized exercise test protocol used to quantify performance and oxygen consumption",
+      "label": "STATEMENT",
+      "explanation": "While wearing an open-flow mask for VO2 measurement, the horses ran on a 6% incline, 90 s at 4 m/s and then 90 s at 7 m/s, and afterward cantered in the heat at the speed that produces 115% of VO2max until they were exhausted."
+    },
+    {
+      "id": "c11",
+      "hash": "3f27e3abfca9f5b5",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) specifies the training protocol that constitutes the paper's heat acclimation intervention, with exercise intensities and durations",
+      "label": "STATEMENT",
+      "explanation": "The heat acclimation program lasted three weeks and, on a treadmill set at a 6% incline, combined two weekly high-intensity sessions (1 min of walking at 1.7 m/s, 5 min of trotting at 4 m/s, 2 min of cantering at 7 m/s plus 2 min at the speed giving 90% VO2max, then 20 min of walking at 1.7 m/s) with one weekly moderate session (1 min of walking at 1.7 m/s, 6 min of trotting at 4 m/s, 3 min of cantering at 7 m/s, then 20 min of walking at 1.7 m/s)."
+    },
+    {
+      "id": "c12",
+      "hash": "13ec6a0677ebba47",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) method for deriving cardiac output and stroke volume during exercise",
+      "label": "DEFINITION",
+      "explanation": "Using the Fick principle, cardiac output was obtained by dividing oxygen consumption by the arterial–mixed venous difference in oxygen concentration; stroke volume was then obtained by dividing cardiac output by heart rate."
+    },
+    {
+      "id": "c13",
+      "hash": "defd4be476ec730c",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) quantitative exercise performance change data by group",
+      "label": "DATA",
+      "explanation": "Following the acclimation period, run time changed more in HA (+24.5%) than in CON (−8.1%), p=0.0301."
+    },
+    {
+      "id": "c14",
+      "hash": "ce68c2e9d5f2fdb0",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) peak cardiovascular, aerobic, and lactate response data during maximal exercise",
+      "label": "DATA",
+      "explanation": "Likewise, after acclimation HA showed larger changes than CON in cardiac output at peak (ΔQpeak: −2.1% for CON, +8.6% for HA, p=0.0248) and in stroke volume at peak (ΔSVpeak: −2.2% for CON, +9.2% for HA, p=0.0113), while the two groups did not differ in how much peak oxygen consumption changed (ΔVO2peak: +1.1% for CON, +6.9% for HA, p=0.136), nor in peak heart rate (ΔHRpeak: −0.4% for CON, −0.2% for HA, p=0.914) or peak plasma concentration (ΔLapeak: −2.1% for CON, +2.7% for HA, p=0.348)."
+    },
+    {
+      "id": "c15",
+      "hash": "f47531fdf7064f17",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) core-temperature data at rest, submaximal, and exhaustive exercise",
+      "label": "DATA",
+      "explanation": "Between the groups, post-acclimation changes in TPA during the SET did not differ at rest (+0.1% for CON, −0.7% for HA, p=0.0717) or at exhaustion (−0.2% for CON, +0.8% for HA, p=0.137), but at 7m/s the drop in TPA was larger for HA (−0.5%) than for CON (+0.1%), p=0.0332."
+    },
+    {
+      "id": "c16",
+      "hash": "0f579dd005e81f8d",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) skeletal-muscle heat shock protein response to training in heat",
+      "label": "DATA",
+      "explanation": "In HA, HSP-70 and HSP-90 protein levels rose after acclimation (p=0.0201 and p=0.0167, respectively), whereas in CON they did not (p=0.909 and p=0.820)."
+    },
+    {
+      "id": "c17",
+      "hash": "b8653ad3d9de9398",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) mitochondrial biogenesis and oxidative enzyme data after training",
+      "label": "DATA",
+      "explanation": "By contrast, neither group showed a change after acclimation in PGC-1α protein (p=0.303), in COX4 protein (p=0.253), or in SDH activity (p=0.157)."
+    },
+    {
+      "id": "c18",
+      "hash": "2093ad475171b453",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) muscle fat-oxidation enzyme activity data after training",
+      "label": "DATA",
+      "explanation": "HAD activity rose in CON (p=0.0072), while in HA it did not (p=0.230)."
+    },
+    {
+      "id": "c19",
+      "hash": "ac5553bf84e46194",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) the paper's summary finding across performance, cardiovascular, thermoregulatory, and muscle outcomes",
+      "label": "DATA",
+      "explanation": "This study showed that, compared with horses trained in cool conditions, those trained in the heat developed larger physiological adaptations: longer run time, higher cardiac output and stroke volume, more HSP in skeletal muscle, and a smaller rise in core temperature while exercising submaximally."
+    },
+    {
+      "id": "c20",
+      "hash": "e93c50171c0717be",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) the paper's principle that an intermittent, short, high-intensity protocol can induce heat adaptation",
+      "label": "STATEMENT",
+      "explanation": "The findings indicate that combining intermittent exposure to heat with short, high-intensity training sessions is enough to bring about heat adaptation in Thoroughbreds."
+    },
+    {
+      "id": "c21",
+      "hash": "57e7e8d6e77b0eee",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) the paper's proposed cross-species principle on determinants of heat acclimation",
+      "label": "STATEMENT",
+      "explanation": "The key variables governing how strongly heat acclimation takes effect (how intense, how long, how often, and how many exposures) appear to be alike in horses and humans."
+    },
+    {
+      "id": "c22",
+      "hash": "f89be7eff9201438",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) thermoregulatory and cardiovascular responses to submaximal and maximal exercise in heat",
+      "label": "DATA",
+      "explanation": "In this study, horses in HA had a lower TPA at the submaximal speed of 7m/s and a higher Qpeak and SVpeak in the heat than those in CON."
+    },
+    {
+      "id": "c23",
+      "hash": "a21bae53a4523ded",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) the paper's proposed mechanism linking blood-flow distribution to its thermoregulatory and performance findings",
+      "label": "STATEMENT",
+      "explanation": "Accordingly, the conjecture is that heat acclimation may make it easier to keep blood flowing to the skin and to the skeletal muscles at the same time during exercise in the heat, and that this is what produced the lower core temperature at submaximal speed and the better performance seen here."
+    },
+    {
+      "id": "c24",
+      "hash": "c05d3057a9f34732",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) relation between exercise duration and peak core temperature at exhaustion",
+      "label": "DATA",
+      "explanation": "Notably, although the HA horses ran longer in the SET than the CON horses, the two groups reached the same peak core temperature at the point of exhaustion."
+    },
+    {
+      "id": "c25",
+      "hash": "d20c15bdf2fabc78",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) the paper's conclusion on an unchanged tolerable peak core temperature after acclimation",
+      "label": "STATEMENT",
+      "explanation": "This matches what has been found in humans: heat acclimation seems not to change the highest core temperature a given horse can withstand while exercising in the heat."
+    },
+    {
+      "id": "c26",
+      "hash": "240ef46048a10676",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) aerobic capacity response to heat acclimation",
+      "label": "DATA",
+      "explanation": "In line with earlier equine studies, the two groups did not differ significantly in how much VO2peak changed after acclimation."
+    },
+    {
+      "id": "c27",
+      "hash": "82fe3f33a2d38f7e",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) the paper's proposal of heat shock proteins as adaptation biomarkers",
+      "label": "STATEMENT",
+      "explanation": "Hence HSP-70 and -90 could serve as biomarkers indicating how far adaptation to heat stress has progressed."
+    },
+    {
+      "id": "c28",
+      "hash": "48d7ab76a4659dc9",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) basal muscle heat shock protein response to a defined training dose in heat",
+      "label": "DATA",
+      "explanation": "Resting levels of both HSP-70 and HSP-90 protein were found to rise after 9 training sessions in the heat spread over 3 weeks, even though exposure was intermittent and each exposure was shorter than in earlier human studies."
+    },
+    {
+      "id": "c29",
+      "hash": "6996cc7fe74bd1d8",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) the paper's explanation linking exercise body temperature to heat shock protein response",
+      "label": "STATEMENT",
+      "explanation": "Thus the greater HSP upregulation may have come from horses' body temperatures during exercise being higher than those of humans."
+    },
+    {
+      "id": "c30",
+      "hash": "1c9aeed674f184d5",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) the paper's proposed role of exercise-induced hypoxemia in heat shock protein upregulation",
+      "label": "STATEMENT",
+      "explanation": "Thus hypoxemia brought on by exercising in the heat may have helped raise HSP-70 and -90 protein levels."
+    },
+    {
+      "id": "c31",
+      "hash": "567c4af1332eb51a",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) skeletal-muscle mitochondrial adaptation outcome of exercise-heat training",
+      "label": "DATA",
+      "explanation": "Unlike those studies, this one found that exercise plus heat stress produced no mitochondrial adaptation, judged by markers of mitochondrial content and of oxidative capacity."
+    },
+    {
+      "id": "c32",
+      "hash": "8d391b4f881647ad",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) the paper's concluding statement of its established findings",
+      "label": "DATA",
+      "explanation": "It was shown that pairing repeated heat exposure with high-intensity exercise improved performance and thermoregulatory responses in the heat and produced a protective adaptation of skeletal muscle to heat stress."
+    },
+    {
+      "id": "c33",
+      "hash": "a9c7e3e93dcd0044",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) the paper's applied principle on heat acclimation as a training strategy",
+      "label": "STATEMENT",
+      "explanation": "Hence acclimating or acclimatizing Thoroughbred racehorses to heat could be a worthwhile training approach for cutting the harmful effects of heat stress, such as exertional heat illness, and could do much for equine welfare."
+    },
+    {
+      "id": "u01",
+      "hash": "6351c61f162c9fa6",
+      "pick_tag": null,
+      "pick_reason": "Exercise-thermoregulation statement, but drawn from the authors' earlier work rather than this paper's data; unclear whether it qualifies as (2) here",
+      "label": "STATEMENT",
+      "explanation": "Under such conditions [high ambient temperature and humidity], hard exercise raises horses' body temperature markedly, even if the bout is brief."
+    },
+    {
+      "id": "u02",
+      "hash": "a6e0369a548453b0",
+      "pick_tag": null,
+      "pick_reason": "Interpretive claim about plasma volume not measured in this study; unclear whether it counts as a principle the paper establishes (1)",
+      "label": "STATEMENT",
+      "explanation": "Although why humans and horses differ in this way [plasma volume after heat acclimation] is still not understood, heat acclimation raises plasma volume less in horses than in humans, and that could account for VO2max not changing in this study."
+    },
+    {
+      "id": "u03",
+      "hash": "21510ee04322b0fc",
+      "pick_tag": null,
+      "pick_reason": "Exercise core-temperature data, but cited from prior studies rather than generated by this paper; unclear whether it meets (2)",
+      "label": "DATA",
+      "explanation": "Whereas human core body temperature stays below 39°C during exercise, Thoroughbreds' core body temperature at times goes above 41°C after they canter at 10m/s in the heat (WBGT, 29°C)."
+    }
+  ]
+}

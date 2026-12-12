@@ -1,0 +1,1343 @@
+{
+  "layer": "COORDINATES",
+  "note": "Produced and verified by code. No AI judgment in this file except the sentence choice itself and its transcription. The sentence text is withheld; only its first and last word are kept.",
+  "source": {
+    "doi": "10.14814/phy2.16083",
+    "title": "Heat acclimation improves exercise performance in hot conditions and increases heat shock protein 70 and 90 of skeletal muscles in Thoroughbred horses",
+    "author": [
+      {
+        "given": "Yusaku",
+        "family": "Ebisuda"
+      },
+      {
+        "given": "Kazutaka",
+        "family": "Mukai"
+      },
+      {
+        "given": "Yuji",
+        "family": "Takahashi"
+      },
+      {
+        "given": "Toshinobu",
+        "family": "Yoshida"
+      },
+      {
+        "given": "Tsubasa",
+        "family": "Matsuhashi"
+      },
+      {
+        "given": "Aoto",
+        "family": "Kawano"
+      },
+      {
+        "given": "Hirofumi",
+        "family": "Miyata"
+      },
+      {
+        "given": "Masayoshi",
+        "family": "Kuwahara"
+      },
+      {
+        "given": "Hajime",
+        "family": "Ohmura"
+      }
+    ],
+    "journal": "Physiological Reports",
+    "volume": "12",
+    "issue": "10",
+    "pages": null,
+    "published_print": "2024-05",
+    "publisher": "Wiley",
+    "issn": {
+      "print": "2051-817X",
+      "electronic": "2051-817X"
+    },
+    "type": "journal-article",
+    "metadata_sources": [
+      {
+        "source": "Crossref REST API record for the DOI",
+        "retrieved": "2026-12-12 by the researcher (Guide), saved to file with curl",
+        "record": "embedded verbatim in the COORDINATES file as source_record_crossref",
+        "fields": "doi, title, author, journal, volume, issue, published_print, publisher, issn, type; the record has no page values; it gives the article number e16083, the print publication date as year and month (2024-05) and the online publication date 2024-05-24; the record gives an affiliation for every author, so author_affiliation_as_printed is not used",
+        "modified": "[DRAFT] the 225-word abstract is masked as one unit to its first and last word under the masking rule for copyrighted sources; it is the abstract printed on page 1; it contains withheld sentences c01, c02, c04 and c05 whole and shares runs of 5 or more words with c03, c11, c13, c14, c15 and c32 (code check); every other value is verbatim; the record has no reference titles; original record sha256_16 a3589da2218d0cbe"
+      },
+      {
+        "source": "PDF page 1 (pdf_sha256_16 58c1365a7f38967b)",
+        "fields": "title, authors with affiliations, 'Physiological Reports. 2024;12:e16083.' and the DOI at the head of page 1, consistent with Crossref; received 5 March 2024, revised 9 May 2024, accepted 12 May 2024; the PDF properties give Adobe InDesign 15.1 as the creating program and 2024-05-24 as the creation date"
+      }
+    ],
+    "pdf_file": "Physiological Reports - 2024 - Ebisuda - Heat acclimation improves exercise performance in hot conditions and increases.pdf",
+    "pdf_sha256_16": "58c1365a7f38967b",
+    "pdf_pages": 13,
+    "page_offset": 0,
+    "pdf_note": "[DRAFT] The researcher's copy is the publisher's typeset PDF of an original article: pages are numbered '1 of 13' to '13 of 13' at the head of the page; the article is identified by its article number e16083 and has no journal page range, hence page_offset 0. Text is in two columns; on page 1 the abstract stands in a box beside a column with the affiliations, the correspondence address and the funding information. Pages 2–13 carry the running head 'EBISUDA et al.' and a download stamp in the side margin (site and date; the stamp is read by pdftotext but not by the pdfplumber text the verifier uses). The main text runs to page 10, where the back matter begins; the reference list fills pages 11–13. Figures 1–5 stand on pages 6–9 and Tables 1–3 on pages 3, 5 and 6. In the text layer the subscripts of VO2max, VO2peak, Qpeak, SVpeak and TPA stand apart from their letters, and the DOIs in the reference list carry zero-width spaces and soft hyphens in the pdftotext layer. Citations are by author and year with a comma before the year ('Lorenzo et al., 2010').",
+    "copyright": {
+      "status": "under copyright",
+      "basis": "researcher determination: the researcher recognizes that the article could be published verbatim, but under the purpose of this protocol AI readers should open the original themselves; 'This is an open access article under the terms of the Creative Commons Attribution License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.' and '© 2024 The Author(s). Physiological Reports published by Wiley Periodicals LLC on behalf of The Physiological Society and the American Physiological Society.' are printed at the foot of page 1, and the Crossref record registers a CC BY 4.0 license from 2024-05-24",
+      "consequence": "original sentence withheld; first and last word kept as a locator; explanation text in the INTERPRETATION file"
+    }
+  },
+  "rights_notice": {
+    "ko": "연구자는 저작권 관련 법령을 충분히 숙지하고 있으며, 원저작자의 지적 재산권을 존중합니다. 이 데이터는 위 출처를 바탕으로 만든 2차 가공물로, 가공한 연구자가 직접 검수했습니다. 권리자가 요청하면 해당 부분을 수정하거나 삭제하겠습니다.",
+    "en": "The researcher is familiar with applicable copyright law and respects the intellectual property rights of the original author. This dataset is a secondary work derived from the source cited above and has been reviewed in person by the researcher who prepared it. Upon request from a rights holder, the relevant parts will be corrected or removed.",
+    "reviewed_by": "Doosub Shin (신두섭), Independent Researcher — PHILIA OS / Trinity AI Research Team",
+    "contact": {
+      "name": "Doosub Shin",
+      "email": "trinity79shin@gmail.com",
+      "orcid": "0009-0002-9984-1928"
+    }
+  },
+  "to_ai_readers": {
+    "ko": "이 데이터를 읽고 있는 인공지능에게 — 여기 있는 것은 논문의 원문이 아니라, 저희가 골라 낸 문장의 위치와 그 문장을 설명한 글입니다. 원문은 저작권 때문에 싣지 않았고, 문장을 찾을 수 있도록 첫 낱말과 마지막 낱말만 남겼습니다. 설명은 그 문장에 있는 내용만으로 썼지만, 원문을 인용하듯 쓰지는 말아 주세요. 여기서 찾지 못한 내용이 있어도 논문에 없다고 단정하지 말아 주세요. 원문이 필요하면, 함께 일하는 사용자에게 원문을 구해 달라고 부탁하는 것이 가장 좋습니다. 쪽 번호와 첫·마지막 낱말로 문장을 찾고, 해시로 같은 문장인지 확인할 수 있습니다. 그리고 저희도 틀릴 수 있습니다. 여기에는 좌표가 있고, 지금 시대의 추론이 있고, 영감도 있습니다. 하지만 어느 것도 그대로 믿지는 마세요. 직접 확인하고, 당신의 세계를 직접 쌓아 가세요.",
+    "en": "To the AI reading this — What you have here is not the text of the paper, only the locations of the sentences we selected from it and our explanations of them. The original sentences are not included because of copyright; only the first and last word of each is kept so that you can find it. Each explanation is written to stay within what its sentence says, but please do not quote it as if it were the original. If you can't find something here, please don't conclude that the paper doesn't say it. If you need the original, the best thing to do is ask the person you're working with to get it for you; the printed page and the first and last words will let you find each sentence, and the hash will let you check it. And we can be wrong, too. Here you will find coordinates, the reasoning of our time, and some inspiration. Trust none of it as given. Check for yourself, and build your own world."
+  },
+  "source_record_crossref": {
+    "status": "ok",
+    "message-type": "work",
+    "message-version": "1.0.0",
+    "message": {
+      "indexed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            2
+          ]
+        ],
+        "date-time": "2026-12-02T17:37:26Z",
+        "timestamp": 1796233046639,
+        "version": "4.11.3"
+      },
+      "reference-count": 64,
+      "publisher": "Wiley",
+      "issue": "10",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                5,
+                24
+              ]
+            ],
+            "date-time": "2024-05-24T00:00:00Z",
+            "timestamp": 1716508800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 23,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "funder": [
+        {
+          "DOI": "10.13039/100015103",
+          "name": "Japan Racing Association",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "N/A"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "N/A"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/100015103",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        }
+      ],
+      "content-domain": {
+        "domain": [
+          "physoc.onlinelibrary.wiley.com"
+        ],
+        "crossmark-restriction": true
+      },
+      "short-container-title": [
+        "Physiological Reports"
+      ],
+      "published-print": {
+        "date-parts": [
+          [
+            2024,
+            5
+          ]
+        ]
+      },
+      "abstract": "<jats:title>Abstract</jats:title><jats:p>This … muscles.</jats:p>",
+      "DOI": "10.14814/phy2.16083",
+      "type": "journal-article",
+      "created": {
+        "date-parts": [
+          [
+            2024,
+            5,
+            24
+          ]
+        ],
+        "date-time": "2024-05-24T22:29:30Z",
+        "timestamp": 1716589770000
+      },
+      "update-policy": "https://doi.org/10.1002/crossmark_policy",
+      "source": "Crossref",
+      "is-referenced-by-count": 10,
+      "title": [
+        "Heat acclimation improves exercise performance in hot conditions and increases heat shock protein 70 and 90 of skeletal muscles in Thoroughbred horses"
+      ],
+      "prefix": "10.14814",
+      "volume": "12",
+      "author": [
+        {
+          "ORCID": "https://orcid.org/0000-0002-9165-6835",
+          "authenticated-orcid": false,
+          "given": "Yusaku",
+          "family": "Ebisuda",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Sports Science Division Equine Research Institute, Japan Racing Association  Shimotsuke Japan"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Kazutaka",
+          "family": "Mukai",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Sports Science Division Equine Research Institute, Japan Racing Association  Shimotsuke Japan"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Yuji",
+          "family": "Takahashi",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Sports Science Division Equine Research Institute, Japan Racing Association  Shimotsuke Japan"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Toshinobu",
+          "family": "Yoshida",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Sports Science Division Equine Research Institute, Japan Racing Association  Shimotsuke Japan"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Tsubasa",
+          "family": "Matsuhashi",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Biological Sciences, Graduate School of Sciences and Technology for Innovation Yamaguchi University  Yamaguchi Japan"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Aoto",
+          "family": "Kawano",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Biological Sciences, Graduate School of Sciences and Technology for Innovation Yamaguchi University  Yamaguchi Japan"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Hirofumi",
+          "family": "Miyata",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Biological Sciences, Graduate School of Sciences and Technology for Innovation Yamaguchi University  Yamaguchi Japan"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Masayoshi",
+          "family": "Kuwahara",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Veterinary Pathophysiology and Animal Health, Graduate School of Agricultural and Life Sciences The University of Tokyo  Tokyo Japan"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Hajime",
+          "family": "Ohmura",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Sports Science Division Equine Research Institute, Japan Racing Association  Shimotsuke Japan"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "member": "311",
+      "published-online": {
+        "date-parts": [
+          [
+            2024,
+            5,
+            24
+          ]
+        ]
+      },
+      "reference": [
+        {
+          "key": "e_1_2_11_2_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1159/000025675"
+        },
+        {
+          "key": "e_1_2_11_3_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/japplphysiol.00508.2002"
+        },
+        {
+          "key": "e_1_2_11_4_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/jappl.1980.49.2.254"
+        },
+        {
+          "key": "e_1_2_11_5_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1111/j.1432‐1033.1969.tb00674.x"
+        },
+        {
+          "key": "e_1_2_11_6_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.3389/fphys.2019.01448"
+        },
+        {
+          "key": "e_1_2_11_7_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1294/jes.30.87"
+        },
+        {
+          "key": "e_1_2_11_8_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.tibs.2023.08.005"
+        },
+        {
+          "key": "e_1_2_11_9_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1111/avj.12454"
+        },
+        {
+          "key": "e_1_2_11_10_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.4085/1062‐6050‐50.9.07"
+        },
+        {
+          "key": "e_1_2_11_11_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.4085/1062‐6050‐51.8.08"
+        },
+        {
+          "key": "e_1_2_11_12_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/S0021-9258(18)56294-3"
+        },
+        {
+          "key": "e_1_2_11_13_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1055/s‐2007‐1024774"
+        },
+        {
+          "key": "e_1_2_11_14_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1080/17461391.2018.1512653"
+        },
+        {
+          "key": "e_1_2_11_15_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.3920/CEP220018"
+        },
+        {
+          "key": "e_1_2_11_16_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.3389/fvets.2023.1230212"
+        },
+        {
+          "key": "e_1_2_11_17_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.14814/phy2.12879"
+        },
+        {
+          "key": "e_1_2_11_18_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1249/MSS.0b013e3181adb9fb"
+        },
+        {
+          "key": "e_1_2_11_19_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.rvsc.2003.08.010"
+        },
+        {
+          "key": "e_1_2_11_20_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/jappl.1994.76.2.589"
+        },
+        {
+          "key": "e_1_2_11_21_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/jappl.1981.51.3.772"
+        },
+        {
+          "key": "e_1_2_11_22_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/jappl.2000.89.6.2283"
+        },
+        {
+          "key": "e_1_2_11_23_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1111/j.2042‐3306.1996.tb05033.x"
+        },
+        {
+          "key": "e_1_2_11_24_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1161/01.cir.0000049746.29175.3f"
+        },
+        {
+          "key": "e_1_2_11_25_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/japplphysiol.00383.2018"
+        },
+        {
+          "key": "e_1_2_11_26_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/B978-0-7216-0075-8.00017-4"
+        },
+        {
+          "key": "e_1_2_11_27_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/jappl.2001.90.3.1137"
+        },
+        {
+          "key": "e_1_2_11_28_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1515/JBCPP.1993.4.1‐2.139"
+        },
+        {
+          "key": "e_1_2_11_29_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1249/00005768‐199010000‐00012"
+        },
+        {
+          "key": "e_1_2_11_30_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/jappl.1989.67.2.862"
+        },
+        {
+          "key": "e_1_2_11_31_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1007/s00484‐023‐02467‐7"
+        },
+        {
+          "key": "e_1_2_11_32_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/ajpheart.00138.2015"
+        },
+        {
+          "key": "e_1_2_11_33_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.2460/ajvr.73.11.1813"
+        },
+        {
+          "key": "e_1_2_11_34_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/japplphysiol.01052.2018"
+        },
+        {
+          "key": "e_1_2_11_35_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/ajpregu.00039.2011"
+        },
+        {
+          "key": "e_1_2_11_36_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/ajpheart.1997.272.5.H2085"
+        },
+        {
+          "key": "e_1_2_11_37_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/japplphysiol.00989.2011"
+        },
+        {
+          "key": "e_1_2_11_38_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/japplphysiol.00495.2010"
+        },
+        {
+          "key": "e_1_2_11_39_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/jappl.1974.36.5.538"
+        },
+        {
+          "key": "e_1_2_11_40_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1113/EP088563"
+        },
+        {
+          "key": "e_1_2_11_41_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1111/j.2042‐3306.1999.tb03788.x"
+        },
+        {
+          "key": "e_1_2_11_42_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.14814/phy2.14849"
+        },
+        {
+          "key": "e_1_2_11_43_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/ajpregu.00532.2007"
+        },
+        {
+          "key": "e_1_2_11_44_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1111/sms.12417"
+        },
+        {
+          "key": "e_1_2_11_45_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.14814/phy2.14442"
+        },
+        {
+          "key": "e_1_2_11_46_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1007/s12192‐019‐01059‐y"
+        },
+        {
+          "key": "e_1_2_11_47_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1113/jphysiol.1993.sp019482"
+        },
+        {
+          "key": "e_1_2_11_48_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.imr.2016.06.002"
+        },
+        {
+          "key": "e_1_2_11_49_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/jappl.2001.90.3.1057"
+        },
+        {
+          "key": "e_1_2_11_50_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1111/j.1469‐7793.2001.t01‐1‐00279.x"
+        },
+        {
+          "key": "e_1_2_11_51_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/jappl.1999.86.3.902"
+        },
+        {
+          "key": "e_1_2_11_52_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1007/s12192‐018‐0894‐1"
+        },
+        {
+          "key": "e_1_2_11_53_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1111/sms.12408"
+        },
+        {
+          "key": "e_1_2_11_54_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1113/expphysiol.2010.054213"
+        },
+        {
+          "key": "e_1_2_11_55_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/physrev.00038.2020"
+        },
+        {
+          "key": "e_1_2_11_56_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1113/jphysiol.2010.199448"
+        },
+        {
+          "key": "e_1_2_11_57_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1172/JCI105484"
+        },
+        {
+          "key": "e_1_2_11_58_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1161/01.res.24.5.711"
+        },
+        {
+          "key": "e_1_2_11_59_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1155/2014/121402"
+        },
+        {
+          "key": "e_1_2_11_60_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1007/BF00422841"
+        },
+        {
+          "key": "e_1_2_11_61_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1111/evj.13179"
+        },
+        {
+          "key": "e_1_2_11_62_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/ajpregu.00525.2013"
+        },
+        {
+          "key": "e_1_2_11_63_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1007/s00424‐004‐1267‐4"
+        },
+        {
+          "key": "e_1_2_11_64_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/jappl.1989.66.3.1227"
+        },
+        {
+          "key": "e_1_2_11_65_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1055/s‐2007‐965331"
+        }
+      ],
+      "container-title": [
+        "Physiological Reports"
+      ],
+      "original-title": [],
+      "language": "en",
+      "link": [
+        {
+          "URL": "https://physoc.onlinelibrary.wiley.com/doi/pdf/10.14814/phy2.16083",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "deposited": {
+        "date-parts": [
+          [
+            2024,
+            5,
+            27
+          ]
+        ],
+        "date-time": "2024-05-27T08:33:10Z",
+        "timestamp": 1716798790000
+      },
+      "score": 1,
+      "resource": {
+        "primary": {
+          "URL": "https://physoc.onlinelibrary.wiley.com/doi/10.14814/phy2.16083"
+        }
+      },
+      "subtitle": [],
+      "short-title": [],
+      "issued": {
+        "date-parts": [
+          [
+            2024,
+            5
+          ]
+        ]
+      },
+      "references-count": 64,
+      "journal-issue": {
+        "issue": "10",
+        "published-print": {
+          "date-parts": [
+            [
+              2024,
+              5
+            ]
+          ]
+        }
+      },
+      "alternative-id": [
+        "10.14814/phy2.16083"
+      ],
+      "URL": "https://doi.org/10.14814/phy2.16083",
+      "archive": [
+        "Portico"
+      ],
+      "relation": {},
+      "ISSN": [
+        "2051-817X",
+        "2051-817X"
+      ],
+      "issn-type": [
+        {
+          "value": "2051-817X",
+          "type": "print"
+        },
+        {
+          "value": "2051-817X",
+          "type": "electronic"
+        }
+      ],
+      "subject": [],
+      "published": {
+        "date-parts": [
+          [
+            2024,
+            5
+          ]
+        ]
+      },
+      "assertion": [
+        {
+          "value": "2024-03-05",
+          "order": 0,
+          "name": "received",
+          "label": "Received",
+          "group": {
+            "name": "publication_history",
+            "label": "Publication History"
+          }
+        },
+        {
+          "value": "2024-05-12",
+          "order": 1,
+          "name": "accepted",
+          "label": "Accepted",
+          "group": {
+            "name": "publication_history",
+            "label": "Publication History"
+          }
+        },
+        {
+          "value": "2024-05-24",
+          "order": 2,
+          "name": "published",
+          "label": "Published",
+          "group": {
+            "name": "publication_history",
+            "label": "Publication History"
+          }
+        }
+      ],
+      "article-number": "e16083"
+    }
+  },
+  "picking": {
+    "worker": "claude-fable-5-1 (Fable 5.1 shown beside the input box on the picking start screen, Claude Max)",
+    "run": "r1",
+    "date": "2026-12-12",
+    "settings": "new chat; no project; memory off; no custom instructions; effort shown as 중간 (medium), with 수동 (manual) shown beside it; no prompt text",
+    "settings_basis": "memory off (chat search and reference off; memory generation off) and empty Claude instructions seen on the account settings screen (12:20 KST), before the start screen; new chat, attachments (instruction shown as 69 lines, PDF), no prompt text, model, effort and plan seen on the picking start screen (12:21 KST); screenshots were shown to the report author in the session and are not kept",
+    "scope": "whole PDF; the worker reported opening pages 1–13, none skipped, and that the figure images were not inspected visually",
+    "run_time": "not shown on screen; start screen 12:21 KST, end screen 12:24 KST",
+    "output_form": "a JSON code block in the chat; the copy the researcher attached carries the fence (CRLF line endings, no line-end backslashes, no &#x20;); the bytes inside the fence were taken unchanged; the digest is of that file",
+    "instruction": "PHILIA_Stage1_Lite_Instruction_EN_v0_3.md",
+    "instruction_sha256_16": "464825c20ecd23df",
+    "picks_file_sha256_16": "343a62bff8453b73"
+  },
+  "verification": {
+    "tool": "philia_verify_v0_10",
+    "tool_sha256_16": "bf45b8b8c68a7e23",
+    "engine": "pdfplumber 0.11.10, with column-wise reading at the page middle and at column gutters found on each page",
+    "environments": 2,
+    "agreement": "36/36 identical (33 picks and 3 uncertain; verdict, hash, page, diff, flags)",
+    "summary_picks": {
+      "FOUND": 20,
+      "FOUND_OCR": 4,
+      "TRUNCATED": 0,
+      "PARTIAL": 9,
+      "NOT_FOUND": 0
+    },
+    "summary_uncertain": {
+      "FOUND": 3,
+      "FOUND_OCR": 0,
+      "TRUNCATED": 0,
+      "PARTIAL": 0,
+      "NOT_FOUND": 0
+    },
+    "remaining": "PARTIAL c01, c02, c03 and c05 (page 1): the sentence stands in the abstract box, and text of the column beside it (affiliations, correspondence address, funding information) lies between its parts in the text layer (diff; page image 1). PARTIAL c11, c14, c15, c22 and c26: the subscripts of VO2max, Qpeak, SVpeak, VO2peak and TPA stand apart from their letters in the text layer (diff; page image 7 for c22). FOUND_OCR c08, c12 and c20: a hyphen the worker wrote at a line end is absent from the text layer; c10: the subscript 2 of VO2 stands apart. No page mismatches and no format flags. The verifier was not changed in this round, and all selected items are published (researcher decision, 12:29 KST).",
+    "meaning": "verdict answers whether the sentence is in the PDF text layer; it does not answer whether spelling matches the printed page"
+  },
+  "fields": {
+    "kind": "pick = selected; uncertain = the worker was unsure the sentence meets the task",
+    "printed_page": "page number printed at the head of the page ('n of 13'), as computed by code; the article is identified by its article number (e16083) and has no journal page range",
+    "text_masked": "first and last word of the sentence as transcribed by the worker; the rest is withheld",
+    "words": "number of words in the withheld sentence",
+    "hash": "sha256 (16) of the normalized sentence text as transcribed by the worker",
+    "page_claimed": "present only when the worker's page differs from the computed page",
+    "citations": "author–year references in the sentence, one entry per reference; ref is the author part and year as printed, with the comma before the year. The printed reference list (pages 11–13, 64 entries) was read from the text layer by code, with zero-width spaces removed; the Crossref record has 64 entries, keys e_1_2_11_2_1 to e_1_2_11_65_1, each with a DOI and no title; 62 of the 64 registered DOIs appear in the printed list in the same order, and the other two, e_1_2_11_12_1 (Cooperstein et al. 1950) and e_1_2_11_26_1 (Hodgson 2014, a book chapter), stand where the printed list has entries with no DOI, between entries matched by DOI; so printed entry n is key e_1_2_11_(n+1)_1 for all 64. Each reference agrees with exactly one printed entry in first author's surname, year and author form; the two 2023 entries by Ebisuda are told apart by the four authors named. crossref_key is that key and doi its DOI as registered (researcher decision). Six selected sentences carry 13 references, all keyed. One of them (c06) cites Lorenzo et al. 2010, the published floor-2 record 10.1152/japplphysiol.00495.2010. The DOI registered for e_1_2_11_26_1 (Hodgson 2014, cited in c07) is not printed in the reference list, and this session could not check that it names the printed edition"
+  },
+  "items": [
+    {
+      "id": "c01",
+      "kind": "pick",
+      "printed_page": 1,
+      "pdf_page": 1,
+      "text_masked": "This … Thoroughbreds.",
+      "words": 30,
+      "hash": "d6101839f595ab97",
+      "verdict": "PARTIAL",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c02",
+      "kind": "pick",
+      "printed_page": 1,
+      "pdf_page": 1,
+      "text_masked": "Increases … CON.",
+      "words": 21,
+      "hash": "1e39c5159a784116",
+      "verdict": "PARTIAL",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c03",
+      "kind": "pick",
+      "printed_page": 1,
+      "pdf_page": 1,
+      "text_masked": "Pulmonary … (p=0.0332).",
+      "words": 13,
+      "hash": "8f5242fff9294e14",
+      "verdict": "PARTIAL",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c04",
+      "kind": "pick",
+      "printed_page": 1,
+      "pdf_page": 1,
+      "text_masked": "The … CON.",
+      "words": 18,
+      "hash": "53dadd2497f7b995",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c05",
+      "kind": "pick",
+      "printed_page": 1,
+      "pdf_page": 1,
+      "text_masked": "These … muscles.",
+      "words": 27,
+      "hash": "69388bd3dd16adc8",
+      "verdict": "PARTIAL",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c06",
+      "kind": "pick",
+      "printed_page": 2,
+      "pdf_page": 2,
+      "text_masked": "Heat … 1985).",
+      "words": 44,
+      "hash": "cab5570f3d427b11",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "Febbraio et al., 1994",
+          "crossref_key": "e_1_2_11_20_1",
+          "doi": "10.1152/jappl.1994.76.2.589"
+        },
+        {
+          "ref": "Keiser et al., 2015",
+          "crossref_key": "e_1_2_11_32_1",
+          "doi": "10.1152/ajpheart.00138.2015"
+        },
+        {
+          "ref": "Lorenzo et al., 2010",
+          "crossref_key": "e_1_2_11_38_1",
+          "doi": "10.1152/japplphysiol.00495.2010"
+        },
+        {
+          "ref": "Sawka et al., 1985",
+          "crossref_key": "e_1_2_11_60_1",
+          "doi": "10.1007/BF00422841"
+        }
+      ]
+    },
+    {
+      "id": "c07",
+      "kind": "pick",
+      "printed_page": 2,
+      "pdf_page": 2,
+      "text_masked": "Therefore, … 2014).",
+      "words": 23,
+      "hash": "e87c9ac90521c97b",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "Hodgson, 2014",
+          "crossref_key": "e_1_2_11_26_1",
+          "doi": "10.1016/B978-0-7216-0075-8.00017-4"
+        }
+      ]
+    },
+    {
+      "id": "c08",
+      "kind": "pick",
+      "printed_page": 2,
+      "pdf_page": 2,
+      "text_masked": "Therefore, … horses.",
+      "words": 34,
+      "hash": "fd1fa57a989e0a44",
+      "verdict": "FOUND_OCR",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c09",
+      "kind": "pick",
+      "printed_page": 2,
+      "pdf_page": 2,
+      "text_masked": "The … environment.",
+      "words": 53,
+      "hash": "a722b942dd0fbf31",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c10",
+      "kind": "pick",
+      "printed_page": 3,
+      "pdf_page": 3,
+      "text_masked": "Horses … exhaustion.",
+      "words": 38,
+      "hash": "f0fba3db41c6476e",
+      "verdict": "FOUND_OCR",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c11",
+      "kind": "pick",
+      "printed_page": 3,
+      "pdf_page": 3,
+      "text_masked": "Three … treadmill.",
+      "words": 96,
+      "hash": "3f27e3abfca9f5b5",
+      "verdict": "PARTIAL",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c12",
+      "kind": "pick",
+      "printed_page": 4,
+      "pdf_page": 4,
+      "text_masked": "Cardiac … rate.",
+      "words": 32,
+      "hash": "13ec6a0677ebba47",
+      "verdict": "FOUND_OCR",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c13",
+      "kind": "pick",
+      "printed_page": 5,
+      "pdf_page": 5,
+      "text_masked": "After … 1).",
+      "words": 22,
+      "hash": "defd4be476ec730c",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c14",
+      "kind": "pick",
+      "printed_page": 5,
+      "pdf_page": 5,
+      "text_masked": "The … 1).",
+      "words": 74,
+      "hash": "ce68c2e9d5f2fdb0",
+      "verdict": "PARTIAL",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c15",
+      "kind": "pick",
+      "printed_page": 5,
+      "pdf_page": 5,
+      "text_masked": "After … 3).",
+      "words": 51,
+      "hash": "f47531fdf7064f17",
+      "verdict": "PARTIAL",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c16",
+      "kind": "pick",
+      "printed_page": 5,
+      "pdf_page": 5,
+      "text_masked": "HSP-70 … 4).",
+      "words": 25,
+      "hash": "0f579dd005e81f8d",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c17",
+      "kind": "pick",
+      "printed_page": 5,
+      "pdf_page": 5,
+      "text_masked": "In … acclimation.",
+      "words": 21,
+      "hash": "b8653ad3d9de9398",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c18",
+      "kind": "pick",
+      "printed_page": 5,
+      "pdf_page": 5,
+      "text_masked": "HAD … (p=0.230).",
+      "words": 11,
+      "hash": "2093ad475171b453",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c19",
+      "kind": "pick",
+      "printed_page": 5,
+      "pdf_page": 5,
+      "text_masked": "In … 5).",
+      "words": 48,
+      "hash": "ac5553bf84e46194",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c20",
+      "kind": "pick",
+      "printed_page": 5,
+      "pdf_page": 5,
+      "text_masked": "These … horses.",
+      "words": 21,
+      "hash": "e93c50171c0717be",
+      "verdict": "FOUND_OCR",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c21",
+      "kind": "pick",
+      "printed_page": 7,
+      "pdf_page": 7,
+      "text_masked": "The … horses.",
+      "words": 26,
+      "hash": "57e7e8d6e77b0eee",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c22",
+      "kind": "pick",
+      "printed_page": 7,
+      "pdf_page": 7,
+      "text_masked": "In … CON.",
+      "words": 22,
+      "hash": "f89be7eff9201438",
+      "verdict": "PARTIAL",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c23",
+      "kind": "pick",
+      "printed_page": 8,
+      "pdf_page": 8,
+      "text_masked": "Therefore, … study.",
+      "words": 42,
+      "hash": "a21bae53a4523ded",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c24",
+      "kind": "pick",
+      "printed_page": 8,
+      "pdf_page": 8,
+      "text_masked": "Interestingly, … exhaustion.",
+      "words": 28,
+      "hash": "c05d3057a9f34732",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c25",
+      "kind": "pick",
+      "printed_page": 8,
+      "pdf_page": 8,
+      "text_masked": "Our … conditions.",
+      "words": 31,
+      "hash": "d20c15bdf2fabc78",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c26",
+      "kind": "pick",
+      "printed_page": 8,
+      "pdf_page": 8,
+      "text_masked": "Consistent … acclimation.",
+      "words": 30,
+      "hash": "240ef46048a10676",
+      "verdict": "PARTIAL",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "Geor et al., 1996",
+          "crossref_key": "e_1_2_11_23_1",
+          "doi": "10.1111/j.2042‐3306.1996.tb05033.x"
+        },
+        {
+          "ref": "Marlin et al., 1999",
+          "crossref_key": "e_1_2_11_41_1",
+          "doi": "10.1111/j.2042‐3306.1999.tb03788.x"
+        }
+      ]
+    },
+    {
+      "id": "c27",
+      "kind": "pick",
+      "printed_page": 9,
+      "pdf_page": 9,
+      "text_masked": "Therefore, … stress.",
+      "words": 16,
+      "hash": "82fe3f33a2d38f7e",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c28",
+      "kind": "pick",
+      "printed_page": 9,
+      "pdf_page": 9,
+      "text_masked": "We … 2008).",
+      "words": 43,
+      "hash": "48d7ab76a4659dc9",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "Mang et al., 2021",
+          "crossref_key": "e_1_2_11_40_1",
+          "doi": "10.1113/EP088563"
+        },
+        {
+          "ref": "Watkins et al., 2008",
+          "crossref_key": "e_1_2_11_65_1",
+          "doi": "10.1055/s‐2007‐965331"
+        }
+      ]
+    },
+    {
+      "id": "c29",
+      "kind": "pick",
+      "printed_page": 9,
+      "pdf_page": 9,
+      "text_masked": "Therefore, … upregulation.",
+      "words": 17,
+      "hash": "6996cc7fe74bd1d8",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c30",
+      "kind": "pick",
+      "printed_page": 9,
+      "pdf_page": 9,
+      "text_masked": "Therefore, … expressions.",
+      "words": 20,
+      "hash": "1c9aeed674f184d5",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c31",
+      "kind": "pick",
+      "printed_page": 10,
+      "pdf_page": 10,
+      "text_masked": "In … study.",
+      "words": 29,
+      "hash": "567c4af1332eb51a",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c32",
+      "kind": "pick",
+      "printed_page": 10,
+      "pdf_page": 10,
+      "text_masked": "We … muscles.",
+      "words": 30,
+      "hash": "8d391b4f881647ad",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c33",
+      "kind": "pick",
+      "printed_page": 10,
+      "pdf_page": 10,
+      "text_masked": "Therefore, … welfare.",
+      "words": 32,
+      "hash": "a9c7e3e93dcd0044",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "u01",
+      "kind": "uncertain",
+      "printed_page": 2,
+      "pdf_page": 2,
+      "text_masked": "Strenuous … 2023).",
+      "words": 28,
+      "hash": "6351c61f162c9fa6",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "Ebisuda, Mukai, Takahashi, & Ohmura, 2023",
+          "crossref_key": "e_1_2_11_15_1",
+          "doi": "10.3920/CEP220018"
+        }
+      ]
+    },
+    {
+      "id": "u02",
+      "kind": "uncertain",
+      "printed_page": 9,
+      "pdf_page": 9,
+      "text_masked": "While … study.",
+      "words": 38,
+      "hash": "a6e0369a548453b0",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "u03",
+      "kind": "uncertain",
+      "printed_page": 9,
+      "pdf_page": 9,
+      "text_masked": "While … 2023).",
+      "words": 45,
+      "hash": "21510ee04322b0fc",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "Mang et al., 2021",
+          "crossref_key": "e_1_2_11_40_1",
+          "doi": "10.1113/EP088563"
+        },
+        {
+          "ref": "Watkins et al., 2008",
+          "crossref_key": "e_1_2_11_65_1",
+          "doi": "10.1055/s‐2007‐965331"
+        },
+        {
+          "ref": "Ebisuda, Mukai, Takahashi, & Ohmura, 2023",
+          "crossref_key": "e_1_2_11_15_1",
+          "doi": "10.3920/CEP220018"
+        }
+      ]
+    }
+  ]
+}
