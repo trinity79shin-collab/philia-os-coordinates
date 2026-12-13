@@ -789,8 +789,8 @@
         },
         "interpretation": {
           "path": "data/schlader2015-skin-graft-heat-acclimation__10.1152-japplphysiol.00176.2015__interpretation__gpt-6.2-20261213.json",
-          "sha256": "774d611c18e1a43b1c8ee6ca1e86843ee2727362df80c80c6e6824c83a16b62a",
-          "bytes": 69253
+          "sha256": "7c958f705c7d9851753d3a92ff041df612c2a2ccd6b5eafe1d485667ccd9369d",
+          "bytes": 69334
         }
       }
     }
