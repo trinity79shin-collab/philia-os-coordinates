@@ -765,6 +765,34 @@
           "bytes": 35407
         }
       }
+    },
+    {
+      "doi": "10.1152/japplphysiol.00176.2015",
+      "title": "Heat acclimation improves heat exercise tolerance and heat dissipation in individuals with extensive skin grafts",
+      "author": "Zachary J. Schlader, Matthew S. Ganio, James Pearson, Rebekah A. I. Lucas, Daniel Gagnon, Eric Rivas, Karen J. Kowalske, Craig G. Crandall",
+      "published_print": "2015-07-01",
+      "worker": "gpt-6.2",
+      "run_date": "2026-12-13",
+      "items": 109,
+      "pdf_sha256_16": "529f84e099322c22",
+      "copyright": "under copyright: sentence text withheld (first and last word kept); explanations in the interpretation file",
+      "floor": 3,
+      "connects": [
+        "10.1152/physrev.00047.2021",
+        "10.1152/japplphysiol.00495.2010"
+      ],
+      "files": {
+        "coordinates": {
+          "path": "data/schlader2015-skin-graft-heat-acclimation__10.1152-japplphysiol.00176.2015__coordinates__gpt-6.2-20261213.json",
+          "sha256": "68ab6b37e8428bc24105c2ef37240f72fda40de5137dddde70ba3c55f0cae310",
+          "bytes": 75330
+        },
+        "interpretation": {
+          "path": "data/schlader2015-skin-graft-heat-acclimation__10.1152-japplphysiol.00176.2015__interpretation__gpt-6.2-20261213.json",
+          "sha256": "774d611c18e1a43b1c8ee6ca1e86843ee2727362df80c80c6e6824c83a16b62a",
+          "bytes": 69253
+        }
+      }
     }
   ],
   "file_naming": "<author+year>-<keyword>__<DOI with / as ->__<layer>__<worker>-<run date>.json; for a source with no DOI, pmid-<PMID> stands in place of the DOI",
