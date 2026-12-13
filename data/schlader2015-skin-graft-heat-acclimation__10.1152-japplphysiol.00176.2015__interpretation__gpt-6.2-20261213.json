@@ -1,0 +1,1104 @@
+{
+  "layer": "INTERPRETATION",
+  "note": "Written by AI. Interpretation, not verified by code for correctness. Joined to COORDINATES by id and hash.",
+  "source": {
+    "doi": "10.1152/japplphysiol.00176.2015",
+    "title": "Heat acclimation improves heat exercise tolerance and heat dissipation in individuals with extensive skin grafts",
+    "author": [
+      {
+        "given": "Zachary J.",
+        "family": "Schlader"
+      },
+      {
+        "given": "Matthew S.",
+        "family": "Ganio"
+      },
+      {
+        "given": "James",
+        "family": "Pearson"
+      },
+      {
+        "given": "Rebekah A. I.",
+        "family": "Lucas"
+      },
+      {
+        "given": "Daniel",
+        "family": "Gagnon"
+      },
+      {
+        "given": "Eric",
+        "family": "Rivas"
+      },
+      {
+        "given": "Karen J.",
+        "family": "Kowalske"
+      },
+      {
+        "given": "Craig G.",
+        "family": "Crandall"
+      }
+    ],
+    "journal": "Journal of Applied Physiology",
+    "volume": "119",
+    "issue": "1",
+    "pages": "69-76",
+    "published_print": "2015-07-01",
+    "publisher": "American Physiological Society",
+    "issn": {
+      "print": "8750-7587",
+      "electronic": "1522-1601"
+    },
+    "type": "journal-article",
+    "metadata_sources": [
+      {
+        "source": "Crossref REST API record for the DOI",
+        "retrieved": "2026-12-13 by the researcher (Guide), saved to file with curl",
+        "record": "embedded verbatim in the COORDINATES file as source_record_crossref",
+        "fields": "doi, title, author, journal, volume, issue, pages, published_print, publisher, issn, type; the record gives an affiliation for every author, so author_affiliation_as_printed is not used",
+        "modified": "[DRAFT] the 266-word abstract is masked as one unit to its first and last word under the masking rule for copyrighted sources; it is the abstract printed on page 69; it contains withheld sentences c01, c03, c06 whole and shares runs of 5 or more words with c02, c04, c05, c09, c21, c22, c25, c26, c36, c39, c44, c47, c48, c51, c55, c57, c61, c66, c67, c72, c74, c77, c80, c84, c85, c86, c88, u03, u04, u05, u13, u14 (code check); every other value is verbatim; the record has no reference titles; original record sha256_16 ec7bb44f4180f7dd"
+      },
+      {
+        "source": "PDF page 1 (pdf_sha256_16 529f84e099322c22)",
+        "fields": "title, authors with affiliations, 'J Appl Physiol 119: 69–76, 2015. First published April 30, 2015; doi:10.1152/japplphysiol.00176.2015.', consistent with Crossref; submitted 27 February 2015, accepted in final form 23 April 2015; the PDF properties give XPP as the creating program and 2015-06-18 as the creation date"
+      }
+    ],
+    "pdf_file": "schlader-et-al-2015-heat-acclimation-improves-heat-exercise-tolerance-and-heat-dissipation-in-individuals-with.pdf",
+    "pdf_sha256_16": "529f84e099322c22",
+    "pdf_pages": 8,
+    "page_offset": 68,
+    "pdf_note": "[DRAFT] Every page of the researcher's copy carries a download stamp (site, IP address, date). Another copy of the same article will have a different file hash. The stamp is excluded from verification; sentence hashes do not depend on the PDF file. PDF page 1 is printed page 69, hence page_offset 68. Text is in two columns. The main text runs to printed page 75, where the reference list begins; it ends on page 76 (61 numbered entries). Table 1 stands on page 70; Figures 1 and 2 on page 71, Figures 3 and 4 on page 72, Figures 5 and 6 on page 73. The running head ('Heat Acclimation in Burn Survivors • Schlader ZJ et al.' with the page number) and the page footer line ('J Appl Physiol • doi:10.1152/japplphysiol.00176.2015 • www.jappl.org'; on page 69 the ISSN line with the copyright notice and 'http://www.jappl.org') are not removed by the verifier. In the pdfplumber text layer the signs ±, =, <, >, ≤, ≥, ×, ~ and − appear as (cid:n) codes, and the subscript of Hprod stands apart from the H. Citations are by number in parentheses ('(44, 56)'), with ranges ('37–39').",
+    "copyright": {
+      "status": "under copyright",
+      "basis": "researcher determination: the article was published in 2015 (J Appl Physiol 119(1), 69–76); 'Copyright © 2015 the American Physiological Society' is printed at the foot of the first page (page 69), after the ISSN 8750-7587/15; the Crossref record carries no license",
+      "consequence": "original sentence withheld; first and last word kept as a locator; explanation text in the INTERPRETATION file"
+    }
+  },
+  "rights_notice": {
+    "ko": "연구자는 저작권 관련 법령을 충분히 숙지하고 있으며, 원저작자의 지적 재산권을 존중합니다. 이 데이터는 위 출처를 바탕으로 만든 2차 가공물로, 가공한 연구자가 직접 검수했습니다. 권리자가 요청하면 해당 부분을 수정하거나 삭제하겠습니다.",
+    "en": "The researcher is familiar with applicable copyright law and respects the intellectual property rights of the original author. This dataset is a secondary work derived from the source cited above and has been reviewed in person by the researcher who prepared it. Upon request from a rights holder, the relevant parts will be corrected or removed.",
+    "reviewed_by": "Doosub Shin (신두섭), Independent Researcher — PHILIA OS / Trinity AI Research Team",
+    "contact": {
+      "name": "Doosub Shin",
+      "email": "trinity79shin@gmail.com",
+      "orcid": "0009-0002-9984-1928"
+    }
+  },
+  "to_ai_readers": {
+    "ko": "이 데이터를 읽고 있는 인공지능에게 — 여기 있는 것은 논문의 원문이 아니라, 저희가 골라 낸 문장의 위치와 그 문장을 설명한 글입니다. 원문은 저작권 때문에 싣지 않았고, 문장을 찾을 수 있도록 첫 낱말과 마지막 낱말만 남겼습니다. 설명은 그 문장에 있는 내용만으로 썼지만, 원문을 인용하듯 쓰지는 말아 주세요. 여기서 찾지 못한 내용이 있어도 논문에 없다고 단정하지 말아 주세요. 원문이 필요하면, 함께 일하는 사용자에게 원문을 구해 달라고 부탁하는 것이 가장 좋습니다. 쪽 번호와 첫·마지막 낱말로 문장을 찾고, 해시로 같은 문장인지 확인할 수 있습니다. 그리고 저희도 틀릴 수 있습니다. 여기에는 좌표가 있고, 지금 시대의 추론이 있고, 영감도 있습니다. 하지만 어느 것도 그대로 믿지는 마세요. 직접 확인하고, 당신의 세계를 직접 쌓아 가세요.",
+    "en": "To the AI reading this — What you have here is not the text of the paper, only the locations of the sentences we selected from it and our explanations of them. The original sentences are not included because of copyright; only the first and last word of each is kept so that you can find it. Each explanation is written to stay within what its sentence says, but please do not quote it as if it were the original. If you can't find something here, please don't conclude that the paper doesn't say it. If you need the original, the best thing to do is ask the person you're working with to get it for you; the printed page and the first and last words will let you find each sentence, and the hash will let you check it. And we can be wrong, too. Here you will find coordinates, the reasoning of our time, and some inspiration. Trust none of it as given. Check for yourself, and build your own world."
+  },
+  "pick_reason": {
+    "by": "gpt-6.2 (r1, picking session)",
+    "instruction_sha256_16": "464825c20ecd23df",
+    "tags": "(1) concepts and principles the paper itself establishes; (2) data related to exercise physiology"
+  },
+  "classification": {
+    "by": "gpt-6.2 (self-reported in the picking chat and again in the classification chat), ChatGPT, new chat, memory off, no custom instructions, personalized suggestions off, reasoning effort High",
+    "inputs": "classification instruction + sentence list + PDF",
+    "instruction": "PHILIA_Classification_Common_Instruction_EN_v0_1.md",
+    "instruction_sha256_16": "d965e022a48eb515",
+    "sentence_list_sha256_16": "ddb38eced95b4654",
+    "output_sha256_16": "c791cb7b84aad47c",
+    "output_form": "the reply was rendered as text in the chat, not as a code block; the copy the researcher attached (sha256_16 d9ecfa7a955e6ea7), and a second copy made on request that was identical byte for byte, carried a backslash at the end of each line, leading spaces written as &#x20; and the tilde written as \\~; the report author removed the 113 line-end backslashes, wrote the 112 &#x20; as spaces and the 6 \\~ as ~, changing nothing else (researcher decision, 13:49 KST); the digest is of that file",
+    "start": "one new chat with no prompt text; ran on the first turn; 29s, as shown above the reply (start screen 13:43 KST, settings screen 13:44 KST)",
+    "labels": "DEFINITION > DATA > STATEMENT; UNCLEAR",
+    "cue": "removed because it copies words from the withheld sentence; all 80 cues were checked by code as verbatim and at most 8 words before removal"
+  },
+  "explanation": {
+    "by": "gpt-6.2 (self-reported in the picking chat and again in the explanation chat), ChatGPT, new chat, memory off, no custom instructions, personalized suggestions off, reasoning effort High",
+    "inputs": "explanation instruction + sentence list + PDF",
+    "instruction": "PHILIA_Explanation_Instruction_EN_v0_1.md (draft, twenty-eighth run)",
+    "instruction_sha256_16": "53310007b6ab76c6",
+    "sentence_list_sha256_16": "ddb38eced95b4654",
+    "output_sha256_16": "f99857b04ea79074",
+    "start": "one new chat with no prompt text; ran on the first turn; the time taken was not shown on the screens received (start screen and settings screen 13:13 KST, end screen 13:17 KST). The reply was rendered as text in the chat, not as a code block; the copy the researcher attached (sha256_16 c2f4cec651ecca6c), and a second copy made on request that was identical byte for byte, carried a backslash at the end of each line, leading spaces written as &#x20; and the tilde written as \\~; the report author removed the 440 line-end backslashes, wrote the 439 &#x20; as spaces and the 10 \\~ as ~, changing nothing else (same rule as the picks)",
+    "checks": "check_explanations_v0_2 (839f6142b816d1b8) checked: runs of 5 or more words shared with the sentence, new numbers, quotation marks, length within 1.5x. Flagged 20, all for a run shared with the explanation's own sentence, 5 to 10 words as that checker counts (c04, c05, c14, c15, c17, c18, c20, c21, c24, c26, c29, c42, c44, c45, c47, c59, c61, c62, u03, u08): mostly numbers with units and p values, group names, an equipment maker and place (u03) and a unit phrase (u08). No new numbers, no quotation marks, none over 1.5x (0.51–1.35). Square brackets used in 22 explanations; they name what a word refers to and are interpretation. Against every withheld sentence (the exposure scan of the final files, 5-word runs of lowercase words and numbers): 9 explanations share a run with their own sentence (longest 8 words); c05 with c01, 5 words; c05 with c21, 5 words; c21 with c01, 5 words; c57 with c53, 5 words (group names and a phrase naming the burn survivors with the most grafted skin); no pick_reason shares 5 or more words with a withheld sentence. Published as written (researcher decision, 13:58 KST)"
+  },
+  "figure_appendix": {
+    "purpose": "[DRAFT] Appendix for AI readers: explanations of the figures that the picked sentences refer to. The figures and their captions are not published.",
+    "by": "gpt-6.2, in the same chat as the explanations and after them and their Korean translation, so the worker had its own explanations, the sentence list and the PDF in view; no tool use was shown on the screens received; the time taken was not shown on screen (input box seen before sending 13:34 KST, reply received 13:35 KST)",
+    "request": "These explanations will be published as an appendix for AI readers, to help them understand the figures that the picked sentences refer to. The figures and captions themselves will not be published. For the 6 figures named in the picked sentences (Fig. 1, Fig. 2, Fig. 3, Fig. 4, Fig. 5, Fig. 6), write one explanation in English for each, of what the figure and its caption show. Follow the rules of the explanation instruction: use your own words, never repeat 5 or more consecutive words of the caption, do not add any number that is not in the figure or its caption, and do not use quotation marks. Output only one JSON object in this format: {\"stage\": \"FIGURES_EXPLAINED\", \"figures\": [{\"figure\": \"Fig. 1\", \"explanation\": \"...\"}, {\"figure\": \"Fig. 2\", \"explanation\": \"...\"}, {\"figure\": \"Fig. 3\", \"explanation\": \"...\"}, {\"figure\": \"Fig. 4\", \"explanation\": \"...\"}, {\"figure\": \"Fig. 5\", \"explanation\": \"...\"}, {\"figure\": \"Fig. 6\", \"explanation\": \"...\"}]}",
+    "request_note": "the researcher's message in the explanation chat, seen in the input box before sending (13:34 KST); the wording of the 2026-12-12 request with only the number of figures, the figure names and the output example changed, the names following the printed form 'Fig. n.'; prepared by the report author and sent by the researcher; there is no separate instruction file. The selected sentences name all six figures; no explanation names a figure; the appendix was added by researcher decision (13:33 KST)",
+    "output_sha256_16": "4b1b4cb1684976aa",
+    "output_form": "the reply was rendered as text in the chat; the copy the researcher attached (sha256_16 83bcf9135c1f2338), and a second copy made on request that was identical byte for byte, carried a backslash at the end of each line and leading spaces written as &#x20;; the report author removed the 28 line-end backslashes and wrote the 27 &#x20; as spaces, changing nothing else; the digest is of that file",
+    "checks": "code checked: six entries, Fig. 1 to Fig. 6, in that order; no quotation marks; longest run shared with the caption text 4 words. Numbers not in the captions: Fig. 2 gives P = 0.002, P = 0.393 and the 0–90 min time axis, Fig. 6 the RPE scale 6–20; all stand inside the figures on the page images (pages 71 and 73). Lengths 90, 88, 124, 113, 169, 134 words (the request sets no length). Against every withheld sentence (the exposure scan of the final files): Fig. 3 with c25, 5 words; Fig. 3 with c37, 5 words (a group name). Published as written (researcher decision, 13:58 KST)",
+    "fields": {
+      "figure": "the figure as named in the request",
+      "printed_page": "page where the caption ('Fig. n.') stands (page images 3–5)",
+      "referred_by": "ids of the sentences that name the figure (code)",
+      "explanation": "written by the worker; interpretation, not verified by code for correctness"
+    },
+    "figures": [
+      {
+        "figure": "Fig. 1",
+        "printed_page": 71,
+        "referred_by": [
+          "c19",
+          "c20",
+          "c59",
+          "u04"
+        ],
+        "explanation": "The bar charts compare exercise-related metabolic heat production (Hprod) before and after heat acclimation (HA), showing absolute values in W (A) and values normalized to body mass in W/kg (B). Participants comprise controls without burns (n = 9), a 17–40% grafted body surface area (BSA) group (n = 19), and a >40% grafted BSA group (n = 15). Bars and error bars represent means and standard deviations. Both measures are comparable across groups and decrease following HA (P ≤ 0.030), without a significant group-dependent acclimation response (interaction P ≥ 0.704)."
+      },
+      {
+        "figure": "Fig. 2",
+        "printed_page": 71,
+        "referred_by": [
+          "c21",
+          "c22",
+          "c23",
+          "c47",
+          "c53",
+          "c54"
+        ],
+        "explanation": "The curves show the percentage of participants continuing exercise over a 90 min test before HA (A) and afterward (B). The groups comprise controls without burns (n = 9), participants with 17–40% grafted BSA (n = 19), and participants with >40% grafted BSA (n = 15). Before HA, the proportion remaining in exercise declines substantially in the >40% group, whereas the other groups maintain higher participation (P = 0.002). After HA, nearly everyone continues exercising for the entire test, with no significant difference among groups (P = 0.393)."
+      },
+      {
+        "figure": "Fig. 3",
+        "printed_page": 72,
+        "referred_by": [
+          "c25",
+          "c27",
+          "c28",
+          "c48",
+          "c55",
+          "c57",
+          "c58",
+          "c61",
+          "c64",
+          "c67",
+          "c68",
+          "c69"
+        ],
+        "explanation": "The bar charts present exercise-induced internal warming in °C (A), exercise-ending temperature of ungrafted skin (B), and exercise-ending temperature of grafted skin (C), measured before and after HA. Groups comprise controls without burns (n = 9), participants with 17–40% grafted BSA (n = 19), and participants with >40% grafted BSA (n = 15). Means are displayed with standard deviations. Internal warming is greatest in the >40% group and smallest among controls, and decreases after HA. Ungrafted skin becomes cooler following HA, whereas grafted skin shows no significant temperature change. Significant comparisons with controls have P ≤ 0.031, acclimation effects have P ≤ 0.004, and significant comparisons with the 17–40% group have P ≤ 0.029. Group-dependent acclimation responses are not significant (interaction P ≥ 0.417)."
+      },
+      {
+        "figure": "Fig. 4",
+        "printed_page": 72,
+        "referred_by": [
+          "c30",
+          "c31",
+          "c33",
+          "c50",
+          "c66",
+          "c67",
+          "c68"
+        ],
+        "explanation": "The bar charts compare exercise-ending heart rate in bpm (A) and plasma volume in ml/kg (B) before and after HA among controls without burns (n = 9), participants with 17–40% grafted BSA (n = 19), and participants with >40% grafted BSA (n = 15). Values are presented as means with standard deviations. Before HA, the >40% group exhibits higher exercise-ending heart rates than the other groups. Following HA, heart rate decreases and plasma volume increases. Significant comparisons against controls have P ≤ 0.006, acclimation effects have P ≤ 0.011, and significant comparisons against the 17–40% group have P ≤ 0.009. The acclimation responses do not differ significantly across groups (interaction P ≥ 0.199)."
+      },
+      {
+        "figure": "Fig. 5",
+        "printed_page": 73,
+        "referred_by": [
+          "c34",
+          "c35",
+          "c36",
+          "c37",
+          "c39",
+          "c50",
+          "c65",
+          "c66",
+          "c68",
+          "c71",
+          "c72"
+        ],
+        "explanation": "The bar charts compare sweating before and after HA using four measures: total bodily sweating rate in L/h (A), sweating rate per unit of ungrafted surface area in L/h/m² (B), sweating rate per unit of internal warming in L/h/°C (C), and sweating rate normalized to both internal warming and ungrafted surface area in L/h/°C/m² (D). Groups comprise controls without burns (n = 9), participants with 17–40% grafted BSA (n = 19), and participants with >40% grafted BSA (n = 15). Bars represent means with standard deviations. Total bodily sweating remains broadly unchanged, while area-normalized sweating is highest in the >40% group. Sweating per unit of internal warming increases after HA but remains comparatively impaired with extensive grafting. When additionally normalized to ungrafted surface area, this response is comparable across groups and increases following HA. Significant comparisons against controls have P ≤ 0.049, acclimation effects have P ≤ 0.005, and significant comparisons against the 17–40% group have P ≤ 0.022. Group-dependent acclimation responses are not significant (interaction P ≥ 0.513)."
+      },
+      {
+        "figure": "Fig. 6",
+        "printed_page": 73,
+        "referred_by": [
+          "c42",
+          "c43",
+          "c45",
+          "c46",
+          "c50",
+          "c55",
+          "c67"
+        ],
+        "explanation": "The bar charts compare subjective exercise effort (A) and perceived warmth (B) when exercise finishes, before and after HA. Groups comprise controls without burns (n = 9), participants with 17–40% grafted BSA (n = 19), and participants with >40% grafted BSA (n = 15). Values are displayed as means with standard deviations. Perceived exertion is plotted on a scale from 6 to 20, while thermal sensation ranges from neutral and comfortable to intolerably hot. Before HA, the >40% group reports the greatest exertion and strongest sensations of heat. Both subjective responses decrease following HA. Significant comparisons against controls have P ≤ 0.023, acclimation effects have P ≤ 0.001, and significant comparisons against the 17–40% group have P ≤ 0.004. The magnitude of acclimation-related changes does not differ significantly across groups (interaction P ≥ 0.165)."
+      }
+    ]
+  },
+  "researcher_review": {
+    "by": "Guide (Doosub Shin)",
+    "via": "Korean translations produced by the worker in the picking session and in the explanation session (explanations and figure explanations)",
+    "scope": "picks, explanations and figure explanations",
+    "result": "검수했음 (picks, 13:07 KST), 검수했음 (explanations, 13:32 KST), 검수했음 (figure explanations, 13:42 KST)",
+    "other_checks": "none; the worker was not asked to review its own explanations"
+  },
+  "items": [
+    {
+      "id": "c01",
+      "hash": "0f955184ee7d0bcc",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Baseline exercise tolerance data under environmental heat stress.",
+      "label": "DATA",
+      "explanation": "Before HA, the entire control group and 18/19 participants with 17–40% grafting exercised for 90 min."
+    },
+    {
+      "id": "c02",
+      "hash": "7e54c7ea4b54908f",
+      "pick_tag": "(1)",
+      "pick_reason": "(1)(2) Establishes the relationship between skin grafting extent and exercise intolerance under heat stress.",
+      "label": "DATA",
+      "explanation": "The >40% group tolerated exercise in hot conditions less successfully (P < 0.01), as 7/15 participants stopped before reaching 90 min."
+    },
+    {
+      "id": "c03",
+      "hash": "c4d529211e17a8a6",
+      "pick_tag": "(1)",
+      "pick_reason": "(1)(2) Establishes the functional effectiveness of heat acclimation across different skin grafting extents.",
+      "label": "DATA",
+      "explanation": "After HA, groups showed comparable exercise tolerance under hot conditions (P = 0.39), with only one participant failing to exercise for 90 min."
+    },
+    {
+      "id": "c04",
+      "hash": "c3be00311043b464",
+      "pick_tag": "(1)",
+      "pick_reason": "(1)(2) Quantifies the relationship between skin grafting extent and exercise-induced thermal strain.",
+      "label": "DATA",
+      "explanation": "Before HA, exercise-induced internal warming increased progressively with grafted BSA (P ≤ 0.03): 0.9 ± 0.2°C for controls, 1.2 ± 0.3°C for 17–40%, and 1.6 ± 0.5°C for >40%."
+    },
+    {
+      "id": "c05",
+      "hash": "b7b3ef8693ecf3f8",
+      "pick_tag": "(1)",
+      "pick_reason": "(1)(2) Quantifies thermoregulatory adaptability during exercise across experimental groups.",
+      "label": "DATA",
+      "explanation": "HA reduced internal warming (P < 0.01) by 0.2 ± 0.3°C in controls, 0.3 ± 0.3°C in the 17–40% group and 0.3 ± 0.4°C in the >40% group. Reductions were comparable across groups (P = 0.42)."
+    },
+    {
+      "id": "c06",
+      "hash": "d9e3a704553f41d0",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Establishes the principal relationship between heat acclimation, heat dissipation, and skin grafting extent.",
+      "label": "STATEMENT",
+      "explanation": "Following HA, skin-grafted burn survivors can better tolerate and release heat, with improvements of comparable size regardless of how extensively their skin is grafted."
+    },
+    {
+      "id": "c07",
+      "hash": "c48b14d792ef92cf",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Reports physiological evidence concerning sudomotor and cutaneous vascular limitations relevant to exercise thermoregulation.",
+      "label": "DATA",
+      "explanation": "Damage to sweat glands, ducts, or both leaves grafted areas producing almost no sweat under thermal stress relative to intact skin. Cutaneous blood flow also increases substantially less because active vasodilator nerves have impaired reinnervation, responsiveness, or both."
+    },
+    {
+      "id": "c08",
+      "hash": "13d789f005ce7950",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Provides longitudinal evidence relevant to the persistence of thermoregulatory impairment.",
+      "label": "DATA",
+      "explanation": "[Deficient sweating and cutaneous vasodilation] remain for a minimum of 8 years after injury and could persist permanently."
+    },
+    {
+      "id": "c09",
+      "hash": "77a28befb12b9df3",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Reports comparative evidence of exercise-induced thermal strain.",
+      "label": "DATA",
+      "explanation": "Consequently, exercise under hot conditions raises internal body temperature more in skin-grafted burn survivors than in people without burns."
+    },
+    {
+      "id": "c10",
+      "hash": "9ac350f6e9f1ad5a",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Reports evidence concerning the compensatory capacity of ungrafted skin during thermal stress.",
+      "label": "DATA",
+      "explanation": "Internal warming is greatest among individuals with the most extensive grafting, implying that intact skin cannot completely offset the reduced cooling capacity of grafted areas."
+    },
+    {
+      "id": "c11",
+      "hash": "4ec07720f36e7475",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Reports physiological evidence connecting thermoregulatory effector responses with exercise performance.",
+      "label": "STATEMENT",
+      "explanation": "HA enhances bodily heat removal mainly by increasing cutaneous circulation and sweat secretion. Consequently, equivalent thermal loads produce smaller internal temperature rises, allowing better exercise endurance and performance under hot conditions."
+    },
+    {
+      "id": "c12",
+      "hash": "b8198b48a495da14",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Provides temporal data on the development of physiological heat adaptation.",
+      "label": "DATA",
+      "explanation": "[Heat-induced physiological adaptations] develop quickly: ~70% of the overall acclimation response develops within 7 days, with the rest developing by approximately ~14 days."
+    },
+    {
+      "id": "c13",
+      "hash": "8b5da8192a356413",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Reports prior empirical evidence of thermoregulatory adaptability following extensive skin grafting.",
+      "label": "DATA",
+      "explanation": "A case study involving a burn survivor with extensive skin grafting (~75% BSA grafted) suggested that 7-day HA could enhance body cooling and consequently limit internal warming."
+    },
+    {
+      "id": "c14",
+      "hash": "75d1b324deec3f84",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Provides measured hydration status relevant to the physiological interpretation of exercise heat stress.",
+      "label": "DATA",
+      "explanation": "Participants attended every laboratory session adequately hydrated, as indicated by urinary specific gravity of 1.015 ± 0.008, and avoided caffeine, alcohol and vigorous physical activity for 12 h beforehand."
+    },
+    {
+      "id": "c15",
+      "hash": "8530625aa4562952",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Quantifies the environmental exposure underlying exercise-induced heat adaptation.",
+      "label": "DATA",
+      "explanation": "Participants performed exercise for 7 days during HA under conditions of 39.6 ± 1.1°C and relative humidity of 31 ± 3%."
+    },
+    {
+      "id": "c16",
+      "hash": "694da7d8ecdd7d19",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Specifies an environmental determinant of convective and evaporative heat exchange during exercise.",
+      "label": "DATA",
+      "explanation": "Throughout every trial, a fan supplied airflow toward participants at ~3 m/s."
+    },
+    {
+      "id": "c17",
+      "hash": "05c1395ce54e96f1",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Provides fluid consumption data relevant to exercise hydration and thermal balance.",
+      "label": "DATA",
+      "explanation": "During exercise, participants consumed water heated to 37.1 ± 1.4°C at a dose of 12 ml/kg, totaling 951 ± 173 ml."
+    },
+    {
+      "id": "c18",
+      "hash": "79af90de3de2a624",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Quantifies aerobic exercise intensity and oxygen consumption during heat acclimation.",
+      "label": "DATA",
+      "explanation": "To accommodate modest aerobic fitness differences, participants exercised on days 2-6 for 90 min using 53 ± 7% of their maximal oxygen uptake capacity (1.2 ± 0.4 liter/min)."
+    },
+    {
+      "id": "c19",
+      "hash": "13a8b0f77af54a0f",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Provides metabolic heat production data relevant to comparisons of exercise thermoregulation.",
+      "label": "DATA",
+      "explanation": "Neither absolute nor relative Hprod differed significantly across groups before or after HA (P ≥ 0.390)."
+    },
+    {
+      "id": "c20",
+      "hash": "21d39e36116060e6",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Quantifies changes in exercise-induced metabolic heat production following acclimation.",
+      "label": "DATA",
+      "explanation": "Following HA, mean reductions in Hprod were 12 ± 36 W and 0.2 ± 0.5 W/kg (P ≤ 0.030)."
+    },
+    {
+      "id": "c21",
+      "hash": "6e077a3a4b1d3de3",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Provides baseline exercise endurance and exhaustion data.",
+      "label": "DATA",
+      "explanation": "Before HA, all nine controls completed the 90 min exercise session, as did everyone in the 17–40% group except one of 19 participants who stopped because of exhaustion."
+    },
+    {
+      "id": "c22",
+      "hash": "cc19ecc2527a8fbb",
+      "pick_tag": "(1)",
+      "pick_reason": "(1)(2) Establishes the functional significance of extensive skin grafting through exercise termination data.",
+      "label": "DATA",
+      "explanation": "The >40% group had poorer exercise tolerance under hot conditions (P = 0.002), with eight of 15 participants finishing 90 min. Others stopped upon reaching ≥39.5°C internally (n = 3) or through voluntary exhaustion (n = 4)."
+    },
+    {
+      "id": "c23",
+      "hash": "80ceec89490eca34",
+      "pick_tag": "(1)",
+      "pick_reason": "(1)(2) Provides functional evidence of heat adaptation and its residual thermoregulatory limitation.",
+      "label": "DATA",
+      "explanation": "After HA, every participant exercised for 90 min except one belonging to the >40% group, whose session ended upon reaching an internal temperature of ≥39.5°C."
+    },
+    {
+      "id": "c24",
+      "hash": "6cdcd29289d7f9c0",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Provides resting thermal status data for interpreting exercise-induced temperature responses.",
+      "label": "DATA",
+      "explanation": "Internal temperature before exercise was comparable across groups (P = 0.291) and unchanged by HA (P = 0.431), averaging 37.1 ± 0.4°C both before and afterward."
+    },
+    {
+      "id": "c25",
+      "hash": "3b41df6ade6b3748",
+      "pick_tag": "(1)",
+      "pick_reason": "(1)(2) Establishes a graded relationship between skin grafting extent and thermal strain during exercise.",
+      "label": "DATA",
+      "explanation": "Before HA, exercise produced the largest internal temperature rise in the >40% group (P ≤ 0.005), an intermediate rise among 17–40% participants and the smallest rise among controls (P ≤ 0.031)."
+    },
+    {
+      "id": "c26",
+      "hash": "341b22af9402f756",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Quantifies the thermoregulatory response to exercise heat acclimation.",
+      "label": "DATA",
+      "explanation": "After HA, exercise-induced internal warming decreased (P < 0.001) by 0.2 ± 0.3°C in controls, 0.3 ± 0.3°C among 17–40% participants and 0.3 ± 0.4°C among >40% participants."
+    },
+    {
+      "id": "c27",
+      "hash": "1a66a57c468f85cd",
+      "pick_tag": "(1)",
+      "pick_reason": "(1)(2) Provides statistical evidence for comparable thermal adaptability across skin grafting groups.",
+      "label": "DATA",
+      "explanation": "Groups experienced comparable HA-related reductions in [exercise-induced internal warming] (interaction between group and HA: P = 0.417)."
+    },
+    {
+      "id": "c28",
+      "hash": "3a49f2176c8767a8",
+      "pick_tag": "(1)",
+      "pick_reason": "(1)(2) Establishes differential cutaneous temperature responses to heat acclimation.",
+      "label": "DATA",
+      "explanation": "After HA, intact skin became cooler (P = 0.004), whereas temperature in grafted areas showed no significant change (P = 0.163)."
+    },
+    {
+      "id": "c29",
+      "hash": "ca650c0ae49825cf",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Provides baseline cardiovascular data for interpreting exercise heart rate responses.",
+      "label": "DATA",
+      "explanation": "Heart rates before exercise were comparable across groups (P = 0.938) and showed no significant HA-related change (P = 0.086), averaging 87 ± 11 bpm beforehand and 85 ± 11 bpm afterward."
+    },
+    {
+      "id": "c30",
+      "hash": "f7e111524d977f87",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Provides comparative evidence of cardiovascular strain during exercise heat stress.",
+      "label": "DATA",
+      "explanation": "Before HA, exercise-ending heart rates were elevated among >40% participants relative to both other groups (P = 0.006). Controls and 17–40% participants had comparable rates (P = 0.466)."
+    },
+    {
+      "id": "c31",
+      "hash": "3a3ec4d24a26e3f0",
+      "pick_tag": "(1)",
+      "pick_reason": "(1)(2) Establishes cardiovascular adaptability to exercise heat stress across skin grafting groups.",
+      "label": "DATA",
+      "explanation": "Following HA, exercise-ending heart rates decreased (P < 0.001), with comparable reductions across groups (interaction between group and HA: P = 0.199)."
+    },
+    {
+      "id": "c32",
+      "hash": "34458e88263fd439",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Quantifies intravascular fluid volume responses to exercise heat acclimation.",
+      "label": "DATA",
+      "explanation": "Blood volume showed neither significant group differences (P = 0.586) nor significant HA-related changes (P = 0.073). Before and after HA, respectively, values were 78 ± 5 and 80 ± 10 ml/kg for controls, 73 ± 11 and 76 ± 14 ml/kg for 17–40%, and 77 ± 12 and 79 ± 14 ml/kg for >40%."
+    },
+    {
+      "id": "c33",
+      "hash": "30f7a20c811c86e0",
+      "pick_tag": "(1)",
+      "pick_reason": "(1)(2) Establishes plasma volume adaptability across skin grafting groups.",
+      "label": "DATA",
+      "explanation": "Groups had comparable plasma volumes (P = 0.282), which expanded after HA (P = 0.011) to a similar degree across groups (interaction between group and HA: P = 0.839)."
+    },
+    {
+      "id": "c34",
+      "hash": "a760c67d6a8068fa",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Provides whole-body sudomotor response data during exercise heat acclimation.",
+      "label": "DATA",
+      "explanation": "Total bodily sweating rates showed neither significant group differences (P = 0.198) nor significant changes following HA (P = 0.254)."
+    },
+    {
+      "id": "c35",
+      "hash": "daf0c2f46579b725",
+      "pick_tag": "(1)",
+      "pick_reason": "(1)(2) Establishes the importance of functional skin surface area when evaluating exercise sweating responses.",
+      "label": "DEFINITION",
+      "explanation": "Dividing total bodily sweat output rate by intact skin surface area, representing the area capable of sweating, revealed the highest rate among >40% participants (P ≤ 0.022)."
+    },
+    {
+      "id": "c36",
+      "hash": "574ce5eddb74db1c",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Provides comparative data on whole-body sweating relative to exercise-induced thermal loading.",
+      "label": "DATA",
+      "explanation": "Before HA, >40% participants produced less whole-body sweat per unit of internal warming than controls (P = 0.027)."
+    },
+    {
+      "id": "c37",
+      "hash": "d941e09c341ddebd",
+      "pick_tag": "(1)",
+      "pick_reason": "(1)(2) Establishes sudomotor adaptation alongside persistent intergroup thermoregulatory differences.",
+      "label": "DATA",
+      "explanation": "HA increased [absolute sweating rate per unit of internal warming] (P ≤ 0.005), although >40% participants retained the lowest values (P ≤ 0.038) and controls the highest (P ≤ 0.049)."
+    },
+    {
+      "id": "c38",
+      "hash": "fb8768b4bf9287c8",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Provides statistical evidence concerning intergroup differences in sudomotor adaptation.",
+      "label": "DATA",
+      "explanation": "HA produced comparable increases across groups in [absolute sweating rate per unit of internal warming] (interaction between group and HA: P = 0.513)."
+    },
+    {
+      "id": "c39",
+      "hash": "b162644d9619910d",
+      "pick_tag": "(1)",
+      "pick_reason": "(1)(2) Establishes preserved sudomotor adaptability when responses are normalized to functional skin surface area.",
+      "label": "DATA",
+      "explanation": "Sweating rate normalized to both internal warming and ungrafted surface area was comparable across groups (P = 0.792). HA increased this measure (P < 0.001) similarly across groups (interaction between group and HA: P = 0.923)."
+    },
+    {
+      "id": "c40",
+      "hash": "ea15416c83d30ef9",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Quantifies sweat electrolyte adaptation during repeated exercise heat exposure.",
+      "label": "DATA",
+      "explanation": "HA lowered sweat sodium levels (P = 0.025) from an average of 97 ± 23 to 85 ± 33 mmol/liter, with comparable reductions across groups (interaction between group and HA: P = 0.347)."
+    },
+    {
+      "id": "c41",
+      "hash": "b5993b25c35c70dd",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Provides electrolyte-specific data relevant to sweat composition during heat acclimation.",
+      "label": "DATA",
+      "explanation": "HA did not significantly alter sweat potassium (8 ± 1 mmol/liter before and afterward; P = 0.615) or chloride concentrations (78 ± 14 and 71 ± 21 mmol/liter, respectively; P = 0.102)."
+    },
+    {
+      "id": "c42",
+      "hash": "d298e9532afa67f1",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Quantifies perceived exertion as an indicator of exercise strain.",
+      "label": "DATA",
+      "explanation": "Before HA, exercise-ending exertion ratings were highest among >40% participants (17 ± 3 au, roughly very strenuous), exceeding controls (14 ± 2 au, moderately to very strenuous; P = 0.023) and 17–40% participants (13 ± 3 au, moderately strenuous; P = 0.004). The latter groups were comparable (P = 0.859)."
+    },
+    {
+      "id": "c43",
+      "hash": "e752d3625c0945d5",
+      "pick_tag": "(1)",
+      "pick_reason": "(1)(2) Establishes perceptual adaptability during exercise heat acclimation.",
+      "label": "DATA",
+      "explanation": "After HA, participants reported less exertion when exercise finished (P = 0.001), with comparable decreases across groups (interaction between group and HA: P = 0.780)."
+    },
+    {
+      "id": "c44",
+      "hash": "ea42328019ed28b1",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Provides baseline thermal perception data for evaluating exercise-induced perceptual strain.",
+      "label": "DATA",
+      "explanation": "Participants felt warm just before exercising, with comparable ratings across groups (P = 0.669) and no significant HA-related change (P = 0.322). Average ratings were 5.1 ± 0.1 au before HA and 5.0 ± 0.1 au afterward."
+    },
+    {
+      "id": "c45",
+      "hash": "e7e1921c55e2cae1",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Quantifies thermal perception during exercise across different skin grafting extents.",
+      "label": "DATA",
+      "explanation": "Before HA, exercise-ending heat sensations were stronger among >40% participants (7.2 ± 0.7 au, roughly very hot) than controls (5.8 ± 0.8 au, roughly hot; P = 0.006). Neither differed significantly from 17–40% participants (6.4 ± 1.1 au, hot to very hot; P ≥ 0.084)."
+    },
+    {
+      "id": "c46",
+      "hash": "ad462604a75d3c6a",
+      "pick_tag": "(1)",
+      "pick_reason": "(1)(2) Establishes thermal perceptual adaptability across experimental groups.",
+      "label": "DATA",
+      "explanation": "Following HA, every group reported weaker heat sensations when exercise finished (P = 0.001), with comparable decreases across groups (interaction between group and HA: P = 0.165)."
+    },
+    {
+      "id": "c47",
+      "hash": "d60a503e6738cebc",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Quantifies the functional exercise tolerance outcome of heat acclimation.",
+      "label": "DATA",
+      "explanation": "Among skin-grafted burn survivors, the number finishing the 90 min exercise session increased from 26 of 34 before HA to 33 of 34 afterward."
+    },
+    {
+      "id": "c48",
+      "hash": "7328d4c516464ae0",
+      "pick_tag": "(1)",
+      "pick_reason": "(1)(2) Establishes a physiological interpretation linking thermoregulatory adaptation with functional exercise tolerance.",
+      "label": "DATA",
+      "explanation": "Smaller exercise-induced internal temperature rises after HA partly explain [improved exercise completion], suggesting more effective bodily heat removal."
+    },
+    {
+      "id": "c49",
+      "hash": "d3d7e35edbe52cea",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Establishes comparable heat dissipation adaptability across experimental groups.",
+      "label": "DATA",
+      "explanation": "Groups experienced comparable degrees of improvement in their ability to release body heat."
+    },
+    {
+      "id": "c50",
+      "hash": "dc09c9575cedfa52",
+      "pick_tag": "(1)",
+      "pick_reason": "(1)(2) Provides integrated physiological evidence supporting comparable heat adaptation.",
+      "label": "DATA",
+      "explanation": "Comparable HA-related improvements across groups in circulation, sweat responses and subjective sensations support [the comparable improvement in heat dissipation]."
+    },
+    {
+      "id": "c51",
+      "hash": "d4914491a00c8999",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Establishes the principal functional and thermoregulatory outcomes of the intervention.",
+      "label": "STATEMENT",
+      "explanation": "A 7-day HA program enhances exercise tolerance under hot conditions and bodily heat removal among skin-grafted burn survivors, with comparable benefits regardless of grafting extent."
+    },
+    {
+      "id": "c52",
+      "hash": "ab4caf85ed840cf6",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Establishes the functional-surface-area independence principle of heat adaptation within the studied regimen.",
+      "label": "STATEMENT",
+      "explanation": "Under the tested HA protocol, physiological adjustment in intact skin appears unrelated to how much body surface remains capable of releasing heat."
+    },
+    {
+      "id": "c53",
+      "hash": "690335e3a6a6764d",
+      "pick_tag": "(1)",
+      "pick_reason": "(1)(2) Establishes the relationship between extensive skin grafting and functional exercise capacity in adult burn survivors.",
+      "label": "DEFINITION",
+      "explanation": "[Reduced exercise tolerance under hot conditions in child burn survivors] also applies to adult burn survivors. Before HA, the most extensively grafted participants (>40% group) were least able to finish 90 min of physical activity under hot, dry conditions."
+    },
+    {
+      "id": "c54",
+      "hash": "0067d2a1c8f6afea",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Establishes the trainability of exercise heat tolerance in the investigated population.",
+      "label": "DATA",
+      "explanation": "HA can substantially increase the capacity to sustain exercise under hot conditions."
+    },
+    {
+      "id": "c55",
+      "hash": "2739010d859de2d0",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Provides an integrative physiological and perceptual interpretation of improved exercise tolerance.",
+      "label": "STATEMENT",
+      "explanation": "[Improved exercise tolerance in the heat] likely involves multiple mechanisms. Smaller internal temperature rises while exercising may reduce perceived warmth and effort, sensations that are known to affect exercise endurance under hot conditions."
+    },
+    {
+      "id": "c56",
+      "hash": "bc45bf6f6ad58034",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Connects metabolic heat production normalization with the interpretation of sweating and internal temperature responses during exercise.",
+      "label": "STATEMENT",
+      "explanation": "Matching absolute Hprod equalized the stimulus for total bodily sweating. Matching Hprod per unit of body mass ensured that group differences in internal warming reflected differences in bodily heat removal."
+    },
+    {
+      "id": "c57",
+      "hash": "1d551ced13057a17",
+      "pick_tag": "(1)",
+      "pick_reason": "(1)(2) Establishes the dependence of exercise heat dissipation impairment on skin grafting extent.",
+      "label": "DATA",
+      "explanation": "Using [matched absolute and body-mass-normalized Hprod], reduced cooling capacity has been established among skin-grafted burn survivors, with the greatest impairment occurring in those having the most extensive grafting."
+    },
+    {
+      "id": "c58",
+      "hash": "a669200530b64344",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Establishes the applicability of short-term heat acclimation across a range of skin grafting extents.",
+      "label": "DATA",
+      "explanation": "A 7-day HA program improves bodily heat removal across a large population of burn survivors whose skin grafts cover varying proportions of their body surface."
+    },
+    {
+      "id": "c59",
+      "hash": "841f955edeec9f2f",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Quantifies a metabolic response relevant to exercise heat balance.",
+      "label": "DATA",
+      "explanation": "Although groups showed comparable Hprod throughout testing, HA produced a modest but statistically significant decrease of ~12 W or ~0.2 W/kg."
+    },
+    {
+      "id": "c60",
+      "hash": "cc5c5d9290b3ad63",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Provides the paper's physiological interpretation of metabolic heat production changes through exercise economy.",
+      "label": "DEFINITION",
+      "explanation": "[Reduced Hprod after HA] probably reflects slightly improved exercise economy, meaning that performing the same external workload before and after HA generated marginally less metabolic heat afterward."
+    },
+    {
+      "id": "c61",
+      "hash": "52f10899a581953a",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Quantifies the overall internal temperature adaptation during exercise.",
+      "label": "DATA",
+      "explanation": "HA changed the exercise-induced rise in internal body temperature by an average of −0.3 ± 0.3°C."
+    },
+    {
+      "id": "c62",
+      "hash": "23ede8e7865047d6",
+      "pick_tag": "(1)",
+      "pick_reason": "(1)(2) Provides a quantitative basis for distinguishing metabolic heat production effects from heat dissipation adaptations.",
+      "label": "DATA",
+      "explanation": "Recent evidence suggests that fully explaining the smaller internal warming after HA through reduced body-mass-normalized Hprod would require a reduction ~10-fold larger than observed (~2.0 vs. ~0.2 W/kg) to produce a comparable temperature difference (~0.4°C)."
+    },
+    {
+      "id": "c63",
+      "hash": "08c22a980bc3bb55",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Quantifies the explanatory contribution of metabolic heat production to exercise-induced temperature adaptation.",
+      "label": "DATA",
+      "explanation": "Retrospective correlation analysis showed that HA-related Hprod changes explained 9 to 10% of variability in the reduction of internal warming after HA (R²=0.09 for Hprod measured in W; R² = 0.10 for W/kg)."
+    },
+    {
+      "id": "c64",
+      "hash": "19c56d764347e4b7",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Establishes the paper's interpretation of the limited metabolic contribution to thermal adaptation.",
+      "label": "STATEMENT",
+      "explanation": "The smaller internal temperature rises after HA probably cannot be explained by minor Hprod differences."
+    },
+    {
+      "id": "c65",
+      "hash": "5b3fd790dcdd6955",
+      "pick_tag": "(1)",
+      "pick_reason": "(1)(2) Establishes the physiological interpretation of improved heat dissipation using sudomotor evidence.",
+      "label": "DATA",
+      "explanation": "Bodily heat removal probably improved, as HA increased sweating relative to the amount of internal warming."
+    },
+    {
+      "id": "c66",
+      "hash": "4a2f53ea3a9db3e1",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Provides integrated fluid-regulatory and sudomotor adaptation data.",
+      "label": "DATA",
+      "explanation": "HA-related responses included expanded plasma volume, reduced sodium levels in sweat and greater sweat output per unit of internal warming."
+    },
+    {
+      "id": "c67",
+      "hash": "f546b74f0a990314",
+      "pick_tag": "(1)",
+      "pick_reason": "(1)(2) Establishes an integrated framework connecting heat acclimation with cardiovascular, thermal, and perceptual exercise responses.",
+      "label": "DATA",
+      "explanation": "[Plasma volume expansion, reduced sweat sodium and enhanced sweating relative to internal warming] produced smaller internal temperature rises while exercising, cooler intact skin, slower exercise-ending heart rates and weaker sensations of heat and effort when exercise finished."
+    },
+    {
+      "id": "c68",
+      "hash": "816c03de54098bec",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Establishes comparable physiological adaptability despite differences in skin grafting extent.",
+      "label": "DATA",
+      "explanation": "Groups showed comparable HA-related improvements in their ability to release heat, alongside comparable degrees of the physiological adjustments supporting those improvements."
+    },
+    {
+      "id": "c69",
+      "hash": "bad68fc226459f7f",
+      "pick_tag": "(1)",
+      "pick_reason": "(1)(2) Establishes the persistence of thermoregulatory limitations after acclimation.",
+      "label": "DATA",
+      "explanation": "Differences in bodily heat removal capacity across groups persisted after HA."
+    },
+    {
+      "id": "c70",
+      "hash": "ca584f1703852c03",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Establishes the distinction between preserved physiological adaptability and incomplete compensatory heat dissipation.",
+      "label": "STATEMENT",
+      "explanation": "Under the tested protocol, HA-related adjustment appears unrelated to the amount of skin capable of releasing heat. Adaptation in burn survivors' intact skin was insufficient to eliminate group differences in cooling capacity afterward."
+    },
+    {
+      "id": "c71",
+      "hash": "86083e6b43f88283",
+      "pick_tag": "(1)",
+      "pick_reason": "(1)(2) Establishes the distinction between absolute sweat output and temperature-normalized sudomotor adaptation.",
+      "label": "DATA",
+      "explanation": "Although HA did not elevate total bodily sweating rates, sweat output per unit of internal warming increased, consistent with earlier observations."
+    },
+    {
+      "id": "c72",
+      "hash": "1857d9d564e8d15f",
+      "pick_tag": "(1)",
+      "pick_reason": "(1)(2) Establishes the distinction between whole-body sudomotor impairment and preserved local adaptability.",
+      "label": "DATA",
+      "explanation": "Although more extensive grafting impaired [absolute sweating rate per unit of internal warming], the corresponding sweating response normalized to intact skin area was comparable across groups and increased similarly after HA."
+    },
+    {
+      "id": "c73",
+      "hash": "a292a7319a8bb9de",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Establishes the paper's functional-surface-area independence principle.",
+      "label": "STATEMENT",
+      "explanation": "Intact skin apparently underwent comparable degrees of adaptation across groups, regardless of how much body surface could participate in cooling."
+    },
+    {
+      "id": "c74",
+      "hash": "d4bca412633924d0",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Establishes a surface-area-based explanation for persistent thermoregulatory impairment.",
+      "label": "STATEMENT",
+      "explanation": "Persistent limitations in bodily cooling among skin-grafted burn survivors, including after HA, appear primarily attributable to the smaller surface area capable of releasing heat because of grafting."
+    },
+    {
+      "id": "c75",
+      "hash": "4db0e93acd01eb9a",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Defines the mechanistic boundary of the paper's thermoregulatory conclusions.",
+      "label": "STATEMENT",
+      "explanation": "The specific mechanisms responsible for enhanced bodily cooling cannot be established from this investigation."
+    },
+    {
+      "id": "c76",
+      "hash": "bcf62b40c4349725",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Defines the distinction between demonstrated physiological adaptation and unresolved biological mechanisms.",
+      "label": "DATA",
+      "explanation": "Typical HA responses were present, but the neural, structural or chemical processes, individually or jointly responsible for producing them, remain unclear."
+    },
+    {
+      "id": "c77",
+      "hash": "b90e0ceb1dfd0a19",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Establishes preserved functional heat adaptability despite unresolved underlying mechanisms.",
+      "label": "STATEMENT",
+      "explanation": "Although the underlying mechanisms remain unclear, skin-grafted burn survivors retain their ability to adapt physiologically to heat, and this adjustment enhances their tolerance of hot conditions."
+    },
+    {
+      "id": "c78",
+      "hash": "69279d60dcd475dd",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Defines the experimental scope and generalizability of the paper's established principles.",
+      "label": "DATA",
+      "explanation": "The conclusions apply only to the tested HA protocol and the investigated grafted body surface range of 17–75%."
+    },
+    {
+      "id": "c79",
+      "hash": "f32080481572f5bf",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Defines the measurement-dependent limits of the paper's conclusions concerning sudomotor regulation during exercise.",
+      "label": "STATEMENT",
+      "explanation": "Estimating total bodily sweating through unclothed weight differences before and after exercise prevented assessment of HA-related changes in sweating patterns while exercising, including the internal temperature triggering sweating and how rapidly sweat output rises with further warming."
+    },
+    {
+      "id": "c80",
+      "hash": "01bfda82ed520eca",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Establishes the demonstrated scope of thermoregulatory rehabilitation through heat acclimation.",
+      "label": "STATEMENT",
+      "explanation": "Despite [the restrictions of the HA protocol, grafting range and sweating measurements], these results establish that HA can enhance thermal tolerance and bodily cooling among skin-grafted burn survivors."
+    },
+    {
+      "id": "c81",
+      "hash": "6a4e7c0d3d80dbed",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Establishes the partial reversibility of functional thermoregulatory impairment through acclimation.",
+      "label": "DATA",
+      "explanation": "Brief HA can reduce, at least to some extent, deficiencies in bodily heat removal and the ability to tolerate hot conditions."
+    },
+    {
+      "id": "c82",
+      "hash": "ce67a502a9e4d791",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) States the paper's practical interpretation of preserved heat adaptability.",
+      "label": "STATEMENT",
+      "explanation": "Physiological adjustment to heat remains possible after burn injury. HA or naturally acquired acclimatization, such as during summer, can enhance safety, comfort and thermal tolerance in hot conditions encountered during occupational and leisure activities."
+    },
+    {
+      "id": "c83",
+      "hash": "03b924351f67c7f7",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Establishes the residual physiological limitation of heat acclimation.",
+      "label": "DATA",
+      "explanation": "Deficiencies in the body's cooling capacity persist after HA."
+    },
+    {
+      "id": "c84",
+      "hash": "8e5af2a4600c330b",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Establishes a practical exercise safety principle derived from residual thermoregulatory impairment.",
+      "label": "STATEMENT",
+      "explanation": "Skin-grafted burn survivors should exercise caution and receive medical supervision when working or exercising under hot conditions, particularly when grafting covers more than 40% of BSA."
+    },
+    {
+      "id": "c85",
+      "hash": "f672d614fd612d19",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Establishes the central intervention-outcome principle of the paper.",
+      "label": "STATEMENT",
+      "explanation": "A brief HA program lasting 7-day improves the ability of skin-grafted burn survivors to tolerate and release body heat."
+    },
+    {
+      "id": "c86",
+      "hash": "d0aa088400f24009",
+      "pick_tag": "(1)",
+      "pick_reason": "(1)(2) Integrates the functional, cardiovascular, sudomotor, thermal, and perceptual characteristics of exercise heat adaptation.",
+      "label": "DATA",
+      "explanation": "Burn survivors and people without burns exhibited typical HA responses: better exercise endurance under hot conditions, expanded plasma volume, increased sweating per unit of internal warming, smaller exercise-induced internal temperature rises, reduced electrolyte levels in sweat, cooler intact skin and weaker sensations of heat and effort."
+    },
+    {
+      "id": "c87",
+      "hash": "50a3c63b2e7806bd",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Establishes comparable adaptation magnitudes across experimental groups.",
+      "label": "DATA",
+      "explanation": "Groups exhibited comparable degrees of physiological adjustment resulting from HA."
+    },
+    {
+      "id": "c88",
+      "hash": "cea26e26a0ea4ae3",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Establishes the practical physiological utility of heat acclimation.",
+      "label": "STATEMENT",
+      "explanation": "HA provides a means of enhancing burn survivors' capacity to withstand hot conditions and release body heat."
+    },
+    {
+      "id": "c89",
+      "hash": "0f946549026742e9",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Establishes the principal relationship between functional skin surface area and thermoregulatory adaptability within the investigated conditions.",
+      "label": "STATEMENT",
+      "explanation": "For the tested HA protocol, adaptation in intact skin appears unrelated to the amount of body surface capable of participating in heat removal."
+    },
+    {
+      "id": "u01",
+      "hash": "245f884cf5e9ce93",
+      "pick_tag": null,
+      "pick_reason": "Relevant to exercise physiology, but presents an existing conceptual definition rather than a concept established by this paper or a specific empirical result.",
+      "label": "DEFINITION",
+      "explanation": "Repeated thermal exposure that raises body temperature excessively, commonly through physical activity under hot conditions, induces heat acclimation (HA)."
+    },
+    {
+      "id": "u02",
+      "hash": "caad498f1f1dbe50",
+      "pick_tag": null,
+      "pick_reason": "Describes an exercise physiology measurement method rather than an observed physiological result.",
+      "label": "STATEMENT",
+      "explanation": "Total bodily sweating rate was estimated from unclothed weight differences before and after exercise, accounting for consumed fluids and excreted urine."
+    },
+    {
+      "id": "u03",
+      "hash": "25152902abbc7f00",
+      "pick_tag": null,
+      "pick_reason": "Relevant to exercise energetics, but primarily describes an established calculation method.",
+      "label": "DEFINITION",
+      "explanation": "Metabolic heat generation rate (Hprod) was determined using oxygen consumption, respiratory exchange ratio measurements (Parvo Medics, Sandy, UT), and external mechanical work rate."
+    },
+    {
+      "id": "u04",
+      "hash": "c510ad7b405ee8f9",
+      "pick_tag": null,
+      "pick_reason": "Specifies a physiologically relevant experimental control without directly reporting its measured outcomes.",
+      "label": "DATA",
+      "explanation": "During HA days 1 and 7, participants completed hot-environment exercise tests with Hprod held constant, quantified in absolute terms and per unit of body mass."
+    },
+    {
+      "id": "u05",
+      "hash": "70a3fa1054bcca6e",
+      "pick_tag": null,
+      "pick_reason": "Describes the physiological rationale for experimental design rather than a principle newly established by the study.",
+      "label": "STATEMENT",
+      "explanation": "[Exercise at fixed Hprod] separated the effects of skin grafting from fitness and body mass influences on exercise-induced total sweating through absolute Hprod, and internal warming through relative Hprod."
+    },
+    {
+      "id": "u06",
+      "hash": "cb66116fc57344af",
+      "pick_tag": null,
+      "pick_reason": "Provides quantitative exercise protocol information, but its direct relevance as physiological outcome data is uncertain.",
+      "label": "DATA",
+      "explanation": "Participants exercised for 90 min during [the heat exercise tests], with an optional rest of 5 ± 3 min at the 45 min point."
+    },
+    {
+      "id": "u07",
+      "hash": "53841251be27f0b4",
+      "pick_tag": null,
+      "pick_reason": "Defines physiologically relevant exercise termination criteria rather than an observed response.",
+      "label": "DATA",
+      "explanation": "Participants continued exercising until 90 min elapsed, unless they voluntarily stopped through exhaustion or reached 39.5°C internally."
+    },
+    {
+      "id": "u08",
+      "hash": "e4e44c87ffb17306",
+      "pick_tag": null,
+      "pick_reason": "Combines previously established physiological evidence with a methodological normalization procedure.",
+      "label": "STATEMENT",
+      "explanation": "Because grafted areas produce no detectable sweat under thermal stress, [whole-body sweating rate and sweating rate normalized to internal warming] were additionally divided by ungrafted surface area, using liters per hour per square meter and liters per hour per degree Celsius per square meter."
+    },
+    {
+      "id": "u09",
+      "hash": "10fd152b542964a8",
+      "pick_tag": null,
+      "pick_reason": "Summarizes prior exercise physiology findings without reporting a distinct empirical outcome from the current study.",
+      "label": "DATA",
+      "explanation": "[Improved exercise tolerance under hot conditions after HA in burn survivors] is consistent with the usual increases in exercise endurance and performance seen in healthy people after HA."
+    },
+    {
+      "id": "u10",
+      "hash": "420fa60cf16e586d",
+      "pick_tag": null,
+      "pick_reason": "Reports an existing physiological finding whose status as a concept established by the current paper is uncertain.",
+      "label": "DATA",
+      "explanation": "Following 7 days of acclimation, bodily cooling improves."
+    },
+    {
+      "id": "u11",
+      "hash": "3d4dd7042c19e440",
+      "pick_tag": null,
+      "pick_reason": "Describes an established physiological interpretation rather than an explicitly quantified result.",
+      "label": "DATA",
+      "explanation": "Smaller internal temperatures under equivalent thermal loads indicate [enhanced bodily heat removal]."
+    },
+    {
+      "id": "u12",
+      "hash": "bb511a7928fb77f6",
+      "pick_tag": null,
+      "pick_reason": "Provides a synthesis of established physiological mechanisms rather than a distinct result newly established by this paper.",
+      "label": "STATEMENT",
+      "explanation": "Multiple physiological changes enhance bodily cooling after HA, including stronger sweating responses, greater cutaneous circulation, lower electrolyte levels in sweat and expansion of plasma volume."
+    },
+    {
+      "id": "u13",
+      "hash": "0eb6f214c4403581",
+      "pick_tag": null,
+      "pick_reason": "Summarizes prior physiological evidence without clearly separating a newly established principle from existing knowledge.",
+      "label": "STATEMENT",
+      "explanation": "[Enhanced sweating, greater cutaneous circulation, reduced sweat electrolytes and plasma volume expansion] ultimately lower heart rate, skin temperature, exercise-induced internal warming and subjective sensations of heat and effort."
+    },
+    {
+      "id": "u14",
+      "hash": "eb9292e5efad34f2",
+      "pick_tag": null,
+      "pick_reason": "Directly concerns exercise thermoregulatory physiology, but presents candidate mechanisms that were not distinguished experimentally.",
+      "label": "DEFINITION",
+      "explanation": "HA-related increases in sweating per unit of internal warming may result from greater central neural sensitivity, whereby equivalent temperature changes stimulate stronger neural signals for sweating, and/or increased postjunctional sweat gland responsiveness. More efficient sweating, whereby equivalent secretion produces greater evaporation, may also contribute."
+    },
+    {
+      "id": "u15",
+      "hash": "05b4194e23a0b825",
+      "pick_tag": null,
+      "pick_reason": "Describes a physiologically relevant explanatory mechanism without establishing whether it contributed to the observed adaptation.",
+      "label": "STATEMENT",
+      "explanation": "[Enhanced sweating efficiency] may reflect an improved ability to maintain skin wetness favorable for cooling through changes in sweat distribution, reduced dripping, or both."
+    },
+    {
+      "id": "u16",
+      "hash": "0b7fecc3c240ea9c",
+      "pick_tag": null,
+      "pick_reason": "Concerns the potential influence of acclimation protocol selection but does not report a measured comparison between regimens.",
+      "label": "STATEMENT",
+      "explanation": "Using [the short exercise-based HA protocol] may have underestimated potential cooling improvements relative to those achievable through a 14-day HA program, an isothermal method, or both."
+    },
+    {
+      "id": "u17",
+      "hash": "0fa00deae29313fa",
+      "pick_tag": null,
+      "pick_reason": "Identifies an unresolved physiological adaptation time course rather than an established intergroup relationship.",
+      "label": "STATEMENT",
+      "explanation": "Groups may have developed their HA-related physiological adjustments at different speeds during the 7-day program."
+    },
+    {
+      "id": "u18",
+      "hash": "9231c332981b860f",
+      "pick_tag": null,
+      "pick_reason": "Identifies an untested extension of physiological adaptation beyond the experimental intervention.",
+      "label": "STATEMENT",
+      "explanation": "Participants with skin grafts might have further enhanced their bodily cooling capacity if HA had continued longer."
+    },
+    {
+      "id": "u19",
+      "hash": "2a22eb3c817fe7ca",
+      "pick_tag": null,
+      "pick_reason": "Defines an unresolved physiological question rather than a demonstrated adaptation principle.",
+      "label": "STATEMENT",
+      "explanation": "Additional investigation is needed to determine whether skin grafting affects the upper limit of physiological adaptation."
+    },
+    {
+      "id": "u20",
+      "hash": "e65148e90d37d581",
+      "pick_tag": null,
+      "pick_reason": "Provides quantitative heat intolerance data, but does not specifically identify exercise-related physiological responses.",
+      "label": "DATA",
+      "explanation": "As many as 74% of burn survivors personally experience difficulty tolerating hot conditions, potentially lasting for years after injury or continuing indefinitely."
+    }
+  ]
+}
