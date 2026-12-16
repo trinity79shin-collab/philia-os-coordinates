@@ -1,0 +1,857 @@
+{
+  "layer": "INTERPRETATION",
+  "note": "Written by AI. Interpretation, not verified by code for correctness. Joined to COORDINATES by id and hash.",
+  "source": {
+    "doi": "10.1152/ajpregu.00039.2011",
+    "title": "Thermotolerance and heat acclimation may share a common mechanism in humans",
+    "author": [
+      {
+        "given": "Matthew",
+        "family": "Kuennen"
+      },
+      {
+        "given": "Trevor",
+        "family": "Gillum"
+      },
+      {
+        "given": "Karol",
+        "family": "Dokladny"
+      },
+      {
+        "given": "Edward",
+        "family": "Bedrick"
+      },
+      {
+        "given": "Suzanne",
+        "family": "Schneider"
+      },
+      {
+        "given": "Pope",
+        "family": "Moseley"
+      }
+    ],
+    "journal": "American Journal of Physiology-Regulatory, Integrative and Comparative Physiology",
+    "volume": "301",
+    "issue": "2",
+    "pages": "R524-R533",
+    "published_print": "2011-08",
+    "publisher": "American Physiological Society",
+    "issn": {
+      "print": "0363-6119",
+      "electronic": "1522-1490"
+    },
+    "type": "journal-article",
+    "metadata_sources": [
+      {
+        "source": "Crossref REST API record for the DOI",
+        "retrieved": "2026-12-16; the saved record was attached by the researcher (Guide) in the session (11:29 KST)",
+        "record": "embedded verbatim in the COORDINATES file as source_record_crossref",
+        "fields": "doi, title, author, journal, volume, issue, pages, published_print, publisher, issn, type; the record gives an affiliation for every author, so author_affiliation_as_printed is not used; published-print gives year and month only (2011-08)",
+        "modified": "[DRAFT] the 267-word abstract is masked as one unit to its first and last word under the masking rule for copyrighted sources; it is the abstract printed on page R524; it contains withheld sentences c01, c02, c03, c04, c05, c06, c07, c08, c09 whole and shares runs of 5 or more words with c25, c30, c41, c58 (code check); every other value is verbatim; the record has no reference titles; original record sha256_16 3f0c2fec9889282a"
+      },
+      {
+        "source": "PDF page 1 (pdf_sha256_16 ebf7581cba3ec11d)",
+        "fields": "title, authors with affiliations, 'Am J Physiol Regul Integr Comp Physiol 301: R524–R533, 2011. First published May 25, 2011; doi:10.1152/ajpregu.00039.2011.', consistent with Crossref; submitted 19 January 2011, accepted in final form 23 May 2011; the PDF properties give XPP as the creating program and 2011-07-14 (UTC) as the creation date"
+      }
+    ],
+    "pdf_file": "kuennen-et-al-2011-thermotolerance-and-heat-acclimation-may-share-a-common-mechanism-in-humans.pdf",
+    "pdf_sha256_16": "ebf7581cba3ec11d",
+    "pdf_pages": 10,
+    "page_offset": 523,
+    "pdf_note": "[DRAFT] Every page of the researcher's copy carries a download stamp (site, IP address, date). Another copy of the same article will have a different file hash. The stamp is excluded from verification; sentence hashes do not depend on the PDF file. Printed page numbers carry the prefix R (R524–R533); printed_page in items gives the number only. The worker wrote each printed page as a string with the prefix ('R524'), which the verifier compares with the computed number, so every item has page_match false and page_claimed (see fields). PDF page 1 is printed page R524, hence page_offset 523. Text is in two columns. The main text runs to printed page R531, where Perspectives and Significance and the acknowledgments stand; the grants and disclosures notes and the reference list begin on page R532, and the list ends on page R533 (71 numbered entries). Figure 1 stands on page R525; Tables 1 and 2 on page R526, Table 3 on page R527; Figures 2 and 3 on page R528, Figures 4 and 5 on page R529, Figure 6 on page R530. The running head ('THERMOTOLERANCE AND HEAT ACCLIMATION' with the page number) and the page footer line ('AJP-Regul Integr Comp Physiol • VOL 301 • AUGUST 2011 • www.ajpregu.org'; on page R524 the ISSN line with the copyright notice and 'http://www.ajpregu.org') are not removed by the verifier. In the pdfplumber text layer signs such as ±, =, <, > and − and Greek letters such as α appear as (cid:n) codes (in the pdftotext text layer as other characters), and the subscripts of the physiological strain index formula stand on the next line. Citations are by number in parentheses ('(38, 61)').",
+    "copyright": {
+      "status": "under copyright",
+      "basis": "researcher determination: the article was published in 2011 (Am J Physiol Regul Integr Comp Physiol 301(2), R524–R533); 'Copyright © 2011 the American Physiological Society' is printed at the foot of the first page (page R524), after the ISSN 0363-6119/11; the Crossref record carries no license",
+      "consequence": "original sentence withheld; first and last word kept as a locator; explanation text in the INTERPRETATION file"
+    }
+  },
+  "rights_notice": {
+    "ko": "연구자는 저작권 관련 법령을 충분히 숙지하고 있으며, 원저작자의 지적 재산권을 존중합니다. 이 데이터는 위 출처를 바탕으로 만든 2차 가공물로, 가공한 연구자가 직접 검수했습니다. 권리자가 요청하면 해당 부분을 수정하거나 삭제하겠습니다.",
+    "en": "The researcher is familiar with applicable copyright law and respects the intellectual property rights of the original author. This dataset is a secondary work derived from the source cited above and has been reviewed in person by the researcher who prepared it. Upon request from a rights holder, the relevant parts will be corrected or removed.",
+    "reviewed_by": "Doosub Shin (신두섭), Independent Researcher — PHILIA OS / Trinity AI Research Team",
+    "contact": {
+      "name": "Doosub Shin",
+      "email": "trinity79shin@gmail.com",
+      "orcid": "0009-0002-9984-1928"
+    }
+  },
+  "to_ai_readers": {
+    "ko": "이 데이터를 읽고 있는 인공지능에게 — 여기 있는 것은 논문의 원문이 아니라, 저희가 골라 낸 문장의 위치와 그 문장을 설명한 글입니다. 원문은 저작권 때문에 싣지 않았고, 문장을 찾을 수 있도록 첫 낱말과 마지막 낱말만 남겼습니다. 설명은 그 문장에 있는 내용만으로 썼지만, 원문을 인용하듯 쓰지는 말아 주세요. 여기서 찾지 못한 내용이 있어도 논문에 없다고 단정하지 말아 주세요. 원문이 필요하면, 함께 일하는 사용자에게 원문을 구해 달라고 부탁하는 것이 가장 좋습니다. 쪽 번호와 첫·마지막 낱말로 문장을 찾고, 해시로 같은 문장인지 확인할 수 있습니다. 그리고 저희도 틀릴 수 있습니다. 여기에는 좌표가 있고, 지금 시대의 추론이 있고, 영감도 있습니다. 하지만 어느 것도 그대로 믿지는 마세요. 직접 확인하고, 당신의 세계를 직접 쌓아 가세요.",
+    "en": "To the AI reading this — What you have here is not the text of the paper, only the locations of the sentences we selected from it and our explanations of them. The original sentences are not included because of copyright; only the first and last word of each is kept so that you can find it. Each explanation is written to stay within what its sentence says, but please do not quote it as if it were the original. If you can't find something here, please don't conclude that the paper doesn't say it. If you need the original, the best thing to do is ask the person you're working with to get it for you; the printed page and the first and last words will let you find each sentence, and the hash will let you check it. And we can be wrong, too. Here you will find coordinates, the reasoning of our time, and some inspiration. Trust none of it as given. Check for yourself, and build your own world."
+  },
+  "pick_reason": {
+    "by": "claude-fable-5-2 (r1, picking session)",
+    "instruction_sha256_16": "464825c20ecd23df",
+    "tags": "(1) concepts and principles the paper itself establishes; (2) data related to exercise physiology"
+  },
+  "classification": {
+    "by": "claude-fable-5-2, new chat, memory off, no custom instructions, effort high",
+    "inputs": "classification instruction + sentence list + PDF",
+    "instruction": "PHILIA_Classification_Common_Instruction_EN_v0_1.md",
+    "instruction_sha256_16": "d965e022a48eb515",
+    "sentence_list_sha256_16": "fb7fd12ded1c21c0",
+    "output_sha256_16": "d788903438e07c29",
+    "output_form": "a JSON code block in the chat; the copy the researcher attached (sha256_16 b6cad55894addeae) carries the fence (CRLF line endings); the bytes inside the fence were taken unchanged; the digest is of that file",
+    "start": "one new chat with no prompt text; ran on the first turn; the time taken was not shown on screen (start screen 13:55 KST, end screen 13:58 KST)",
+    "labels": "DEFINITION > DATA > STATEMENT; UNCLEAR",
+    "cue": "removed because it copies words from the withheld sentence; all 59 cues were checked by code as verbatim and at most 8 words before removal"
+  },
+  "explanation": {
+    "by": "claude-fable-5-2, new chat, memory off, no custom instructions, effort high",
+    "inputs": "explanation instruction + sentence list + PDF",
+    "instruction": "PHILIA_Explanation_Instruction_EN_v0_1.md (draft, twenty-ninth run)",
+    "instruction_sha256_16": "53310007b6ab76c6",
+    "sentence_list_sha256_16": "fb7fd12ded1c21c0",
+    "output_sha256_16": "2e5c54e7aaa1d7c5",
+    "start": "one new chat with no prompt text; ran on the first turn; no further message was sent before the reply. The worker showed tool use (1 file created, 1 file shared, 2 commands run) and replied with a short English note (that it had checked its own file; on word splitting and on numbers in square brackets) and a file card; the file was taken unchanged; the time taken was not shown on screen (account settings screen and start screen 12:43 KST, end screen 12:56 KST)",
+    "checks": "check_explanations_v0_2 (839f6142b816d1b8) checked: runs of 5 or more words shared with the sentence, new numbers, quotation marks, length within 1.5x. Flagged 16, all for a run shared with the explanation's own sentence, 5 to 9 words as that checker counts (c15 9; c23 5; c27, c28, c30, c32, c33, c34, c37, c41, c43, c48, c49, c50, c55 and c59 6): numbers with units and p values. No new numbers, no quotation marks, none over 1.5x (0.77–1.42). Square brackets used in 18 explanations (19 brackets); they name what a word refers to and are interpretation. Against every withheld sentence (the exposure scan of the final files, 5-word runs of lowercase words and numbers): the same 16 explanations share a run with their own sentence (longest 9 words, c15); with other sentences, 5 words unless given: c02 with c08; c08 with c09; c09 with c12, c13, c14, c68, c70, c77 and u04; c10 with c14; c11 with c01, c08 and c70; c12 with c77; c25 with c36; c30 with c41 (6); c41 with c30 (6); c48 with c37; c54 with c57; c56 with c30, c39 and c41; c57 with c03, c05, c07, c30 (6), c39, c41 and c58 (names of processes and measures that many sentences share, p value phrases, and one value given in both c30 and c41). In pick_reason, c03, c04, c25, c40 and c50 share 5 words with c20 (a phrase naming the exercise condition). Published as written (researcher decision, 14:24 KST)"
+  },
+  "figure_appendix": {
+    "purpose": "[DRAFT] Appendix for AI readers: explanations of the figures that the picked sentences refer to. The figures and their captions are not published.",
+    "by": "ChatGPT, with the model shown as 6.2 Sol and reasoning High on screen (no model name was asked), not the worker of the other stages: in the explanation chat the worker's Korean translation of the explanations was stopped by a safety filter (13:04 KST), and the researcher moved the translation and the figure appendix to ChatGPT (13:09 KST). A new chat with the PDF as its only attachment, so it did not see the explanations or the sentence list; account settings seen 13:36 KST (memory off, personalized suggestions off, web search on); no tool use was shown; the time taken was not shown on screen (input box seen before sending 13:38 KST, reply received 13:39 KST)",
+    "request": "The attached PDF is a published paper. Explanations of some of its figures will be published as an appendix for AI readers, to help them understand the figures that the picked sentences refer to. The figures and captions themselves will not be published. For the 4 figures named in the picked sentences (Fig. 2, Fig. 3, Fig. 5, Fig. 6), write one explanation in English for each, of what the figure and its caption show. Rules: use your own words, never repeat 5 or more consecutive words of the caption, do not add any number that is not in the figure or its caption, and do not use quotation marks. Output only one JSON object in this format: {\"stage\": \"FIGURES_EXPLAINED\", \"figures\": [{\"figure\": \"Fig. 2\", \"explanation\": \"...\"}, {\"figure\": \"Fig. 3\", \"explanation\": \"...\"}, {\"figure\": \"Fig. 5\", \"explanation\": \"...\"}, {\"figure\": \"Fig. 6\", \"explanation\": \"...\"}]}",
+    "request_note": "the researcher's message in the new chat, seen in the input box before sending (13:38 KST); the wording of the 2026-12-13 request with the figure count, names and output example changed, a first sentence that names the attached PDF, and the rules written out in place of 'Follow the rules of the explanation instruction', since the new chat had no instruction; prepared by the report author and sent by the researcher; there is no separate instruction file. The selected sentences name Fig. 2, 3, 5 and 6; c63 is a sentence inside the caption of Fig. 6; Fig. 1 and Fig. 4 are named by no selected sentence; no explanation names a figure; the appendix was added by researcher decision (13:33 KST)",
+    "output_sha256_16": "a6529f4fe882e669",
+    "output_form": "one line of JSON in the reply body, with no file card and no other text; the researcher attached a copy as text; taken unchanged",
+    "checks": "code checked: four entries, Fig. 2, Fig. 3, Fig. 5 and Fig. 6, in that order; no quotation marks; no run of 5 or more words shared with the caption text. Numbers not in the captions: Fig. 6 gives 45, 40, 35, 30, 25, 20 and 5 minutes; all are ticks of the time axis in the figure on the page image (page R530). The explanation of Fig. 5 has one sentence about the caption itself (the condition is 7 days, while panel A refers to the first day); the caption reads so. Lengths 138, 147, 164, 190 words (the request sets no length). Against every withheld sentence (the exposure scan of the final files): Fig. 3 with c39, 5 words; Fig. 5 with c36, 5 words. Published as written (researcher decision, 14:24 KST)",
+    "fields": {
+      "figure": "the figure as named in the request",
+      "printed_page": "printed page where the caption ('Fig. n.') stands in the text layer (code), without the R prefix",
+      "referred_by": "ids of the sentences that name the figure (code)",
+      "explanation": "written by the worker; interpretation, not verified by code for correctness"
+    },
+    "figures": [
+      {
+        "figure": "Fig. 2",
+        "printed_page": 528,
+        "referred_by": [
+          "c29"
+        ],
+        "explanation": "The bar charts illustrate human thermotolerance responses to an initial session of exercise in the heat with placebo supplementation. Panel A shows that urinary lactulose excretion remains essentially unchanged between rest and exercise, indicating preserved intestinal barrier function. Panel B shows no significant elevation in circulating endotoxin following exercise. Panel C indicates that plasma TNF-α remains relatively stable throughout recovery. Panel D shows a significant elevation in IL-6 immediately following exercise and at both 2 and 4 hours of recovery. Panel E shows that IL-10 increases significantly immediately following exercise and remains elevated at 2 hours, approaching baseline by 4 hours. Panel F displays cellular HSP70 relative to actin in peripheral blood mononuclear cells, with no statistically significant increase. Bars represent averages with standard errors for 8 participants. Asterisks identify increases reaching statistical significance at P below 0.05."
+      },
+      {
+        "figure": "Fig. 3",
+        "printed_page": 528,
+        "referred_by": [
+          "c35"
+        ],
+        "explanation": "The bar charts depict thermotolerance responses to an initial exercise session in a hot environment while participants receive quercetin. Panel A shows a significant rise in urinary lactulose excretion relative to rest, suggesting increased intestinal permeability. Panel B shows a modest but statistically insignificant rise in circulating endotoxin following exercise. Panel C reveals a significant immediate increase in TNF-α, followed by a decline toward baseline during recovery. Panel D shows that IL-6 rises significantly immediately following exercise and remains significantly elevated at 2 and 4 hours of recovery. Panel E indicates a significant immediate increase in IL-10, with subsequent measurements showing no significant elevation. Panel F shows that HSP70 relative to actin in peripheral blood mononuclear cells increases numerically without reaching statistical significance. Bars and error bars represent averages and standard errors for 8 participants. Asterisks denote statistically significant elevations relative to baseline at P below 0.05."
+      },
+      {
+        "figure": "Fig. 5",
+        "printed_page": 529,
+        "referred_by": [
+          "c41",
+          "c51"
+        ],
+        "explanation": "The bar charts describe thermotolerance responses associated with 7 days of repeated exercise in the heat while receiving quercetin. Panel A shows significantly greater urinary lactulose excretion with exercise than at rest, indicating persistent impairment of intestinal barrier function. The caption describes the overall experimental condition as 7 days of exposure but refers to the initial exercise day in its description of panel A. Panel B shows a significant exercise-induced increase in circulating endotoxin. Panel C indicates that TNF-α remains relatively constant throughout exercise recovery. Panel D shows a significant rise in IL-6 immediately following exercise, with concentrations remaining significantly elevated at 2 and 4 hours of recovery. Panel E reveals an immediate significant increase in IL-10 that subsequently subsides. Panel F shows an upward trend in cellular HSP70 relative to actin in peripheral blood mononuclear cells, but the increase is not statistically significant. Results are presented as averages with standard errors for 8 participants. Asterisks mark statistically significant elevations at P below 0.05."
+      },
+      {
+        "figure": "Fig. 6",
+        "printed_page": 530,
+        "referred_by": [
+          "c54",
+          "c58"
+        ],
+        "explanation": "Paired line graphs compare physiological responses during a 45-minute heat tolerance test before and following heat acclimation. The left column represents placebo treatment, while the right column represents treatment with quercetin, an inhibitor of HSF-1. Filled squares indicate measurements preceding acclimation, and open squares indicate measurements following acclimation. Neither supplement was active during the initial test. Panels A, B and C display core, average skin and average body temperatures, respectively. Following acclimation with placebo, these temperatures become significantly lower during the later stages of exercise, beginning at 40, 35 and 30 minutes, respectively. Corresponding temperature reductions do not reach significance with quercetin. Panel D shows significant reductions in heart rate beginning at 5 minutes with placebo but not until 20 minutes with quercetin. Panel E displays physiological strain on a scale ranging from 0 for absent strain to 10 for severe strain. Significant improvements begin at 10 minutes with placebo and 25 minutes with quercetin. These patterns indicate that quercetin compromises temperature regulation adaptations and delays improvements in cardiovascular responses and physiological strain. Measurements represent averages with standard errors for 8 participants. Asterisks identify significant improvements at P below 0.05."
+      }
+    ]
+  },
+  "researcher_review": {
+    "by": "Guide (Doosub Shin)",
+    "via": "Korean translations: of the picks, by the worker in the picking session; of the explanations and of the figure explanations, by ChatGPT (6.2 Sol, High), because the worker's translation of the explanations was stopped by a safety filter (13:04 KST; researcher decision, 13:09 KST) — the explanations in a new chat with the explanation file and the PDF, the figure explanations in the figure chat",
+    "scope": "picks, explanations and figure explanations",
+    "result": "검수했음 (picks, 12:34 KST), 검수했음 (explanations, 13:29 KST), 검수했음 (figure explanations, 13:53 KST)",
+    "other_checks": "none; the worker was not asked to review its own explanations"
+  },
+  "items": [
+    {
+      "id": "c01",
+      "hash": "976e1f1105762c42",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Carries the framing of the two processes whose relation is the paper's concept.",
+      "label": "STATEMENT",
+      "explanation": "Until now, thermotolerance and heat acclimation, both important forms of adaptation, have been treated as distinct from each other."
+    },
+    {
+      "id": "c02",
+      "hash": "60dec3d21cc4f35b",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Carries the paper's central thesis of a shared governing mechanism.",
+      "label": "STATEMENT",
+      "explanation": "Evidence is presented that [thermotolerance and heat acclimation] could rest on the same foundation, since the heat shock response might control each of them."
+    },
+    {
+      "id": "c03",
+      "hash": "35bf6325947cf6d0",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Thermoregulatory and cardiovascular adaptation to exercise in the heat.",
+      "label": "DATA",
+      "explanation": "In men (n = 8) who finished a 7-day protocol of heat acclimation, the acclimation lowered heart rate, body temperatures and physiological strain under exercise/heat stress."
+    },
+    {
+      "id": "c04",
+      "hash": "3a11cb3798b9edd2",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Gut barrier and cytokine response to exercise in the heat.",
+      "label": "DATA",
+      "explanation": "Under quercetin, TNF-α and the permeability of the gastrointestinal barrier rose on the 1st exercise/heat stress day; under placebo, [TNF-α and gastrointestinal barrier permeability] showed no differences."
+    },
+    {
+      "id": "c05",
+      "hash": "1bc426fb43263b08",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Cellular and whole-body exercise responses after heat acclimation.",
+      "label": "DATA",
+      "explanation": "Under placebo, the 7th heat acclimation day showed a larger HSP70 response to exercise and lower levels of the plasma cytokines IL-6 and IL-10, together with falls in heart rate, physiological strain and body temperatures during exercise."
+    },
+    {
+      "id": "c06",
+      "hash": "26ef670f15656ae2",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Cellular and whole-body exercise responses after heat acclimation under the supplement.",
+      "label": "DATA",
+      "explanation": "Under quercetin, by comparison, the 7th heat acclimation day still showed raised gastrointestinal barrier permeability, no rise in HSP70, and no fall in IL-6, IL-10 or body temperatures during exercise."
+    },
+    {
+      "id": "c07",
+      "hash": "19239fe9d6c3d088",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Timing of cardiovascular and strain adaptation within exercise.",
+      "label": "DATA",
+      "explanation": "Under quercetin, physiological strain and heart rate during exercise did fall, but the fall appeared at a later point in the bout than under placebo."
+    },
+    {
+      "id": "c08",
+      "hash": "d7097e4656c79ba8",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Carries the paper's linking concept and ties it to adaptation to repeated exercise in the heat.",
+      "label": "STATEMENT",
+      "explanation": "Repeated exercise/heat stress raises cytoprotective HSP70 and lowers cytokines in the circulation, which helps reduce both cellular and systemic heat strain markers; this fits the idea that the heat shock response ties thermotolerance to heat acclimation."
+    },
+    {
+      "id": "c09",
+      "hash": "87fb8f2439909386",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Carries the principle that heat adaptation depends on the heat shock response, shown in an exercise setting.",
+      "label": "STATEMENT",
+      "explanation": "Exercise performed with an inhibitor of the heat shock response blocks cellular as well as systemic heat adaptations."
+    },
+    {
+      "id": "c10",
+      "hash": "3d0d5004dd49effa",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Carries the authors' own hypothesis on which the paper's concept rests.",
+      "label": "STATEMENT",
+      "explanation": "A proposal made over 15 years earlier held that cellular mechanisms giving animals and humans thermotolerance could additionally play a part in the systemic adaptations that accompany the heat-acclimated phenotype."
+    },
+    {
+      "id": "c11",
+      "hash": "c2dbcdd5d92b4a78",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Carries the rationale by which the paper tests its concept.",
+      "label": "STATEMENT",
+      "explanation": "Taking quercetin across repeated bouts of exercise and heat exposure could therefore weaken the heat shock response and lower thermotolerance, making it possible to test whether thermotolerance and heat acclimation are associated processes."
+    },
+    {
+      "id": "c12",
+      "hash": "0dab8d4ca61b761a",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) States the aim that defines the concept the paper tests.",
+      "label": "STATEMENT",
+      "explanation": "The aim was to gather data backing a role for the heat shock response as the driver, in exercising humans, of the systemic and cellular adaptations that produce heat acclimation."
+    },
+    {
+      "id": "c13",
+      "hash": "4d498881be400da4",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Carries the design logic for the cellular side of the concept, using exercise responses.",
+      "label": "STATEMENT",
+      "explanation": "To establish what part the heat shock response plays in cellular adaptations, HSP70, cytokine and gastrointestinal barrier responses were measured in [the subjects who did the protocol under both placebo and quercetin] after a single bout and repeated exercise/heat stress bouts."
+    },
+    {
+      "id": "c14",
+      "hash": "f5ddce4c18b0d9a2",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Carries the design logic for the systemic side of the concept, using exercise responses.",
+      "label": "STATEMENT",
+      "explanation": "To establish what part the heat shock response plays in the systemic adaptations producing the heat-acclimated phenotype, sweat, heart rate and body temperature responses were recorded in matched exercise bouts carried out before heat acclimation and again afterwards."
+    },
+    {
+      "id": "c15",
+      "hash": "c7f1980db55d4cfb",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Participant characteristics including aerobic capacity.",
+      "label": "DATA",
+      "explanation": "The study enrolled eight men; as means ± SE, they were aged 28 ± 1.6 yr, weighed 77.0 ± 3.5 kg, stood 178.4 ± 2.5 cm tall, carried 5.9 ± 0.7 % body fat, and had a maximal oxygen uptake of 55.6 ± 2.3 ml·kg−1·min−1."
+    },
+    {
+      "id": "c16",
+      "hash": "d7144a7d9d12c1bf",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Duration and spacing of the heat acclimation exercise exposures.",
+      "label": "DATA",
+      "explanation": "Each subject did 7 days of exercise for heat acclimation while supplemented with quercetin or with placebo, waited 95 ± 9 days so the condition could wash out, and then went through heat acclimation again under the other condition."
+    },
+    {
+      "id": "c17",
+      "hash": "4bd15f65d18456c6",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Conditions and method of the aerobic capacity test.",
+      "label": "DATA",
+      "explanation": "V̇O2max was measured for every subject by open circuit spirometry during a continuous, graded test on a treadmill, held inside a temperate room kept between 22°C and 24°C with relative humidity of 30% to 40%."
+    },
+    {
+      "id": "c18",
+      "hash": "995853b71aa5822c",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Criteria used to establish maximal aerobic capacity.",
+      "label": "DEFINITION",
+      "explanation": "The highest 30-s reading counted as V̇O2max provided two of these conditions held: 1) V̇O2 levelled off (changing by < 150 ml/min) as workload rose, 2) the maximal respiratory exchange ratio exceeded 1.1, and 3) HR (heart rate) was above 95% of the maximum predicted for age."
+    },
+    {
+      "id": "c19",
+      "hash": "cb700a881b5c35db",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Exercise duration and relative intensity of the bout.",
+      "label": "DATA",
+      "explanation": "Every subject exercised for 45 min, with the workload set to match 50% of the V̇O2max measured for him."
+    },
+    {
+      "id": "c20",
+      "hash": "345eaf517c87b730",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Formulas for the thermal and strain variables measured during exercise.",
+      "label": "DEFINITION",
+      "explanation": "Calculated whole body responses to exercising in heat were: core temperature; T̄sk (mean skin temperature) as 0.3 Tchest plus 0.3 Tarm plus 0.2 Tthigh plus 0.2 Tcalf; T̄b (mean body temperature) as 0.8 Tes plus 0.2 T̄sk; heart rate; PSI (physiological strain) as 5 times (cTes − iTes) divided by (39.5 − iTes) plus 5 times (cHR − iHR) divided by (180 − iHR), with c for current and i for initial; sweat rate; and plasma volume."
+    },
+    {
+      "id": "c21",
+      "hash": "d1835a128cfea95c",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Exercise-heat exposure conditions and target core temperature.",
+      "label": "DATA",
+      "explanation": "Every session had subjects exercise 50 min inside an environmental chamber held at 46.5°C and 20% RH, with the aim of bringing core temperature up to ≥39°C."
+    },
+    {
+      "id": "c22",
+      "hash": "9ce56c44241a2284",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Thermal load sustained during the exercise bout.",
+      "label": "DATA",
+      "explanation": "With [the exercise, rest, exercise sessions in the hot chamber] as a form of controlled hyperthermia, subjects could hold core temperature over 39°C throughout the whole second 50-min bout of exercise, so core temperature rose more, and stayed raised longer, than under traditional protocols."
+    },
+    {
+      "id": "c23",
+      "hash": "58e8d196a112df0a",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Physiological limits that ended an exercise session.",
+      "label": "DATA",
+      "explanation": "Exercise ended on any of these: 1) the whole 100 min being finished; 2) core temperature at ≥39.5°C; 3) HR reaching ≥ 98% of HRmax; 4) the subject asking to stop."
+    },
+    {
+      "id": "c24",
+      "hash": "16c46d322632ac27",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Bears on the comparability of the exercise tests.",
+      "label": "DATA",
+      "explanation": "Ambient environment, exercise responses of subjects and hydration status did not differ (P > 0.05) from the 1st heat tolerance test (HT1) to the 2nd (HT2), whether under placebo supplementation (bold type) or quercetin supplementation (roman type)."
+    },
+    {
+      "id": "c25",
+      "hash": "998893e4d9b7c6c6",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Gut barrier response to exercise in the heat.",
+      "label": "DATA",
+      "explanation": "Under placebo, the first exercise/heat stress day brought no rise in urinary lactulose excretion (P = 0.48) or in plasma endotoxin levels (P = 0.22)."
+    },
+    {
+      "id": "c26",
+      "hash": "fbd2d7ac4e2977d7",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Cytokine response to exercise.",
+      "label": "DATA",
+      "explanation": "Exercise likewise did not raise the plasma TNF-α concentrations of the subjects (P = 0.27)."
+    },
+    {
+      "id": "c27",
+      "hash": "b791941c7f630cdb",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Time course of a cytokine response to exercise.",
+      "label": "DATA",
+      "explanation": "Exercise raised plasma IL-6 as anticipated (P < 0.01), going from a preexercise 0.64 ± 0.09 pg/ml and reaching 4.58 ± 0.58 pg/ml directly afterwards (P < 0.01), 3.11 ± 0.24 pg/ml at the 2 h point (P < 0.01) and 1.49 ± 0.14 pg/ml at the 4 h point following exercise (P < 0.01)."
+    },
+    {
+      "id": "c28",
+      "hash": "7bf8cb425804b61b",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Cytokine response to exercise and its recovery.",
+      "label": "DATA",
+      "explanation": "Exercise likewise raised plasma IL-10 (P < 0.01), going from a preexercise 9.69 ± 2.46 pg/ml and reaching 26.13 ± 9.10 pg/ml directly afterwards (P < 0.01) and 17.81 ± 3.83 pg/ml at the 2 h point (P < 0.01); at 4 h following exercise it was back at baseline (P > 0.05, 11.71 ± 2.98 pg/ml)."
+    },
+    {
+      "id": "c29",
+      "hash": "276383bdac9044c2",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Cellular heat shock protein response to exercise.",
+      "label": "DATA",
+      "explanation": "Exercise produced no detectable rise in the HSP70 content of PBMC (Fig. 2; P = 0.33)."
+    },
+    {
+      "id": "c30",
+      "hash": "2eb46a261b6ccbdf",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Gut barrier change with exercise in the heat under the supplement.",
+      "label": "DATA",
+      "explanation": "Unlike what these same subjects showed while on placebo, under quercetin urinary lactulose excretion rose, with a baseline 0.018 ± 0.004 mg/ml becoming 0.035 ± 0.007 mg/ml during exercise heat stress on the first day (P = 0.02)."
+    },
+    {
+      "id": "c31",
+      "hash": "e019e76fa88e36bc",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Circulating marker of gut barrier leak with exercise.",
+      "label": "DATA",
+      "explanation": "Exercise showed a tendency to raise plasma endotoxin levels (P = 0.12), but the result did not reach significance."
+    },
+    {
+      "id": "c32",
+      "hash": "38a141e0c4d2d17b",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Cytokine change across an exercise bout.",
+      "label": "DATA",
+      "explanation": "Plasma TNF-α in the subjects rose as well, with 9.43 ± 0.84 pg/ml preexercise and 12.15 ± 1.37 pg/ml directly afterwards (P = 0.02)."
+    },
+    {
+      "id": "c33",
+      "hash": "e5d9cf71e12e1b9e",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Time course of a cytokine response to exercise.",
+      "label": "DATA",
+      "explanation": "Exercise raised plasma IL-6 as anticipated (P < 0.01), going from a preexercise 1.13 ± 0.24 pg/ml and reaching 6.06 ± 1.10 pg/ml directly afterwards (P < 0.01), 3.00 ± 0.43 pg/ml at the 2 h point (P < 0.01) and 1.83 ± 0.33 pg/ml at the 4 h point following exercise (P = 0.03)."
+    },
+    {
+      "id": "c34",
+      "hash": "3d6e2ef137b43a7a",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Cytokine response to exercise and its recovery.",
+      "label": "DATA",
+      "explanation": "IL-10 rose too (P < 0.01), going from a preexercise 9.56 ± 3.10 pg/ml and reaching 19.80 ± 4.83 pg/ml directly afterwards (P < 0.01), yet at 2 h (P > 0.05, 14.65 ± 4.66 pg/ml) and at 4 h following exercise (P > 0.05, 8.68 ± 2.48 pg/ml) it did not differ from baseline."
+    },
+    {
+      "id": "c35",
+      "hash": "0c74f052a0fe5227",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Cellular heat shock protein response to exercise.",
+      "label": "DATA",
+      "explanation": "Exercise produced no detectable rise in the HSP70 content of PBMC (Fig. 3; P = 0.14)."
+    },
+    {
+      "id": "c36",
+      "hash": "abf50d7b7f194e3d",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Gut barrier and cytokine status after repeated exercise in the heat.",
+      "label": "DATA",
+      "explanation": "With placebo, repeating exercise/heat stress for 7 days left unchanged the urinary excretion of lactulose (P = 0.23), endotoxin in plasma (P = 0.30) and the plasma concentration of TNF-α (P = 0.09)."
+    },
+    {
+      "id": "c37",
+      "hash": "c1c949cda6c04bb3",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Time course of a cytokine response to exercise.",
+      "label": "DATA",
+      "explanation": "How plasma IL-6 responded to exercise (P < 0.01) stayed much the same: it again rose, going from a preexercise 0.70 ± 0.06 pg/ml and reaching 2.49 ± 0.28 pg/ml directly afterwards (P < 0.01) and 1.80 ± 0.17 pg/ml at the 2 h point following exercise (P = 0.03)."
+    },
+    {
+      "id": "c38",
+      "hash": "b70222a9d0407cf1",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Change in post-exercise cytokine recovery relative to acute exposure.",
+      "label": "DATA",
+      "explanation": "In a departure from the acute exercise/heat exposure of day 1, though, IL-6 was back at its baseline level 4 h after exercise (P = 0.07)."
+    },
+    {
+      "id": "c39",
+      "hash": "4043a8ece49ff315",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Change in the cytokine response to exercise with repeated exposure.",
+      "label": "DATA",
+      "explanation": "Another difference from day 1 was that, after exercise/heat stress had been repeated, exercise produced no detectable IL-10 rise (P = 0.07)."
+    },
+    {
+      "id": "c40",
+      "hash": "379b5df70d5e928a",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Cellular heat shock protein response to exercise in the heat.",
+      "label": "DATA",
+      "explanation": "The HSP70 content of PBMC rose as anticipated (P = 0.05); in pixel units, it went from a preexercise 1.38 ± 0.23 and reached 2.41 ± 0.48 by 4 h after the exercise/heat stress bout (P = 0.01)."
+    },
+    {
+      "id": "c41",
+      "hash": "35b69050ba716d12",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Gut barrier response to repeated exercise in the heat under the supplement.",
+      "label": "DATA",
+      "explanation": "With quercetin, exercise-driven rises in urinary lactulose excretion above baseline persisted: a baseline 0.018 ± 0.004 mg/ml compared with 0.028 ± 0.003 mg/ml for the 7th exercise/heat stress day (Fig. 5; P = 0.04)."
+    },
+    {
+      "id": "c42",
+      "hash": "ba913dea68ad50ab",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Carries the paper's inference that acclimation benefits depend on the heat shock pathway.",
+      "label": "STATEMENT",
+      "explanation": "[The persisting lactulose rise] shows heat acclimation with HSF-1 inhibited did not fix [the raised gut permeability]."
+    },
+    {
+      "id": "c43",
+      "hash": "f5f2baf0de9058d7",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Circulating marker of gut barrier leak across an exercise bout.",
+      "label": "DATA",
+      "explanation": "Endotoxin in plasma went up as well, with 4.76 ± 0.65 pg/ml preexercise and 8.12 ± 1.91 pg/ml directly afterwards (P = 0.03)."
+    },
+    {
+      "id": "c44",
+      "hash": "014dd899e258070b",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Statistical relation between two gut barrier measures taken around exercise.",
+      "label": "DATA",
+      "explanation": "[The lactulose and endotoxin rises under quercetin] gained further backing from the strong linear relationship (r2= 0.637) linking urinary lactulose excretion with plasma endotoxin levels."
+    },
+    {
+      "id": "c45",
+      "hash": "3a8d9a7988c0873f",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Carries the paper's interpretation of barrier failure under repeated exercise in the heat.",
+      "label": "STATEMENT",
+      "explanation": "Considered jointly, [the lactulose and endotoxin findings] point to the possibility that exercise/heat stress over several days impaired gastrointestinal barrier function to a degree beyond what the reticuloendothelial system could clear of endotoxin."
+    },
+    {
+      "id": "c46",
+      "hash": "8d4c88cbaad09ee5",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Cytokine status at rest and with exercise.",
+      "label": "DATA",
+      "explanation": "Even though gastrointestinal permeability had risen, [the subjects taking quercetin] showed no lasting rise in plasma TNF-α, whether resting or exercising (P = 0.57)."
+    },
+    {
+      "id": "c47",
+      "hash": "90ebe4b7fcf92a5e",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Change in a post-exercise cytokine level over the exercise protocol.",
+      "label": "DATA",
+      "explanation": "Postexercise TNF-α therefore fell from day 1 to day 7 across the protocol of exercise."
+    },
+    {
+      "id": "c48",
+      "hash": "a31bc9e60b72a5fd",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Time course of a cytokine response to exercise.",
+      "label": "DATA",
+      "explanation": "As was seen in these same subjects on placebo, exercise still altered IL-6 (P < 0.01): plasma levels went from a preexercise 0.95 ± 0.30 pg/ml and reached 2.71 ± 0.35 pg/ml directly afterwards (P < 0.01) and 2.19 ± 0.44 pg/ml at the 2 h point following exercise (P < 0.01)."
+    },
+    {
+      "id": "c49",
+      "hash": "abef3a7643a36f08",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Post-exercise cytokine recovery compared between conditions.",
+      "label": "DATA",
+      "explanation": "In a departure from day 7 on placebo, though, plasma IL-6 was still raised 4 h after exercise (P = 0.05, 1.28 ± 0.24 pg/ml)."
+    },
+    {
+      "id": "c50",
+      "hash": "70f0d94e7993ca61",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Cytokine response to exercise in the heat compared between conditions.",
+      "label": "DATA",
+      "explanation": "On day 7 the response of plasma IL-10 to exercise/heat stress also differed between placebo and quercetin: placebo showed no exercise-related rise (P = 0.07), whereas quercetin kept the rise (P = 0.04), with 8.42 ± 2.71 pg/ml preexercise and 15.94 ± 5.22 pg/ml directly after exercise (P = 0.05)."
+    },
+    {
+      "id": "c51",
+      "hash": "01041b910bf301b1",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Cellular heat shock protein response to exercise compared between conditions.",
+      "label": "DATA",
+      "explanation": "A further difference from the placebo results for the same subjects was that exercise produced no detectable HSP70 rise (Fig. 5; P = 0.19)."
+    },
+    {
+      "id": "c52",
+      "hash": "588b4a1f2da277ec",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Thermoregulatory adaptation to heat acclimation.",
+      "label": "DATA",
+      "explanation": "With placebo, 7 days of acclimation to heat brought lower temperatures (P = 0.02 for core, P < 0.01 for mean skin and P < 0.01 for mean body temperature)."
+    },
+    {
+      "id": "c53",
+      "hash": "3c44db38b40b995c",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Timing of body temperature changes within the exercise bout.",
+      "label": "DATA",
+      "explanation": "In detail, the drops appeared at these times in exercise: 40–45 min for core temperature, 35–45 min for mean skin temperature and 30–45 min for mean body temperature."
+    },
+    {
+      "id": "c54",
+      "hash": "b4d6d4655f271a9b",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Cardiovascular and strain adaptation during exercise.",
+      "label": "DATA",
+      "explanation": "Exercise responses also got better (P = 0.01 for heart rate, P = 0.02 for physiological strain): heart rate was lower from 5 min through 45 min into exercise, and physiological strain from 10 min through 45 min (Fig. 6)."
+    },
+    {
+      "id": "c55",
+      "hash": "ede42b6043975135",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Sweating and blood volume adaptations.",
+      "label": "DATA",
+      "explanation": "Significant rises were also seen in sweat rate for the whole body (P = 0.04, with 31 ± 1.6 ml/min becoming 34.3 ± 2.2 ml/min) and in expansion of plasma volume (16 ± 4%); these data are not displayed."
+    },
+    {
+      "id": "c56",
+      "hash": "c2dd0246424ca6eb",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Thermoregulatory outcome of heat acclimation under the supplement.",
+      "label": "DATA",
+      "explanation": "Of interest, with quercetin 7 days of acclimation to heat did not lower how temperatures responded to exercise/heat stress (P = 0.13 for core, 0.11 for mean body and 0.97 for mean skin temperature)."
+    },
+    {
+      "id": "c57",
+      "hash": "ee1179cd8cd7b230",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Cardiovascular and strain adaptation during exercise in the heat.",
+      "label": "DATA",
+      "explanation": "Also, although the quercetin condition did show overall gains in how heart rate and physiological strain responded to exercise/heat stress (P = 0.02 for each), the reductions arrived far later during exercise."
+    },
+    {
+      "id": "c58",
+      "hash": "7a16d314e99c3dff",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Onset timing of exercise adaptations compared between conditions.",
+      "label": "DATA",
+      "explanation": "Under placebo, heart rate had improved by 5 min and physiological strain by 10 min into exercise; under quercetin, the corresponding improvements were not picked up before 20 min and 25 min had passed (Fig. 6)."
+    },
+    {
+      "id": "c59",
+      "hash": "ac72c49a23daeff9",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Carries the argument that sweating and blood volume do not account for the thermoregulatory difference, with supporting values.",
+      "label": "DATA",
+      "explanation": "Thermoregulatory responses were plainly impaired in subjects taking quercetin, yet this cannot be put down to sweating capacity (it rose, P = 0.002, with 30.3 ± 3.4 ml/min becoming 35.2 ± 3.7 ml/min) or to capacity for expanding plasma volume (an expansion of 16 ± 5%), since neither differed across conditions (P = 0.49 for sweating, P = 0.54 for plasma volume)."
+    },
+    {
+      "id": "c60",
+      "hash": "757618f63c2dac73",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Carries the cellular finding on which the paper's concept is built.",
+      "label": "DATA",
+      "explanation": "Quercetin taken by mouth at 2 g/day was found to disturb the usual build-up of HSP70 within cells, as seen in PBMC."
+    },
+    {
+      "id": "c61",
+      "hash": "8093fa064d1e24a6",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Carries the paper's link between the heat shock protein response and thermotolerance markers.",
+      "label": "DATA",
+      "explanation": "Alongside the weakened HSP70 response came poorer gastrointestinal barrier function and disturbed profiles of inflammatory and anti-inflammatory cytokines."
+    },
+    {
+      "id": "c62",
+      "hash": "9cfdcb35371aa165",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Carries the paper's claim that the inhibitor changes the systemic side of heat adaptation.",
+      "label": "STATEMENT",
+      "explanation": "Quercetin, which inhibits HSF-1, changes the long-recognized systemic adaptations typical of the heat-acclimated phenotype."
+    },
+    {
+      "id": "c63",
+      "hash": "645c2dda559b2194",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Identifies the exercise response variables shown and the scale used for strain.",
+      "label": "DEFINITION",
+      "explanation": "Panels give heat tolerance test responses: A, core temperature; B, mean skin temperature; C, mean body temperature; D, heart rate; E, physiological strain, rated on a 0–10 scale running from none at 0 to high at 10. Tests before acclimation are marked ■ and tests after it □, with placebo on the left and quercetin on the right."
+    },
+    {
+      "id": "c64",
+      "hash": "a4476ec19d9447a0",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) States what the authors identify as the paper's main finding.",
+      "label": "DATA",
+      "explanation": "Although the study gives the first clear human demonstration of [a weakened heat shock protein response accompanied by barrier and cytokine impairments], its main result was that taking quercetin hindered development of the acclimated phenotype."
+    },
+    {
+      "id": "c65",
+      "hash": "4749ee0e4d327979",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Carries the paper's proposed common regulator of the two processes.",
+      "label": "STATEMENT",
+      "explanation": "The findings fit with HSF-1 possibly having a part in thermotolerance as well as in heat acclimation."
+    },
+    {
+      "id": "c66",
+      "hash": "3c5206d7756ec30a",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Carries the paper's core claim of a link between the two processes.",
+      "label": "STATEMENT",
+      "explanation": "In humans, inhibiting the heat shock system produced results pointing to a connection between heat acclimation and thermotolerance."
+    },
+    {
+      "id": "c67",
+      "hash": "f2652d1c8a762364",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Carries the paper's qualification of its barrier interpretation.",
+      "label": "STATEMENT",
+      "explanation": "The higher plasma endotoxin concentrations and gastrointestinal barrier permeability found here in subjects given quercetin could therefore stem from a complicated interaction of effects of dietary quercetin, some supporting the barrier and others reducing it."
+    },
+    {
+      "id": "c68",
+      "hash": "51dc5927d6238bce",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Carries the paper's proposed causal chain, set in repeated exercise in the heat.",
+      "label": "STATEMENT",
+      "explanation": "The suggested reading of the study results is that quercetin suppressed the heat shock response across repeated exercise/heat stress exposures, which led to a more permeable gastrointestinal barrier, endotoxin moving into the systemic and portal circulations, and upset cytokine responses of both proinflammatory and anti-inflammatory kinds."
+    },
+    {
+      "id": "c69",
+      "hash": "6ab9e806e29bef31",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Carries the signaling pathway the paper ties its observed changes to.",
+      "label": "STATEMENT",
+      "explanation": "[The barrier, endotoxin and cytokine changes] each typify an NF-κB system that is overactive."
+    },
+    {
+      "id": "c70",
+      "hash": "f2734976a3d75103",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Carries the paper's principle of opposing actions of the supplement.",
+      "label": "STATEMENT",
+      "explanation": "The study results therefore probably show how a clash played out between opposing effects of supplementing the diet with quercetin: a toxic effect (the heat shock response being inhibited) and a beneficial effect (the NF-κB system being inhibited)."
+    },
+    {
+      "id": "c71",
+      "hash": "7875f85aaf493230",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Carries the paper's proposal that the outcome is stressor-specific, with exercise in the heat as one case.",
+      "label": "STATEMENT",
+      "explanation": "The overall outcome of [the opposing quercetin effects] could hinge on whether the stress is infection or exercise/heat."
+    },
+    {
+      "id": "c72",
+      "hash": "94e7ae02c057ee2f",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Carries the paper's argument that its concept holds under an alternative mechanism.",
+      "label": "STATEMENT",
+      "explanation": "[That quercetin lowered cellular stress and so activated the heat shock response less] deserves mention, but even then the end effect would remain lower HSF-1 activity and less accumulated HSP70."
+    },
+    {
+      "id": "c73",
+      "hash": "58dbfa06ee68c57a",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Carries a further pathway the paper proposes for its findings.",
+      "label": "STATEMENT",
+      "explanation": "Here, [the antioxidant blunting of adaptive responses] might be tied to quercetin inhibiting HIF-1α (the hypoxia inducible factor) by impairing phosphorylation that depends on MAPK."
+    },
+    {
+      "id": "c74",
+      "hash": "05f28366676f4c05",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Carries the authors' proposal of a mechanism joining the paper's three central elements.",
+      "label": "STATEMENT",
+      "explanation": "[The convergence of the heat shock and hypoxia inducible transcription factors] could therefore be what connects the heat shock response, heat acclimation and thermotolerance in this study."
+    },
+    {
+      "id": "c75",
+      "hash": "ce7b8bd99dd5518f",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Carries the paper's broader principle about supplementation and training adaptation.",
+      "label": "STATEMENT",
+      "explanation": "The study joins an expanding set of publications indicating that antioxidant supplements in the diet could hold back adaptations driven by exercise among athletic people who are otherwise healthy."
+    },
+    {
+      "id": "c76",
+      "hash": "baa244c09c1fc1cf",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Carries the paper's summary conclusion, drawn from exercising subjects.",
+      "label": "STATEMENT",
+      "explanation": "The data suggest that, in humans who exercise, supplementing the diet with quercetin weakened cellular and systemic adaptations tied to thermotolerance as well as to heat acclimation."
+    },
+    {
+      "id": "c77",
+      "hash": "7962c61cf812d60e",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Carries the stated limit on the paper's mechanistic claim.",
+      "label": "STATEMENT",
+      "explanation": "A limitation to bear in mind is that the weaker heat shock response, shown by less HSP70 accumulating in cells, might have come from quercetin lowering cellular stress instead of from quercetin suppressing the heat shock response."
+    },
+    {
+      "id": "c78",
+      "hash": "a4f46b435dd03189",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Carries the association the authors hold to stand whatever the mechanism.",
+      "label": "DATA",
+      "explanation": "Whatever the mechanism, it is still the case that the lower thermotolerance and heat acclimation seen here went together with taking a substance known to block HSF-1."
+    },
+    {
+      "id": "u01",
+      "hash": "932c57a715c44b69",
+      "pick_tag": null,
+      "pick_reason": "Background statement cited from prior work with no values; unclear whether it counts as data under (2).",
+      "label": "STATEMENT",
+      "explanation": "When animals and humans are repeatedly exposed to exercise, heat stress, or exercise combined with heat stress, they become better at shedding heat and suffer exertional heat illness less often."
+    },
+    {
+      "id": "u02",
+      "hash": "72f52aeb76de226f",
+      "pick_tag": null,
+      "pick_reason": "Background definition cited from prior work, not this paper's own concept or measurement; unclear whether it counts as data under (2).",
+      "label": "DEFINITION",
+      "explanation": "[The protection gained from repeated exercise or heat exposure] is called heat acclimation; it persists for weeks to months if exposure continues, and it comes from more sensitive and faster sweating, expanded plasma volume, and skin blood vessels that dilate more effectively."
+    },
+    {
+      "id": "u03",
+      "hash": "02a8817b5f6791de",
+      "pick_tag": null,
+      "pick_reason": "Synthesis of cited studies; unclear whether it is the paper's own principle under (1) or work-in-heat data under (2).",
+      "label": "STATEMENT",
+      "explanation": "Across all [the studies comparing naturally differing insect and animal species], the natural experiment pointed to a raised HSP response going along with better heat tolerance, gauged by work done in heat."
+    },
+    {
+      "id": "u04",
+      "hash": "8ed3673337a24318",
+      "pick_tag": null,
+      "pick_reason": "Cited qualitative finding on exertional heat stress with no values; unclear whether it counts as data under (2).",
+      "label": "DATA",
+      "explanation": "Of interest, military personnel who are heat intolerant reportedly show a heat shock response repressed much like [the evolved HSP decrease in some species], which has been proposed as the reason such soldiers store too much metabolic heat and undergo undue physiological strain under exertional heat stress."
+    },
+    {
+      "id": "u05",
+      "hash": "cef37b8fdd1e4fd6",
+      "pick_tag": null,
+      "pick_reason": "Cited exercise finding from other work; unclear whether prior-literature statements count as data under (2).",
+      "label": "DATA",
+      "explanation": "No human model has tied [the antioxidant repression of reactive oxygen species formation] to quercetin, but in humans given α-tocopherol, an antioxidant of similar type, leukocytes expressed less HSP70 and HSF-1 after exhaustive exercise on a treadmill."
+    },
+    {
+      "id": "u06",
+      "hash": "f2a99409a142c878",
+      "pick_tag": null,
+      "pick_reason": "Cited finding on an exercise adaptation from other work; unclear whether prior-literature statements count as data under (2).",
+      "label": "DATA",
+      "explanation": "A more recent report is that antioxidant supplements taken by mouth blunted the gains in insulin sensitivity usually seen with exercise combining endurance and resistance work."
+    },
+    {
+      "id": "u07",
+      "hash": "a61a05dd0845e6d8",
+      "pick_tag": null,
+      "pick_reason": "Cited finding on a training adaptation from other work; unclear whether prior-literature statements count as data under (2).",
+      "label": "DATA",
+      "explanation": "Taking antioxidants has likewise been reported to stop biogenesis of mitochondria in skeletal muscle, so that rats and humans gained less endurance capacity than expected from exercise lasting 6–8 wk."
+    },
+    {
+      "id": "u08",
+      "hash": "4e1a2d1c16eb88ea",
+      "pick_tag": null,
+      "pick_reason": "Concept attributed to prior work; unclear whether it counts as one this paper itself establishes under (1).",
+      "label": "DEFINITION",
+      "explanation": "The coming together of the transcription factors HIF-1α and HSF-1 has been proposed as the explanation for cross-tolerance, meaning that earlier exposure to a given stressor protects when a different stressor is met later."
+    }
+  ]
+}
