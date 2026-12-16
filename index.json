@@ -793,6 +793,34 @@
           "bytes": 69334
         }
       }
+    },
+    {
+      "doi": "10.1152/ajpregu.00039.2011",
+      "title": "Thermotolerance and heat acclimation may share a common mechanism in humans",
+      "author": "Matthew Kuennen, Trevor Gillum, Karol Dokladny, Edward Bedrick, Suzanne Schneider, Pope Moseley",
+      "published_print": "2011-08",
+      "worker": "claude-fable-5-2",
+      "run_date": "2026-12-16",
+      "items": 86,
+      "pdf_sha256_16": "ebf7581cba3ec11d",
+      "copyright": "under copyright: sentence text withheld (first and last word kept); explanations in the interpretation file",
+      "floor": 3,
+      "connects": [
+        "10.1152/physrev.00047.2021",
+        "10.1152/jappl.1997.83.5.1413"
+      ],
+      "files": {
+        "coordinates": {
+          "path": "data/kuennen2011-quercetin-heat-acclimation__10.1152-ajpregu.00039.2011__coordinates__fable5.2-20261216.json",
+          "sha256": "a21ff06ccba5f81255dbdde560d71044a532ded9ac55aaeb7a5cab8545501558",
+          "bytes": 59332
+        },
+        "interpretation": {
+          "path": "data/kuennen2011-quercetin-heat-acclimation__10.1152-ajpregu.00039.2011__interpretation__fable5.2-20261216.json",
+          "sha256": "c0692d6ee38cffa8f12e7b5cd6bb6402c294c0ffeddc562ffd21fd405a592aab",
+          "bytes": 59172
+        }
+      }
     }
   ],
   "file_naming": "<author+year>-<keyword>__<DOI with / as ->__<layer>__<worker>-<run date>.json; for a source with no DOI, pmid-<PMID> stands in place of the DOI",
