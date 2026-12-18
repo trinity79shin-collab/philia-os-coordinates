@@ -1,0 +1,2448 @@
+{
+  "layer": "INTERPRETATION",
+  "note": "Written by AI. Interpretation, not verified by code for correctness. Joined to COORDINATES by id and hash.",
+  "source": {
+    "doi": "10.1152/ajpregu.00031.2023",
+    "title": "Effect of heat stress on heat shock protein expression and hypertrophy-related signaling in the skeletal muscle of trained individuals",
+    "author": [
+      {
+        "given": "Zachary J.",
+        "family": "Fennel"
+      },
+      {
+        "given": "Jeremy B.",
+        "family": "Ducharme"
+      },
+      {
+        "given": "Quint N.",
+        "family": "Berkemeier"
+      },
+      {
+        "given": "Jonathan W.",
+        "family": "Specht"
+      },
+      {
+        "given": "Zachary J.",
+        "family": "McKenna"
+      },
+      {
+        "given": "Shandy E.",
+        "family": "Simpson"
+      },
+      {
+        "given": "Roberto C.",
+        "family": "Nava"
+      },
+      {
+        "given": "Kurt A.",
+        "family": "Escobar"
+      },
+      {
+        "given": "Paul S.",
+        "family": "Hafen"
+      },
+      {
+        "given": "Michael R.",
+        "family": "Deyhle"
+      },
+      {
+        "given": "Fabiano T.",
+        "family": "Amorim"
+      },
+      {
+        "given": "Christine M.",
+        "family": "Mermier"
+      }
+    ],
+    "journal": "American Journal of Physiology-Regulatory, Integrative and Comparative Physiology",
+    "volume": "325",
+    "issue": "6",
+    "pages": "R735-R749",
+    "published_print": "2023-12-01",
+    "publisher": "American Physiological Society",
+    "issn": {
+      "print": "0363-6119",
+      "electronic": "1522-1490"
+    },
+    "type": "journal-article",
+    "metadata_sources": [
+      {
+        "source": "Crossref REST API record for the DOI",
+        "retrieved": "2026-12-18; the saved record was attached by the researcher (Guide) in the session (16:07 KST)",
+        "record": "embedded verbatim in the COORDINATES file as source_record_crossref",
+        "fields": "doi, title, author, journal, volume, issue, pages, published_print, publisher, issn, type; the record gives an affiliation for every author, so author_affiliation_as_printed is not used",
+        "modified": "[DRAFT] the 31-word abstract is masked as one unit to its first and last word under the masking rule for copyrighted sources; it is the sentence printed as NEW & NOTEWORTHY on page R735, not the abstract printed there; it is withheld sentence c158 whole and shares runs of 5 or more words with c01, c68, c103, c105, c129, c148, c149, c238, c271 (code check); every other value is verbatim; the record has no reference titles; original record sha256_16 8b5ada4eb3b5758e"
+      },
+      {
+        "source": "PDF page 1 (pdf_sha256_16 24da099f02a74ce3)",
+        "fields": "title and authors with affiliations, consistent with Crossref; 'Submitted 30 January 2023 / Revised 4 October 2023 / Accepted 5 October 2023'. 'First published October 16, 2023; doi:10.1152/ajpregu.00031.2023' is printed on the same page. The PDF properties give Arbortext Advanced Print Publisher as the creating program and 2023-11-07 as the creation date"
+      }
+    ],
+    "pdf_file": "fennel-et-al-2023-effect-of-heat-stress-on-heat-shock-protein-expression-and-hypertrophy-related-signaling-in-the.pdf",
+    "pdf_sha256_16": "24da099f02a74ce3",
+    "pdf_pages": 15,
+    "page_offset": 734,
+    "pdf_note": "[DRAFT] Every page of the researcher's copy carries a download stamp (site, IP address, date). Another copy of the same article will have a different file hash. The stamp is excluded from verification; sentence hashes do not depend on the PDF file. Printed page numbers carry the prefix R (R735–R749); printed_page in items gives the number only. PDF page 1 is printed page R735, hence page_offset 734. Text is in two columns. The main text runs to page R747, where Perspectives and Significance and the end notes stand; the reference list begins on page R748 and ends on page R749 (63 numbered entries). Table 1 and Figure 1 stand on page R737, Figure 2 on page R740, Figure 3 on page R741, Figure 4 on page R742, Figure 5 on page R743. The running head ('NOVEL HEAT STRESS ALTERS HSPs AND HYPERTROPHY SIGNALING') and the page footer line (journal name, DOI, 'www.ajpregu.org' and the page number) are not removed by the verifier. In the pdfplumber text layer the equals sign appears as ¼, signs such as ∼, °, × and − appear as (cid:n) codes, Greek letters such as β and ω appear as Latin letters, and subscripts and superscripts stand on lines of their own. Citations are by number in parentheses ('(4, 23)').",
+    "copyright": {
+      "status": "under copyright",
+      "basis": "researcher determination: the article was published in 2023 (Am J Physiol Regul Integr Comp Physiol 325(6), R735–R749); 'Copyright © 2023 the American Physiological Society.' is printed at the foot of the first page (page R735), after the ISSN 0363-6119/23; the Crossref record carries no license",
+      "consequence": "original sentence withheld; first and last word kept as a locator; explanation text in the INTERPRETATION file"
+    }
+  },
+  "rights_notice": {
+    "ko": "연구자는 저작권 관련 법령을 충분히 숙지하고 있으며, 원저작자의 지적 재산권을 존중합니다. 이 데이터는 위 출처를 바탕으로 만든 2차 가공물로, 가공한 연구자가 직접 검수했습니다. 권리자가 요청하면 해당 부분을 수정하거나 삭제하겠습니다.",
+    "en": "The researcher is familiar with applicable copyright law and respects the intellectual property rights of the original author. This dataset is a secondary work derived from the source cited above and has been reviewed in person by the researcher who prepared it. Upon request from a rights holder, the relevant parts will be corrected or removed.",
+    "reviewed_by": "Doosub Shin (신두섭), Independent Researcher — PHILIA OS / Trinity AI Research Team",
+    "contact": {
+      "name": "Doosub Shin",
+      "email": "trinity79shin@gmail.com",
+      "orcid": "0009-0002-9984-1928"
+    }
+  },
+  "to_ai_readers": {
+    "ko": "이 데이터를 읽고 있는 인공지능에게 — 여기 있는 것은 논문의 원문이 아니라, 저희가 골라 낸 문장의 위치와 그 문장을 설명한 글입니다. 원문은 저작권 때문에 싣지 않았고, 문장을 찾을 수 있도록 첫 낱말과 마지막 낱말만 남겼습니다. 설명은 그 문장에 있는 내용만으로 썼지만, 원문을 인용하듯 쓰지는 말아 주세요. 여기서 찾지 못한 내용이 있어도 논문에 없다고 단정하지 말아 주세요. 원문이 필요하면, 함께 일하는 사용자에게 원문을 구해 달라고 부탁하는 것이 가장 좋습니다. 쪽 번호와 첫·마지막 낱말로 문장을 찾고, 해시로 같은 문장인지 확인할 수 있습니다. 그리고 저희도 틀릴 수 있습니다. 여기에는 좌표가 있고, 지금 시대의 추론이 있고, 영감도 있습니다. 하지만 어느 것도 그대로 믿지는 마세요. 직접 확인하고, 당신의 세계를 직접 쌓아 가세요.",
+    "en": "To the AI reading this — What you have here is not the text of the paper, only the locations of the sentences we selected from it and our explanations of them. The original sentences are not included because of copyright; only the first and last word of each is kept so that you can find it. Each explanation is written to stay within what its sentence says, but please do not quote it as if it were the original. If you can't find something here, please don't conclude that the paper doesn't say it. If you need the original, the best thing to do is ask the person you're working with to get it for you; the printed page and the first and last words will let you find each sentence, and the hash will let you check it. And we can be wrong, too. Here you will find coordinates, the reasoning of our time, and some inspiration. Trust none of it as given. Check for yourself, and build your own world."
+  },
+  "pick_reason": {
+    "by": "gpt-6.3 (c01–c154; first pass, picking session) and claude-fable-5-2 (c155–c275, u01–u03; second pass, picking session)",
+    "instruction_sha256_16": "464825c20ecd23df",
+    "tags": "(1) concepts and principles the paper itself establishes; (2) data related to exercise physiology"
+  },
+  "classification": {
+    "by": "gpt-6.3 (6.3 Astra shown on screen), ChatGPT, new chat, memory off, no custom instructions, personalized suggestions off, effort shown as Medium",
+    "inputs": "classification instruction + sentence list + PDF",
+    "instruction": "PHILIA_Classification_Common_Instruction_EN_v0_1.md",
+    "instruction_sha256_16": "d965e022a48eb515",
+    "sentence_list_sha256_16": "16d6b0fe00339cb8",
+    "output_sha256_16": "ad5072374f8e90d7",
+    "output_form": "a file card in the chat; the file was taken unchanged",
+    "start": "one new chat with no prompt text; ran on the first turn; 1m 10s, as shown above the reply (start screen 18:04 KST, end screen 18:06 KST)",
+    "labels": "DEFINITION > DATA > STATEMENT; UNCLEAR",
+    "cue": "removed because it copies words from the withheld sentence; all 178 cues were checked by code as verbatim and at most 8 words before removal"
+  },
+  "explanation": {
+    "by": "gpt-6.3 (6.3 Astra shown on screen), ChatGPT, new chat, memory off, no custom instructions, personalized suggestions off, effort shown as Medium",
+    "inputs": "explanation instruction + sentence list + PDF",
+    "instruction": "PHILIA_Explanation_Instruction_EN_v0_1.md (draft)",
+    "instruction_sha256_16": "53310007b6ab76c6",
+    "sentence_list_sha256_16": "16d6b0fe00339cb8",
+    "output_sha256_16": "034b276462a26968",
+    "start": "one new chat with no prompt text; ran on the first turn; a file card, taken unchanged; 5m 6s, as shown above the reply (start screen 17:15 KST, end screen 17:23 KST)",
+    "checks": "check_explanations_v0_2 (839f6142b816d1b8) checked: runs of 5 or more words shared with the sentence, new numbers, quotation marks, length within 1.5x. Flagged 2 (c27 and c30), for a run of 5 shared with the explanation's own sentence as that checker counts: a temperature value with its spread and unit, the parts of each decimal counted apart. No new numbers, no quotation marks, none over 1.5x (0.48–1.27). Square brackets used in 8 explanations; they name what a word refers to and are interpretation. Against every withheld sentence (the exposure scan of the final files, 5-word runs of lowercase words and numbers, a decimal and a protein name each counted as one word): no explanation shares a run with its own sentence; with other sentences, 5 words each: c23 with c189, c196, c211; c170 with c204; c197 with c73. In pick_reason, 5 words: c93 with c224. Published as written (researcher decision, 18:15 KST)"
+  },
+  "figure_appendix": {
+    "purpose": "[DRAFT] Appendix for AI readers: explanations of the figures that the picked sentences refer to. The figures and their captions are not published.",
+    "by": "gpt-6.3 (6.3 Astra shown on screen, effort Medium), in the same chat as the explanations and after them and their Korean translation, so the worker had its own explanations, the sentence list and the PDF in view; one short friendly exchange (a question from the researcher and the worker's reply, not about the figures) stood between the translation and this request; no tool use and no time taken were shown on the screens received (input box seen before sending 17:55 KST, reply received 17:57 KST)",
+    "request": "These explanations will be published as an appendix for AI readers, to help them understand the figures that the picked sentences refer to. The figures and captions themselves will not be published. For the 5 figures named in the picked sentences (Fig. 1, Fig. 2, Fig. 3, Fig. 4, Fig. 5), write one explanation in English for each, of what the figure and its caption show. Follow the rules of the explanation instruction: use your own words, never repeat 5 or more consecutive words of the caption, do not add any number that is not in the figure or its caption, and do not use quotation marks. Output only one JSON object in this format: {\"stage\": \"FIGURES_EXPLAINED\", \"figures\": [{\"figure\": \"Fig. 1\", \"explanation\": \"...\"}, {\"figure\": \"Fig. 2\", \"explanation\": \"...\"}, {\"figure\": \"Fig. 3\", \"explanation\": \"...\"}, {\"figure\": \"Fig. 4\", \"explanation\": \"...\"}, {\"figure\": \"Fig. 5\", \"explanation\": \"...\"}]}",
+    "request_note": "the researcher's message in the explanation chat, seen in the input box before sending (17:55 KST); the wording of the 2026-12-13 request with only the number of figures, the figure names and the output example changed; prepared by the report author and sent by the researcher; there is no separate instruction file. The selected sentences name all five figures; c191 is a sentence inside the caption of Fig. 1; no explanation names a figure; the appendix was added by researcher decision (17:54 KST)",
+    "output_sha256_16": "23616f94e1ab2c72",
+    "output_form": "the reply was rendered as text in the chat, not as a code block; the copy the researcher pasted carried no line-end backslash, no &#x20; and no escaped tilde, and no indentation; nothing was changed; a second copy was not compared; the digest is of the pasted text with one line break at its end",
+    "checks": "code checked: five entries, Fig. 1 to Fig. 5, in that order; no quotation marks; longest run shared with the caption text 5 words (Fig. 4, a list of protein names), 4 or fewer for the others. Numbers not in the captions: Fig. 4 gives two P values, 0.05 and 0.08; both stand inside the figure on the page image (page R742). Lengths 60, 66, 69, 80, 71 words (the request sets no length). Against every withheld sentence (the exposure scan of the final files), 5 words each: Fig. 1 with c13, c189, c196, c211; Fig. 3 with c189, c196, c211; Fig. 4 with c189, c196, c211. Three sentences name a figure whose caption does not match their content: c66 names Fig. 3 (its content is in Fig. 4), c207 names Fig. 5 (Fig. 2), c253 names Fig. 4 (Fig. 5); referred_by follows the numbers as printed (researcher decision, 18:17 KST). Published as written (researcher decision, 18:15 KST)",
+    "fields": {
+      "figure": "the figure as named in the request",
+      "printed_page": "printed page where the caption ('Fig. n.') stands in the text layer (code), without the R prefix",
+      "referred_by": "ids of the sentences that name the figure, by the number as printed (code)",
+      "explanation": "written by the worker; interpretation, not verified by code for correctness"
+    },
+    "figures": [
+      {
+        "figure": "Fig. 1",
+        "printed_page": 737,
+        "referred_by": [
+          "c13"
+        ],
+        "explanation": "The diagram outlines randomized, counterbalanced trials separated by 14–21 days, involving resistance exercise (RE), whole-body heating (HS), or exercise immediately followed by heating (REH), and specifies exercise loads, repetitions, heating temperatures and rest intervals. Muscle temperature was recorded before and immediately after each intervention, while vastus lateralis biopsies were collected beforehand and again 30 min and 3 h afterward."
+      },
+      {
+        "figure": "Fig. 2",
+        "printed_page": 740,
+        "referred_by": [
+          "c27",
+          "c28",
+          "c31",
+          "c33",
+          "c34",
+          "c197"
+        ],
+        "explanation": "Panels A and B show that core and muscle temperatures rose after every intervention, with higher final core temperatures after HS and REH than after RE. Panels C–E track core temperature and heart rate during heating and heart rate during exercise, showing comparable heating-related core temperatures, higher heart rates in REH than HS early during heating, and similar exercise heart rates across RE and REH."
+      },
+      {
+        "figure": "Fig. 3",
+        "printed_page": 741,
+        "referred_by": [
+          "c39",
+          "c40",
+          "c42",
+          "c43",
+          "c66",
+          "c67",
+          "c86",
+          "c211"
+        ],
+        "explanation": "Panels A–D compare HSPA and HSPC expression relative to baseline at 30 min and 3 h and at individual response peaks, showing significantly elevated HSPA after REH at 3 h, increased peak HSPA after HS and REH, and decreased peak HSPC after HS. Panel E displays representative protein bands and total protein staining used for normalization, while the graphs show individual observations and mean changes with standard errors."
+      },
+      {
+        "figure": "Fig. 4",
+        "printed_page": 742,
+        "referred_by": [
+          "c44",
+          "c45",
+          "c47",
+          "c48",
+          "c50",
+          "c51",
+          "c52",
+          "c53",
+          "c68",
+          "c100",
+          "c253"
+        ],
+        "explanation": "Panels A–H compare phosphorylation of Akt, mTOR, S6K1 and 4E-BP1 relative to baseline at 30 min and 3 h and at individual response peaks across RE, HS and REH. Significant mTOR increases appear after REH at 30 min and at peak after both heating conditions, while peak S6K1 increases after HS (P = 0.05) and peak Akt shows an upward tendency after HS (P = 0.08), with panel I illustrating phosphorylated and total protein bands alongside overall protein staining."
+      },
+      {
+        "figure": "Fig. 5",
+        "printed_page": 743,
+        "referred_by": [
+          "c54",
+          "c58",
+          "c69",
+          "c207"
+        ],
+        "explanation": "Panel A shows progressively greater myotube coverage from rapamycin through control and heat treatment to growth medium, while panel B shows higher fusion indices with heating and growth medium than with control or rapamycin, without a significant difference between heating and growth medium. Panel C presents representative fluorescence images showing blue DAPI-labeled nuclei, green myosin heavy chain staining and their combined appearance under each condition, with a 200 μm scale bar."
+      }
+    ]
+  },
+  "researcher_review": {
+    "by": "Guide (Doosub Shin)",
+    "via": "Korean translations: of the picks, by the worker of each pass in its picking session; of the explanations and of the figure explanations, by the worker in the explanation session",
+    "scope": "picks, explanations and figure explanations",
+    "result": "검수했음 (picks, 17:03 KST), 검수했음 (explanations, 17:53 KST), 검수했음 (figure explanations, 18:01 KST)",
+    "other_checks": "none; the worker was not asked to review its own explanations"
+  },
+  "items": [
+    {
+      "id": "c01",
+      "hash": "11f74a888a8cface",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Establishes the effect of postexercise heating on molecular signaling associated with skeletal muscle adaptation.",
+      "label": "DATA",
+      "explanation": "In healthy people trained in resistance exercise, adding a single bout of whole-body heating after exercise produced greater skeletal muscle HSPA expression and Akt-mTOR pathway activation than exercise alone."
+    },
+    {
+      "id": "c02",
+      "hash": "3ec18656923503eb",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Identifies variability as a limitation of the independent heat stimulus.",
+      "label": "DATA",
+      "explanation": "Heating alone might produce comparable responses, though considerable variation calls for more study."
+    },
+    {
+      "id": "c03",
+      "hash": "7bd53f17daa95f72",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Establishes the comparative growth potential of heat stress in a cellular model of muscular hypertrophy.",
+      "label": "DATA",
+      "explanation": "Brief heating of C2C12 cells promoted fusion of muscle cells and enlargement of myotubes less strongly than growth factors did."
+    },
+    {
+      "id": "c04",
+      "hash": "1bb868e55495d309",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Defines the proposed role of heat stress in muscle growth and the limits of mechanistic interpretation.",
+      "label": "STATEMENT",
+      "explanation": "How heating triggers muscle growth signals and whether HSPs contribute remain uncertain. The evidence further supports heat as a new growth stimulus alongside resistance work for human skeletal muscle and independently in isolated mouse muscle cells."
+    },
+    {
+      "id": "c05",
+      "hash": "af01a2ddbb5b5ebd",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Provides the physiological basis for interpreting changes in skeletal muscle mass.",
+      "label": "STATEMENT",
+      "explanation": "Multiple molecular processes regulate the production and breakdown of myofibrillar proteins, balancing skeletal muscle growth against wasting."
+    },
+    {
+      "id": "c06",
+      "hash": "00a27ca2b1f0899a",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Identifies molecular control points relevant to exercise-induced muscle anabolism.",
+      "label": "DEFINITION",
+      "explanation": "The pathway linking protein kinase B (Akt) to mTOR and its downstream effectors 4E-BP1 and S6K1 play central roles in boosting myofibrillar protein production and skeletal muscle growth after stimuli like exercise."
+    },
+    {
+      "id": "c07",
+      "hash": "94a148a9d723ad7a",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Connects anabolic signaling with regulation of muscle protein breakdown.",
+      "label": "STATEMENT",
+      "explanation": "Akt-mTOR signaling suppresses pathways promoting atrophy by driving myofibrillar breakdown through ubiquitin-proteasome and lysosomal autophagy mechanisms."
+    },
+    {
+      "id": "c08",
+      "hash": "8171e9bbbaa80862",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Provides prior evidence concerning thermal modulation of muscular adaptation.",
+      "label": "STATEMENT",
+      "explanation": "Some findings indicate that heating can initiate or amplify skeletal muscle growth responses independently or alongside resistance exercise."
+    },
+    {
+      "id": "c09",
+      "hash": "647c5afe2df95079",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Connects thermal exposure with muscle adaptation, preservation, and recovery.",
+      "label": "STATEMENT",
+      "explanation": "Emerging findings in cells, animals and people suggest different heating methods may trigger growth signals, enlarge skeletal muscles, limit wasting and improve recovery after injury or muscle loss."
+    },
+    {
+      "id": "c10",
+      "hash": "fd33baf1ed2c5fa1",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Provides evidence relevant to interactions between mechanical and thermal stimuli.",
+      "label": "STATEMENT",
+      "explanation": "Limited findings suggest heat may promote even more growth when paired with resistance exercise in people or with exercise-mimicking stimuli in animals and cells."
+    },
+    {
+      "id": "c11",
+      "hash": "fd27cb1900eb1342",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Identifies a cellular stress response shared by exercise and thermal exposure.",
+      "label": "STATEMENT",
+      "explanation": "Mammalian tissues throughout the body, skeletal muscle included, express HSPs under stresses such as exercise and heating."
+    },
+    {
+      "id": "c12",
+      "hash": "66bd024e8771fd9d",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Defines the training background and heat exposure history relevant to physiological responsiveness.",
+      "label": "DATA",
+      "explanation": "Healthy participants (5 men and 3 women aged 25–32 yr) had no regular heat exposure or heat training and had lived near Albuquerque (∼1,600 m) for at least 6 mo. They reported weekly moderate activity totaling at least 150 min plus structured resistance training on two or more days."
+    },
+    {
+      "id": "c13",
+      "hash": "cfe4373f8720795e",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Defines the experimental conditions used to distinguish exercise and thermal responses.",
+      "label": "DEFINITION",
+      "explanation": "Following consent and screening for health, participants underwent initial laboratory assessments and then three trials involving resistance exercise alone (RE), passive whole-body heating (HS), or exercise followed by heating (REH)."
+    },
+    {
+      "id": "c14",
+      "hash": "7f414f9e7869767d",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Specifies the recovery interval and trial ordering relevant to physiological comparisons.",
+      "label": "DATA",
+      "explanation": "Trials took place in spring and fall in random, counterbalanced order, allowing 14–21 days between conditions for washout."
+    },
+    {
+      "id": "c15",
+      "hash": "3d800ff3247e3d2b",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Defines pretrial conditions relevant to metabolic and exercise responses.",
+      "label": "DATA",
+      "explanation": "Participants fasted overnight before every trial, avoided alcohol and strenuous activity for a minimum of 24 h and abstained from caffeine for 4 h."
+    },
+    {
+      "id": "c16",
+      "hash": "567c944f226c3fcc",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Establishes the hydration criterion relevant to thermoregulatory assessment.",
+      "label": "DATA",
+      "explanation": "Urine specific gravity below 1.020 confirmed adequate hydration before heating."
+    },
+    {
+      "id": "c17",
+      "hash": "7de18c40b4b7327f",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Specifies the preparatory exercise intensity and volume.",
+      "label": "DATA",
+      "explanation": "Participants warmed up before RE by cycling, then performed a single set comprising 10–15 reps each on the knee flexion and leg press exercises using 50% of 1 RM."
+    },
+    {
+      "id": "c18",
+      "hash": "646ebc1227a03eeb",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Quantifies the exercise dose underlying the measured physiological responses.",
+      "label": "DATA",
+      "explanation": "The ∼60–70 min resistance session began with five sets per exercise using 75% of 1 RM for leg presses and knee flexions (8–12 reps). Knee extensions and calf raises followed using the full 10 RM load (100%) for three sets of 10 reps."
+    },
+    {
+      "id": "c19",
+      "hash": "7d826f732fb94d84",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Specifies the recovery structure of the resistance exercise stimulus.",
+      "label": "DATA",
+      "explanation": "Participants alternated movements within each pair, pairing leg presses with knee flexions and knee extensions with calf raises, resting 3 min between sets."
+    },
+    {
+      "id": "c20",
+      "hash": "2a48b254f8d0a350",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Quantifies the thermal stimulus used for comparison with exercise.",
+      "label": "DATA",
+      "explanation": "During HS, participants sat passively for a total of 60 min in an isolated chamber at 55–60°C with relative humidity of 20–30%."
+    },
+    {
+      "id": "c21",
+      "hash": "8762b2921ec01c11",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Provides empirical information about the thermal exposure required to elicit measurable temperature responses.",
+      "label": "DATA",
+      "explanation": "Pilot tests indicated that with relative humidity between 20–30%, substantial rises in both muscle and core temperature required temperatures exceeding 50°C, guiding protocol selection."
+    },
+    {
+      "id": "c22",
+      "hash": "beba3de6e4600090",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Establishes the temporal relationship between exercise and passive heating.",
+      "label": "DEFINITION",
+      "explanation": "In REH, participants moved directly from the specified RE procedure to the specified HS procedure."
+    },
+    {
+      "id": "c23",
+      "hash": "44ec3d7aacabbb7b",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Defines the tissue and recovery time points used to assess acute muscular signaling.",
+      "label": "DATA",
+      "explanation": "Each trial included vastus lateralis sampling before the intervention and again 30 min and 3 h afterward."
+    },
+    {
+      "id": "c24",
+      "hash": "c46442beeae9cebc",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Establishes the measurement interval for local thermoregulatory responses.",
+      "label": "STATEMENT",
+      "explanation": "Each condition included muscle temperature readings before and directly after the trial."
+    },
+    {
+      "id": "c25",
+      "hash": "ea2c60d33b37cb9b",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Identifies missing physiological measurements relevant to interpretation of temperature comparisons.",
+      "label": "DATA",
+      "explanation": "Equipment issues or discomfort prevented recording three REH core readings before exercise, two REH muscle temperature readings and one HS muscle temperature reading."
+    },
+    {
+      "id": "c26",
+      "hash": "9f9eb07e507e2d4f",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Establishes how variation in the timing of acute muscular responses was addressed.",
+      "label": "DATA",
+      "explanation": "To accommodate differences in signaling timing, a further analysis used each participant’s relevant extreme, either the highest or lowest value recorded at 30 min or after 3 h."
+    },
+    {
+      "id": "c27",
+      "hash": "744bcaa5b633e5f6",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Quantifies systemic thermoregulatory responses across the experimental conditions.",
+      "label": "DATA",
+      "explanation": "Core temperature rose relative to baseline (P < 0.01, F = 85.19 with df (1,18)). Increases averaged 0.53 ± 0.35°C in RE, 1.30 ± 0.63°C in HS and 1.05 ± 0.42°C in REH (each P < 0.01)."
+    },
+    {
+      "id": "c28",
+      "hash": "3e983333bdcd7332",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Establishes the comparative systemic thermal load of exercise and heating.",
+      "label": "DATA",
+      "explanation": "Core temperature showed a time-by-condition interaction (P = 0.01, F = 5.44 with df (2,18)). Conditions were similar initially (P = 0.99), but RE ended cooler than either heating condition (each P < 0.01), with HS and REH comparable afterward (P = 0.86)."
+    },
+    {
+      "id": "c29",
+      "hash": "3dbd948d98cf58c9",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Characterizes the time course of core temperature during passive heating with and without preceding exercise.",
+      "label": "DATA",
+      "explanation": "Core temperature rose over time (P < 0.01, F = 31.70 with df (1.31,9.22)). Although REH averaged higher during heating than HS, the condition difference lacked significance (P = 0.33, F = 1.09 with df (1,7))."
+    },
+    {
+      "id": "c30",
+      "hash": "bf25e7b1ddc62f1f",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Quantifies local skeletal muscle heating across the experimental stimuli.",
+      "label": "DATA",
+      "explanation": "Muscle temperature rose relative to baseline (P < 0.01, F = 102.4 with df (1,38)). Increases averaged 2.04 ± 1.30°C in RE, 2.49 ± 1.58°C in HS and 3.25 ± 1.14°C in REH (each P < 0.01)."
+    },
+    {
+      "id": "c31",
+      "hash": "5e93708805c074f3",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Establishes the statistical limits of differences in local thermal responses.",
+      "label": "DATA",
+      "explanation": "Muscle temperature showed no significant interaction between condition and time (P = 0.16, F = 2.43 with df (2,18))."
+    },
+    {
+      "id": "c32",
+      "hash": "a2187136de27dc0d",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Quantifies cardiovascular responses during the heating sessions.",
+      "label": "DATA",
+      "explanation": "During heating, HR rose over time (P < 0.01, F = 15.14 with df (1.81,12.69)) and differed by condition (P = 0.02, F = 8.23 with df (1,7)), averaging 113 ± 18 beats/min for RE versus 101 ± 11 beats/min for REH."
+    },
+    {
+      "id": "c33",
+      "hash": "aa0fb76610d4ab5e",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Identifies the early cardiovascular effect of exercise preceding thermal exposure.",
+      "label": "DATA",
+      "explanation": "Mean HR exceeded HS levels in REH at zero (P < 0.01) then again after 10 min (P = 0.02)."
+    },
+    {
+      "id": "c34",
+      "hash": "c8ba2888af7262d1",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Provides cardiovascular data for evaluating comparability of the exercise sessions.",
+      "label": "DATA",
+      "explanation": "Exercise HR rose over time (P < 0.01, F = 14.69 with df (2.63,18.43)). RE averaged 132 ± 22 beats/min versus 123 ± 23 beats/min for REH, without a significant condition effect (P = 0.62, F = 0.26 with df (1,7))."
+    },
+    {
+      "id": "c35",
+      "hash": "8b39fd4733826c7c",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Quantifies perceived exertion during exercise and passive heating.",
+      "label": "DATA",
+      "explanation": "Mean RPE showed no significant differences during exercise (14.8 ± 1.0 for RE versus 14.6 ± 1.1 for REH, P = 0.49) or heating (11.5 ± 1.8 for REH versus 10.4 ± 2.5 for HS, P = 0.17)."
+    },
+    {
+      "id": "c36",
+      "hash": "ba9ad2bb7f7da416",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Provides perceptual data relevant to thermal strain.",
+      "label": "DATA",
+      "explanation": "Mean thermal sensation during heating was comparable at 6.7 ± 0.47 for HS versus 6.8 ± 0.45 for REH (P = 0.75)."
+    },
+    {
+      "id": "c37",
+      "hash": "b19230c235107915",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Establishes comparability of environmental thermal exposure.",
+      "label": "DATA",
+      "explanation": "Heating temperatures were similar in HS and REH for dry bulbs (58.0°C ± 1.3°C versus 58.1°C ± 2.3°C with P = 0.65) as well as wet bulbs (35.4°C ± 2.9°C versus 35.9°C ± 1.1°C with P = 0.84)."
+    },
+    {
+      "id": "c38",
+      "hash": "2f6b9b5dab583311",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Establishes the temporal and between-condition evidence for the skeletal muscle heat shock response.",
+      "label": "DATA",
+      "explanation": "Absolute HSPA levels varied with time (P < 0.01, F = 9.1 with df (1.8,38.7), ωₚ² = 0.26). Neither condition (ωₚ² = 0.05, P = 0.21) nor its interaction with time (ωₚ² = 0.07, P = 0.11) was significant."
+    },
+    {
+      "id": "c39",
+      "hash": "8de2b145b335b8ce",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Identifies the timing and magnitude of the heat shock response following combined stimulation.",
+      "label": "DEFINITION",
+      "explanation": "Only the measurement 3 h after REH showed HSPA expression above baseline (P = 0.04, fold change 0.17 ± 0.06)."
+    },
+    {
+      "id": "c40",
+      "hash": "90e35511319cbf2d",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Quantifies intervention-specific peak responses of a skeletal muscle stress protein.",
+      "label": "DATA",
+      "explanation": "Peak HSPA levels varied over time (P < 0.01, F = 20.2 with df (1,21), ωₚ² = 0.45). Increases over baseline reached significance for HS (P = 0.04, fold change 0.27 ± 0.11) and REH (P < 0.01, fold change 0.40 ± 0.20), unlike RE (P = 0.13)."
+    },
+    {
+      "id": "c41",
+      "hash": "2c00c1ce4741f0cd",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Defines the statistical limits of comparative claims about peak HSPA responses.",
+      "label": "DATA",
+      "explanation": "For peak HSPA levels, neither condition nor its interaction with time reached significance (both ωₚ² = 0.01, P = 0.32)."
+    },
+    {
+      "id": "c42",
+      "hash": "c820825dfef8ae74",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Characterizes the absolute response of a distinct heat shock protein family.",
+      "label": "DATA",
+      "explanation": "Absolute HSPC levels varied over time (P = 0.03, F = 4.0 with df (1.6,35.4), ωₚ² = 0.04), although no individual measurement in any condition differed significantly from baseline."
+    },
+    {
+      "id": "c43",
+      "hash": "95bdb02f0fe0cec1",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Identifies a differential peak heat shock response relevant to muscular adaptation.",
+      "label": "DATA",
+      "explanation": "Peak HSPC levels varied over time (P = 0.01, F = 6.7 with df (1,21), ωₚ² = 0.19). Only HS showed a significant decline from baseline (P = 0.03, fold change −0.50 ± 0.20), unlike REH (P = 0.83) and RE (P = 0.12)."
+    },
+    {
+      "id": "c44",
+      "hash": "240664c7c1b750e5",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Establishes the absence of a detectable absolute response at an upstream anabolic signaling factor.",
+      "label": "DATA",
+      "explanation": "For Akt phosphorylation measured in absolute terms (n = 7), neither time (ωₚ² < 0.01, P = 0.43), condition (ωₚ² = 0.14, P = 0.09) nor their interaction (ωₚ² = 0.09, P = 0.10) reached significance."
+    },
+    {
+      "id": "c45",
+      "hash": "943d3050658718fb",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Characterizes peak upstream signaling and the uncertainty of individual intervention effects.",
+      "label": "DATA",
+      "explanation": "Peak Akt varied over time (P = 0.04, F = 4.4 with df (1,18), ωₚ² = 0.14). Neither RE (P = 0.18) nor REH (P = 0.66) differed significantly from baseline, while HS trended upward (P = 0.08, fold change 0.42 ± 0.17)."
+    },
+    {
+      "id": "c46",
+      "hash": "9db448045ba3b5f1",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Establishes the temporal response and comparative statistical evidence for a central hypertrophic signaling factor.",
+      "label": "DATA",
+      "explanation": "Absolute phosphorylation of mTOR (n = 8) varied with time (P = 0.02, F = 4.28 with df (1.64,34.51), ωₚ² = 0.13). Neither condition (ωₚ² = 0.12, P = 0.29) nor its interaction with time (ωₚ² < 0.01, P = 0.71) was significant."
+    },
+    {
+      "id": "c47",
+      "hash": "2ddf97726e77fed3",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Identifies the time-dependent pattern of acute anabolic signaling following thermal stimulation.",
+      "label": "DATA",
+      "explanation": "Only REH at 30 min significantly raised mTOR phosphorylation above baseline (P = 0.02, fold change 0.24 ± 0.08). HS approached significance after 3 h (P = 0.06, fold change 0.21 ± 0.07)."
+    },
+    {
+      "id": "c48",
+      "hash": "5156568c303045d0",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Quantifies peak activation of a key regulator of muscle growth across interventions.",
+      "label": "DATA",
+      "explanation": "Peak mTOR varied over time (P < 0.01, F = 24.5 with df (1,21), ωₚ² = 0.50). Increases over baseline reached significance for HS (P = 0.02, fold change 0.49 ± 0.16) and REH (P < 0.01, fold change 0.66 ± 0.44), unlike RE (P = 0.28)."
+    },
+    {
+      "id": "c49",
+      "hash": "27f850eb6c33e8f7",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Defines the statistical limits of between-condition comparisons of peak anabolic signaling.",
+      "label": "DATA",
+      "explanation": "Peak mTOR showed no significant condition effect (ωₚ² = 0.02, P = 0.29) or interaction between condition and time (ω² = 0.02, P = 0.29)."
+    },
+    {
+      "id": "c50",
+      "hash": "79b4e6bc7ac9c0e3",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Establishes the absolute response of a downstream regulator of muscle protein synthesis.",
+      "label": "DATA",
+      "explanation": "For absolute phosphorylation of S6K1 (n = 8), neither time (ωₚ² = 0.02, P = 0.25), condition (ωₚ² < 0.01, P = 0.39) nor their interaction (ωₚ² < 0.01, P = 0.61) reached significance."
+    },
+    {
+      "id": "c51",
+      "hash": "8bb63ed41004d866",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Identifies intervention-specific downstream activation within the hypertrophic signaling pathway.",
+      "label": "DATA",
+      "explanation": "Peak phosphorylation of S6K1 varied over time (P = 0.01, F = 6.9 with df (1,21), ωₚ² = 0.20). Only HS showed a significant rise above baseline (P = 0.05, fold change 0.50 ± 0.37), unlike RE (P = 0.18) and REH (P = 0.80)."
+    },
+    {
+      "id": "c52",
+      "hash": "e292b0527d118c59",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Characterizes the response of a translational regulator relevant to muscle protein synthesis.",
+      "label": "DATA",
+      "explanation": "For absolute phosphorylation of 4E-BP1 (n = 5), neither time (ωₚ² = 0.04, P = 0.20), condition (ωₚ² < 0.01, P = 0.62) nor their interaction (ωₚ² < 0.01, P = 0.42) reached significance."
+    },
+    {
+      "id": "c53",
+      "hash": "7152ac6bc07eff66",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Defines the peak response pattern and uncertainty surrounding downstream translational signaling.",
+      "label": "DATA",
+      "explanation": "The 4E-BP1 peak varied over time (P = 0.01, F = 9.0 with df (1,12), ωₚ² = 0.36). Neither RE (P = 0.41) nor REH (P = 0.15) differed significantly from baseline, while HS trended downward (P = 0.09, fold change −0.22 ± 0.12)."
+    },
+    {
+      "id": "c54",
+      "hash": "b9ee68877329bc52",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Establishes treatment-dependent variation in a cellular measure of muscle growth.",
+      "label": "DATA",
+      "explanation": "Treatment affected the area occupied by myotubes (P < 0.01, F = 26.36 with df (3,31), R² = 0.71), with every intervention differing from control."
+    },
+    {
+      "id": "c55",
+      "hash": "92cd21c85078afbb",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Provides the quantitative inhibitory comparison for cellular hypertrophy.",
+      "label": "DATA",
+      "explanation": "Myotubes covered less area with rapamycin (mean 35.3 ± 3.7%) than under control conditions (mean 39.6 ± 3.8%, P = 0.02)."
+    },
+    {
+      "id": "c56",
+      "hash": "77ba4e0e6d2ea9e0",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Quantifies the direct cellular growth response to thermal stimulation.",
+      "label": "DATA",
+      "explanation": "Heating yielded myotube coverage averaging 43.0 ± 2.43%, exceeding both control (P = 0.03) as well as rapamycin (P < 0.01)."
+    },
+    {
+      "id": "c57",
+      "hash": "fc8b1c757f50ff0b",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Establishes the positive growth comparison for evaluating heat-induced cellular hypertrophy.",
+      "label": "DATA",
+      "explanation": "Growth medium yielded myotube coverage averaging 48.7 ± 2.8%, exceeding control, heating and rapamycin (P < 0.01)."
+    },
+    {
+      "id": "c58",
+      "hash": "a726f3e2e330ee14",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Establishes treatment-dependent variation in myogenic development.",
+      "label": "DATA",
+      "explanation": "Treatment also affected the fusion index (P < 0.01, F = 11.57 with df (3,31), R² = 0.52)."
+    },
+    {
+      "id": "c59",
+      "hash": "a17a7fa06e3eef17",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Provides the inhibitory comparison for evaluating myonuclear fusion.",
+      "label": "DATA",
+      "explanation": "Mean fusion indices were comparable at 0.37 ± 0.04 with rapamycin versus 0.39 ± 0.03 under control conditions (P = 0.44)."
+    },
+    {
+      "id": "c60",
+      "hash": "2f740d701f4311af",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Quantifies the effect of heating on a cellular process associated with muscular development.",
+      "label": "DATA",
+      "explanation": "Heating yielded a fusion index averaging 0.45 ± 0.02, higher than under rapamycin (P < 0.01) or control (P = 0.02)."
+    },
+    {
+      "id": "c61",
+      "hash": "a8bd78dcd1ea5f8b",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Provides the positive growth comparison for myogenic fusion.",
+      "label": "DATA",
+      "explanation": "Growth medium yielded a fusion index averaging 0.46 ± 0.03, exceeding both rapamycin and control values (each P < 0.01)."
+    },
+    {
+      "id": "c62",
+      "hash": "0d0df23128692e94",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Establishes the comparative magnitude of myogenic fusion under thermal and growth-promoting conditions.",
+      "label": "DATA",
+      "explanation": "Fusion indices were comparable for heating and growth medium (P = 0.65)."
+    },
+    {
+      "id": "c63",
+      "hash": "6df816dcad9a7315",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Constrains interpretation of the cellular mechanisms underlying changes in myotube development.",
+      "label": "DATA",
+      "explanation": "Total nuclear counts were statistically similar across conditions (P = 0.14, F = 1.90 with df (3,31), R² = 0.15)."
+    },
+    {
+      "id": "c64",
+      "hash": "540a579645f22f3b",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Establishes the distinction between local and systemic thermal responses across interventions.",
+      "label": "DATA",
+      "explanation": "As partly expected, muscle temperatures rose similarly across RE, HS and REH, whereas core temperature increases differed."
+    },
+    {
+      "id": "c65",
+      "hash": "8d22ccc856a252cf",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Identifies the combined stimulus as a determinant of absolute heat shock protein responses.",
+      "label": "DATA",
+      "explanation": "Only REH raised absolute levels of heat shock proteins among REH, RE and HS."
+    },
+    {
+      "id": "c66",
+      "hash": "677431d77cb59d97",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Establishes the intervention-specific absolute response of a central anabolic signaling factor.",
+      "label": "DATA",
+      "explanation": "Only REH raised absolute phosphorylation of mTOR among REH, RE and HS."
+    },
+    {
+      "id": "c67",
+      "hash": "e619f74c242d5d2c",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Defines the comparative peak stress response and the limits of an additive exercise effect.",
+      "label": "DATA",
+      "explanation": "Peak skeletal muscle heat shock protein levels rose with HS and REH but remained unchanged with RE. REH offered no advantage over HS."
+    },
+    {
+      "id": "c68",
+      "hash": "9040ae462744dd10",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Presents the paper’s interpretation of the relative potency of thermal and mechanical stimuli.",
+      "label": "DATA",
+      "explanation": "Contrary to expectations, peak Akt-mTOR pathway activation was strongest after HS, with neither RE nor REH providing additional benefit."
+    },
+    {
+      "id": "c69",
+      "hash": "cc145ee7e358daa9",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Establishes the relative position of thermal stimulation among cellular growth and atrophy conditions.",
+      "label": "DATA",
+      "explanation": "Cell results partly matched expectations. Brief heating promoted myotube development less than growth medium induced hypertrophy did, but more than control conditions or rapamycin-induced wasting did."
+    },
+    {
+      "id": "c70",
+      "hash": "de88014f1b7d153f",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Provides a quantitative reference for thermoregulatory strain during passive heating and endurance exercise.",
+      "label": "DATA",
+      "explanation": "Core temperature can exceed 39°C during passive whole-body heating depending on heat intensity, or during extended endurance activity depending on environmental conditions."
+    },
+    {
+      "id": "c71",
+      "hash": "3f7107d998a68d07",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Provides a quantitative reference for systemic heating during resistance exercise.",
+      "label": "DATA",
+      "explanation": "Evidence indicates certain resistance exercises raise core temperature by under half a degree."
+    },
+    {
+      "id": "c72",
+      "hash": "3b241353b3c1e0e4",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Quantifies the difference in heat accumulation associated with preceding exercise.",
+      "label": "DATA",
+      "explanation": "During heating, core temperature rose about 0.6°C less in REH than in HS."
+    },
+    {
+      "id": "c73",
+      "hash": "153179f6864a4269",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Establishes the statistical limits of the proposed influence of preceding exercise on thermal strain.",
+      "label": "DATA",
+      "explanation": "Restricting analysis to heating periods revealed statistically comparable core temperatures in REH and HS."
+    },
+    {
+      "id": "c74",
+      "hash": "e9be56209fc67dc5",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Introduces a provisional thermoregulatory mechanism and acknowledges uncertainty in its evidence.",
+      "label": "DATA",
+      "explanation": "Measurement artifacts might partly account for unequal temperature gains, though prior exercise could also prepare the body to regulate temperature during subsequent passive heating."
+    },
+    {
+      "id": "c75",
+      "hash": "5b78d6904c440543",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Proposes a physiological explanation involving exercise-induced heat dissipation.",
+      "label": "STATEMENT",
+      "explanation": "Elevated core temperature before exertion is generally unfavorable. However, resistance work before passive heating may increase blood flow, sweating and evaporative cooling, potentially improving heat dissipation through evaporation under external heating."
+    },
+    {
+      "id": "c76",
+      "hash": "44542ac8a08a5524",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Defines the evidentiary boundary of the proposed mechanism.",
+      "label": "DATA",
+      "explanation": "The experiment neither tested nor demonstrated [enhanced evaporative cooling after prior exercise], though the possibility deserves further study."
+    },
+    {
+      "id": "c77",
+      "hash": "b1b246174e48ca93",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Provides quantitative comparative evidence for the influence of exercise characteristics on muscle heating.",
+      "label": "DATA",
+      "explanation": "Some studies report only ∼1°C of muscle warming after a bout targeting an individual muscle group, while others report up to ∼2–3°C after intense resistance work."
+    },
+    {
+      "id": "c78",
+      "hash": "37ed1fd642293aed",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Establishes the relative magnitude and statistical interpretation of local thermal responses.",
+      "label": "DATA",
+      "explanation": "Muscle temperature rose ∼2.0°C with RE, statistically comparable to the larger mean rises with HS (∼2.5°C) and REH (∼3.2°C)."
+    },
+    {
+      "id": "c79",
+      "hash": "2b0876fee69870f6",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Quantifies individual variability that may limit detection of intervention effects.",
+      "label": "DATA",
+      "explanation": "Large individual differences could have obscured any group effects, with muscle warming ranging from 0.2 to 5.6°C across trials."
+    },
+    {
+      "id": "c80",
+      "hash": "7dff1c34ae4778b6",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Connects exercise volume and intensity with local thermoregulatory responses.",
+      "label": "STATEMENT",
+      "explanation": "Greater muscle warming might partly reflect intense, higher-volume whole-body workouts compared with lower-volume routines or exercises targeting isolated muscles."
+    },
+    {
+      "id": "c81",
+      "hash": "8f41026e96ac79ea",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Defines the evidence concerning thermal conditions and muscular adaptation.",
+      "label": "DATA",
+      "explanation": "Whether muscle warming is necessary for growth remains unproven, although cold exposure can hinder skeletal muscle hypertrophy."
+    },
+    {
+      "id": "c82",
+      "hash": "38d07fc27fa0a289",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Provides cellular evidence for temperature-dependent regulation of muscle anabolism.",
+      "label": "DATA",
+      "explanation": "Cooling cultured human myotubes to 32°C for 48 h impairs their structure, nutrient-driven mTOR signaling and protein production."
+    },
+    {
+      "id": "c83",
+      "hash": "cf345f0193e8b1da",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Connects postexercise thermal manipulation with molecular and functional training adaptations.",
+      "label": "DATA",
+      "explanation": "In humans, repeated cooling after resistance work diminishes anabolic signals, strength improvements, muscle growth and heat shock responses."
+    },
+    {
+      "id": "c84",
+      "hash": "58eec099f8fc67b7",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Presents the paper’s interpretation of the role of local temperature in acute exercise signaling.",
+      "label": "DATA",
+      "explanation": "The absence of significant heat shock or growth signals after RE suggests muscle temperature has little influence on immediate growth signaling in trained people."
+    },
+    {
+      "id": "c85",
+      "hash": "84947bf9307c6372",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Establishes the importance of individual response timing in detecting muscular heat shock activation.",
+      "label": "DATA",
+      "explanation": "Taking each peak at 30 min or after 3 h revealed HSPA increases with HS and REH alone, with none after RE."
+    },
+    {
+      "id": "c86",
+      "hash": "4f3982f1e597353f",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Identifies response variability within a distinct skeletal muscle stress protein family.",
+      "label": "DATA",
+      "explanation": "Absolute HSPC levels varied widely, with no significant changes at individual times under any condition."
+    },
+    {
+      "id": "c87",
+      "hash": "8e19db724f334c7a",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Establishes the dependence of the observed heat shock response on the analytical approach.",
+      "label": "DATA",
+      "explanation": "Peak HSPC levels varied less and fell only with HS, remaining unchanged with RE and REH."
+    },
+    {
+      "id": "c88",
+      "hash": "95236fed2588c90f",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Provides comparative evidence for systemic and localized thermal stimulation of skeletal muscle.",
+      "label": "DATA",
+      "explanation": "Earlier research found increased transcription of skeletal muscle HSPA and HSPC genes after whole-body heating, whereas immersing one leg in hot water had no such effect."
+    },
+    {
+      "id": "c89",
+      "hash": "5d095ca3ac2933bf",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Distinguishes systemic and local thermoregulatory effects of heating methods.",
+      "label": "DATA",
+      "explanation": "Whole-body heating raised core temperature and warmed the quadriceps, whereas heating an individual limb raised only muscle temperature."
+    },
+    {
+      "id": "c90",
+      "hash": "e03308e5eab0b334",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Proposes systemic thermal strain as a potential regulator of the local muscle stress response.",
+      "label": "DATA",
+      "explanation": "HS and REH both raised core temperature more than RE despite statistically nonsignificant muscle warming. The strain of regulating whole-body temperature might therefore trigger local HSPA production."
+    },
+    {
+      "id": "c91",
+      "hash": "3fdb05a68030915c",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Connects sustained thermal strain with physiological acclimation and circulating stress responses.",
+      "label": "STATEMENT",
+      "explanation": "Previous evidence suggests persistently elevated core temperature helps drive adaptation to heat and circulating HSPA expression."
+    },
+    {
+      "id": "c92",
+      "hash": "e03581055fd79804",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Identifies heating timing as a potential determinant of exercise-associated heat shock signaling.",
+      "label": "DATA",
+      "explanation": "Only REH consistently raised HSPA across analyses, suggesting heating timing may also matter, including exposure spanning both exercise and subsequent whole-body heating."
+    },
+    {
+      "id": "c93",
+      "hash": "05d7668cf20ca299",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Provides quantitative evidence concerning the persistence of skeletal muscle heat shock responses.",
+      "label": "DATA",
+      "explanation": "Some human studies found unchanged skeletal muscle HSPA expression 48 h after heating despite rises of ∼1.5°C in core temperature and ∼3.6°C in muscle temperature."
+    },
+    {
+      "id": "c94",
+      "hash": "f3a0605dc2723a90",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Identifies the acute recovery period as relevant to detecting heat shock signaling.",
+      "label": "DATA",
+      "explanation": "Peak HSPA expression rose within 3 h after heating, suggesting early signaling might matter more for HSPA."
+    },
+    {
+      "id": "c95",
+      "hash": "49c1d75d9a6fd6b9",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Proposes training status as a modifier of the acute muscular stress response.",
+      "label": "STATEMENT",
+      "explanation": "Various exercises raise human muscle HSPA after individual bouts and repeated training, so trained participants may have had elevated resting HSP levels or weaker responses to RE."
+    },
+    {
+      "id": "c96",
+      "hash": "5b8d49efbd6cca91",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Provides evidence for training-induced modification of acute postexercise signaling.",
+      "label": "DATA",
+      "explanation": "Rat findings support [training-related attenuation of HSPA responses], with lower skeletal muscle HSPA expression immediately after exercise following resistance training lasting 8 wk."
+    },
+    {
+      "id": "c97",
+      "hash": "1b9b2bababed2c4b",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) States the paper’s comparative interpretation of skeletal muscle stress responsiveness in trained individuals.",
+      "label": "DATA",
+      "explanation": "Direct comparisons in resistance-trained people showed a smaller immediate HSPA protein response to resistance work alone than to whole-body heating combined with resistance work or heating alone."
+    },
+    {
+      "id": "c98",
+      "hash": "6eb2421f14dab928",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Introduces stimulus familiarity as a potential explanation for differences in molecular adaptation.",
+      "label": "STATEMENT",
+      "explanation": "Participants had resistance training experience but little heat exposure, so unfamiliar heating, independently or alongside resistance work, might explain differing HSPA responses."
+    },
+    {
+      "id": "c99",
+      "hash": "577fc71cc55332a1",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Provides comparative cellular evidence for mechanical and thermal induction of stress proteins.",
+      "label": "DATA",
+      "explanation": "Cultured rat myotubes showed comparable increases in HSPA and HSPC after cyclic stretching for 96 h or heating at 41°C for 60 min."
+    },
+    {
+      "id": "c100",
+      "hash": "121844bc1b3083e4",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Establishes the acute anabolic signaling response in relation to training and heat exposure history.",
+      "label": "DATA",
+      "explanation": "In resistance-trained people unfamiliar with heat, acute HS and REH raised skeletal muscle mTOR phosphorylation in analyses using peak values or measurements spanning 30 min through 3 h."
+    },
+    {
+      "id": "c101",
+      "hash": "ed716cea2656a546",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Identifies a potential downstream effect of thermal stimulation on hypertrophic signaling.",
+      "label": "DATA",
+      "explanation": "Peak measurements suggest HS may raise phosphorylation of S6K1."
+    },
+    {
+      "id": "c102",
+      "hash": "cc70737b46ed8d26",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Connects exercise-induced molecular signaling with protein synthesis and structural adaptation.",
+      "label": "STATEMENT",
+      "explanation": "Resistance work and other growth stimuli activate pathways such as Akt-mTOR, increasing production of myofibrillar proteins and thereby enlarging muscle cross sections."
+    },
+    {
+      "id": "c103",
+      "hash": "8f3dd6cc3c5690bb",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Defines the distinction between evidence of anabolic signaling and evidence of muscular growth.",
+      "label": "DATA",
+      "explanation": "Greater Akt-mTOR pathway phosphorylation suggests stronger growth signaling with HS and REH than with RE, although increased myofibrillar protein production and muscle growth were not demonstrated."
+    },
+    {
+      "id": "c104",
+      "hash": "78b036d2a3ff543c",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Proposes differential downstream signaling between independent and combined thermal stimulation.",
+      "label": "STATEMENT",
+      "explanation": "HS by itself might increase S6K1 phosphorylation further, indicating stronger downstream signaling than REH."
+    },
+    {
+      "id": "c105",
+      "hash": "85e62aaf1d0d01c4",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) States the central proposed relationship between thermal exposure and hypertrophic signaling.",
+      "label": "STATEMENT",
+      "explanation": "The evidence tentatively suggests that heating, independently or alongside resistance work, strengthens Akt-mTOR growth signaling in resistance-trained people."
+    },
+    {
+      "id": "c106",
+      "hash": "82606135c4ef29cd",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Provides the physiological basis for using resistance exercise as a growth stimulus.",
+      "label": "STATEMENT",
+      "explanation": "Resistance work reliably stimulates hypertrophy, and similar exercise programs progressively increase production of myofibrillar proteins and skeletal muscle mass."
+    },
+    {
+      "id": "c107",
+      "hash": "96cb8f79fdd34bd3",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Identifies training history as a determinant of acute exercise responsiveness.",
+      "label": "DATA",
+      "explanation": "Unexpectedly, people experienced in strength training, including the study population, have shown weaker growth signals after resistance work."
+    },
+    {
+      "id": "c108",
+      "hash": "b5f090dad3001ad6",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Establishes a limitation of acute molecular measures as predictors of training adaptation.",
+      "label": "STATEMENT",
+      "explanation": "Immediate responses such as the rate of myofibrillar protein production may fail to predict muscle growth in trained people."
+    },
+    {
+      "id": "c109",
+      "hash": "9a6c6f8d99edfb17",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Provides comparative evidence for training-dependent regulation of acute anabolic signaling.",
+      "label": "DATA",
+      "explanation": "Trained people show unchanged acute phosphorylation of S6K1, Akt and the mTOR inhibitor tuberous sclerosis complex 2, whereas physically active people without training show activation."
+    },
+    {
+      "id": "c110",
+      "hash": "c5844747cbfeeb98",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Defines the mechanistic scope of interpreting hypertrophic adaptation through a single signaling pathway.",
+      "label": "STATEMENT",
+      "explanation": "Muscle growth also depends on mechanisms beyond Akt-mTOR signaling."
+    },
+    {
+      "id": "c111",
+      "hash": "8356444326288ca5",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Provides evidence concerning the necessity of a downstream translational regulator for overload-induced adaptation.",
+      "label": "DATA",
+      "explanation": "Mouse muscles can grow under mechanical overload without requiring 4E-BP1."
+    },
+    {
+      "id": "c112",
+      "hash": "c9bd91de340236be",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Identifies differential regulation of muscle protein synthesis following resistance exercise.",
+      "label": "DATA",
+      "explanation": "In rats after resistance work, muscle protein production rates depend more on the activity of eIF2B than on 4E-BP1."
+    },
+    {
+      "id": "c113",
+      "hash": "a22ba8657d2d3a9b",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Establishes selective activation within the hypertrophic signaling pathway.",
+      "label": "DATA",
+      "explanation": "Neither RE nor HS increased 4E-BP1 or Akt activation in trained people. Only interventions involving heating stimulated phosphorylation of mTOR, an upstream regulator, and perhaps S6K1."
+    },
+    {
+      "id": "c114",
+      "hash": "8d108b2dc17adba7",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Provides comparative thermal exposure and molecular response data.",
+      "label": "DATA",
+      "explanation": "A similar protocol involving uninterrupted whole-body heating for 60 min at 45–50°C with relative humidity of 50% increased phosphorylation above baseline for Akt, S6K1, mTOR and eIF4E."
+    },
+    {
+      "id": "c115",
+      "hash": "35b128af573c09dd",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Defines the limits of extrapolating acute molecular responses to chronic muscular adaptation.",
+      "label": "DATA",
+      "explanation": "REH and perhaps HS elicited stronger signaling than RE, but long-term heating effects remain untested here, and few human studies show overall muscle enlargement from heating alone."
+    },
+    {
+      "id": "c116",
+      "hash": "b9bd4340a40a08de",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Introduces a potential dissociation between signaling activation and contractile protein synthesis.",
+      "label": "STATEMENT",
+      "explanation": "Heating might help activate Akt-mTOR signaling without specifically increasing production of myofibrillar proteins."
+    },
+    {
+      "id": "c117",
+      "hash": "6804a6e98b5537bb",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Proposes protein-specific synthesis as a limitation of heat-induced muscular adaptation.",
+      "label": "STATEMENT",
+      "explanation": "Heat might stimulate general protein production without increasing the particular proteins responsible for overall muscle enlargement."
+    },
+    {
+      "id": "c118",
+      "hash": "db9430e9c3ffd399",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Provides comparative loading data relevant to the interaction between heating and resistance training.",
+      "label": "DATA",
+      "explanation": "Direct heating promotes triceps growth alongside light training (3 × 30 at <30% of 1 RM), yet offers no extra quadriceps growth beyond heavy training alone (4 × 8 at 70% of 1 RM)."
+    },
+    {
+      "id": "c119",
+      "hash": "94d6eaf5e4d7c305",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Presents the paper’s interpretation of the limits of combining thermal and high-load stimuli.",
+      "label": "DATA",
+      "explanation": "The results partly agree. Heating activated Akt-mTOR more than heavy resistance work, and combining the interventions produced no further enhancement."
+    },
+    {
+      "id": "c120",
+      "hash": "a0e10680130e322e",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Provides comparative evidence concerning the additional anabolic effect of heating during high-load exercise.",
+      "label": "DATA",
+      "explanation": "Heavy resistance work (4 × 10 at 80% of 1 RM) yielded comparable activation of mTOR and production of myofibrillar proteins regardless of added heating."
+    },
+    {
+      "id": "c121",
+      "hash": "de8653bbe221287a",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Proposes differential stimulus familiarity as a modifier of anabolic signaling.",
+      "label": "DATA",
+      "explanation": "Experience with resistance training and unfamiliarity with heating might partly explain weaker Akt-mTOR responses to RE than to REH and possibly HS."
+    },
+    {
+      "id": "c122",
+      "hash": "5839fab8e613b0e9",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Provides a potential molecular connection between thermal stress and anabolic signaling.",
+      "label": "STATEMENT",
+      "explanation": "HSPA may interact with the mTOR complex 2 and contribute to subsequent heat-triggered Akt activation."
+    },
+    {
+      "id": "c123",
+      "hash": "9888098b585e9c1b",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Provides mechanistic evidence concerning heat shock regulation of muscular growth.",
+      "label": "DATA",
+      "explanation": "In mice, deleting the upstream regulator HSF1 reduces HSP levels and weakens heat-induced muscle growth."
+    },
+    {
+      "id": "c124",
+      "hash": "3e96bc957ee4d8c4",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Connects stress proteins with regulation of muscle catabolism and mass preservation.",
+      "label": "STATEMENT",
+      "explanation": "HSPs may limit muscle wasting by suppressing mechanisms that drive it, including ubiquitin-proteasome activity and lysosomal autophagy."
+    },
+    {
+      "id": "c125",
+      "hash": "33ede6b5b7a51b4f",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Identifies an unmeasured alternative mechanism relevant to the paper’s interpretation.",
+      "label": "STATEMENT",
+      "explanation": "HSPs might have contributed by suppressing atrophy, a possibility left unmeasured that deserves further study."
+    },
+    {
+      "id": "c126",
+      "hash": "cee1921aa5a49187",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Establishes the observed dissociation between HSPC expression and hypertrophic signaling.",
+      "label": "DATA",
+      "explanation": "The findings establish only that skeletal muscle growth signaling rose while HSPC levels fell after HS and remained stable after REH."
+    },
+    {
+      "id": "c127",
+      "hash": "71c0274284e30026",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Identifies the association between HSPA expression and anabolic signaling across interventions.",
+      "label": "DATA",
+      "explanation": "REH, and less conclusively HS, raised HSPA levels while eliciting stronger growth signals than RE."
+    },
+    {
+      "id": "c128",
+      "hash": "90c74ae18401cecd",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Defines the mechanistic evidence missing from the proposed signaling relationship.",
+      "label": "STATEMENT",
+      "explanation": "The study did not directly measure interactions of HSPs with Akt-mTOR pathway proteins."
+    },
+    {
+      "id": "c129",
+      "hash": "a1baff772017e419",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Establishes concurrent molecular responses as the limit of the demonstrated relationship.",
+      "label": "DATA",
+      "explanation": "The data establish only that altered levels of HSPA and perhaps HSPC coincided with Akt-mTOR activation after REH, with no such pattern after RE."
+    },
+    {
+      "id": "c130",
+      "hash": "8dff2da3b0154188",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Defines the provisional interpretation of independent thermal stimulation.",
+      "label": "STATEMENT",
+      "explanation": "HS alone might elicit responses like REH, though the evidence remains inconclusive."
+    },
+    {
+      "id": "c131",
+      "hash": "0795eb13d1d0e7b8",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Establishes distinct comparative effects of thermal stimulation on cellular growth and fusion.",
+      "label": "DATA",
+      "explanation": "A single exposure to 40°C promoted myotube growth and fusion relative to untreated cells. Compared with growth medium, heating yielded less myotube area but comparable fusion index gains."
+    },
+    {
+      "id": "c132",
+      "hash": "b666048c67e75328",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Proposes a cellular interpretation of the relationship between nuclear number and muscle growth.",
+      "label": "DATA",
+      "explanation": "Stable nuclear counts across treatments suggest that heat and growth medium each enlarged the myonuclear domain."
+    },
+    {
+      "id": "c133",
+      "hash": "a42f684e027c8077",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Defines the time course and relative magnitude of heat-induced cellular hypertrophy.",
+      "label": "DATA",
+      "explanation": "Partly consistent with earlier findings, brief heating may promote cellular enlargement within 48 h, though less effectively than growth medium."
+    },
+    {
+      "id": "c134",
+      "hash": "b0227f3b6e91587c",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Provides evidence distinguishing cellular processes potentially involved in heat shock-associated muscle development.",
+      "label": "DATA",
+      "explanation": "Elevated HSPA expression appears to promote fusion in C2C12 cells and widen myotubes without stimulating myoblast proliferation."
+    },
+    {
+      "id": "c135",
+      "hash": "6d93f78882d0b25c",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Defines the mechanistic limits of the cellular findings.",
+      "label": "STATEMENT",
+      "explanation": "Because experiments using C2C12 cells did not measure HSP levels, a mechanism involving heat shock remains speculative."
+    },
+    {
+      "id": "c136",
+      "hash": "511d7ce085714782",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Connects individual variation in training-induced hypertrophy with cellular adaptation.",
+      "label": "DATA",
+      "explanation": "People gaining more muscle during extended training showed much stronger responses in satellite cells and myonuclei than those gaining less."
+    },
+    {
+      "id": "c137",
+      "hash": "893724c3fc2e8162",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Provides quantitative thermal exposure evidence relevant to cellular mechanisms of muscle growth.",
+      "label": "DATA",
+      "explanation": "In rats, heating at 42°C for a single 60-min period can increase satellite cell numbers and skeletal muscle mass together."
+    },
+    {
+      "id": "c138",
+      "hash": "18a5f0e316a8ee98",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Establishes the proposed cellular basis for the growth-promoting potential of heat stress.",
+      "label": "STATEMENT",
+      "explanation": "The findings tentatively suggest myotube enlargement and myonuclear expansion, potentially helping explain heat-induced hypertrophy in culture and supporting the feasibility of stimulating muscle growth through heating."
+    },
+    {
+      "id": "c139",
+      "hash": "9b9cd331d113b945",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Identifies unequal stimulus duration as a limitation of acute postintervention comparisons.",
+      "label": "DATA",
+      "explanation": "Timing biopsies relative to trial completion meant RE and HS lasted about equally long, while REH took roughly twice as long."
+    },
+    {
+      "id": "c140",
+      "hash": "3e5bd9f3722ceed4",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Defines the relative interpretability of the experimental comparisons.",
+      "label": "STATEMENT",
+      "explanation": "RE and HS remain reasonably comparable, but comparisons of either intervention with REH require more caution."
+    },
+    {
+      "id": "c141",
+      "hash": "d2621871c18c834d",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Provides physiological evidence concerning anabolic responses to exercise in the fasted state.",
+      "label": "DATA",
+      "explanation": "Trained people still show faster myofibrillar protein production and activation of mTOR signaling pathways after resistance work while fasting."
+    },
+    {
+      "id": "c142",
+      "hash": "87a1292e99d41bde",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Identifies nutritional state as a potential modifier of the observed molecular responses.",
+      "label": "STATEMENT",
+      "explanation": "Fasting may have affected the size of Akt-mTOR responses, limiting how well the results apply after eating."
+    },
+    {
+      "id": "c143",
+      "hash": "ae578b25f572af99",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Defines the limits of sex-specific inference from the investigation.",
+      "label": "STATEMENT",
+      "explanation": "The sample provided limited statistical power to compare sexes."
+    },
+    {
+      "id": "c144",
+      "hash": "57d6a6e327b3fd49",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Provides comparative evidence concerning sex-related variation in muscular exercise adaptation.",
+      "label": "DATA",
+      "explanation": "Small sex differences in Akt-mTOR signaling after resistance work have been reported, although overall evidence suggests similar signaling, protein production and adaptation across sexes and developmental stages."
+    },
+    {
+      "id": "c145",
+      "hash": "7eb71768b4b0322d",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) States the paper’s interpretation of sex-related variation in the observed responses.",
+      "label": "DATA",
+      "explanation": "The differences appeared to leave the main statistical findings unchanged, suggesting comparable responses in men and women."
+    },
+    {
+      "id": "c146",
+      "hash": "fe13cc99e3cee012",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Establishes the boundary between cellular evidence and human physiological inference.",
+      "label": "STATEMENT",
+      "explanation": "Results from cultured cells cannot be applied directly to the human findings."
+    },
+    {
+      "id": "c147",
+      "hash": "2fd955209d4cca5c",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Establishes the consistency of the combined intervention’s heat shock response across analytical approaches.",
+      "label": "DATA",
+      "explanation": "Brief whole-body heating combined with resistance work raised both absolute and peak HSPA levels in skeletal muscle."
+    },
+    {
+      "id": "c148",
+      "hash": "1f38f4f57d079fd2",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Defines the protein-specific and analysis-dependent effects of independent heating.",
+      "label": "DATA",
+      "explanation": "Only peak measurements revealed that HS alone raised HSPA levels and lowered HSPC levels."
+    },
+    {
+      "id": "c149",
+      "hash": "358c27af72e55f47",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) States the paper’s principal comparative conclusion about hypertrophic signaling across analytical approaches.",
+      "label": "DATA",
+      "explanation": "Across analytical methods, human Akt-mTOR pathway phosphorylation was greater after combined heating and resistance work than after resistance work alone. HS alone significantly increased activity only in peak analyses."
+    },
+    {
+      "id": "c150",
+      "hash": "0a2869a270e89ce0",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Integrates the cellular evidence for differential growth and fusion responses.",
+      "label": "DATA",
+      "explanation": "Brief heating promoted development of myotubes from C2C12 cells less strongly than growth medium in cell experiments, although each intervention increased myonuclear fusion."
+    },
+    {
+      "id": "c151",
+      "hash": "a780c07a9c7b8a9a",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Defines the scope of the experimental evidence for direct heat-induced cellular growth.",
+      "label": "DATA",
+      "explanation": "The experimental model demonstrates that heating promotes enlargement and development of isolated muscle cells."
+    },
+    {
+      "id": "c152",
+      "hash": "32daa643e07b8de6",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) States the central conclusion and distinguishes the strength of evidence for combined and independent thermal stimulation.",
+      "label": "STATEMENT",
+      "explanation": "The findings suggest that brief heating after resistance work enhances human muscle growth signals, with weaker evidence for a similar effect from heating alone."
+    },
+    {
+      "id": "c153",
+      "hash": "b7e17f6b751cf673",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Defines the unresolved connection between acute signaling and actual human muscle growth.",
+      "label": "STATEMENT",
+      "explanation": "Further human research must establish whether short-term responses to heating independently or alongside resistance work influence growth processes such as myofibrillar protein production and cause overall muscle enlargement."
+    },
+    {
+      "id": "c154",
+      "hash": "fa236bbad960fc1b",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Identifies unresolved physiological moderators of responsiveness to exercise and heating.",
+      "label": "STATEMENT",
+      "explanation": "Whether training experience or familiarity with heating alters muscle growth from resistance work, heating or their combination remains uncertain."
+    },
+    {
+      "id": "c155",
+      "hash": "b975a0b08dba145e",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Gives the regulatory basis of skeletal muscle mass that underlies training adaptation.",
+      "label": "DEFINITION",
+      "explanation": "Cellular mechanisms such as Akt-mTOR pathway activation regulate muscle mass by balancing growth against wasting."
+    },
+    {
+      "id": "c156",
+      "hash": "e3c1559fce9fe4e7",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Connects non-exercise stressors with muscle stress-protein and growth responses.",
+      "label": "DEFINITION",
+      "explanation": "Beyond exercise and nutrition, stresses like heating can stimulate heat shock protein families C (HSPC) and A (HSPA), growth signaling factors and muscle enlargement."
+    },
+    {
+      "id": "c157",
+      "hash": "d5a143de73090512",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) States the knowledge gap that the paper's comparison is built to address.",
+      "label": "STATEMENT",
+      "explanation": "How heating affects human muscle Akt-mTOR activation and HSP expression, and how strongly relative to established growth stimuli, remains uncertain."
+    },
+    {
+      "id": "c158",
+      "hash": "0a3660073a044481",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Carries the paper's headline finding on postexercise heating and muscle signaling.",
+      "label": "DATA",
+      "explanation": "In active people trained in resistance exercise, a bout of resistance work followed by whole-body heating raised HSPA levels and enhanced Akt-mTOR pathway activation."
+    },
+    {
+      "id": "c159",
+      "hash": "3fc295bf3bd43397",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Gives the functional roles of skeletal muscle relevant to movement and sport.",
+      "label": "STATEMENT",
+      "explanation": "Skeletal muscle enables everyday movement and complex athletic tasks while helping regulate homeostasis throughout the body."
+    },
+    {
+      "id": "c160",
+      "hash": "bccbd623efed6f8d",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Connects muscle mass with physical performance and functional capacity.",
+      "label": "STATEMENT",
+      "explanation": "Given its adaptability, building and preserving skeletal muscle supports physical performance, healthy aging and continued functional ability throughout life."
+    },
+    {
+      "id": "c161",
+      "hash": "944c1f1a50de9155",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Names exercise among the determinants of muscle protein balance.",
+      "label": "STATEMENT",
+      "explanation": "Exercise, health and advancing age are among the influences on the balance between muscle building and breakdown."
+    },
+    {
+      "id": "c162",
+      "hash": "278758b1c07f2620",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Lists heating and exercise variables that modify muscular responses to thermal interventions.",
+      "label": "STATEMENT",
+      "explanation": "Mixed animal and human findings may partly reflect differences in heating intensity, method (ambient heat, pads, diathermy, immersion in hot water or microwaves), brief versus repeated exposure, whether heavy or light resistance work was included and whether heat came before, during or after exercise."
+    },
+    {
+      "id": "c163",
+      "hash": "25f71ce0b2fdc671",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Connects the muscle heat shock response with skeletal muscle adaptation.",
+      "label": "DEFINITION",
+      "explanation": "Skeletal muscle adaptations may involve heat-triggered responses such as HSP expression, translation and actions mediated by HSPs."
+    },
+    {
+      "id": "c164",
+      "hash": "e310dc13985fe1eb",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Connects stress proteins with the signaling that governs muscle growth and loss.",
+      "label": "STATEMENT",
+      "explanation": "Certain HSPs may interact with signals controlling muscle growth and wasting and may contribute to muscle responses."
+    },
+    {
+      "id": "c165",
+      "hash": "a61bdbd9bb4da02c",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Connects stress proteins with thermotolerance and muscle mass regulation.",
+      "label": "STATEMENT",
+      "explanation": "Besides supporting heat tolerance, stress-responsive chaperones may influence cellular immune function, protein balance and lifelong control of muscle mass in healthy people and patients."
+    },
+    {
+      "id": "c166",
+      "hash": "2b49ad171069f004",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Identifies the stress-protein families and muscle mass pathways examined in the exercise and heat comparison.",
+      "label": "DEFINITION",
+      "explanation": "Members of the HSP90 (HSPC) and HSP70 (HSPA) families can interact with growth and wasting regulators, particularly in Akt-mTOR, NF-κB and FOXO signaling. These include HSPC3, HSPC2, HSPC1, HSPA1B and HSPA1A."
+    },
+    {
+      "id": "c167",
+      "hash": "2458a80cb9962317",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Offers a mechanistic account of heat and resistance exercise effects on muscle mass.",
+      "label": "STATEMENT",
+      "explanation": "Possible two-way interactions might explain why heating independently or alongside resistance work can promote muscle growth or limit wasting."
+    },
+    {
+      "id": "c168",
+      "hash": "b8c76b56069f43b8",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) States the evidence gap in human muscle that motivates the paper.",
+      "label": "STATEMENT",
+      "explanation": "Research on [interactions between HSPs and muscle signaling factors] remains limited in skeletal muscle and in people."
+    },
+    {
+      "id": "c169",
+      "hash": "8207f6633f433029",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) States the unresolved comparison between heating and resistance exercise that the paper addresses.",
+      "label": "STATEMENT",
+      "explanation": "Whether heating meaningfully promotes muscle growth signals relative to established stimuli such as resistance work remains unsettled."
+    },
+    {
+      "id": "c170",
+      "hash": "0834e572b24a2d62",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Carries the paper's primary aim linking exercise, heating, thermoregulation and muscle signaling.",
+      "label": "STATEMENT",
+      "explanation": "The main objective was to compare brief whole-body heating, resistance work and their combination in humans for effects on temperature regulation and skeletal muscle signals associated with growth and heat shock."
+    },
+    {
+      "id": "c171",
+      "hash": "32c49f9ee3bb8e7d",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Carries the paper's hypothesis on systemic thermal load of heating versus exercise.",
+      "label": "STATEMENT",
+      "explanation": "Heating was expected to raise core temperature more than resistance work."
+    },
+    {
+      "id": "c172",
+      "hash": "2f128dcdf4d823a7",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Carries the paper's hypothesis on local muscle heating from exercise versus passive heat.",
+      "label": "STATEMENT",
+      "explanation": "Resistance work was expected to warm muscles more than heating alone."
+    },
+    {
+      "id": "c173",
+      "hash": "8b01be82ba50a3a8",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Carries the paper's hypothesis on thermal responses to the combined stimulus.",
+      "label": "STATEMENT",
+      "explanation": "Combining [heating and resistance exercise] was expected to produce the strongest core and muscle responses."
+    },
+    {
+      "id": "c174",
+      "hash": "9308e7de83d003de",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Carries the paper's hypothesis on anabolic signaling from exercise versus heating.",
+      "label": "STATEMENT",
+      "explanation": "Resistance work was expected to stimulate stronger Akt-mTOR signaling than heating by itself."
+    },
+    {
+      "id": "c175",
+      "hash": "c7d60b1c7d5d3779",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Carries the paper's hypothesis on the stress-protein response to heating versus exercise.",
+      "label": "STATEMENT",
+      "explanation": "Heating was expected to stimulate stronger heat shock signals than resistance work."
+    },
+    {
+      "id": "c176",
+      "hash": "3e39555172bd49e2",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Carries the paper's hypothesis of an additive effect of exercise plus heating.",
+      "label": "STATEMENT",
+      "explanation": "Combining resistance work with heating was expected to stimulate both heat shock and Akt-mTOR signaling more strongly than either approach separately."
+    },
+    {
+      "id": "c177",
+      "hash": "e6ea5cf4d6da1841",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Carries the design of the paper's cellular arm.",
+      "label": "STATEMENT",
+      "explanation": "Alongside the human study, experiments assessed how brief heating affected cultured mouse myotube development under conditions promoting growth or wasting."
+    },
+    {
+      "id": "c178",
+      "hash": "ebb80ca9196d2b08",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Carries the paper's hypothesis for heat effects on muscle cell growth.",
+      "label": "STATEMENT",
+      "explanation": "Heating was expected to increase myotube size and the myonuclear fusion index above control levels but less than growth-promoting conditions."
+    },
+    {
+      "id": "c179",
+      "hash": "c7047fe89e83f64c",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Carries the paper's hypothesis for the atrophy comparison in the cellular arm.",
+      "label": "STATEMENT",
+      "explanation": "Conditions promoting atrophy were expected to inhibit development and growth relative to controls, heating and growth-promoting conditions."
+    },
+    {
+      "id": "c180",
+      "hash": "ec311ae47162e3ef",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Carries the paper's secondary aim on thermoregulatory responses to exercise and heating.",
+      "label": "STATEMENT",
+      "explanation": "An additional human study objective was to assess temperature regulation throughout the body and within muscle under each intervention."
+    },
+    {
+      "id": "c181",
+      "hash": "580a963e602be318",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Specifies the strength and body composition assessments used to set exercise loads.",
+      "label": "DEFINITION",
+      "explanation": "Baseline assessments recorded age, sex, stature, weight and body fat percentage, estimated 1 RM for seated leg presses and knee flexions, and determined 10 RM for standing calf raises and seated knee extensions."
+    },
+    {
+      "id": "c182",
+      "hash": "9e1c308e2ae94c75",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Specifies the body composition assessment method for the participants.",
+      "label": "DATA",
+      "explanation": "Body fat percentage was estimated with the Siri equation using sex-specific density formulas and three skinfold sites per sex, namely thigh, abdomen and chest in men and thigh, triceps and iliac crest in women."
+    },
+    {
+      "id": "c183",
+      "hash": "e7796e4697dcf397",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Specifies the strength-testing procedure that anchors the exercise intensities.",
+      "label": "DATA",
+      "explanation": "After 5 min of self-paced cycling on an ergometer, loads increased progressively with 3 min between sets to determine RMs. Repetition limits were 5 for leg presses and knee flexions and 10 for calf raises and knee extensions."
+    },
+    {
+      "id": "c184",
+      "hash": "c67f1a1131fe9ca9",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Specifies how exercise workload, cardiovascular, perceptual and core temperature responses were measured.",
+      "label": "DEFINITION",
+      "explanation": "Each set ended with records of repetitions, HR and perceived effort (RPE). Before and after trials, an ICU Medical Level 1 thermistor placed ∼10 cm beyond the anal sphincter measured core temperature."
+    },
+    {
+      "id": "c185",
+      "hash": "93ea46138773477f",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Specifies the intermittent structure of the passive heat exposure.",
+      "label": "DATA",
+      "explanation": "For comfort, participants rested for 5 min at 20-min intervals."
+    },
+    {
+      "id": "c186",
+      "hash": "9e047a78cd519f18",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Quantifies the thermal conditions of the breaks within the heat exposure.",
+      "label": "DATA",
+      "explanation": "Each break allowed 1 min at moderate temperature (∼20–22°C), then 4 min in an antechamber roughly 10°C below the temperature inside the isolated chamber."
+    },
+    {
+      "id": "c187",
+      "hash": "02a07b12e7681948",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Specifies the sampling of physiological, perceptual and environmental variables during heating.",
+      "label": "DEFINITION",
+      "explanation": "At 10-min intervals, measurements included HR, RPE, core temperature, dry-bulb and wet-bulb readings and subjective warmth scored from 0 (very cold) through 8 (very hot)."
+    },
+    {
+      "id": "c188",
+      "hash": "8feb354105c4a619",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Specifies fluid intake conditions relevant to thermoregulation during the trials.",
+      "label": "STATEMENT",
+      "explanation": "Participants could freely drink room-temperature water during every trial."
+    },
+    {
+      "id": "c189",
+      "hash": "7faca80a395397a0",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Specifies recovery conditions during the postintervention sampling window.",
+      "label": "DATA",
+      "explanation": "After each trial, participants rested at moderate temperature between biopsies taken 30 min and again at 3 h afterward."
+    },
+    {
+      "id": "c190",
+      "hash": "86cb84995e1c3143",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Gives the activity and training criteria that define the studied population.",
+      "label": "DEFINITION",
+      "explanation": "The sample comprised 5 men and 3 women reporting ≥150 min of weekly moderate activity and resistance training ≥2 days weekly for ≥6 mo."
+    },
+    {
+      "id": "c191",
+      "hash": "82551eb974b026a9",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Quantifies the cycle of heat exposure and breaks in the heating protocol.",
+      "label": "DATA",
+      "explanation": "Following 20 min at 55–60°C with relative humidity of 20–30% during HS, participants rested at 20–22°C for 1 min and at 40–44°C for 4 min before resuming exposure at 55–60°C."
+    },
+    {
+      "id": "c192",
+      "hash": "6abf26d2634219d7",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Specifies the measurement site for intramuscular temperature.",
+      "label": "STATEMENT",
+      "explanation": "Every trial used the initial biopsy location for muscle temperature measurements."
+    },
+    {
+      "id": "c193",
+      "hash": "a2ee71222153db17",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Specifies the depth and method of intramuscular temperature measurement.",
+      "label": "DATA",
+      "explanation": "Before pretrial tissue sampling, a sterile IT-18 implantable thermometer passed through the hollow guide needle beyond the superficial fascia to a depth of ∼2–3 cm."
+    },
+    {
+      "id": "c194",
+      "hash": "386baaed2deaaca2",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Specifies the timing of the postintervention muscle temperature reading.",
+      "label": "DATA",
+      "explanation": "Within 5 min after each trial, the muscle temperature procedure was repeated without taking tissue."
+    },
+    {
+      "id": "c195",
+      "hash": "3de874a6c83d5ad8",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Quantifies the thermal stimulus applied to muscle cells in the cellular arm.",
+      "label": "DATA",
+      "explanation": "The heated group (n = 8) spent 60 min under 5% CO2 at 40°C before resuming standard differentiation-medium conditions."
+    },
+    {
+      "id": "c196",
+      "hash": "24f7fb28fc8a47f2",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Carries the first of the paper's two analytical approaches to acute muscle signaling.",
+      "label": "DATA",
+      "explanation": "Initial analyses used absolute protein levels measured after 30 min and after 3 h in every condition."
+    },
+    {
+      "id": "c197",
+      "hash": "3446cfb970caa827",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Gives the time-point comparison of core temperature during the heating sessions.",
+      "label": "DATA",
+      "explanation": "Despite a significant interaction involving time, no individual heating measurement showed a significant core temperature difference between RE and REH."
+    },
+    {
+      "id": "c198",
+      "hash": "fe0732da5da7946b",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Gives the between-condition statistics for the absolute HSPC response in muscle.",
+      "label": "DATA",
+      "explanation": "Absolute HSPC levels showed no significant condition effect (P = 0.58) or interaction between condition and time (P = 0.80)."
+    },
+    {
+      "id": "c199",
+      "hash": "e6710f8077c9044b",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Gives the between-condition statistics for the peak HSPC response in muscle.",
+      "label": "DATA",
+      "explanation": "Peak HSPC levels showed neither a significant condition effect (ωₚ² = 0.09) nor a significant interaction between condition and time (P = 0.12)."
+    },
+    {
+      "id": "c200",
+      "hash": "a404ac45ca8cc92f",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Gives the between-condition statistics for peak upstream anabolic signaling.",
+      "label": "DATA",
+      "explanation": "Neither condition nor its interaction with time significantly affected peak Akt responses (both P = 0.14)."
+    },
+    {
+      "id": "c201",
+      "hash": "29df829651212499",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Gives the between-condition statistics for peak downstream anabolic signaling.",
+      "label": "DATA",
+      "explanation": "Responses at the S6K1 peak showed no significant contribution from condition or its interaction with time (both P = 0.26)."
+    },
+    {
+      "id": "c202",
+      "hash": "f9df30a30d6f87f9",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Gives between-condition statistics reported at the end of the peak phosphorylation results.",
+      "label": "DATA",
+      "explanation": "The S6K1 peak showed neither a significant condition effect (ωₚ² < 0.01) nor a significant interaction between condition and time (P = 0.53)."
+    },
+    {
+      "id": "c203",
+      "hash": "39a1b511474ff79a",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Restates the paper's aim that frames its interpretation of exercise and heating effects.",
+      "label": "STATEMENT",
+      "explanation": "The main human study objective was to compare acute REH, RE and whole-body HS for their effects on temperature regulation and skeletal muscle signals involved in growth and heat shock."
+    },
+    {
+      "id": "c204",
+      "hash": "3f8b446f4e3b106a",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) States the paper's claimed contribution to comparing exercise and heat responses.",
+      "label": "STATEMENT",
+      "explanation": "Preliminary human data offer new comparisons of temperature regulation and skeletal muscle signals linked to heat shock and growth after acute whole-body heating, resistance work or both together."
+    },
+    {
+      "id": "c205",
+      "hash": "7974cc31f2b03123",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) States the role the cellular arm plays in the paper's argument.",
+      "label": "STATEMENT",
+      "explanation": "Cell experiments contribute further evidence on how heating independently affects isolated skeletal muscle cells."
+    },
+    {
+      "id": "c206",
+      "hash": "df3e91b61ff1aa32",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Describes the state of thermoregulatory evidence across exercise modes.",
+      "label": "STATEMENT",
+      "explanation": "Temperature regulation during resistance work has received less study than during heating or aerobic activity."
+    },
+    {
+      "id": "c207",
+      "hash": "92439d52896f6e40",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Quantifies the paper's core temperature finding across exercise and heating conditions.",
+      "label": "DATA",
+      "explanation": "Core temperature rose significantly less with RE (∼0.5°C) than with either HS (∼1.3°C) or REH (∼1.2°C), consistent with earlier findings."
+    },
+    {
+      "id": "c208",
+      "hash": "2473542524fc82be",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Carries the paper's finding on thermoregulatory outcomes for the combined versus heat-only condition.",
+      "label": "DATA",
+      "explanation": "Although REH was expected to elicit the largest responses, thermoregulation outcomes were statistically comparable for REH and HS alone."
+    },
+    {
+      "id": "c209",
+      "hash": "3bb6704018741995",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Raises the paper's question about muscle temperature in exercise adaptation.",
+      "label": "DATA",
+      "explanation": "Comparable muscle warming with RE and HS raises the question of whether muscle temperature contributes to exercise-induced growth adaptations."
+    },
+    {
+      "id": "c210",
+      "hash": "42cadd694467844d",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Marks the open question on muscle temperature and growth signaling.",
+      "label": "STATEMENT",
+      "explanation": "More evidence is needed to establish how muscle temperature affects growth signaling and adaptation and whether heating, HSP levels and muscle growth signals are linked."
+    },
+    {
+      "id": "c211",
+      "hash": "8e0582a891d1ce83",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Carries the paper's absolute-analysis finding for the muscle stress-protein response.",
+      "label": "DATA",
+      "explanation": "In resistance-trained people unacclimated to heat, analysis of absolute levels at 30 min and again at 3 h showed that only REH raised HSPA above baseline at 30 min."
+    },
+    {
+      "id": "c212",
+      "hash": "2aec1cd84a7718b9",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Connects body and tissue temperature with the muscle stress-protein response.",
+      "label": "STATEMENT",
+      "explanation": "Whole-body and individual tissue temperature changes might strongly influence local production of different HSPs, especially in skeletal muscle, although findings disagree."
+    },
+    {
+      "id": "c213",
+      "hash": "58320f9668bdc118",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Carries the paper's interpretation that thermal magnitude matters for the stress-protein response.",
+      "label": "DATA",
+      "explanation": "The study cannot fully resolve these issues. Variable increases in HSP gene expression and protein levels after heating here and in human, cellular and animal research suggest the size of temperature changes likely matters."
+    },
+    {
+      "id": "c214",
+      "hash": "9768da2f8c8633b6",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Gives heating dose data bearing on the muscle stress-protein response.",
+      "label": "DATA",
+      "explanation": "In mice, immersion in water at 37 to 41°C for 30 min produced no immediate rise in skeletal muscle HSPA or HSPC levels."
+    },
+    {
+      "id": "c215",
+      "hash": "ae4dcd584ac7cd7d",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Places the paper's heat-only finding within prior human muscle evidence.",
+      "label": "DATA",
+      "explanation": "Results for HS alone support earlier evidence that heating can raise HSPA gene expression and protein abundance in human muscle."
+    },
+    {
+      "id": "c216",
+      "hash": "f911cedef5ec1230",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Gives contrasting evidence on the responsiveness of a stress protein to heating.",
+      "label": "DATA",
+      "explanation": "Some human findings indicate brief whole-body heating can similarly increase skeletal muscle HSPC gene expression, whereas isolated cell studies suggest HSPC may show no heat response."
+    },
+    {
+      "id": "c217",
+      "hash": "b57f565bf6d6d5ce",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Carries the paper's view on the relative relevance of the two stress-protein families to growth signaling.",
+      "label": "STATEMENT",
+      "explanation": "HSPC levels might matter less than HSPA for growth signaling, although human skeletal muscle research remains sparse."
+    },
+    {
+      "id": "c218",
+      "hash": "30948ded1e9a6812",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Carries the paper's reading of its HSPC result and the gene-versus-protein caveat.",
+      "label": "DATA",
+      "explanation": "Exercise-induced changes in HSP gene expression can diverge from posttranscriptional responses. During sampling, HSPC protein levels fell with HS or at least showed no response to the interventions."
+    },
+    {
+      "id": "c219",
+      "hash": "0aec73a3c7eb16eb",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Sets the paper's resistance exercise result against prior exercise evidence.",
+      "label": "DATA",
+      "explanation": "Unlike the current results, earlier human studies found higher HSPA protein levels after resistance work."
+    },
+    {
+      "id": "c220",
+      "hash": "db70ec45350c6aa4",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Identifies exercise protocol differences that limit comparison of stress-protein responses.",
+      "label": "STATEMENT",
+      "explanation": "Direct comparison is difficult because few human studies used muscle-damaging downhill running or long-term resistance training programs."
+    },
+    {
+      "id": "c221",
+      "hash": "7179ef084362a5ac",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Identifies training status as a difference between study populations.",
+      "label": "DATA",
+      "explanation": "Earlier studies enrolled people with less training experience than the current sample."
+    },
+    {
+      "id": "c222",
+      "hash": "39448411543040ea",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Carries the paper's expectation about training status and the stress-protein response.",
+      "label": "DATA",
+      "explanation": "Given the rise in HSPA after REH and weaker response to HS, untrained people would be expected to show stronger responses."
+    },
+    {
+      "id": "c223",
+      "hash": "dc152f7dc2bc0432",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Connects heat acclimation with thermotolerance and stress-protein expression.",
+      "label": "STATEMENT",
+      "explanation": "Acclimating to heat is known to improve heat tolerance and increase HSP levels."
+    },
+    {
+      "id": "c224",
+      "hash": "079d26e0e9d2b21c",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Marks the open question on repeated heat exposure and the muscle stress response.",
+      "label": "STATEMENT",
+      "explanation": "How far HSP responses weaken during heat acclimation or fade afterward remains uncertain, as does whether repeated heating diminishes heat shock responses in skeletal muscle."
+    },
+    {
+      "id": "c225",
+      "hash": "e9cee7e747f04ddf",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) States the novelty claim for the paper's exercise-versus-heat comparison.",
+      "label": "STATEMENT",
+      "explanation": "No known human study has directly compared resistance work and heating for their effects on muscle HSP levels."
+    },
+    {
+      "id": "c226",
+      "hash": "4b82083d4ef5093b",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Gives preclinical evidence comparing exercise-like and thermal stimuli.",
+      "label": "DATA",
+      "explanation": "Animal and cell experiments show comparable responses to heating and to exercise or stimuli mimicking exercise."
+    },
+    {
+      "id": "c227",
+      "hash": "ce0b5dff4458368b",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Gives comparative data on mechanical overload and heating as stress-protein stimuli.",
+      "label": "DATA",
+      "explanation": "In rats, overloading the soleus alone raised skeletal muscle HSPA within 3 days. Brief heating that kept core temperature at 42°C for 15 min produced a larger HSPA protein rise within 1 day."
+    },
+    {
+      "id": "c228",
+      "hash": "f43de552d71f0de1",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Sets the paper's result against preclinical evidence on contraction and heat.",
+      "label": "STATEMENT",
+      "explanation": "Although numerical comparisons across cells, animals and humans are imprecise, earlier results differ from the current findings by showing HSP responses to both contractions and heating."
+    },
+    {
+      "id": "c229",
+      "hash": "a7406d1c91b507d1",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Marks open questions on exercise variables that shape the muscle stress response.",
+      "label": "STATEMENT",
+      "explanation": "HSP transcription and translation may diverge. Further human research should clarify how resistance work affects skeletal muscle HSP activity and whether prior training, workout intensity, volume or sampling time alters results."
+    },
+    {
+      "id": "c230",
+      "hash": "ba3b94e030a10adc",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Describes the role of the anabolic pathway in muscle function and growth.",
+      "label": "STATEMENT",
+      "explanation": "Several studies indicate [Akt-mTOR signaling] supports muscle function and promotes enlargement, although maintenance can occur without it."
+    },
+    {
+      "id": "c231",
+      "hash": "26531a0a1ef24959",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Defines the role of the resistance exercise condition in the paper's design.",
+      "label": "STATEMENT",
+      "explanation": "RE provided a comparison intervention known to promote muscle growth when applied progressively."
+    },
+    {
+      "id": "c232",
+      "hash": "fd9f13d44c61f866",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Carries the paper's finding against its hypothesis on anabolic signaling.",
+      "label": "DATA",
+      "explanation": "Although RE alone was expected to elicit stronger Akt-mTOR signaling, significant activation occurred only with HS and REH."
+    },
+    {
+      "id": "c233",
+      "hash": "7585d0a140ad38ff",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Names alternative pathways of muscle hypertrophy.",
+      "label": "STATEMENT",
+      "explanation": "Emerging views suggest distinct routes to muscle growth involving myostatin and signaling through transforming growth factor and activin receptors."
+    },
+    {
+      "id": "c234",
+      "hash": "2ba013036d0329b0",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Gives evidence for the necessity of the anabolic pathway in muscle growth.",
+      "label": "STATEMENT",
+      "explanation": "Blocking or deleting core components of Akt-mTOR signaling impairs muscle development and enlargement."
+    },
+    {
+      "id": "c235",
+      "hash": "07e4ff7bc1503d36",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Describes an alternative route of activation for a central growth regulator.",
+      "label": "STATEMENT",
+      "explanation": "A central regulator of muscle growth, mTOR can be activated independently of Akt, leading to expression of the gene for initiation factor eIF2B."
+    },
+    {
+      "id": "c236",
+      "hash": "1312d7be609a9395",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Summarizes prior evidence on heating and muscle growth responses.",
+      "label": "DATA",
+      "explanation": "Previous studies of different heating methods report muscle enlargement and associated signaling, although findings vary."
+    },
+    {
+      "id": "c237",
+      "hash": "80d82e7432a16083",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Positions the paper's result within the evidence on heating and growth signaling.",
+      "label": "STATEMENT",
+      "explanation": "The results support earlier evidence that heating triggers muscle growth signals."
+    },
+    {
+      "id": "c238",
+      "hash": "9d91848edc1cd912",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Gives preclinical support for thermal activation of anabolic signaling.",
+      "label": "DATA",
+      "explanation": "Taken together, cell and animal studies similarly indicate that heating enhances Akt-mTOR pathway activity."
+    },
+    {
+      "id": "c239",
+      "hash": "ed44199a4c033c97",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Marks the unresolved human question about which proteins heating stimulates.",
+      "label": "DATA",
+      "explanation": "Since cell and animal studies have demonstrated muscle-specific protein accumulation or growth, humans require further study to distinguish [general protein synthesis from muscle-specific growth]."
+    },
+    {
+      "id": "c240",
+      "hash": "15b5bcee14b354b1",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Identifies heating method and timing as variables in interpreting muscle responses.",
+      "label": "STATEMENT",
+      "explanation": "Experimental designs differ, particularly in when and how heating occurs."
+    },
+    {
+      "id": "c241",
+      "hash": "a17b8ed3f22b4e98",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Summarizes human evidence on adding heat to resistance exercise.",
+      "label": "DATA",
+      "explanation": "Human studies adding heating to resistance work have found varying effects on muscle growth or associated signals relative to resistance work alone."
+    },
+    {
+      "id": "c242",
+      "hash": "26fdf74dda7f90b9",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Connects training intensity and load with divergent outcomes of heat plus exercise.",
+      "label": "STATEMENT",
+      "explanation": "Variation in training load and intensity across studies might partly explain inconsistent results."
+    },
+    {
+      "id": "c243",
+      "hash": "bf99a912277283c1",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Carries the paper's proposed distinction between heating and exercise as anabolic stimuli.",
+      "label": "STATEMENT",
+      "explanation": "The evidence may indicate that heating and resistance work stimulate production of human myofibrillar proteins differently."
+    },
+    {
+      "id": "c244",
+      "hash": "b96227ebe826d4c3",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Marks the open question on long-term muscle growth from heating.",
+      "label": "STATEMENT",
+      "explanation": "Further research should establish whether the effects yield meaningful benefits and whether repeated heating alone can progressively enlarge human muscles."
+    },
+    {
+      "id": "c245",
+      "hash": "8ec7ea37649f07eb",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Links the paper's stress-protein finding to its proposed signaling connection.",
+      "label": "DATA",
+      "explanation": "The possibility is especially relevant given higher HSP responses after REH and potential links between growth signals and heat shock signaling."
+    },
+    {
+      "id": "c246",
+      "hash": "a3b525e114cb4942",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Gives prior evidence for interaction between stress proteins and growth signaling.",
+      "label": "DATA",
+      "explanation": "Earlier work identified interactions between Akt-mTOR growth signaling and several HSPs, among them HSPC and HSPA."
+    },
+    {
+      "id": "c247",
+      "hash": "904adae8ebc931a5",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Gives mechanistic evidence tying stress proteins to anabolic signaling targets.",
+      "label": "DATA",
+      "explanation": "HSPC interaction with the mTOR complex 1 can block apoptosis driven by phosphatases, while inhibiting HSPs disrupts phosphorylation of both 4E-BP1 and S6K1."
+    },
+    {
+      "id": "c248",
+      "hash": "4322d521df8faeff",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Carries the paper's caveat about stimulus familiarity in its participants.",
+      "label": "STATEMENT",
+      "explanation": "Experience with resistance work and unfamiliarity with heating might partly explain [the HSPA and growth signaling response]."
+    },
+    {
+      "id": "c249",
+      "hash": "02792020e00ecff7",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Marks the mechanistic gap left by the paper's findings.",
+      "label": "STATEMENT",
+      "explanation": "More evidence from direct analyses and other approaches is necessary to clarify the effects and how they are mechanistically linked."
+    },
+    {
+      "id": "c250",
+      "hash": "ebbddd6477b914f7",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Gives the paper's rationale for its cellular arm in place of synthesis or training measures.",
+      "label": "STATEMENT",
+      "explanation": "Because muscle protein production was not measured in vivo and prolonged training was impractical, a simple culture system assessed how heating affected isolated myotubes."
+    },
+    {
+      "id": "c251",
+      "hash": "1678095c44411e1a",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Defines the growth and atrophy comparators in the cellular arm.",
+      "label": "DATA",
+      "explanation": "Positive and negative models of cell enlargement were compared using growth medium supplemented with 10% FBS and treatment with 164 nM rapamycin, respectively."
+    },
+    {
+      "id": "c252",
+      "hash": "678aaee2c1b3d799",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Defines the status of the cellular model within the paper's argument.",
+      "label": "STATEMENT",
+      "explanation": "The imperfect model allowed rapid indirect assessment of heat-induced cell enlargement against a growth stimulus and a wasting model targeting mTOR inhibition."
+    },
+    {
+      "id": "c253",
+      "hash": "fb19fbbaed2b64a3",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Carries the paper's finding for the growth comparator in muscle cells.",
+      "label": "DEFINITION",
+      "explanation": "Consistent with prior work, growth medium increased the area covered by myotubes and nuclear counts inside differentiated myotubes, reflected in the fusion index."
+    },
+    {
+      "id": "c254",
+      "hash": "04b0e9741c3463e8",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Carries the paper's finding for the atrophy comparator in muscle cells.",
+      "label": "DATA",
+      "explanation": "Compared with controls, rapamycin reduced differentiation of myotubes while leaving the fusion index intact."
+    },
+    {
+      "id": "c255",
+      "hash": "20b517fdb2df137d",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Summarizes preclinical evidence for heat-induced muscle growth.",
+      "label": "DATA",
+      "explanation": "Studies across several animal and cellular systems show that heating can promote growth under diverse conditions."
+    },
+    {
+      "id": "c256",
+      "hash": "b55b0abfdaf2e347",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Identifies the design gap that the paper's cellular comparators address.",
+      "label": "STATEMENT",
+      "explanation": "Few experiments included separate controls for growth or wasting."
+    },
+    {
+      "id": "c257",
+      "hash": "57a8cec2e4bbb632",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Gives comparative evidence on mechanical and thermal stimuli for muscle growth.",
+      "label": "DATA",
+      "explanation": "Limited data suggest mechanical stimulation promotes cellular protein accumulation about as effectively as heating but fails to increase muscle mass in rats without limb overload."
+    },
+    {
+      "id": "c258",
+      "hash": "121620e337c6cfbf",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Gives prior evidence on heating and a cellular process of muscle growth.",
+      "label": "DATA",
+      "explanation": "Other cell and animal research similarly indicates that heating promotes myonuclear development."
+    },
+    {
+      "id": "c259",
+      "hash": "1ad7b028cbe3ba55",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Gives heating dose data for muscle cell development.",
+      "label": "DATA",
+      "explanation": "By 7 days, heating at 42°C for 60 min yields a higher proportion of multinucleated myotubes than control conditions."
+    },
+    {
+      "id": "c260",
+      "hash": "02358d3b84b81706",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Ties the paper's atrophy result to evidence on myonuclear domain in muscle loss.",
+      "label": "DATA",
+      "explanation": "Like cells receiving rapamycin here, atrophy models show smaller myotube area with stable nuclear counts, indicating less area per myonucleus."
+    },
+    {
+      "id": "c261",
+      "hash": "2e9dd7860c7538a6",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Connects myonuclear development with muscle hypertrophy.",
+      "label": "STATEMENT",
+      "explanation": "Usually studied during development, wasting or regrowth, myonuclear development also appears to contribute to muscle enlargement after birth."
+    },
+    {
+      "id": "c262",
+      "hash": "33a995c222b610a1",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Describes the debated relation between myonuclear change and muscle growth.",
+      "label": "STATEMENT",
+      "explanation": "How expansion of the myonuclear domain relates to hypertrophy remains disputed, although mounting evidence suggests nuclei develop alongside muscle growth and might be required for it."
+    },
+    {
+      "id": "c263",
+      "hash": "fa3839bc33ec1fb0",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Carries the paper's fusion finding together with its unmeasured-variable caveat.",
+      "label": "DATA",
+      "explanation": "Satellite cell responses went unmeasured. Heating altered the myotube fusion index much like growth medium, whereas rapamycin reduced it."
+    },
+    {
+      "id": "c264",
+      "hash": "e2610b9d8d58bf65",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Sets the evidentiary status of one arm of the paper relative to the human outcomes.",
+      "label": "STATEMENT",
+      "explanation": "The in vivo findings provide indirect evidence to consider alongside human results, without establishing a direct link to the present investigation."
+    },
+    {
+      "id": "c265",
+      "hash": "c1faaf201bfd6eaf",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Names the stimulus-duration limitation of the paper's comparisons.",
+      "label": "STATEMENT",
+      "explanation": "Unequal trial lengths represent a major study limitation."
+    },
+    {
+      "id": "c266",
+      "hash": "072c4deae1b19c7c",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Qualifies the paper's between-condition signaling comparisons.",
+      "label": "STATEMENT",
+      "explanation": "The validity of [trial comparisons] warrants scrutiny, especially for protein signaling."
+    },
+    {
+      "id": "c267",
+      "hash": "7808c8584876740a",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Names nutritional state as a limitation of the paper's exercise responses.",
+      "label": "STATEMENT",
+      "explanation": "Participants fasting during testing also limited the study."
+    },
+    {
+      "id": "c268",
+      "hash": "da5741772f2d9c20",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Connects sex-specific factors with core temperature and athletic performance.",
+      "label": "STATEMENT",
+      "explanation": "Sex-related factors like menstrual cycling may raise baseline core temperature, although hormonal variation and contraceptive use appear to have little effect on overall sports performance."
+    },
+    {
+      "id": "c269",
+      "hash": "3b7a40a0333b835d",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Carries the paper's recommendation on studying sex differences in muscle and thermoregulatory responses.",
+      "label": "STATEMENT",
+      "explanation": "Future studies examining sex differences in muscle signaling or temperature regulation should recruit more men and women to achieve adequate statistical power for their specific questions."
+    },
+    {
+      "id": "c270",
+      "hash": "2b94d70299f4a616",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Names the main limitation of the paper's cellular arm.",
+      "label": "STATEMENT",
+      "explanation": "A key limitation of the culture experiments was that they did not assess levels of proteins involved in heat shock and growth."
+    },
+    {
+      "id": "c271",
+      "hash": "ac0218416cbdc9d5",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Gives prior cellular evidence linking heating, a stress protein and muscle cell growth.",
+      "label": "DATA",
+      "explanation": "Similar brief heating in vitro has raised HSPA levels alongside changes in protein abundance or myotube development in earlier work."
+    },
+    {
+      "id": "c272",
+      "hash": "be042ec7c204ee04",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Sets the caution the paper attaches to its cellular results.",
+      "label": "STATEMENT",
+      "explanation": "Despite similarities in design and tissue, the culture experiments relied on immortalized muscle cells from mice, so independent results require cautious interpretation pending confirmation across models."
+    },
+    {
+      "id": "c273",
+      "hash": "6ec29092d1ca7117",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Contrasts stimulus familiarity between the cellular model and trained participants.",
+      "label": "STATEMENT",
+      "explanation": "New mouse myotubes lacked previous exposure to heat or growth stimuli. Human participants were also unfamiliar with heating but had experienced recurrent growth signals and adaptation through resistance training."
+    },
+    {
+      "id": "c274",
+      "hash": "cc335457c600e876",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Carries the paper's summary statement on thermoregulatory responses across conditions.",
+      "label": "DATA",
+      "explanation": "Brief whole-body heating, resistance work and resistance work followed by heating raised core temperature similarly, whereas skeletal muscle temperature increases differed."
+    },
+    {
+      "id": "c275",
+      "hash": "25f119426a1a4a71",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Carries the paper's concluding claim for heating alone at the cellular level.",
+      "label": "STATEMENT",
+      "explanation": "Heating alone might directly promote muscle cell enlargement."
+    },
+    {
+      "id": "u01",
+      "hash": "0505d88bf928351a",
+      "pick_tag": null,
+      "pick_reason": "Unclear whether an outlook statement counts as a principle the paper establishes under (1).",
+      "label": "STATEMENT",
+      "explanation": "The results are expected to encourage practical and mechanistic research into how heating affects muscle growth and wasting."
+    },
+    {
+      "id": "u02",
+      "hash": "1fbbced04f5c99b7",
+      "pick_tag": null,
+      "pick_reason": "Unclear whether sample-size justification counts as exercise physiology data under (2).",
+      "label": "DATA",
+      "explanation": "Recruitment targeted 8 people because estimated statistical power required six participants when sex was disregarded."
+    },
+    {
+      "id": "u03",
+      "hash": "da8136225de52909",
+      "pick_tag": null,
+      "pick_reason": "Unclear whether a future-methods suggestion meets (1) or (2).",
+      "label": "STATEMENT",
+      "explanation": "Studying primary human cell lines drawn from diverse populations could improve understanding in the field."
+    }
+  ]
+}
