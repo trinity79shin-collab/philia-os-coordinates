@@ -821,6 +821,34 @@
           "bytes": 59172
         }
       }
+    },
+    {
+      "doi": "10.1152/ajpregu.00031.2023",
+      "title": "Effect of heat stress on heat shock protein expression and hypertrophy-related signaling in the skeletal muscle of trained individuals",
+      "author": "Zachary J. Fennel, Jeremy B. Ducharme, Quint N. Berkemeier, Jonathan W. Specht, Zachary J. McKenna, Shandy E. Simpson, Roberto C. Nava, Kurt A. Escobar, Paul S. Hafen, Michael R. Deyhle, Fabiano T. Amorim, Christine M. Mermier",
+      "published_print": "2023-12-01",
+      "worker": "gpt-6.3 + claude-fable-5-2",
+      "run_date": "2026-12-18",
+      "items": 278,
+      "pdf_sha256_16": "24da099f02a74ce3",
+      "copyright": "under copyright: sentence text withheld (first and last word kept); explanations in the interpretation file",
+      "floor": 3,
+      "connects": [
+        "10.1152/japplphysiol.00811.2015",
+        "10.1152/jappl.1997.83.5.1413"
+      ],
+      "files": {
+        "coordinates": {
+          "path": "data/fennel2023-heat-stress-hypertrophy-signaling__10.1152-ajpregu.00031.2023__coordinates__gpt-6.3-fable5.2-20261218.json",
+          "sha256": "1e1625ade412b7ab0f3ac16208b2e5bef44df7da10cead58f19a6d1e68c12930",
+          "bytes": 129931
+        },
+        "interpretation": {
+          "path": "data/fennel2023-heat-stress-hypertrophy-signaling__10.1152-ajpregu.00031.2023__interpretation__gpt-6.3-fable5.2-20261218.json",
+          "sha256": "bbb3fa36a442a2368a558fe09ca8e83d0602f10b433488ed3f8511a4dd86a6af",
+          "bytes": 130272
+        }
+      }
     }
   ],
   "file_naming": "<author+year>-<keyword>__<DOI with / as ->__<layer>__<worker>-<run date>.json; for a source with no DOI, pmid-<PMID> stands in place of the DOI",
