@@ -849,6 +849,34 @@
           "bytes": 130272
         }
       }
+    },
+    {
+      "doi": "10.1379/1466-1268(2001)006<0386:eishih>2.0.co;2",
+      "title": "Exercise increases serum Hsp72 in humans",
+      "author": "R. C. Walsh, I. Koukoulas, A. Garnham, P. L. Moseley, M. Hargreaves, M. A. Febbraio",
+      "published_print": "2001",
+      "worker": "claude-fable-5-2 + gpt-6.3",
+      "run_date": "2026-12-20",
+      "items": 89,
+      "pdf_sha256_16": "895b0b46c5ca131c",
+      "copyright": "under copyright: sentence text withheld (first and last word kept); explanations in the interpretation file",
+      "floor": 3,
+      "connects": [
+        "10.1152/japplphysiol.00811.2015",
+        "10.1152/ajpcell.00364.2003"
+      ],
+      "files": {
+        "coordinates": {
+          "path": "data/walsh2001-exercise-serum-heat-shock-protein__10.1379-1466-1268-2001-006-0386-eishih-2.0.co-2__coordinates__fable5.2-gpt-6.3-20261220.json",
+          "sha256": "8dc96a0f3d302e717c73e5ef9ce0c4ae9a8272e0aa6d057eeefea0079b288b45",
+          "bytes": 65759
+        },
+        "interpretation": {
+          "path": "data/walsh2001-exercise-serum-heat-shock-protein__10.1379-1466-1268-2001-006-0386-eishih-2.0.co-2__interpretation__fable5.2-gpt-6.3-20261220.json",
+          "sha256": "840c2a1dfb0965c1fa41ec9b45cbe4675a148f77cf950c59d0f8840ba7d28c8f",
+          "bytes": 54739
+        }
+      }
     }
   ],
   "file_naming": "<author+year>-<keyword>__<DOI with / as ->__<layer>__<worker>-<run date>.json; for a source with no DOI, pmid-<PMID> stands in place of the DOI",
