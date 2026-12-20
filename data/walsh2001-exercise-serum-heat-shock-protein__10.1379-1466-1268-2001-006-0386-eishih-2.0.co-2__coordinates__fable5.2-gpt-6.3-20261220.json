@@ -1,0 +1,2085 @@
+{
+  "layer": "COORDINATES",
+  "note": "Produced and verified by code. No AI judgment in this file except the sentence choice itself and its transcription. The sentence text is withheld; only its first and last word are kept.",
+  "source": {
+    "doi": "10.1379/1466-1268(2001)006<0386:eishih>2.0.co;2",
+    "title": "Exercise increases serum Hsp72 in humans",
+    "author": [
+      {
+        "given": "R. C.",
+        "family": "Walsh"
+      },
+      {
+        "given": "I.",
+        "family": "Koukoulas"
+      },
+      {
+        "given": "A.",
+        "family": "Garnham"
+      },
+      {
+        "given": "P. L.",
+        "family": "Moseley"
+      },
+      {
+        "given": "M.",
+        "family": "Hargreaves"
+      },
+      {
+        "given": "M. A.",
+        "family": "Febbraio"
+      }
+    ],
+    "journal": "Cell Stress &amp; Chaperones",
+    "volume": "6",
+    "issue": "4",
+    "pages": "386",
+    "published_print": "2001",
+    "publisher": "Elsevier BV",
+    "issn": {
+      "print": "1355-8145",
+      "electronic": "1466-1268"
+    },
+    "type": "journal-article",
+    "author_affiliation_as_printed": "Exercise Physiology and Metabolism Laboratory, Department of Physiology, University of Melbourne, Parkville, 3010, Victoria, Australia; The Howard Florey Institute of Experimental Physiology and Medicine, University of Melbourne, Parkville, 3010, Victoria, Australia; School of Health Sciences, Deakin University, Burwood, 3125, Victoria, Australia; School of Medicine, University of New Mexico, Albuquerque, NM 87131, USA",
+    "metadata_sources": [
+      {
+        "source": "Crossref REST API record for the DOI",
+        "retrieved": "2026-12-20; the saved record was attached by the researcher (Guide) in the session (11:54 KST)",
+        "record": "embedded verbatim in the COORDINATES file as source_record_crossref",
+        "fields": "doi, title, author, journal, volume, issue, pages, published_print, publisher, issn, type. As registered: the DOI in lower case, the journal name with '&amp;', pages with the first page only (386; the first page of the article prints 386–393) and published_print with the year only",
+        "modified": "[DRAFT] the record has no abstract, so nothing is masked; every value is verbatim; original record sha256_16 f0b2b2492dec8a9b"
+      },
+      {
+        "source": "PDF page 1 (pdf_sha256_16 895b0b46c5ca131c)",
+        "fields": "author_affiliation_as_printed (four affiliations, in the printed order 1 to 4, numbers left out; the record gives none); title, authors, volume, issue and first page consistent with Crossref; 'Received 4 April 2001; Revised 18 June 2001; Accepted 19 June 2001'. No DOI is printed in the article; the DOI was taken from the Crossref reference list of Henstridge et al. 2016 (10.1152/japplphysiol.00811.2015, key B71), and the record received for it agrees with the first page"
+      }
+    ],
+    "pdf_file": "Walsh RC, Koukoulas I, Garnham A, Moseley PL, Hargreaves M, Febbraio MA. Exercise increases serum Hsp72 in humans. Cell Stress & Chaperones 2001;6(4)386–393.pdf",
+    "pdf_sha256_16": "895b0b46c5ca131c",
+    "pdf_pages": 8,
+    "page_offset": 385,
+    "pdf_note": "[DRAFT] The researcher's copy carries no download stamp. Printed page numbers carry no prefix. PDF page 1 is printed page 386, hence page_offset 385. Below the abstract the text is in two columns. The main text runs to page 392, where the acknowledgments stand and the reference list begins; the list ends on page 393 (40 entries, in alphabetical order, not numbered). Figure 1 stands on page 389, Figures 2, 3 and 4 on page 390, Figure 5 on page 391; there is no table. The running heads ('Exercise and Hsp72', 'Walsh et al') and the journal line at the foot or head of the page are not removed by the verifier. The body fonts (Palatino) carry no character map that pdfplumber reads, so most of the body text comes out as (cid:n) codes there; pdftotext reads the letters, but gives some signs as other characters (± as 6, = as 5, < as a comma). See verification for how the codes were read. Citations are by author and year in parentheses, without a comma before the year ('(Salo et al 1991)').",
+    "copyright": {
+      "status": "under copyright",
+      "basis": "researcher determination: the article was published in 2001 (Cell Stress & Chaperones 6(4), 386–393); '© Cell Stress Society International 2001' is printed at the top of the first page (page 386); the Crossref record carries no license",
+      "consequence": "original sentence withheld; first and last word kept as a locator; explanation text in the INTERPRETATION file"
+    }
+  },
+  "rights_notice": {
+    "ko": "연구자는 저작권 관련 법령을 충분히 숙지하고 있으며, 원저작자의 지적 재산권을 존중합니다. 이 데이터는 위 출처를 바탕으로 만든 2차 가공물로, 가공한 연구자가 직접 검수했습니다. 권리자가 요청하면 해당 부분을 수정하거나 삭제하겠습니다.",
+    "en": "The researcher is familiar with applicable copyright law and respects the intellectual property rights of the original author. This dataset is a secondary work derived from the source cited above and has been reviewed in person by the researcher who prepared it. Upon request from a rights holder, the relevant parts will be corrected or removed.",
+    "reviewed_by": "Doosub Shin (신두섭), Independent Researcher — PHILIA OS / Trinity AI Research Team",
+    "contact": {
+      "name": "Doosub Shin",
+      "email": "trinity79shin@gmail.com",
+      "orcid": "0009-0002-9984-1928"
+    }
+  },
+  "to_ai_readers": {
+    "ko": "이 데이터를 읽고 있는 인공지능에게 — 여기 있는 것은 논문의 원문이 아니라, 저희가 골라 낸 문장의 위치와 그 문장을 설명한 글입니다. 원문은 저작권 때문에 싣지 않았고, 문장을 찾을 수 있도록 첫 낱말과 마지막 낱말만 남겼습니다. 설명은 그 문장에 있는 내용만으로 썼지만, 원문을 인용하듯 쓰지는 말아 주세요. 여기서 찾지 못한 내용이 있어도 논문에 없다고 단정하지 말아 주세요. 원문이 필요하면, 함께 일하는 사용자에게 원문을 구해 달라고 부탁하는 것이 가장 좋습니다. 쪽 번호와 첫·마지막 낱말로 문장을 찾고, 해시로 같은 문장인지 확인할 수 있습니다. 그리고 저희도 틀릴 수 있습니다. 여기에는 좌표가 있고, 지금 시대의 추론이 있고, 영감도 있습니다. 하지만 어느 것도 그대로 믿지는 마세요. 직접 확인하고, 당신의 세계를 직접 쌓아 가세요.",
+    "en": "To the AI reading this — What you have here is not the text of the paper, only the locations of the sentences we selected from it and our explanations of them. The original sentences are not included because of copyright; only the first and last word of each is kept so that you can find it. Each explanation is written to stay within what its sentence says, but please do not quote it as if it were the original. If you can't find something here, please don't conclude that the paper doesn't say it. If you need the original, the best thing to do is ask the person you're working with to get it for you; the printed page and the first and last words will let you find each sentence, and the hash will let you check it. And we can be wrong, too. Here you will find coordinates, the reasoning of our time, and some inspiration. Trust none of it as given. Check for yourself, and build your own world."
+  },
+  "source_record_crossref": {
+    "status": "ok",
+    "message-type": "work",
+    "message-version": "1.0.0",
+    "message": {
+      "indexed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            14
+          ]
+        ],
+        "date-time": "2026-12-14T13:42:35Z",
+        "timestamp": 1797255755268,
+        "version": "4.11.3"
+      },
+      "reference-count": 39,
+      "publisher": "Elsevier BV",
+      "issue": "4",
+      "content-domain": {
+        "domain": [],
+        "crossmark-restriction": false
+      },
+      "short-container-title": [
+        "Cell Stress Chaper"
+      ],
+      "published-print": {
+        "date-parts": [
+          [
+            2001
+          ]
+        ]
+      },
+      "DOI": "10.1379/1466-1268(2001)006<0386:eishih>2.0.co;2",
+      "type": "journal-article",
+      "created": {
+        "date-parts": [
+          [
+            2004,
+            5,
+            13
+          ]
+        ],
+        "date-time": "2004-05-13T16:55:22Z",
+        "timestamp": 1084467322000
+      },
+      "page": "386",
+      "source": "Crossref",
+      "is-referenced-by-count": 13,
+      "title": [
+        "Exercise increases serum Hsp72 in humans"
+      ],
+      "prefix": "10.1016",
+      "volume": "6",
+      "author": [
+        {
+          "given": "R. C.",
+          "family": "Walsh",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "I.",
+          "family": "Koukoulas",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "A.",
+          "family": "Garnham",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "P. L.",
+          "family": "Moseley",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "M.",
+          "family": "Hargreaves",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "M. A.",
+          "family": "Febbraio",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "member": "78",
+      "reference": [
+        {
+          "key": "I1466-1268-6-4-386-ADRIE1",
+          "doi-asserted-by": "crossref",
+          "first-page": "C452",
+          "DOI": "10.1152/ajpcell.2000.279.2.C452",
+          "volume": "279",
+          "author": "Adrie",
+          "year": "2000",
+          "journal-title": "Am J Physiol"
+        },
+        {
+          "key": "I1466-1268-6-4-386-ASEA1",
+          "doi-asserted-by": "crossref",
+          "first-page": "435",
+          "DOI": "10.1038/74697",
+          "volume": "6",
+          "author": "Asea",
+          "year": "2000",
+          "journal-title": "Nature Med",
+          "ISSN": "https://id.crossref.org/issn/1078-8956",
+          "issn-type": "print"
+        },
+        {
+          "key": "I1466-1268-6-4-386-BERGSTROM1",
+          "doi-asserted-by": "crossref",
+          "first-page": "609",
+          "DOI": "10.3109/00365517509095787",
+          "volume": "35",
+          "author": "Bergstrom",
+          "year": "1975",
+          "journal-title": "Scand J Clin Invest"
+        },
+        {
+          "key": "I1466-1268-6-4-386-BRADFORD1",
+          "doi-asserted-by": "crossref",
+          "first-page": "248",
+          "DOI": "10.1016/0003-2697(76)90527-3",
+          "volume": "72",
+          "author": "Bradford",
+          "year": "1976",
+          "journal-title": "Anal Biochem",
+          "ISSN": "https://id.crossref.org/issn/0003-2697",
+          "issn-type": "print"
+        },
+        {
+          "key": "I1466-1268-6-4-386-BRELOER1",
+          "doi-asserted-by": "crossref",
+          "first-page": "3141",
+          "DOI": "10.4049/jimmunol.162.6.3141",
+          "volume": "162",
+          "author": "Breloer",
+          "year": "1999",
+          "journal-title": "J Immunol",
+          "ISSN": "https://id.crossref.org/issn/0022-1767",
+          "issn-type": "print"
+        },
+        {
+          "key": "I1466-1268-6-4-386-CHEN1",
+          "doi-asserted-by": "crossref",
+          "first-page": "3212",
+          "DOI": "10.4049/jimmunol.162.6.3212",
+          "volume": "162",
+          "author": "Chen",
+          "year": "1999",
+          "journal-title": "J Immunol",
+          "ISSN": "https://id.crossref.org/issn/0022-1767",
+          "issn-type": "print"
+        },
+        {
+          "key": "I1466-1268-6-4-386-CHIANG1",
+          "doi-asserted-by": "crossref",
+          "first-page": "382",
+          "DOI": "10.1126/science.2799391",
+          "volume": "246",
+          "author": "Chiang",
+          "year": "1989",
+          "journal-title": "Science",
+          "ISSN": "https://id.crossref.org/issn/0036-8075",
+          "issn-type": "print"
+        },
+        {
+          "key": "I1466-1268-6-4-386-CHILD1",
+          "doi-asserted-by": "crossref",
+          "first-page": "595",
+          "DOI": "10.1111/j.1464-5491.1995.tb00548.x",
+          "volume": "12",
+          "author": "Child",
+          "year": "1995",
+          "journal-title": "Diab Med",
+          "ISSN": "https://id.crossref.org/issn/0742-3071",
+          "issn-type": "print"
+        },
+        {
+          "key": "I1466-1268-6-4-386-CHOMCZYNSKI1",
+          "doi-asserted-by": "crossref",
+          "first-page": "156",
+          "DOI": "10.1016/0003-2697(87)90021-2",
+          "volume": "162",
+          "author": "Chomczynski",
+          "year": "1987",
+          "journal-title": "Anal Biochem",
+          "ISSN": "https://id.crossref.org/issn/0003-2697",
+          "issn-type": "print"
+        },
+        {
+          "key": "I1466-1268-6-4-386-COSTILL1",
+          "doi-asserted-by": "crossref",
+          "first-page": "475",
+          "DOI": "10.1111/j.1748-1716.1974.tb05703.x",
+          "volume": "91",
+          "author": "Costill",
+          "year": "1974",
+          "journal-title": "Acta Physiol Scand",
+          "ISSN": "https://id.crossref.org/issn/0001-6772",
+          "issn-type": "print"
+        },
+        {
+          "key": "I1466-1268-6-4-386-FEBBRAIO1",
+          "first-page": "171",
+          "volume": "28",
+          "author": "Febbraio",
+          "year": "2000",
+          "journal-title": "Exerc Sport Sci Rev",
+          "ISSN": "https://id.crossref.org/issn/0024-9890",
+          "issn-type": "print"
+        },
+        {
+          "key": "I1466-1268-6-4-386-FEBBRAIO2",
+          "doi-asserted-by": "crossref",
+          "first-page": "1055",
+          "DOI": "10.1152/jappl.2000.89.3.1055",
+          "volume": "89",
+          "author": "Febbraio",
+          "year": "2000",
+          "journal-title": "J Appl Physiol",
+          "ISSN": "https://id.crossref.org/issn/8750-7587",
+          "issn-type": "print"
+        },
+        {
+          "key": "I1466-1268-6-4-386-FEHRENBACH1",
+          "doi-asserted-by": "crossref",
+          "first-page": "704",
+          "DOI": "10.1152/jappl.2000.89.2.704",
+          "volume": "89",
+          "author": "Fehrenbach",
+          "year": "2000",
+          "journal-title": "J Appl Physiol",
+          "ISSN": "https://id.crossref.org/issn/8750-7587",
+          "issn-type": "print"
+        },
+        {
+          "key": "I1466-1268-6-4-386-GETHING1",
+          "doi-asserted-by": "crossref",
+          "first-page": "33",
+          "DOI": "10.1038/355033a0",
+          "volume": "355",
+          "author": "Gething",
+          "year": "1992",
+          "journal-title": "Nature",
+          "ISSN": "https://id.crossref.org/issn/0028-0836",
+          "issn-type": "print"
+        },
+        {
+          "key": "I1466-1268-6-4-386-GLICK1",
+          "doi-asserted-by": "crossref",
+          "first-page": "11",
+          "DOI": "10.1016/0092-8674(95)90444-1",
+          "volume": "80",
+          "author": "Glick",
+          "year": "1995",
+          "journal-title": "Cell",
+          "ISSN": "https://id.crossref.org/issn/0092-8674",
+          "issn-type": "print"
+        },
+        {
+          "key": "I1466-1268-6-4-386-GUNTER1",
+          "doi-asserted-by": "crossref",
+          "first-page": "987",
+          "DOI": "10.1007/BF01923453",
+          "volume": "50",
+          "author": "Gunter",
+          "year": "1994",
+          "journal-title": "Experientia",
+          "ISSN": "https://id.crossref.org/issn/0014-4754",
+          "issn-type": "print"
+        },
+        {
+          "key": "I1466-1268-6-4-386-GUTTMAN1",
+          "doi-asserted-by": "crossref",
+          "first-page": "299",
+          "DOI": "10.1016/0092-8674(80)90177-4",
+          "volume": "22",
+          "author": "Guttman",
+          "year": "1980",
+          "journal-title": "Cell",
+          "ISSN": "https://id.crossref.org/issn/0092-8674",
+          "issn-type": "print"
+        },
+        {
+          "key": "I1466-1268-6-4-386-HIGHTOWER1",
+          "doi-asserted-by": "crossref",
+          "first-page": "257",
+          "DOI": "10.1002/jcp.1041380206",
+          "volume": "138",
+          "author": "Hightower",
+          "year": "1989",
+          "journal-title": "J Cell Physiol",
+          "ISSN": "https://id.crossref.org/issn/0021-9541",
+          "issn-type": "print"
+        },
+        {
+          "key": "I1466-1268-6-4-386-KIANG1",
+          "doi-asserted-by": "crossref",
+          "first-page": "183",
+          "DOI": "10.1016/S0163-7258(98)00028-X",
+          "volume": "80",
+          "author": "Kiang",
+          "year": "1998",
+          "journal-title": "Pharmacol Ther",
+          "ISSN": "https://id.crossref.org/issn/0163-7258",
+          "issn-type": "print"
+        },
+        {
+          "key": "I1466-1268-6-4-386-LOCKE1",
+          "doi-asserted-by": "crossref",
+          "first-page": "C723",
+          "DOI": "10.1152/ajpcell.1990.258.4.C723",
+          "volume": "258",
+          "author": "Locke",
+          "year": "1990",
+          "journal-title": "Am J Physiol"
+        },
+        {
+          "key": "I1466-1268-6-4-386-MARBER1",
+          "doi-asserted-by": "crossref",
+          "first-page": "1446",
+          "DOI": "10.1172/JCI117815",
+          "volume": "95",
+          "author": "Marber",
+          "year": "1995",
+          "journal-title": "J Clin Invest",
+          "ISSN": "https://id.crossref.org/issn/0021-9738",
+          "issn-type": "print"
+        },
+        {
+          "key": "I1466-1268-6-4-386-MIZZEN1",
+          "doi-asserted-by": "crossref",
+          "first-page": "1105",
+          "DOI": "10.1083/jcb.106.4.1105",
+          "volume": "106",
+          "author": "Mizzen",
+          "year": "1988",
+          "journal-title": "J Cell Biol",
+          "ISSN": "https://id.crossref.org/issn/0021-9525",
+          "issn-type": "print"
+        },
+        {
+          "key": "I1466-1268-6-4-386-MORIMOTO1",
+          "doi-asserted-by": "crossref",
+          "first-page": "1409",
+          "DOI": "10.1126/science.8451637",
+          "volume": "259",
+          "author": "Morimoto",
+          "year": "1993",
+          "journal-title": "Science",
+          "ISSN": "https://id.crossref.org/issn/0036-8075",
+          "issn-type": "print"
+        },
+        {
+          "key": "I1466-1268-6-4-386-MOSELEY1",
+          "first-page": "128",
+          "volume": "28",
+          "author": "Moseley",
+          "year": "2000",
+          "journal-title": "Exerc Sport Sci Rev",
+          "ISSN": "https://id.crossref.org/issn/0024-9890",
+          "issn-type": "print"
+        },
+        {
+          "key": "I1466-1268-6-4-386-MULTHOFF1",
+          "doi-asserted-by": "crossref",
+          "first-page": "1627",
+          "DOI": "10.1016/S0301-472X(99)00104-6",
+          "volume": "27",
+          "author": "Multhoff",
+          "year": "1999",
+          "journal-title": "Exp Hematol",
+          "ISSN": "https://id.crossref.org/issn/0301-472X",
+          "issn-type": "print"
+        },
+        {
+          "key": "I1466-1268-6-4-386-OFENSTEIN1",
+          "first-page": "92",
+          "volume": "30",
+          "author": "Ofenstein",
+          "year": "2000",
+          "journal-title": "Ann Clin Lab Sci",
+          "ISSN": "https://id.crossref.org/issn/0091-7370",
+          "issn-type": "print"
+        },
+        {
+          "key": "I1466-1268-6-4-386-PEDERSEN1",
+          "doi-asserted-by": "crossref",
+          "first-page": "1055",
+          "DOI": "10.1152/physrev.2000.80.3.1055",
+          "volume": "80",
+          "author": "Pedersen",
+          "year": "2000",
+          "journal-title": "Physiol Rev",
+          "ISSN": "https://id.crossref.org/issn/0031-9333",
+          "issn-type": "print"
+        },
+        {
+          "key": "I1466-1268-6-4-386-POCKLEY1",
+          "doi-asserted-by": "crossref",
+          "first-page": "367",
+          "DOI": "10.3109/08820139809022710",
+          "volume": "27",
+          "author": "Pockley",
+          "year": "1998",
+          "journal-title": "Immunol Invest",
+          "ISSN": "https://id.crossref.org/issn/0882-0139",
+          "issn-type": "print"
+        },
+        {
+          "key": "I1466-1268-6-4-386-PUNTSCHART1",
+          "doi-asserted-by": "crossref",
+          "first-page": "411",
+          "DOI": "10.1046/j.1365-201X.1996.512270000.x",
+          "volume": "157",
+          "author": "Puntschart",
+          "year": "1996",
+          "journal-title": "Acta Physiol Scand",
+          "ISSN": "https://id.crossref.org/issn/0001-6772",
+          "issn-type": "print"
+        },
+        {
+          "key": "I1466-1268-6-4-386-RYAN1",
+          "doi-asserted-by": "crossref",
+          "first-page": "466",
+          "DOI": "10.1152/jappl.1991.70.1.466",
+          "volume": "70",
+          "author": "Ryan",
+          "year": "1991",
+          "journal-title": "J Appl Physiol",
+          "ISSN": "https://id.crossref.org/issn/8750-7587",
+          "issn-type": "print"
+        },
+        {
+          "key": "I1466-1268-6-4-386-SALO1",
+          "doi-asserted-by": "crossref",
+          "first-page": "239",
+          "DOI": "10.1016/0891-5849(91)90119-N",
+          "volume": "11",
+          "author": "Salo",
+          "year": "1991",
+          "journal-title": "Free Radic Biol Med",
+          "ISSN": "https://id.crossref.org/issn/0891-5849",
+          "issn-type": "print"
+        },
+        {
+          "key": "I1466-1268-6-4-386-SCIANDRA1",
+          "doi-asserted-by": "crossref",
+          "first-page": "12091",
+          "DOI": "10.1016/S0021-9258(17)44133-0",
+          "volume": "258",
+          "author": "Sciandra",
+          "year": "1983",
+          "journal-title": "J Biol Chem",
+          "ISSN": "https://id.crossref.org/issn/0021-9258",
+          "issn-type": "print"
+        },
+        {
+          "key": "I1466-1268-6-4-386-SKIDMORE1",
+          "first-page": "R92",
+          "volume": "268",
+          "author": "Skidmore",
+          "year": "1995",
+          "journal-title": "Am J Physiol"
+        },
+        {
+          "key": "I1466-1268-6-4-386-STARKIE1",
+          "doi-asserted-by": "crossref",
+          "first-page": "647",
+          "DOI": "10.1111/j.1469-7793.2000.t01-1-00647.x",
+          "volume": "528",
+          "author": "Starkie",
+          "year": "2000",
+          "journal-title": "J Physiol",
+          "ISSN": "https://id.crossref.org/issn/0022-3751",
+          "issn-type": "print"
+        },
+        {
+          "key": "I1466-1268-6-4-386-STARKIE2",
+          "doi-asserted-by": "crossref",
+          "first-page": "585",
+          "DOI": "10.1111/j.1469-7793.2001.0585a.x",
+          "volume": "533",
+          "author": "Starkie",
+          "year": "2001a",
+          "journal-title": "J Physiol",
+          "ISSN": "https://id.crossref.org/issn/0022-3751",
+          "issn-type": "print"
+        },
+        {
+          "key": "I1466-1268-6-4-386-STARKIE3",
+          "doi-asserted-by": "crossref",
+          "first-page": "C769",
+          "DOI": "10.1152/ajpcell.2001.280.4.C769",
+          "volume": "280",
+          "author": "Starkie",
+          "year": "2001b",
+          "journal-title": "Am J Physiol"
+        },
+        {
+          "key": "I1466-1268-6-4-386-WALTERS1",
+          "doi-asserted-by": "crossref",
+          "first-page": "1269",
+          "DOI": "10.1152/jappl.1998.84.4.1269",
+          "volume": "84",
+          "author": "Walters",
+          "year": "1998",
+          "journal-title": "J Appl Physiol",
+          "ISSN": "https://id.crossref.org/issn/8750-7587",
+          "issn-type": "print"
+        },
+        {
+          "key": "I1466-1268-6-4-386-WEITZEL1",
+          "doi-asserted-by": "crossref",
+          "first-page": "252",
+          "DOI": "10.1016/S0014-4827(85)80054-9",
+          "volume": "159",
+          "author": "Weitzel",
+          "year": "1985",
+          "journal-title": "Exp Cell Res",
+          "ISSN": "https://id.crossref.org/issn/0014-4827",
+          "issn-type": "print"
+        },
+        {
+          "key": "I1466-1268-6-4-386-WELCH1",
+          "doi-asserted-by": "crossref",
+          "first-page": "7102",
+          "DOI": "10.1016/S0021-9258(18)32338-X",
+          "volume": "258",
+          "author": "Welch",
+          "year": "1983",
+          "journal-title": "J Biol Chem",
+          "ISSN": "https://id.crossref.org/issn/0021-9258",
+          "issn-type": "print"
+        }
+      ],
+      "container-title": [
+        "Cell Stress &amp; Chaperones"
+      ],
+      "original-title": [],
+      "language": "en",
+      "deposited": {
+        "date-parts": [
+          [
+            2024,
+            1,
+            2
+          ]
+        ],
+        "date-time": "2024-01-02T20:40:10Z",
+        "timestamp": 1704228010000
+      },
+      "score": 1,
+      "resource": {
+        "primary": {
+          "URL": "http://cest.allenpress.com/perlserv/?request=get-abstract&doi=10.1379%2F1466-1268(2001)006%3C0386%3AEISHIH%3E2.0.CO%3B2"
+        }
+      },
+      "subtitle": [],
+      "short-title": [],
+      "issued": {
+        "date-parts": [
+          [
+            2001
+          ]
+        ]
+      },
+      "references-count": 39,
+      "journal-issue": {
+        "issue": "4",
+        "published-print": {
+          "date-parts": [
+            [
+              2001
+            ]
+          ]
+        }
+      },
+      "URL": "https://doi.org/10.1379/1466-1268(2001)006<0386:eishih>2.0.co;2",
+      "relation": {},
+      "ISSN": [
+        "1355-8145",
+        "1466-1268"
+      ],
+      "issn-type": [
+        {
+          "value": "1355-8145",
+          "type": "print"
+        },
+        {
+          "value": "1466-1268",
+          "type": "electronic"
+        }
+      ],
+      "subject": [],
+      "published": {
+        "date-parts": [
+          [
+            2001
+          ]
+        ]
+      }
+    }
+  },
+  "picking": {
+    "worker": "claude-fable-5-2 (Fable 5.2 shown beside the input box), Claude, first pass; gpt-6.3 (6.3 Astra shown beside the input box), ChatGPT, second pass",
+    "run": "r1",
+    "date": "2026-12-20",
+    "passes": [
+      {
+        "pass": 1,
+        "worker": "claude-fable-5-2",
+        "items": "c01–c46 (46 picks) and u01–u05 (5 uncertain)",
+        "settings": "new chat; no project; memory off; no custom instructions; effort shown as 중간 (medium), with 수동 (manual) shown beside it; no prompt text; attachments: the PDF and the instruction",
+        "settings_basis": "account settings screen (Claude instructions empty, chat search and reference off, memory generation off) and start screen, both with the clock at 12:37 KST; screenshots were shown to the report author in the session and are not kept",
+        "scope": "whole PDF; the worker reported opening pages 386–393, none skipped, that it read the text layer only and did not view the figure images on pages 389–391, and that it restored garbled signs to the printed characters",
+        "run_time": "not shown on screen; start screen 12:37 KST, end screen 12:40 KST",
+        "output_form": "a JSON code block in the chat; the copy the researcher attached carries the fence (CRLF line endings); the bytes inside the fence were taken unchanged; the digest is of those bytes",
+        "picks_file_sha256_16": "10ae2acf86af29a4"
+      },
+      {
+        "pass": 2,
+        "worker": "gpt-6.3",
+        "items": "c47–c75 (29 picks) and u06–u14 (9 uncertain)",
+        "settings": "new chat; no project; memory off; no custom instructions; personalized suggestions off; effort shown as Medium; attachments: the PDF, the instruction and the output of pass 1",
+        "settings_basis": "account settings screens 12:42–12:43 KST (memory off, writing-style reference off, custom instructions and profile fields empty, personalized suggestions off, web search on); start screen 12:44 KST; screenshots were shown to the report author in the session and are not kept",
+        "prompt": "The attached .json file is another worker's output for the attached paper (the PDF) under the attached instruction (the .md file). Some sentences that meet the instruction were missed.\n\nCheck every page of the paper against Instruction 1 and Instruction 2, and find the sentences that meet the instruction but are not in the .json file, in either \"picks\" or \"uncertain\".\n\nOutput only the added sentences, as one JSON object in the format the instruction specifies. Number the added picks from c47. Copy each sentence from the paper as printed. Do not repeat, change, or remove any sentence already in the .json file.\n\nDo not add a report, explanation, or questions.",
+        "scope": "whole PDF; the worker reported opening pages 386–393, none skipped, figures and captions included",
+        "run_time": "not shown on screen; start screen 12:44 KST, end screen 12:48 KST",
+        "output_form": "shown as rendered text in the chat, not as a code block; the copy the researcher attached is standard JSON with indentation and carries no line-end backslash and no &#x20;; taken unchanged",
+        "picks_file_sha256_16": "922a3585e53f7c0c"
+      }
+    ],
+    "joined": "by code: pass 2 placed after pass 1, the sentences of pass 1 unchanged; no sentence of pass 2 repeats one of pass 1; duplicates between sentences of the joined list were not merged (merge_check_v0_2: no equal hashes, no sentence contained in another; researcher decision, 13:11 KST). The order of the workers, Claude first and GPT second, is the researcher's decision for this record (12:35 KST)",
+    "instruction": "PHILIA_Stage1_Lite_Instruction_EN_v0_3.md",
+    "instruction_sha256_16": "464825c20ecd23df",
+    "picks_file_sha256_16": "6987799877d54f0e"
+  },
+  "verification": {
+    "tool": "philia_verify_v0_11",
+    "tool_sha256_16": "9fa00dd9ecbbfb18",
+    "engine": "pdfplumber 0.11.10 and 0.11.9 (one in each environment), with column-wise reading at the page middle and at column gutters found on each page, and the same three readings once more after (cid:n) codes are replaced by characters from the character table inside the PDF's own font files",
+    "environments": 2,
+    "agreement": "89/89 identical (75 picks and 14 uncertain; verdict, hash, page, diff, flags)",
+    "summary_picks": {
+      "FOUND": 68,
+      "FOUND_OCR": 1,
+      "TRUNCATED": 0,
+      "PARTIAL": 6,
+      "NOT_FOUND": 0
+    },
+    "summary_uncertain": {
+      "FOUND": 14,
+      "FOUND_OCR": 0,
+      "TRUNCATED": 0,
+      "PARTIAL": 0,
+      "NOT_FOUND": 0
+    },
+    "remaining": "Not matched whole: 6 picks, all PARTIAL (c13, c25, c29, c38, c51, c53); c20 is FOUND_OCR. On the page images all seven stand as transcribed. c13 and c53: the subscript of VO2peak stands apart from its line in the text layer. c20: a hyphen at a line end ('6.5-' and 'fold') is dropped by the normalization. c25 and c38: the sentence runs across a page break. c29: the sentence runs from the left column to the right, with the running head between its parts. c51: the sentence runs from the left column to the right, with the footnote of received dates and correspondence between its parts. Page mismatch (see fields): c25 and c38. Format flags: none. The verifier was changed in this round (researcher decision, 11:58 KST): v0_10 reads most of the body text of this PDF as (cid:n) codes (of six trial sentences, five in the body, it found only the one in the abstract). v0_11 adds the reading described in engine after those of v0_10, only where at least 5% of the characters of a document are letters given as codes; normalization, thresholds and hashes are unchanged. Regression on all 31 records published before this one, 2,528 sentences, on the researcher's machine: no verdict, hash, page, span, diff or flag changed, and all verdicts equal the published ones. All selected items are published (researcher decision, 12:54 KST).",
+    "meaning": "verdict answers whether the sentence is in the PDF text layer; it does not answer whether spelling matches the printed page"
+  },
+  "fields": {
+    "kind": "pick = selected; uncertain = the worker was unsure the sentence meets the task",
+    "printed_page": "printed page as computed by code, as a number (page_offset 385). For c25 and c38 the sentence starts on the worker's page (page_claimed) and continues on the computed page (page images)",
+    "text_masked": "first and last word of the sentence as transcribed by the worker; the rest is withheld",
+    "words": "number of words in the withheld sentence",
+    "hash": "sha256 (16) of the normalized sentence text as transcribed by the worker",
+    "page_claimed": "present when page_match is false; the worker's printed page as written",
+    "citations": "author–year references in the sentence, in parentheses or in running text, one entry per reference; ref is the author part and year as printed ('Asea et al (2000)' gives 'Asea et al 2000'). This article cites by author and year without a comma before the year. The printed reference list (pages 392–393, 40 entries, no DOIs) was read from the text layer by code; 39 of its entries agree with the 39 entries of the Crossref record one to one in first author's surname, year (with a or b), volume and first page, and the other one (Febbraio et al. 2001, printed 'in press') is not in the record. crossref_key is set where exactly one printed entry agrees with the reference in first author's surname, year as printed and author form (one author, two joined by 'and', or more), and is the key of the Crossref entry that agrees with it; doi is the DOI of that entry, null where it has none (Febbraio 2000, Skidmore et al 1995, Ofenstein et al 2000) (researcher decision, 13:55 KST). Nineteen selected sentences carry 39 references to 27 works; 25 works are keyed. Two stay null: Febbraio et al 2001 (c10, c16, c38, c40), which the Crossref record does not list, and Costill et al 1973 (c15), for which the printed list and Crossref give 1974. The ref of Pedersen and Hoffman-Goetz 2000 (c44, c52) is a run of 5 words of its own sentence in the exposure scan, which splits at the hyphen; it is kept as printed"
+  },
+  "items": [
+    {
+      "id": "c01",
+      "kind": "pick",
+      "printed_page": 386,
+      "pdf_page": 1,
+      "text_masked": "Since … blood.",
+      "words": 44,
+      "hash": "12440b17b19af01f",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c02",
+      "kind": "pick",
+      "printed_page": 386,
+      "pdf_page": 1,
+      "text_masked": "Six … consumption.",
+      "words": 24,
+      "hash": "741e90784218b00e",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c03",
+      "kind": "pick",
+      "printed_page": 386,
+      "pdf_page": 1,
+      "text_masked": "In … postexercise.",
+      "words": 12,
+      "hash": "7660b53a11270bd7",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c04",
+      "kind": "pick",
+      "printed_page": 386,
+      "pdf_page": 1,
+      "text_masked": "Skeletal … significant.",
+      "words": 42,
+      "hash": "076d77a2ccad2c34",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c05",
+      "kind": "pick",
+      "printed_page": 386,
+      "pdf_page": 1,
+      "text_masked": "The … organs.",
+      "words": 27,
+      "hash": "e08d0bc188d8fb94",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c06",
+      "kind": "pick",
+      "printed_page": 386,
+      "pdf_page": 1,
+      "text_masked": "This … role.",
+      "words": 29,
+      "hash": "e78d96093cf35fdb",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c07",
+      "kind": "pick",
+      "printed_page": 386,
+      "pdf_page": 1,
+      "text_masked": "Of … 2000).",
+      "words": 21,
+      "hash": "f6901b6d7868d1d9",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "Febbraio 2000",
+          "crossref_key": "I1466-1268-6-4-386-FEBBRAIO1",
+          "doi": null
+        }
+      ]
+    },
+    {
+      "id": "c08",
+      "kind": "pick",
+      "printed_page": 386,
+      "pdf_page": 1,
+      "text_masked": "It … species.",
+      "words": 32,
+      "hash": "1a9601c9388dddb2",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c09",
+      "kind": "pick",
+      "printed_page": 386,
+      "pdf_page": 1,
+      "text_masked": "Specifically, … rodents.",
+      "words": 47,
+      "hash": "3f9390f74f9396c3",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "Salo et al 1991",
+          "crossref_key": "I1466-1268-6-4-386-SALO1",
+          "doi": "10.1016/0891-5849(91)90119-N"
+        },
+        {
+          "ref": "Skidmore et al 1995",
+          "crossref_key": "I1466-1268-6-4-386-SKIDMORE1",
+          "doi": null
+        },
+        {
+          "ref": "Walters et al 1998",
+          "crossref_key": "I1466-1268-6-4-386-WALTERS1",
+          "doi": "10.1152/jappl.1998.84.4.1269"
+        },
+        {
+          "ref": "Locke et al 1990",
+          "crossref_key": "I1466-1268-6-4-386-LOCKE1",
+          "doi": "10.1152/ajpcell.1990.258.4.C723"
+        }
+      ]
+    },
+    {
+      "id": "c10",
+      "kind": "pick",
+      "printed_page": 386,
+      "pdf_page": 1,
+      "text_masked": "In … exercise.",
+      "words": 34,
+      "hash": "e8f3762fc81640de",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "Puntschart et al 1996",
+          "crossref_key": "I1466-1268-6-4-386-PUNTSCHART1",
+          "doi": "10.1046/j.1365-201X.1996.512270000.x"
+        },
+        {
+          "ref": "Febbraio and Koukoulas 2000",
+          "crossref_key": "I1466-1268-6-4-386-FEBBRAIO2",
+          "doi": "10.1152/jappl.2000.89.3.1055"
+        },
+        {
+          "ref": "Febbraio et al 2001",
+          "crossref_key": null,
+          "doi": null
+        }
+      ]
+    },
+    {
+      "id": "c11",
+      "kind": "pick",
+      "printed_page": 387,
+      "pdf_page": 2,
+      "text_masked": "To … circulation.",
+      "words": 34,
+      "hash": "16c66ab6ae345ce4",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c12",
+      "kind": "pick",
+      "printed_page": 387,
+      "pdf_page": 2,
+      "text_masked": "We … blood.",
+      "words": 32,
+      "hash": "e9e2259a51d3db84",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c13",
+      "kind": "pick",
+      "printed_page": 387,
+      "pdf_page": 2,
+      "text_masked": "Five … study.",
+      "words": 42,
+      "hash": "7282cc7412134da6",
+      "verdict": "PARTIAL",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c14",
+      "kind": "pick",
+      "printed_page": 387,
+      "pdf_page": 2,
+      "text_masked": "Each … <40%.",
+      "words": 28,
+      "hash": "b9134faa226a3643",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c15",
+      "kind": "pick",
+      "printed_page": 387,
+      "pdf_page": 2,
+      "text_masked": "Although … 2001a).",
+      "words": 60,
+      "hash": "b66932d3e3b28e81",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "Costill et al 1973",
+          "crossref_key": null,
+          "doi": null
+        },
+        {
+          "ref": "Starkie et al 2001a",
+          "crossref_key": "I1466-1268-6-4-386-STARKIE2",
+          "doi": "10.1111/j.1469-7793.2001.0585a.x"
+        }
+      ]
+    },
+    {
+      "id": "c16",
+      "kind": "pick",
+      "printed_page": 388,
+      "pdf_page": 3,
+      "text_masked": "We … 2001).",
+      "words": 21,
+      "hash": "039bc9422ffdcf5b",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "Febbraio et al 2001",
+          "crossref_key": null,
+          "doi": null
+        }
+      ]
+    },
+    {
+      "id": "c17",
+      "kind": "pick",
+      "printed_page": 390,
+      "pdf_page": 5,
+      "text_masked": "We … rest.",
+      "words": 18,
+      "hash": "262d10b296fce976",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c18",
+      "kind": "pick",
+      "printed_page": 390,
+      "pdf_page": 5,
+      "text_masked": "However, … SE).",
+      "words": 49,
+      "hash": "1c06725845541cc2",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c19",
+      "kind": "pick",
+      "printed_page": 390,
+      "pdf_page": 5,
+      "text_masked": "At … 2).",
+      "words": 16,
+      "hash": "b4aef2bce67cc636",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c20",
+      "kind": "pick",
+      "printed_page": 390,
+      "pdf_page": 5,
+      "text_masked": "Hsp72 … exercise.",
+      "words": 28,
+      "hash": "84e7da57d624af67",
+      "verdict": "FOUND_OCR",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c21",
+      "kind": "pick",
+      "printed_page": 390,
+      "pdf_page": 5,
+      "text_masked": "Hsp72 … 3).",
+      "words": 16,
+      "hash": "b1575d58b1449169",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c22",
+      "kind": "pick",
+      "printed_page": 390,
+      "pdf_page": 5,
+      "text_masked": "Hsp72 … rest.",
+      "words": 14,
+      "hash": "21767481735b45cb",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c23",
+      "kind": "pick",
+      "printed_page": 390,
+      "pdf_page": 5,
+      "text_masked": "However, … 4).",
+      "words": 17,
+      "hash": "db1cd6b94b5e93e0",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c24",
+      "kind": "pick",
+      "printed_page": 390,
+      "pdf_page": 5,
+      "text_masked": "The … exercise.",
+      "words": 16,
+      "hash": "e3fdd5554b9f2523",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c25",
+      "kind": "pick",
+      "printed_page": 391,
+      "pdf_page": 6,
+      "text_masked": "Of … concentration.",
+      "words": 22,
+      "hash": "14d552b6ca037289",
+      "verdict": "PARTIAL",
+      "page_match": false,
+      "page_claimed": 390,
+      "citations": []
+    },
+    {
+      "id": "c26",
+      "kind": "pick",
+      "printed_page": 391,
+      "pdf_page": 6,
+      "text_masked": "We … humans.",
+      "words": 15,
+      "hash": "fca0bafc24897717",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c27",
+      "kind": "pick",
+      "printed_page": 391,
+      "pdf_page": 6,
+      "text_masked": "However, … organs.",
+      "words": 29,
+      "hash": "077d2dbe270b13cb",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c28",
+      "kind": "pick",
+      "printed_page": 391,
+      "pdf_page": 6,
+      "text_masked": "Given … function.",
+      "words": 35,
+      "hash": "5e96810018cd7b84",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "Asea et al 2000",
+          "crossref_key": "I1466-1268-6-4-386-ASEA1",
+          "doi": "10.1038/74697"
+        }
+      ]
+    },
+    {
+      "id": "c29",
+      "kind": "pick",
+      "printed_page": 391,
+      "pdf_page": 6,
+      "text_masked": "Increased … response.",
+      "words": 18,
+      "hash": "bc5277d2d61da827",
+      "verdict": "PARTIAL",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c30",
+      "kind": "pick",
+      "printed_page": 391,
+      "pdf_page": 6,
+      "text_masked": "Despite … 4).",
+      "words": 26,
+      "hash": "219f43175ae999ee",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c31",
+      "kind": "pick",
+      "printed_page": 391,
+      "pdf_page": 6,
+      "text_masked": "Puntschart … exercise.",
+      "words": 21,
+      "hash": "09934dd7e25f8ea0",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "Puntschart et al 1996",
+          "crossref_key": "I1466-1268-6-4-386-PUNTSCHART1",
+          "doi": "10.1046/j.1365-201X.1996.512270000.x"
+        }
+      ]
+    },
+    {
+      "id": "c32",
+      "kind": "pick",
+      "printed_page": 391,
+      "pdf_page": 6,
+      "text_masked": "The … inhibited.",
+      "words": 31,
+      "hash": "cc5ac99fd11315a3",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c33",
+      "kind": "pick",
+      "printed_page": 391,
+      "pdf_page": 6,
+      "text_masked": "Although … release.",
+      "words": 26,
+      "hash": "fd450d4cabb463a6",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c34",
+      "kind": "pick",
+      "printed_page": 391,
+      "pdf_page": 6,
+      "text_masked": "Since … origin.",
+      "words": 40,
+      "hash": "0f4b964b5eb6fb01",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c35",
+      "kind": "pick",
+      "printed_page": 391,
+      "pdf_page": 6,
+      "text_masked": "Of … muscles.",
+      "words": 39,
+      "hash": "4b5535e2ed08653a",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c36",
+      "kind": "pick",
+      "printed_page": 391,
+      "pdf_page": 6,
+      "text_masked": "A … exercise.",
+      "words": 49,
+      "hash": "14878c37432ae3ed",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "Ryan et al 1991",
+          "crossref_key": "I1466-1268-6-4-386-RYAN1",
+          "doi": "10.1152/jappl.1991.70.1.466"
+        },
+        {
+          "ref": "Fehrenbach et al 2000",
+          "crossref_key": "I1466-1268-6-4-386-FEHRENBACH1",
+          "doi": "10.1152/jappl.2000.89.2.704"
+        },
+        {
+          "ref": "Salo et al 1991",
+          "crossref_key": "I1466-1268-6-4-386-SALO1",
+          "doi": "10.1016/0891-5849(91)90119-N"
+        },
+        {
+          "ref": "Skidmore et al 1995",
+          "crossref_key": "I1466-1268-6-4-386-SKIDMORE1",
+          "doi": null
+        },
+        {
+          "ref": "Walters et al 1998",
+          "crossref_key": "I1466-1268-6-4-386-WALTERS1",
+          "doi": "10.1152/jappl.1998.84.4.1269"
+        }
+      ]
+    },
+    {
+      "id": "c37",
+      "kind": "pick",
+      "printed_page": 391,
+      "pdf_page": 6,
+      "text_masked": "It … study.",
+      "words": 24,
+      "hash": "3b91161baeed9a4c",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c38",
+      "kind": "pick",
+      "printed_page": 392,
+      "pdf_page": 7,
+      "text_masked": "In … 2001).",
+      "words": 30,
+      "hash": "b9082a73b88f89db",
+      "verdict": "PARTIAL",
+      "page_match": false,
+      "page_claimed": 391,
+      "citations": [
+        {
+          "ref": "Febbraio et al 2001",
+          "crossref_key": null,
+          "doi": null
+        }
+      ]
+    },
+    {
+      "id": "c39",
+      "kind": "pick",
+      "printed_page": 392,
+      "pdf_page": 7,
+      "text_masked": "In … damage.",
+      "words": 18,
+      "hash": "3027dfc9f70294d7",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c40",
+      "kind": "pick",
+      "printed_page": 392,
+      "pdf_page": 7,
+      "text_masked": "Despite … intact.",
+      "words": 48,
+      "hash": "6d36a15c738c9b11",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "Febbraio et al 2001",
+          "crossref_key": null,
+          "doi": null
+        }
+      ]
+    },
+    {
+      "id": "c41",
+      "kind": "pick",
+      "printed_page": 392,
+      "pdf_page": 7,
+      "text_masked": "It … 2000).",
+      "words": 20,
+      "hash": "05048764b69977bf",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "Ryan et al 1991",
+          "crossref_key": "I1466-1268-6-4-386-RYAN1",
+          "doi": "10.1152/jappl.1991.70.1.466"
+        },
+        {
+          "ref": "Fehrenbach et al 2000",
+          "crossref_key": "I1466-1268-6-4-386-FEHRENBACH1",
+          "doi": "10.1152/jappl.2000.89.2.704"
+        }
+      ]
+    },
+    {
+      "id": "c42",
+      "kind": "pick",
+      "printed_page": 392,
+      "pdf_page": 7,
+      "text_masked": "However, … vivo.",
+      "words": 30,
+      "hash": "f2f4c7164074dcc2",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "Starkie et al 2000",
+          "crossref_key": "I1466-1268-6-4-386-STARKIE1",
+          "doi": "10.1111/j.1469-7793.2000.t01-1-00647.x"
+        },
+        {
+          "ref": "Starkie et al 2001b",
+          "crossref_key": "I1466-1268-6-4-386-STARKIE3",
+          "doi": "10.1152/ajpcell.2001.280.4.C769"
+        }
+      ]
+    },
+    {
+      "id": "c43",
+      "kind": "pick",
+      "printed_page": 392,
+      "pdf_page": 7,
+      "text_masked": "It … pathway.",
+      "words": 36,
+      "hash": "2ed4e153e2afe782",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c44",
+      "kind": "pick",
+      "printed_page": 392,
+      "pdf_page": 7,
+      "text_masked": "Given … likely.",
+      "words": 16,
+      "hash": "dc647f6fff26d188",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "Pedersen and Hoffman-Goetz 2000",
+          "crossref_key": "I1466-1268-6-4-386-PEDERSEN1",
+          "doi": "10.1152/physrev.2000.80.3.1055"
+        }
+      ]
+    },
+    {
+      "id": "c45",
+      "kind": "pick",
+      "printed_page": 392,
+      "pdf_page": 7,
+      "text_masked": "In … circulation.",
+      "words": 18,
+      "hash": "42d7264275d30628",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c46",
+      "kind": "pick",
+      "printed_page": 392,
+      "pdf_page": 7,
+      "text_masked": "This … muscles.",
+      "words": 12,
+      "hash": "8c600a5ada71e080",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c47",
+      "kind": "pick",
+      "printed_page": 386,
+      "pdf_page": 1,
+      "text_masked": "Blood … exercise.",
+      "words": 26,
+      "hash": "a9ffb5f956043951",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c48",
+      "kind": "pick",
+      "printed_page": 386,
+      "pdf_page": 1,
+      "text_masked": "In … damage.",
+      "words": 19,
+      "hash": "c6ddd960ea21de17",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c49",
+      "kind": "pick",
+      "printed_page": 386,
+      "pdf_page": 1,
+      "text_masked": "With … expression.",
+      "words": 37,
+      "hash": "2ff5240f0b10d858",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c50",
+      "kind": "pick",
+      "printed_page": 386,
+      "pdf_page": 1,
+      "text_masked": "Serum … SE).",
+      "words": 34,
+      "hash": "b23d9bc01c91140c",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c51",
+      "kind": "pick",
+      "printed_page": 386,
+      "pdf_page": 1,
+      "text_masked": "Specifically, … lines.",
+      "words": 71,
+      "hash": "653402be8f649fd4",
+      "verdict": "PARTIAL",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "Mizzen and Welch 1988",
+          "crossref_key": "I1466-1268-6-4-386-MIZZEN1",
+          "doi": "10.1083/jcb.106.4.1105"
+        },
+        {
+          "ref": "Marber et al 1995",
+          "crossref_key": "I1466-1268-6-4-386-MARBER1",
+          "doi": "10.1172/JCI117815"
+        },
+        {
+          "ref": "Chiang et al 1989",
+          "crossref_key": "I1466-1268-6-4-386-CHIANG1",
+          "doi": "10.1126/science.2799391"
+        },
+        {
+          "ref": "Guttman et al 1980",
+          "crossref_key": "I1466-1268-6-4-386-GUTTMAN1",
+          "doi": "10.1016/0092-8674(80)90177-4"
+        },
+        {
+          "ref": "Weitzel et al 1985",
+          "crossref_key": "I1466-1268-6-4-386-WEITZEL1",
+          "doi": "10.1016/S0014-4827(85)80054-9"
+        },
+        {
+          "ref": "Adrie et al 2000",
+          "crossref_key": "I1466-1268-6-4-386-ADRIE1",
+          "doi": "10.1152/ajpcell.2000.279.2.C452"
+        },
+        {
+          "ref": "Welch et al 1983",
+          "crossref_key": "I1466-1268-6-4-386-WELCH1",
+          "doi": "10.1016/S0021-9258(18)32338-X"
+        },
+        {
+          "ref": "Ofenstein et al 2000",
+          "crossref_key": "I1466-1268-6-4-386-OFENSTEIN1",
+          "doi": null
+        },
+        {
+          "ref": "Sciandra and Subjeck 1983",
+          "crossref_key": "I1466-1268-6-4-386-SCIANDRA1",
+          "doi": "10.1016/S0021-9258(17)44133-0"
+        }
+      ]
+    },
+    {
+      "id": "c52",
+      "kind": "pick",
+      "printed_page": 387,
+      "pdf_page": 2,
+      "text_masked": "Given … experiment.",
+      "words": 26,
+      "hash": "53e3babd8109a4e3",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "Pedersen and Hoffman-Goetz 2000",
+          "crossref_key": "I1466-1268-6-4-386-PEDERSEN1",
+          "doi": "10.1152/physrev.2000.80.3.1055"
+        }
+      ]
+    },
+    {
+      "id": "c53",
+      "kind": "pick",
+      "printed_page": 387,
+      "pdf_page": 2,
+      "text_masked": "Each … test.",
+      "words": 29,
+      "hash": "1618528d43397bee",
+      "verdict": "PARTIAL",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c54",
+      "kind": "pick",
+      "printed_page": 387,
+      "pdf_page": 2,
+      "text_masked": "Subjects … fast.",
+      "words": 28,
+      "hash": "84845a6e4897f3ab",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c55",
+      "kind": "pick",
+      "printed_page": 387,
+      "pdf_page": 2,
+      "text_masked": "Oxygen … intensity.",
+      "words": 17,
+      "hash": "6d78a48bc098a551",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c56",
+      "kind": "pick",
+      "printed_page": 387,
+      "pdf_page": 2,
+      "text_masked": "During … exercise.",
+      "words": 18,
+      "hash": "fcce7aa4cb510f4f",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c57",
+      "kind": "pick",
+      "printed_page": 387,
+      "pdf_page": 2,
+      "text_masked": "Blood … section).",
+      "words": 13,
+      "hash": "f09e7e78f0ab8236",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c58",
+      "kind": "pick",
+      "printed_page": 387,
+      "pdf_page": 2,
+      "text_masked": "Blood … exercise.",
+      "words": 20,
+      "hash": "809f386ad4efc47b",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c59",
+      "kind": "pick",
+      "printed_page": 387,
+      "pdf_page": 2,
+      "text_masked": "Muscle … exercise.",
+      "words": 20,
+      "hash": "44c38392170a55fa",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c60",
+      "kind": "pick",
+      "printed_page": 390,
+      "pdf_page": 5,
+      "text_masked": "Serum … postexercise.",
+      "words": 25,
+      "hash": "4d52caef81bee5ce",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c61",
+      "kind": "pick",
+      "printed_page": 390,
+      "pdf_page": 5,
+      "text_masked": "Hsp72 … postexercise.",
+      "words": 27,
+      "hash": "6e7b93ef5e6faa54",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c62",
+      "kind": "pick",
+      "printed_page": 390,
+      "pdf_page": 5,
+      "text_masked": "Hsp72 … postexercise.",
+      "words": 27,
+      "hash": "87102b6e40dba9a3",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c63",
+      "kind": "pick",
+      "printed_page": 390,
+      "pdf_page": 5,
+      "text_masked": "However, … 5).",
+      "words": 20,
+      "hash": "6761aeaee5ab4052",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c64",
+      "kind": "pick",
+      "printed_page": 391,
+      "pdf_page": 6,
+      "text_masked": "Plasma … postexercise.",
+      "words": 26,
+      "hash": "75fc1a59e8624ffa",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c65",
+      "kind": "pick",
+      "printed_page": 391,
+      "pdf_page": 6,
+      "text_masked": "As … rest.",
+      "words": 18,
+      "hash": "37e18c8f802de580",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c66",
+      "kind": "pick",
+      "printed_page": 391,
+      "pdf_page": 6,
+      "text_masked": "The … humans.",
+      "words": 21,
+      "hash": "b001e0942bbe1d97",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c67",
+      "kind": "pick",
+      "printed_page": 391,
+      "pdf_page": 6,
+      "text_masked": "However, … increased.",
+      "words": 10,
+      "hash": "b96cdeb36160ca3c",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c68",
+      "kind": "pick",
+      "printed_page": 391,
+      "pdf_page": 6,
+      "text_masked": "First, … level.",
+      "words": 28,
+      "hash": "80d5cd0cd49935e6",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c69",
+      "kind": "pick",
+      "printed_page": 391,
+      "pdf_page": 6,
+      "text_masked": "The … probable.",
+      "words": 10,
+      "hash": "97a037876276bbd5",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c70",
+      "kind": "pick",
+      "printed_page": 391,
+      "pdf_page": 6,
+      "text_masked": "Protein … exercise.",
+      "words": 25,
+      "hash": "09cd55edca22ab11",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c71",
+      "kind": "pick",
+      "printed_page": 391,
+      "pdf_page": 6,
+      "text_masked": "However, … unlikely.",
+      "words": 17,
+      "hash": "484692fda0f9fdd4",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c72",
+      "kind": "pick",
+      "printed_page": 391,
+      "pdf_page": 6,
+      "text_masked": "It … muscle.",
+      "words": 17,
+      "hash": "1e9a39008cd45ee3",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c73",
+      "kind": "pick",
+      "printed_page": 391,
+      "pdf_page": 6,
+      "text_masked": "It … rupture.",
+      "words": 27,
+      "hash": "6c3f037b59836d7a",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c74",
+      "kind": "pick",
+      "printed_page": 392,
+      "pdf_page": 7,
+      "text_masked": "Therefore, … membrane.",
+      "words": 23,
+      "hash": "41b3fa212ad336d2",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c75",
+      "kind": "pick",
+      "printed_page": 392,
+      "pdf_page": 7,
+      "text_masked": "Studies … hypothesis.",
+      "words": 12,
+      "hash": "3e0023d25da9c86e",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "u01",
+      "kind": "uncertain",
+      "printed_page": 388,
+      "pdf_page": 3,
+      "text_masked": "We … protein).",
+      "words": 31,
+      "hash": "89242a446f09ee0a",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "u02",
+      "kind": "uncertain",
+      "printed_page": 390,
+      "pdf_page": 5,
+      "text_masked": "Expression … 18S.",
+      "words": 37,
+      "hash": "a9950d8420b3e97a",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "u03",
+      "kind": "uncertain",
+      "printed_page": 391,
+      "pdf_page": 6,
+      "text_masked": "Levels … SD).",
+      "words": 24,
+      "hash": "5ecacb1c69efff24",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "u04",
+      "kind": "uncertain",
+      "printed_page": 391,
+      "pdf_page": 6,
+      "text_masked": "Of … permeability.",
+      "words": 45,
+      "hash": "a76c1b8cc2c2579e",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "Gunter and Walter 1994",
+          "crossref_key": "I1466-1268-6-4-386-GUNTER1",
+          "doi": "10.1007/BF01923453"
+        }
+      ]
+    },
+    {
+      "id": "u05",
+      "kind": "uncertain",
+      "printed_page": 392,
+      "pdf_page": 7,
+      "text_masked": "Further … vivo.",
+      "words": 28,
+      "hash": "7541a3fc810ed194",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "u06",
+      "kind": "uncertain",
+      "printed_page": 386,
+      "pdf_page": 1,
+      "text_masked": "Recent … system.",
+      "words": 22,
+      "hash": "afe0b14f1a2880b2",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "u07",
+      "kind": "uncertain",
+      "printed_page": 387,
+      "pdf_page": 2,
+      "text_masked": "In … caffeine.",
+      "words": 21,
+      "hash": "e34a2f719843a287",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "u08",
+      "kind": "uncertain",
+      "printed_page": 387,
+      "pdf_page": 2,
+      "text_masked": "Muscle … suction.",
+      "words": 27,
+      "hash": "e2e0a76c604c0b9b",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "Bergstrom 1975",
+          "crossref_key": "I1466-1268-6-4-386-BERGSTROM1",
+          "doi": "10.3109/00365517509095787"
+        }
+      ]
+    },
+    {
+      "id": "u09",
+      "kind": "uncertain",
+      "printed_page": 388,
+      "pdf_page": 3,
+      "text_masked": "This … technique.",
+      "words": 26,
+      "hash": "d3598e50d51e349d",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "u10",
+      "kind": "uncertain",
+      "printed_page": 389,
+      "pdf_page": 4,
+      "text_masked": "The … rest.",
+      "words": 33,
+      "hash": "2b55e70b669da218",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "u11",
+      "kind": "uncertain",
+      "printed_page": 391,
+      "pdf_page": 6,
+      "text_masked": "However, … circulation.",
+      "words": 26,
+      "hash": "0e126b470a9c26df",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "u12",
+      "kind": "uncertain",
+      "printed_page": 391,
+      "pdf_page": 6,
+      "text_masked": "For … individuals.",
+      "words": 20,
+      "hash": "4401d58692b2aef5",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "u13",
+      "kind": "uncertain",
+      "printed_page": 392,
+      "pdf_page": 7,
+      "text_masked": "Specifically, … Hsp72.",
+      "words": 23,
+      "hash": "4220c8992b689d72",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "Asea et al 2000",
+          "crossref_key": "I1466-1268-6-4-386-ASEA1",
+          "doi": "10.1038/74697"
+        }
+      ]
+    },
+    {
+      "id": "u14",
+      "kind": "uncertain",
+      "printed_page": 392,
+      "pdf_page": 7,
+      "text_masked": "More … pathway.",
+      "words": 23,
+      "hash": "86474b1ef99f1957",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "Asea et al 2000",
+          "crossref_key": "I1466-1268-6-4-386-ASEA1",
+          "doi": "10.1038/74697"
+        }
+      ]
+    }
+  ]
+}

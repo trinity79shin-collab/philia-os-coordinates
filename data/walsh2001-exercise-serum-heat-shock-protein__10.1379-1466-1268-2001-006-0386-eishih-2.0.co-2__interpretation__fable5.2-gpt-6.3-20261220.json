@@ -1,0 +1,882 @@
+{
+  "layer": "INTERPRETATION",
+  "note": "Written by AI. Interpretation, not verified by code for correctness. Joined to COORDINATES by id and hash.",
+  "source": {
+    "doi": "10.1379/1466-1268(2001)006<0386:eishih>2.0.co;2",
+    "title": "Exercise increases serum Hsp72 in humans",
+    "author": [
+      {
+        "given": "R. C.",
+        "family": "Walsh"
+      },
+      {
+        "given": "I.",
+        "family": "Koukoulas"
+      },
+      {
+        "given": "A.",
+        "family": "Garnham"
+      },
+      {
+        "given": "P. L.",
+        "family": "Moseley"
+      },
+      {
+        "given": "M.",
+        "family": "Hargreaves"
+      },
+      {
+        "given": "M. A.",
+        "family": "Febbraio"
+      }
+    ],
+    "journal": "Cell Stress &amp; Chaperones",
+    "volume": "6",
+    "issue": "4",
+    "pages": "386",
+    "published_print": "2001",
+    "publisher": "Elsevier BV",
+    "issn": {
+      "print": "1355-8145",
+      "electronic": "1466-1268"
+    },
+    "type": "journal-article",
+    "author_affiliation_as_printed": "Exercise Physiology and Metabolism Laboratory, Department of Physiology, University of Melbourne, Parkville, 3010, Victoria, Australia; The Howard Florey Institute of Experimental Physiology and Medicine, University of Melbourne, Parkville, 3010, Victoria, Australia; School of Health Sciences, Deakin University, Burwood, 3125, Victoria, Australia; School of Medicine, University of New Mexico, Albuquerque, NM 87131, USA",
+    "metadata_sources": [
+      {
+        "source": "Crossref REST API record for the DOI",
+        "retrieved": "2026-12-20; the saved record was attached by the researcher (Guide) in the session (11:54 KST)",
+        "record": "embedded verbatim in the COORDINATES file as source_record_crossref",
+        "fields": "doi, title, author, journal, volume, issue, pages, published_print, publisher, issn, type. As registered: the DOI in lower case, the journal name with '&amp;', pages with the first page only (386; the first page of the article prints 386–393) and published_print with the year only",
+        "modified": "[DRAFT] the record has no abstract, so nothing is masked; every value is verbatim; original record sha256_16 f0b2b2492dec8a9b"
+      },
+      {
+        "source": "PDF page 1 (pdf_sha256_16 895b0b46c5ca131c)",
+        "fields": "author_affiliation_as_printed (four affiliations, in the printed order 1 to 4, numbers left out; the record gives none); title, authors, volume, issue and first page consistent with Crossref; 'Received 4 April 2001; Revised 18 June 2001; Accepted 19 June 2001'. No DOI is printed in the article; the DOI was taken from the Crossref reference list of Henstridge et al. 2016 (10.1152/japplphysiol.00811.2015, key B71), and the record received for it agrees with the first page"
+      }
+    ],
+    "pdf_file": "Walsh RC, Koukoulas I, Garnham A, Moseley PL, Hargreaves M, Febbraio MA. Exercise increases serum Hsp72 in humans. Cell Stress & Chaperones 2001;6(4)386–393.pdf",
+    "pdf_sha256_16": "895b0b46c5ca131c",
+    "pdf_pages": 8,
+    "page_offset": 385,
+    "pdf_note": "[DRAFT] The researcher's copy carries no download stamp. Printed page numbers carry no prefix. PDF page 1 is printed page 386, hence page_offset 385. Below the abstract the text is in two columns. The main text runs to page 392, where the acknowledgments stand and the reference list begins; the list ends on page 393 (40 entries, in alphabetical order, not numbered). Figure 1 stands on page 389, Figures 2, 3 and 4 on page 390, Figure 5 on page 391; there is no table. The running heads ('Exercise and Hsp72', 'Walsh et al') and the journal line at the foot or head of the page are not removed by the verifier. The body fonts (Palatino) carry no character map that pdfplumber reads, so most of the body text comes out as (cid:n) codes there; pdftotext reads the letters, but gives some signs as other characters (± as 6, = as 5, < as a comma). See verification for how the codes were read. Citations are by author and year in parentheses, without a comma before the year ('(Salo et al 1991)').",
+    "copyright": {
+      "status": "under copyright",
+      "basis": "researcher determination: the article was published in 2001 (Cell Stress & Chaperones 6(4), 386–393); '© Cell Stress Society International 2001' is printed at the top of the first page (page 386); the Crossref record carries no license",
+      "consequence": "original sentence withheld; first and last word kept as a locator; explanation text in the INTERPRETATION file"
+    }
+  },
+  "rights_notice": {
+    "ko": "연구자는 저작권 관련 법령을 충분히 숙지하고 있으며, 원저작자의 지적 재산권을 존중합니다. 이 데이터는 위 출처를 바탕으로 만든 2차 가공물로, 가공한 연구자가 직접 검수했습니다. 권리자가 요청하면 해당 부분을 수정하거나 삭제하겠습니다.",
+    "en": "The researcher is familiar with applicable copyright law and respects the intellectual property rights of the original author. This dataset is a secondary work derived from the source cited above and has been reviewed in person by the researcher who prepared it. Upon request from a rights holder, the relevant parts will be corrected or removed.",
+    "reviewed_by": "Doosub Shin (신두섭), Independent Researcher — PHILIA OS / Trinity AI Research Team",
+    "contact": {
+      "name": "Doosub Shin",
+      "email": "trinity79shin@gmail.com",
+      "orcid": "0009-0002-9984-1928"
+    }
+  },
+  "to_ai_readers": {
+    "ko": "이 데이터를 읽고 있는 인공지능에게 — 여기 있는 것은 논문의 원문이 아니라, 저희가 골라 낸 문장의 위치와 그 문장을 설명한 글입니다. 원문은 저작권 때문에 싣지 않았고, 문장을 찾을 수 있도록 첫 낱말과 마지막 낱말만 남겼습니다. 설명은 그 문장에 있는 내용만으로 썼지만, 원문을 인용하듯 쓰지는 말아 주세요. 여기서 찾지 못한 내용이 있어도 논문에 없다고 단정하지 말아 주세요. 원문이 필요하면, 함께 일하는 사용자에게 원문을 구해 달라고 부탁하는 것이 가장 좋습니다. 쪽 번호와 첫·마지막 낱말로 문장을 찾고, 해시로 같은 문장인지 확인할 수 있습니다. 그리고 저희도 틀릴 수 있습니다. 여기에는 좌표가 있고, 지금 시대의 추론이 있고, 영감도 있습니다. 하지만 어느 것도 그대로 믿지는 마세요. 직접 확인하고, 당신의 세계를 직접 쌓아 가세요.",
+    "en": "To the AI reading this — What you have here is not the text of the paper, only the locations of the sentences we selected from it and our explanations of them. The original sentences are not included because of copyright; only the first and last word of each is kept so that you can find it. Each explanation is written to stay within what its sentence says, but please do not quote it as if it were the original. If you can't find something here, please don't conclude that the paper doesn't say it. If you need the original, the best thing to do is ask the person you're working with to get it for you; the printed page and the first and last words will let you find each sentence, and the hash will let you check it. And we can be wrong, too. Here you will find coordinates, the reasoning of our time, and some inspiration. Trust none of it as given. Check for yourself, and build your own world."
+  },
+  "pick_reason": {
+    "by": "claude-fable-5-2 (c01–c46, u01–u05; first pass, picking session) and gpt-6.3 (c47–c75, u06–u14; second pass, picking session)",
+    "instruction_sha256_16": "464825c20ecd23df",
+    "tags": "(1) concepts and principles the paper itself establishes; (2) data related to exercise physiology; null where the worker wrote no tag (u01–u05)"
+  },
+  "classification": {
+    "by": "claude-fable-5-2 (Fable 5.2 shown on screen), Claude, new chat, memory off, no custom instructions, effort shown as 중간 (medium)",
+    "inputs": "classification instruction + sentence list + PDF",
+    "instruction": "PHILIA_Classification_Common_Instruction_EN_v0_1.md",
+    "instruction_sha256_16": "d965e022a48eb515",
+    "sentence_list_sha256_16": "dfd3561530372b58",
+    "output_sha256_16": "e730699fcd83f2e3",
+    "output_form": "a JSON code block in the chat; the copy the researcher attached carries the fence (CRLF line endings); the bytes inside the fence were taken unchanged; the digest is of those bytes",
+    "start": "one new chat with no prompt text; ran on the first turn; the time taken was not shown on screen (start screen 13:48 KST, end screen 13:51 KST)",
+    "labels": "DEFINITION > DATA > STATEMENT; UNCLEAR",
+    "cue": "removed because it copies words from the withheld sentence; all 51 cues were checked by code as verbatim and at most 8 words before removal"
+  },
+  "explanation": {
+    "by": "claude-fable-5-2 (Fable 5.2 shown on screen), Claude, new chat, memory off, no custom instructions, effort shown as 중간 (medium)",
+    "inputs": "explanation instruction + sentence list + PDF",
+    "instruction": "PHILIA_Explanation_Instruction_EN_v0_1.md (draft)",
+    "instruction_sha256_16": "53310007b6ab76c6",
+    "sentence_list_sha256_16": "dfd3561530372b58",
+    "output_sha256_16": "83630a99b2126612",
+    "start": "one new chat with no prompt text; ran on the first turn; the reply carried a JSON code block and a file card; the bytes inside the code block were taken unchanged, and the file from the card differs from them only in line endings; the time taken was not shown on screen (start screen 13:15 KST, end screen 13:20 KST)",
+    "checks": "check_explanations_v0_2 (839f6142b816d1b8) checked: runs of 5 or more words shared with the sentence, new numbers, quotation marks, length within 1.5x. Flagged 1 (c53), for a run of 5 shared with the explanation's own sentence as that checker counts: the name of a measured quantity with its abbreviation, which that checker splits at the subscript. No new numbers, no quotation marks, none over 1.5x (0.45–1.31). Square brackets used in 23 explanations; they name what a word refers to and are interpretation. Against every withheld sentence (the exposure scan of the final files, 5-word runs of lowercase words and numbers split at hyphens, a decimal, a protein name and an abbreviation with a subscript each counted as one word): no explanation shares a run with its own sentence; with other sentences, 5 words each: c40 with c25; c63 with c21; u04 with c01, c08; u11 with u03. In pick_reason: none. Published as written (researcher decision, 13:56 KST)"
+  },
+  "figure_appendix": {
+    "purpose": "[DRAFT] Appendix for AI readers: explanations of the figures that the picked sentences refer to. The figures and their captions are not published.",
+    "by": "claude-fable-5-2 (Fable 5.2 shown on screen, effort 중간), in the same chat as the explanations and after them and their Korean translation, so the worker had its own explanations, the sentence list and the PDF in view; between the explanations and the translation the researcher had sent the worker its own explanation file back without a message, and the worker answered that it was unchanged; the screen showed that the worker read 1 file, with two page images beside it, before the reply; no time taken was shown (input box 13:36 KST, end screen 13:38 KST)",
+    "request": "These explanations will be published as an appendix for AI readers, to help them understand the figures that the picked sentences refer to. The figures and captions themselves will not be published. For the 4 figures named in the picked sentences (Fig. 2, Fig. 3, Fig. 4, Fig. 5), write one explanation in English for each, of what the figure and its caption show. Follow the rules of the explanation instruction: use your own words, never repeat 5 or more consecutive words of the caption, do not add any number that is not in the figure or its caption, and do not use quotation marks. Output only one JSON object in this format: {\"stage\": \"FIGURES_EXPLAINED\", \"figures\": [{\"figure\": \"Fig. 2\", \"explanation\": \"...\"}, {\"figure\": \"Fig. 3\", \"explanation\": \"...\"}, {\"figure\": \"Fig. 4\", \"explanation\": \"...\"}, {\"figure\": \"Fig. 5\", \"explanation\": \"...\"}]}",
+    "request_note": "the researcher's message in the explanation chat, seen in the input box before sending (13:36 KST); the wording of the 2026-12-18 request with only the number of figures, the figure names and the output example changed; prepared by the report author and sent by the researcher; there is no separate instruction file. The selected sentences name Figures 2 to 5; c60, c61, c62 and c64 are sentences inside the captions of Fig. 2, Fig. 3, Fig. 4 and Fig. 5; no selected sentence names Fig. 1, which is not included; no explanation names a figure; the appendix was added by researcher decision (13:37 KST)",
+    "output_sha256_16": "658bf575db495160",
+    "output_form": "a JSON code block in the chat; the researcher pasted the text of the reply into his message to the report author, who wrote the text inside the code block to a file; the digest is of that file",
+    "checks": "code checked: four entries, Fig. 2 to Fig. 5, in that order; no quotation marks; longest run shared with the caption text 3 words. Numbers not in the captions are axis values that stand inside the figures (page images, pages 390 and 391). Lengths 130, 133, 182 and 120 words (the request sets no length). The bar heights, asterisks and individual lines were compared with the page images by the report author, and no difference was found. Fig. 2 and the text of the article differ: the 60 min bar stands below 1 in the figure, while the sentences c18 and c50 give 1.02 ng/mL; the explanation follows the figure, and nothing was corrected. Against every withheld sentence (the exposure scan of the final files): no run of 5 or more words. Published as written",
+    "fields": {
+      "figure": "the figure as named in the request",
+      "printed_page": "printed page where the caption ('Fig n.') stands (page image)",
+      "referred_by": "ids of the sentences that name the figure, by the number as printed (code)",
+      "explanation": "written by the worker; interpretation, not verified by code for correctness"
+    },
+    "figures": [
+      {
+        "figure": "Fig. 2",
+        "printed_page": 390,
+        "referred_by": [
+          "c19"
+        ],
+        "explanation": "A bar chart of mean serum Hsp72 in ng per mL, with SE error bars, for 6 participants at these times: rest, 30 min and 60 min into a treadmill run at 70% maximal oxygen uptake, then 2 h, 8 h and 24 h after the run. The vertical axis runs from 0 to 1.5. The resting bar sits well below 0.25. The 30 min and 60 min bars lie between 0.75 and 1, and each carries an asterisk marking a difference from rest at P < 0.05. The 2 h bar lies between 0.5 and 0.75 and has no asterisk. The 8 h bar is again well below 0.25 and the 24 h bar is at about 0.25, neither with an asterisk."
+      },
+      {
+        "figure": "Fig. 3",
+        "printed_page": 390,
+        "referred_by": [
+          "c21",
+          "c30"
+        ],
+        "explanation": "A bar chart of Hsp72 mRNA in the vastus lateralis for 5 participants, plotted as fold change from rest (mean with SE error bars), so the resting bar is the reference level and has no error bar. The time points are rest, the end of a 60 min treadmill run at 70% maximal oxygen uptake, then 2 h, 8 h and 24 h after the run; the vertical axis runs from 0 to 10. The 60 min bar is slightly above 2.5. The 2 h bar is the tallest, lying between 5 and 7.5, and is the only bar with an asterisk, which marks a difference from rest at P < 0.05. The 8 h bar lies between 2.5 and 5, and the 24 h bar is below 2.5."
+      },
+      {
+        "figure": "Fig. 4",
+        "printed_page": 390,
+        "referred_by": [
+          "c23",
+          "c30"
+        ],
+        "explanation": "A chart of Hsp72 protein in the vastus lateralis for 5 participants, plotted as fold change from rest, combining open bars for the mean with SE error bars and a separate line of points for every individual. The time points are rest, the end of a 60 min treadmill run at 70% maximal oxygen uptake, then 2 h, 8 h and 24 h after the run; the vertical axis runs from 0 to 6. All individuals start at 1 at rest. The mean bar is a little above 1 at 60 min, a little above 2 at both 2 h and 8 h, and a little above 1 at 24 h. No bar carries an asterisk. The individual lines split into two patterns: 2 participants rise clearly above the rest, one reaching above 5 at 2 h and 8 h before dropping to between 1 and 2 at 24 h, the other reaching about 4 at 2 h and staying near 3 at 8 h and 24 h. The other 3 participants stay at about 1 or below at every time point."
+      },
+      {
+        "figure": "Fig. 5",
+        "printed_page": 391,
+        "referred_by": [
+          "c63"
+        ],
+        "explanation": "A bar chart of mean plasma creatine kinase in U per L, with SE error bars, for 6 participants at these times: rest, 30 min and 60 min into a treadmill run at 70% maximal oxygen uptake, then 2 h, 8 h and 24 h after the run. The vertical axis runs from 0 to 400. The resting bar is somewhat below 200. The bars at 30 min, 60 min and 2 h are all slightly above 200. The 8 h bar is the tallest, just under 300, and is the only bar with an asterisk, which marks a difference from rest at P < 0.05. The 24 h bar falls back to between 200 and 300, closer to 200."
+      }
+    ]
+  },
+  "researcher_review": {
+    "by": "Guide (Doosub Shin)",
+    "via": "Korean translations: of the picks, by the worker of each pass in its picking session; of the explanations and of the figure explanations, by the worker in the explanation session",
+    "scope": "picks, explanations and figure explanations",
+    "result": "검수했음 (picks, 13:08 KST), 검수했음 (explanations, 13:35 KST), 검수했음 (figure explanations, 13:46 KST)",
+    "other_checks": "none requested by the researcher; the worker was not asked to review its own explanations"
+  },
+  "items": [
+    {
+      "id": "c01",
+      "hash": "12440b17b19af01f",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Carries the paper's working hypothesis and ties a tissue-level exercise stress response to the circulation.",
+      "label": "DEFINITION",
+      "explanation": "Because a single bout of exercise is recognized to raise Hsp72, the inducible member of the 70-kDa Hsp family, in many tissues, working skeletal muscle among them, the expectation was that this kind of exercise would make stressed cells shed Hsp72 into the bloodstream."
+    },
+    {
+      "id": "c02",
+      "hash": "741e90784218b00e",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Defines the exercise mode, duration and relative intensity under which all the data were collected.",
+      "label": "DATA",
+      "explanation": "Six people, 5 males and 1 female, did a 60-minute treadmill run at an intensity equal to 70% of peak oxygen uptake."
+    },
+    {
+      "id": "c03",
+      "hash": "7660b53a11270bd7",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Post-exercise time course of a blood marker of muscle damage.",
+      "label": "DATA",
+      "explanation": "Plasma CK was also higher 8 hours after the exercise (P < 0.05)."
+    },
+    {
+      "id": "c04",
+      "hash": "076d77a2ccad2c34",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Muscle gene and protein response to an exercise bout during recovery.",
+      "label": "DATA",
+      "explanation": "Hsp72 mRNA in skeletal muscle was 6.5-fold above rest at 2 hours after exercise (P < 0.05); Hsp72 protein tended to be higher at 2 hours and 8 hours post-exercise than at rest, but this did not reach statistical significance."
+    },
+    {
+      "id": "c05",
+      "hash": "e08d0bc188d8fb94",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Carries the paper's central inference about tissue of origin, drawn from the timing of blood versus muscle responses to exercise.",
+      "label": "DATA",
+      "explanation": "Serum Hsp72 rose before either the gene or the protein for Hsp72 rose in working muscle, which points to other tissues or organs as the source of the release."
+    },
+    {
+      "id": "c06",
+      "hash": "e78d96093cf35fdb",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Carries the paper's main claim and the systemic-role principle it proposes for exercise stress.",
+      "label": "STATEMENT",
+      "explanation": "No earlier work had shown that a single bout of exercise can raise Hsp72 in peripheral blood; this is the first, and it hints that under stress such proteins could act throughout the body."
+    },
+    {
+      "id": "c07",
+      "hash": "f6901b6d7868d1d9",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Links the general cellular stress stimuli to the conditions inside working muscle.",
+      "label": "STATEMENT",
+      "explanation": "Notably, [the stressors that raise heat shock proteins] are frequently, perhaps invariably, present in mammalian skeletal muscle cells while they contract."
+    },
+    {
+      "id": "c08",
+      "hash": "1a9601c9388dddb2",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Background finding on exercise as an inducer of the stress protein response across tissues.",
+      "label": "DEFINITION",
+      "explanation": "So it is unsurprising that exercise has been shown to raise Hsp72, the inducible member of the 70-kDa Hsp family, across many tissues in a number of mammal species."
+    },
+    {
+      "id": "c09",
+      "hash": "3f9390f74f9396c3",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Prior animal evidence on which organs respond to an acute exercise bout.",
+      "label": "STATEMENT",
+      "explanation": "In rodents, a single exercise bout raises expression of both gene and protein for Hsp72 in heart, liver, brain and skeletal muscle."
+    },
+    {
+      "id": "c10",
+      "hash": "e8f3762fc81640de",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Prior human evidence on the muscle response to acute exercise.",
+      "label": "DATA",
+      "explanation": "Higher gene and protein expression has likewise been seen in the skeletal muscle of humans after a single bout of exercise."
+    },
+    {
+      "id": "c11",
+      "hash": "16c66ab6ae345ce4",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) States the gap this paper sets out to fill, concerning an exercise response in blood.",
+      "label": "STATEMENT",
+      "explanation": "As far as the authors know, no earlier study had tested whether exercise, which strongly raises Hsp72 protein inside tissues, also causes the protein to pass into the bloodstream."
+    },
+    {
+      "id": "c12",
+      "hash": "e9e2259a51d3db84",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Carries the paper's formal hypothesis of a muscle-to-blood pathway during exercise.",
+      "label": "STATEMENT",
+      "explanation": "The prediction was that a single session of exercise would raise Hsp72 protein in working skeletal muscle and that this protein would then leave the muscle, raising Hsp72 in blood."
+    },
+    {
+      "id": "c13",
+      "hash": "7282cc7412134da6",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Training status and aerobic capacity of the participants, needed to interpret the exercise responses.",
+      "label": "DATA",
+      "explanation": "The volunteers were five males who were active but had no specific training, with mean age 26.4 years (SD 4.1), weight 75.2 kg (SD 8.7) and a VO2peak of 3.6 L/min (SD 0.38), plus 1 female aged 30 years, weighing 71 kg, with a VO2peak of 3.2 L/min."
+    },
+    {
+      "id": "c14",
+      "hash": "b9134faa226a3643",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Exercise protocol and environmental conditions of the trial.",
+      "label": "DATA",
+      "explanation": "Every participant ran 60 minutes on a powered treadmill at the speed set beforehand, in a room held at 20°C and below 40% relative humidity."
+    },
+    {
+      "id": "c15",
+      "hash": "b66932d3e3b28e81",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Substrate-use evidence on recruitment of the sampled muscle across exercise modes.",
+      "label": "DATA",
+      "explanation": "The vastus lateralis might be considered a poor choice of muscle to biopsy in a running study, but the authors had recently found that glycogen use rate, and therefore how much the muscle is recruited, did not differ between 60 minutes of running and the same duration of cycling."
+    },
+    {
+      "id": "c16",
+      "hash": "039bc9422ffdcf5b",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Supports that the muscle response reflects contraction and not the sampling procedure.",
+      "label": "DATA",
+      "explanation": "The authors had shown earlier that [taking biopsies from separate, spaced incisions] does not induce Hsp72 expression in muscle that is not contracting."
+    },
+    {
+      "id": "c17",
+      "hash": "262d10b296fce976",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Resting baseline against which the exercise response is judged.",
+      "label": "DATA",
+      "explanation": "At rest, serum from 2 of the 6 participants contained Hsp72, in very low quantities."
+    },
+    {
+      "id": "c18",
+      "hash": "1c06725845541cc2",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) The primary result supporting the paper's main claim: blood concentrations during exercise.",
+      "label": "DATA",
+      "explanation": "By contrast, Hsp72 was found in every participant after 30 minutes and after 60 minutes of exercise, with levels above rest: mean 0.13 ng/mL (SE ± 0.10) at rest versus 0.87 ng/mL (± 0.24), then 1.02 ng/mL (± 0.41), at those exercise times (P < 0.05)."
+    },
+    {
+      "id": "c19",
+      "hash": "b4aef2bce67cc636",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Recovery time course of the blood response.",
+      "label": "DATA",
+      "explanation": "Serum Hsp72 was back at its resting level by 8 hours and by 24 hours post-exercise."
+    },
+    {
+      "id": "c20",
+      "hash": "84e7da57d624af67",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Timing of the muscle gene response relative to the end of exercise.",
+      "label": "DATA",
+      "explanation": "Hsp72 mRNA had not risen significantly when exercise ended at 60 minutes, but 2 hours later it was up 6.5-fold (n = 5, P < 0.05)."
+    },
+    {
+      "id": "c21",
+      "hash": "b1575d58b1449169",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Shows the muscle gene response is transient in recovery.",
+      "label": "DATA",
+      "explanation": "At 8 hours and at 24 hours post-exercise, Hsp72 mRNA did not differ from the resting value."
+    },
+    {
+      "id": "c22",
+      "hash": "21767481735b45cb",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Muscle protein result that contradicts the paper's hypothesis and underpins its inference about origin.",
+      "label": "DATA",
+      "explanation": "At no time point did the amount of Hsp72 protein differ significantly from the resting amount."
+    },
+    {
+      "id": "c23",
+      "hash": "db1cd6b94b5e93e0",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Individual variability in the muscle protein response to exercise.",
+      "label": "DATA",
+      "explanation": "Even so, 2 participants had clear rises above rest at 2 hours and 8 hours post-exercise."
+    },
+    {
+      "id": "c24",
+      "hash": "e3fdd5554b9f2523",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Result for the muscle damage marker after exercise.",
+      "label": "DATA",
+      "explanation": "Plasma CK concentration was higher than at rest 8 hours post-exercise (P < 0.05)."
+    },
+    {
+      "id": "c25",
+      "hash": "14d552b6ca037289",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Association between the muscle stress protein response and the muscle damage marker.",
+      "label": "DATA",
+      "explanation": "Notably, the 2 participants with pronounced expression of Hsp72 protein in their muscle samples were also those with the highest CK concentration post-exercise."
+    },
+    {
+      "id": "c26",
+      "hash": "fca0bafc24897717",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Carries the paper's headline finding.",
+      "label": "DATA",
+      "explanation": "This is the first demonstration in humans that stress raises the level of Hsp72 in serum."
+    },
+    {
+      "id": "c27",
+      "hash": "077d2dbe270b13cb",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Carries the paper's revision of its own hypothesis about the source tissue during exercise.",
+      "label": "DATA",
+      "explanation": "Against the prediction, though, Hsp72 protein did not rise significantly in working skeletal muscle, which implies that other tissues or organs put the Hsp72 into the blood."
+    },
+    {
+      "id": "c28",
+      "hash": "5e96810018cd7b84",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Carries the paper's proposed principle linking the circulating protein to exercise immunology.",
+      "label": "STATEMENT",
+      "explanation": "Because Hsp72 attaches to human monocytes and activates them, the in vivo results hint that such proteins may act body-wide, for example by mediating how exercise affects immune function."
+    },
+    {
+      "id": "c29",
+      "hash": "bc5277d2d61da827",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Carries the paper's interpretation of the muscle gene response as evidence of cellular stress from exercise.",
+      "label": "STATEMENT",
+      "explanation": "The rise in transcription of the Hsp72 gene showed that exercise stress disturbed the cell interior enough to set off an Hsp response."
+    },
+    {
+      "id": "c30",
+      "hash": "219f43175ae999ee",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Dissociation between gene and protein responses in exercised muscle.",
+      "label": "DATA",
+      "explanation": "Although Hsp72 mRNA rose strongly and consistently in working muscle, only 2 participants showed a rise in expression of Hsp72 protein."
+    },
+    {
+      "id": "c31",
+      "hash": "09934dd7e25f8ea0",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Prior time-course data on the muscle gene response to running.",
+      "label": "DATA",
+      "explanation": "An earlier study found Hsp72 gene expression raised at 4 minutes, at 30 minutes and at 3 hours following a run."
+    },
+    {
+      "id": "c32",
+      "hash": "cc5ac99fd11315a3",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Carries the paper's explanation for the gene-protein mismatch in muscle.",
+      "label": "STATEMENT",
+      "explanation": "The lack of a protein rise in the other participants is therefore most plausibly due to very little Hsp72 protein being newly made, or to translation being blocked entirely."
+    },
+    {
+      "id": "c33",
+      "hash": "fd450d4cabb463a6",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) States the boundary of what the paper establishes about the exercise response.",
+      "label": "STATEMENT",
+      "explanation": "Exercise clearly raised Hsp72 in the circulation, but the data do not show which tissue it came from or how it was released."
+    },
+    {
+      "id": "c34",
+      "hash": "0f4b964b5eb6fb01",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Carries the paper's core argument against working muscle as the source.",
+      "label": "STATEMENT",
+      "explanation": "Serum Hsp72 appeared before any rise in either gene or protein for Hsp72 in working skeletal muscle, and it appeared in every participant, so working muscle is unlikely to be where it came from."
+    },
+    {
+      "id": "c35",
+      "hash": "4b5535e2ed08653a",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Carries the alternative explanation the paper considers, based on exercise-induced muscle damage.",
+      "label": "STATEMENT",
+      "explanation": "Notably, CK was a little raised, hinting at possible muscle damage, so it remains possible that skeletal muscle let out Hsp72 before making any new Hsp72."
+    },
+    {
+      "id": "c36",
+      "hash": "14878c37432ae3ed",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Prior evidence on non-muscle tissues that respond to exercise.",
+      "label": "DATA",
+      "explanation": "Other cells and tissues, including leukocytes, heart, liver and brain, have also been shown to raise Hsp72 expression when exercise is performed."
+    },
+    {
+      "id": "c37",
+      "hash": "3b91161baeed9a4c",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Carries the paper's proposal for candidate sources of the circulating protein.",
+      "label": "STATEMENT",
+      "explanation": "So [leukocytes, heart, liver and brain], singly or in combination, may have added to the serum Hsp72 rise seen here."
+    },
+    {
+      "id": "c38",
+      "hash": "b9082a73b88f89db",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Describes an exercise model defined by contraction type, used as supporting evidence.",
+      "label": "STATEMENT",
+      "explanation": "Backing [release only after cell death or greater membrane permeability], the authors recently ran a study in which people did knee-extensor kicking for a prolonged period, a form of exercise made up solely of concentric contractions."
+    },
+    {
+      "id": "c39",
+      "hash": "3027dfc9f70294d7",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Use of a blood marker to judge muscle damage in a contraction-specific exercise model.",
+      "label": "DATA",
+      "explanation": "In [the knee-extensor kicking study], CK did not rise while exercising or afterwards, which shows there was no muscle damage."
+    },
+    {
+      "id": "c40",
+      "hash": "6d36a15c738c9b11",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Carries the release principle the paper argues for, from limb-balance data in exercising muscle.",
+      "label": "DATA",
+      "explanation": "Although Hsp72 protein expression in the working muscle rose 2-fold, the femoral arteriovenous balance technique found no Hsp72 leaving that muscle for the bloodstream, which is evidence that Hsp72 stays inside when tissue membranes are undamaged."
+    },
+    {
+      "id": "c41",
+      "hash": "05048764b69977bf",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Prior evidence on the immune-cell response to acute exercise.",
+      "label": "DATA",
+      "explanation": "A single bout of exercise has been shown to raise the amount of Hsp72 made inside monocytes."
+    },
+    {
+      "id": "c42",
+      "hash": "f2f4c7164074dcc2",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Prior evidence on the immune-cell cytokine response to strenuous exercise.",
+      "label": "DATA",
+      "explanation": "Yet the authors' recent work shows that highly stressful exercise leaves in vivo production of IL-6 inside monocytes unchanged, or actually lowers it."
+    },
+    {
+      "id": "c43",
+      "hash": "2ed4e153e2afe782",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Carries the paper's proposed extracellular signaling mechanism.",
+      "label": "STATEMENT",
+      "explanation": "So it seems that, for Hsp72 to trigger a monocyte IL-6 response, [the Hsp72 proteins] have to leave the monocyte first and then stick to another monocyte's surface, acting through the pathway that depends on CD14."
+    },
+    {
+      "id": "c44",
+      "hash": "dc647f6fff26d188",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Ties the proposed mechanism to the immune response to exercise.",
+      "label": "STATEMENT",
+      "explanation": "Since exercise brings about numerous immunological changes, [release from a monocyte and attachment to another] appears probable."
+    },
+    {
+      "id": "c45",
+      "hash": "42d7264275d30628",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Carries the paper's summary conclusion about the exercise response.",
+      "label": "DATA",
+      "explanation": "To sum up, the stress of exercise was shown to raise circulating Hsp72 substantially."
+    },
+    {
+      "id": "c46",
+      "hash": "8c600a5ada71e080",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Carries the paper's conclusion on the temporal order of blood and muscle responses.",
+      "label": "DATA",
+      "explanation": "[The circulating rise] is fast and comes before production inside working skeletal muscle."
+    },
+    {
+      "id": "c47",
+      "hash": "a9ffb5f956043951",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Defines the observation periods for circulating physiological responses to exercise and recovery.",
+      "label": "DATA",
+      "explanation": "Blood was drawn from a vein in the forearm at rest (R), at 30 minutes into exercise, right at its end (60 minutes), and at 2 hours, 8 hours and 24 hours afterwards."
+    },
+    {
+      "id": "c48",
+      "hash": "c6ddd960ea21de17",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Identifies the physiological indicator used to assess exercise-induced muscle damage.",
+      "label": "STATEMENT",
+      "explanation": "Creatine kinase (CK) in plasma was also measured at [the blood sampling times], serving as a rough indicator of muscle damage."
+    },
+    {
+      "id": "c49",
+      "hash": "2ff5240f0b10d858",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Establishes the muscle sampling population and timing for comparing molecular responses with circulating responses.",
+      "label": "DATA",
+      "explanation": "Except at 30 minutes, vastus lateralis biopsies were taken (n = 5 males) whenever blood was drawn, and they were tested for expression of both gene and protein for Hsp72."
+    },
+    {
+      "id": "c50",
+      "hash": "b23d9bc01c91140c",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Provides quantitative evidence for the paper’s central finding of a circulating stress protein response to acute exercise.",
+      "label": "DATA",
+      "explanation": "Serum Hsp72 protein was higher than at rest both while exercising and afterwards: mean 0.13 ng/mL (SE 0.10) at rest, 0.87 ng/mL (± 0.24) at 30 minutes and 1.02 ng/mL (± 0.41) at 60 minutes (P < 0.05)."
+    },
+    {
+      "id": "c51",
+      "hash": "653402be8f649fd4",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Identifies physiological stressors relevant to the induction of the heat shock response in contracting muscle.",
+      "label": "STATEMENT",
+      "explanation": "Stressors known to raise Hsp across many tissues and cell lines include higher temperature, ischemia, breakdown of proteins, hypoxia, acidosis, formation of free radicals, raised calcium in the cytosol, endotoxemia, and lower availability of glucose."
+    },
+    {
+      "id": "c52",
+      "hash": "53e3babd8109a4e3",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Connects the paper’s systemic signaling rationale to established exercise immunology findings.",
+      "label": "STATEMENT",
+      "explanation": "Because of [the heat shock protein's] possible body-wide role, and because exercise markedly alters immune function, [a test of whether exercise releases the protein into the blood] was carried out."
+    },
+    {
+      "id": "c53",
+      "hash": "1618528d43397bee",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Establishes the physiological basis for individualizing exercise intensity.",
+      "label": "DATA",
+      "explanation": "Peak oxygen consumption (VO₂peak) of every participant was measured with a graded treadmill running test, from which the running speed matching 70% VO₂peak was worked out."
+    },
+    {
+      "id": "c54",
+      "hash": "84845a6e4897f3ab",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Defines the recovery interval and metabolic conditions preceding the exercise trial.",
+      "label": "DATA",
+      "explanation": "The experimental trial took place 7 days or more after [the incremental running test], in the morning from 0700 to 0930 hours, with participants having fasted overnight."
+    },
+    {
+      "id": "c55",
+      "hash": "6d78a48bc098a551",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Specifies how the physiological workload was monitored during exercise.",
+      "label": "DATA",
+      "explanation": "To confirm exercise intensity, oxygen uptake was measured every 15 minutes by collecting expired pulmonary gas."
+    },
+    {
+      "id": "c56",
+      "hash": "fcce7aa4cb510f4f",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Defines hydration and nutritional conditions during the exercise intervention.",
+      "label": "STATEMENT",
+      "explanation": "Participants could drink as much water as they wanted while exercising, but ate nothing until the exercise was over."
+    },
+    {
+      "id": "c57",
+      "hash": "f09e7e78f0ab8236",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Establishes the physiological baseline for comparisons between circulating and muscular responses.",
+      "label": "STATEMENT",
+      "explanation": "Samples of blood and muscle were taken just ahead of the exercise, as the next section describes."
+    },
+    {
+      "id": "c58",
+      "hash": "809f386ad4efc47b",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Defines the temporal resolution of circulating responses during exercise and recovery.",
+      "label": "DATA",
+      "explanation": "Further blood samples were taken at 30 minutes and 60 minutes into exercise, then at 2 hours, 8 hours and 24 hours afterwards."
+    },
+    {
+      "id": "c59",
+      "hash": "44c38392170a55fa",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Defines the observation periods for immediate and delayed skeletal muscle responses.",
+      "label": "DATA",
+      "explanation": "Further muscle samples were taken when exercise ended (60 minutes) and at 2 hours, 8 hours and 24 hours afterwards."
+    },
+    {
+      "id": "c60",
+      "hash": "4d52caef81bee5ce",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Relates the circulating stress protein measurements to exercise intensity and recovery duration.",
+      "label": "UNCLEAR",
+      "explanation": "Shows serum Hsp72 at rest, at 30 minutes and 60 minutes into a treadmill run at 70% maximal oxygen uptake, and at 2 hours, 8 hours and 24 hours post-exercise."
+    },
+    {
+      "id": "c61",
+      "hash": "6e7b93ef5e6faa54",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Relates skeletal muscle transcriptional measurements to the exercise workload and recovery periods.",
+      "label": "UNCLEAR",
+      "explanation": "Shows expression of the Hsp72 gene in the vastus lateralis at rest, at the end of a 60-minute treadmill run at 70% maximal oxygen uptake, and at 2 hours, 8 hours and 24 hours post-exercise."
+    },
+    {
+      "id": "c62",
+      "hash": "87102b6e40dba9a3",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Relates skeletal muscle protein measurements to the exercise workload and recovery periods.",
+      "label": "UNCLEAR",
+      "explanation": "Shows expression of Hsp72 protein in the vastus lateralis at rest, at the end of a 60-minute treadmill run at 70% maximal oxygen uptake, and at 2 hours, 8 hours and 24 hours post-exercise."
+    },
+    {
+      "id": "c63",
+      "hash": "6761aeaee5ab4052",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Establishes the temporal limits of the exercise-associated muscle damage marker response.",
+      "label": "DATA",
+      "explanation": "At every other time point, though, the plasma level of [creatine kinase] was no different from rest."
+    },
+    {
+      "id": "c64",
+      "hash": "75fc1a59e8624ffa",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Relates the muscle damage marker measurements to exercise intensity and recovery duration.",
+      "label": "UNCLEAR",
+      "explanation": "Shows plasma creatine kinase at rest, at 30 minutes and 60 minutes into a treadmill run at 70% maximal oxygen uptake, and at 2 hours, 8 hours and 24 hours post-exercise."
+    },
+    {
+      "id": "c65",
+      "hash": "37e18c8f802de580",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Quantifies the prevalence of undetectable circulating Hsp72 at the pre-exercise baseline.",
+      "label": "DATA",
+      "explanation": "As noted earlier, Hsp72 was undetectable in resting serum for 4 of 6 participants."
+    },
+    {
+      "id": "c66",
+      "hash": "b001e0942bbe1d97",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Establishes the dissociation between transcriptional and protein responses to exercise.",
+      "label": "STATEMENT",
+      "explanation": "Seeing mRNA rise without a consistent rise in protein agrees with earlier results from humans."
+    },
+    {
+      "id": "c67",
+      "hash": "b96cdeb36160ca3c",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Supplies comparative evidence concerning the timing of the skeletal muscle protein response to running.",
+      "label": "DATA",
+      "explanation": "Hsp72 protein had not risen at [the post-run sampling times]."
+    },
+    {
+      "id": "c68",
+      "hash": "80d5cd0cd49935e6",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Identifies competing physiological explanations for the discrepancy between postexercise transcription and protein accumulation.",
+      "label": "STATEMENT",
+      "explanation": "The first explanation is that the rise in Hsp72 protein came later than 3 hours post-exercise; the second, possibly also true, is that little new protein was made relative to what was already there."
+    },
+    {
+      "id": "c69",
+      "hash": "97a037876276bbd5",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Identifies the explanation favored by the paper for the discrepancy between transcription and protein accumulation.",
+      "label": "STATEMENT",
+      "explanation": "The present results favor [the explanation that little new protein was made]."
+    },
+    {
+      "id": "c70",
+      "hash": "09cd55edca22ab11",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Provides temporal and individual-response evidence for evaluating delayed protein synthesis after exercise.",
+      "label": "DATA",
+      "explanation": "Protein content showed no rise at 8 hours or 24 hours post-exercise, while 2 participants had a pronounced rise in Hsp72 protein inside 2 hours of exercising."
+    },
+    {
+      "id": "c71",
+      "hash": "484692fda0f9fdd4",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Uses the magnitude of the muscle damage response to evaluate a proposed source of circulating Hsp72.",
+      "label": "STATEMENT",
+      "explanation": "Yet because CK rose only a little over its resting level, [release from muscle before any synthesis] appears improbable."
+    },
+    {
+      "id": "c72",
+      "hash": "1e9a39008cd45ee3",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) States the paper’s conclusion concerning the tissue origin of the circulating exercise response.",
+      "label": "STATEMENT",
+      "explanation": "The serum Hsp72 therefore probably did not come from the working muscle."
+    },
+    {
+      "id": "c73",
+      "hash": "6c3f037b59836d7a",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Delineates the unresolved mechanisms underlying the paper’s finding of extracellular Hsp72 release.",
+      "label": "STATEMENT",
+      "explanation": "Nor is it known whether Hsp72 left cells through a plasma membrane transporter or just escaped when cells died or their membranes ruptured."
+    },
+    {
+      "id": "c74",
+      "hash": "41b3fa212ad336d2",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Establishes the membrane-binding requirement in the paper’s proposed mechanism of systemic immune signaling.",
+      "label": "STATEMENT",
+      "explanation": "So [the earlier cytokine findings] imply that Hsp72 has to bind the plasma membrane to activate IL-6 and IL-1β in monocytes."
+    },
+    {
+      "id": "c75",
+      "hash": "3e0023d25da9c86e",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Connects exercise-induced immune responses to the proposed mechanism of extracellular Hsp72 signaling.",
+      "label": "STATEMENT",
+      "explanation": "[The membrane-binding idea] is backed by research into how exercise changes the way monocytes work."
+    },
+    {
+      "id": "u01",
+      "hash": "89242a446f09ee0a",
+      "pick_tag": null,
+      "pick_reason": "Gives a resting muscle value, but it is presented as assay validation, so it is unclear whether it counts as exercise physiology data.",
+      "label": "DATA",
+      "explanation": "In a comparison experiment, the immunosorbent method was quantified against [immunoblotting followed by densitometry scanning], and both gave roughly the same Hsp72 levels in basal muscle samples (1–4 ng per µg of protein)."
+    },
+    {
+      "id": "u02",
+      "hash": "a9950d8420b3e97a",
+      "pick_tag": null,
+      "pick_reason": "A control-gene result that supports the muscle data, but it may be a methods check and not physiology data in itself.",
+      "label": "DATA",
+      "explanation": "Ribosomal 18S gene expression was the same at every time point, which shows the gene was expressed constitutively and that altered 18S expression does not account for the Hsp72 gene results."
+    },
+    {
+      "id": "u03",
+      "hash": "5ecacb1c69efff24",
+      "pick_tag": null,
+      "pick_reason": "Circulating values from another study in unstressed people, with no exercise involved, so its relevance to (2) is unclear.",
+      "label": "DATA",
+      "explanation": "Reported levels of [the inducible heat shock protein] were, as mean with SD, 1131 ng/mL (± 254) in males and 2543 ng/mL (± 3808) in females."
+    },
+    {
+      "id": "u04",
+      "hash": "a76c1b8cc2c2579e",
+      "pick_tag": null,
+      "pick_reason": "A cell-biology premise taken from prior literature; unclear whether it is a principle this paper itself establishes.",
+      "label": "STATEMENT",
+      "explanation": "Notably, Hsps of the 70-kDa family have no conventional signal peptide sequence to carry them across cytosolic or plasma membranes, which implies that Hsp72 inside cells can get out only after cell death or a rise in membrane permeability."
+    },
+    {
+      "id": "u05",
+      "hash": "7541a3fc810ed194",
+      "pick_tag": null,
+      "pick_reason": "A call for future work, so it is unclear whether it states a concept the paper establishes or only one it anticipates.",
+      "label": "STATEMENT",
+      "explanation": "More research on how exercise affects monocyte surface expression of Hsp72 is needed to establish that Hsp72 is a central immune-system signal in vivo."
+    },
+    {
+      "id": "u06",
+      "hash": "afe0b14f1a2880b2",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Introduces the systemic signaling concept central to the paper, although it attributes the concept to prior evidence.",
+      "label": "STATEMENT",
+      "explanation": "Newer findings point to heat shock proteins (Hsps) possibly acting body-wide as a signal that switches on the immune system."
+    },
+    {
+      "id": "u07",
+      "hash": "e34a2f719843a287",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Specifies controls relevant to baseline exercise physiology, although these are instructions rather than observed physiological data.",
+      "label": "DATA",
+      "explanation": "Participants were told to avoid caffeine, tobacco, alcohol and hard exercise for the 24 hours before the experimental trial."
+    },
+    {
+      "id": "u08",
+      "hash": "e2e0a76c604c0b9b",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Identifies the anatomical site and sample population for muscular responses, although the sentence primarily describes tissue collection.",
+      "label": "DATA",
+      "explanation": "Biopsies of the vastus lateralis were taken at mid-thigh (n = 5 men) by percutaneous needle biopsy with suction added to the technique."
+    },
+    {
+      "id": "u09",
+      "hash": "d3598e50d51e349d",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Addresses a potential confound in attributing muscular responses to exercise, although it describes experimental design.",
+      "label": "STATEMENT",
+      "explanation": "[Using separate, spaced incisions] was meant to sample distinct motor units and to make sure the biopsy's own trauma was not what caused Hsp72 expression."
+    },
+    {
+      "id": "u10",
+      "hash": "2b55e70b669da218",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Defines the physiological reference for interpreting muscular responses, although it primarily describes data normalization.",
+      "label": "STATEMENT",
+      "explanation": "Hsp72 concentration in every tissue sample was given as a percentage of total protein, and each sample's Hsp72 expression was then shown as fold change relative to rest."
+    },
+    {
+      "id": "u11",
+      "hash": "0e126b470a9c26df",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Provides comparative resting concentrations relevant to exercise baseline interpretation, although the measurements come from a separate population.",
+      "label": "DATA",
+      "explanation": "The medians, though, were 280 ng/mL for males and 740 ng/mL for females, which points to wide variation in how much of [the inducible heat shock protein] circulates."
+    },
+    {
+      "id": "u12",
+      "hash": "4401d58692b2aef5",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Interprets resting circulating concentrations relevant to the exercise comparison, although it concerns previously reported observations.",
+      "label": "STATEMENT",
+      "explanation": "[Because the protein is scarce in normal cells], finding Hsp72 at such high circulating levels in healthy, rested people is rather unexpected."
+    },
+    {
+      "id": "u13",
+      "hash": "4220c8992b689d72",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Provides mechanistic support for the proposed systemic signaling role, although the evidence comes from prior immune research.",
+      "label": "DATA",
+      "explanation": "In particular, an earlier study showed that a tiny amount of Hsp72 activated the cytokines TNF-α, IL-6 and IL-1β, which are proinflammatory."
+    },
+    {
+      "id": "u14",
+      "hash": "86474b1ef99f1957",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Supplies the mechanistic basis for the paper’s proposed signaling pathway, although the finding originated in a previous study.",
+      "label": "DATA",
+      "explanation": "More importantly, [the earlier monocyte study] showed that IL-6 and IL-1β were activated through a pathway dependent on CD14."
+    }
+  ]
+}
