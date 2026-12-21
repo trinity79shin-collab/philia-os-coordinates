@@ -877,6 +877,34 @@
           "bytes": 54739
         }
       }
+    },
+    {
+      "doi": "10.1152/japplphysiol.01052.2018",
+      "title": "Role of heat shock proteins 70/90 in exercise physiology and exercise immunology and their diagnostic potential in sports",
+      "author": "Karsten Krüger, Thomas Reichel, Carsten Zeilinger",
+      "published_print": "2019-04-01",
+      "worker": "gpt-6.3 + claude-fable-5-2",
+      "run_date": "2026-12-21",
+      "items": 173,
+      "pdf_sha256_16": "fb5f446075c2cb9f",
+      "copyright": "under copyright: sentence text withheld (first and last word kept); explanations in the interpretation file",
+      "floor": 3,
+      "connects": [
+        "10.1152/physiol.00024.2024",
+        "10.1152/ajpcell.00364.2003"
+      ],
+      "files": {
+        "coordinates": {
+          "path": "data/kruger2019-heat-shock-protein-biomarker__10.1152-japplphysiol.01052.2018__coordinates__gpt-6.3-fable5.2-20261221.json",
+          "sha256": "fb75dbec339adef6e93c13ab3232ee5bf6f07056b462d47387625454860da858",
+          "bytes": 98381
+        },
+        "interpretation": {
+          "path": "data/kruger2019-heat-shock-protein-biomarker__10.1152-japplphysiol.01052.2018__interpretation__gpt-6.3-fable5.2-20261221.json",
+          "sha256": "83b6e0203e3357019b5e0180dcd27a44a70bda9cdb893f42a6f8240e7bf408cc",
+          "bytes": 83050
+        }
+      }
     }
   ],
   "file_naming": "<author+year>-<keyword>__<DOI with / as ->__<layer>__<worker>-<run date>.json; for a source with no DOI, pmid-<PMID> stands in place of the DOI",
