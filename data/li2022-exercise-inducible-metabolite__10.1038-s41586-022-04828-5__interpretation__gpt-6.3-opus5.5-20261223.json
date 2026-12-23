@@ -1,0 +1,1450 @@
+{
+  "layer": "INTERPRETATION",
+  "note": "Written by AI. Interpretation, not verified by code for correctness. Joined to COORDINATES by id and hash.",
+  "source": {
+    "doi": "10.1038/s41586-022-04828-5",
+    "title": "An exercise-inducible metabolite that suppresses feeding and obesity",
+    "author": [
+      {
+        "given": "Veronica L.",
+        "family": "Li"
+      },
+      {
+        "given": "Yang",
+        "family": "He"
+      },
+      {
+        "given": "Kévin",
+        "family": "Contrepois"
+      },
+      {
+        "given": "Hailan",
+        "family": "Liu"
+      },
+      {
+        "given": "Joon T.",
+        "family": "Kim"
+      },
+      {
+        "given": "Amanda L.",
+        "family": "Wiggenhorn"
+      },
+      {
+        "given": "Julia T.",
+        "family": "Tanzo"
+      },
+      {
+        "given": "Alan Sheng-Hwa",
+        "family": "Tung"
+      },
+      {
+        "given": "Xuchao",
+        "family": "Lyu"
+      },
+      {
+        "given": "Peter-James H.",
+        "family": "Zushin"
+      },
+      {
+        "given": "Robert S.",
+        "family": "Jansen"
+      },
+      {
+        "given": "Basil",
+        "family": "Michael"
+      },
+      {
+        "given": "Kang Yong",
+        "family": "Loh"
+      },
+      {
+        "given": "Andrew C.",
+        "family": "Yang"
+      },
+      {
+        "given": "Christian S.",
+        "family": "Carl"
+      },
+      {
+        "given": "Christian T.",
+        "family": "Voldstedlund"
+      },
+      {
+        "given": "Wei",
+        "family": "Wei"
+      },
+      {
+        "given": "Stephanie M.",
+        "family": "Terrell"
+      },
+      {
+        "given": "Benjamin C.",
+        "family": "Moeller"
+      },
+      {
+        "given": "Rick M.",
+        "family": "Arthur"
+      },
+      {
+        "given": "Gareth A.",
+        "family": "Wallis"
+      },
+      {
+        "given": "Koen",
+        "family": "van de Wetering"
+      },
+      {
+        "given": "Andreas",
+        "family": "Stahl"
+      },
+      {
+        "given": "Bente",
+        "family": "Kiens"
+      },
+      {
+        "given": "Erik A.",
+        "family": "Richter"
+      },
+      {
+        "given": "Steven M.",
+        "family": "Banik"
+      },
+      {
+        "given": "Michael P.",
+        "family": "Snyder"
+      },
+      {
+        "given": "Yong",
+        "family": "Xu"
+      },
+      {
+        "given": "Jonathan Z.",
+        "family": "Long"
+      }
+    ],
+    "journal": "Nature",
+    "volume": "606",
+    "issue": "7915",
+    "pages": "785-790",
+    "published_print": "2022-06-23",
+    "publisher": "Springer Science and Business Media LLC",
+    "issn": {
+      "print": "0028-0836",
+      "electronic": "1476-4687"
+    },
+    "type": "journal-article",
+    "author_affiliation_as_printed": "1. Department of Pathology, Stanford University School of Medicine, Stanford, CA, USA.; 2. Department of Chemistry, Stanford University, Stanford, CA, USA.; 3. Department of Genetics, Stanford University School of Medicine, Stanford, CA, USA.; 4. Stanford ChEM-H, Stanford University, Stanford, CA, USA.; 5. Stanford Cardiovascular Institute, Stanford University, Stanford, CA, USA.; 6. Stanford Diabetes Research Center, Stanford University, Stanford, CA, USA.; 7. Department of Biology, Stanford University, Stanford, CA, USA.; 8. Department of Anatomy and the Bakar Aging Research Institute, University of California San Francisco, San Francisco, CA, USA; 9. Department of Molecular and Cellular Biology, Baylor College of Medicine, Houston, TX USA.; 10. Children’s Nutrition Research Center, Department of Pediatrics, Baylor College of Medicine, Houston, TX USA.; 11. Department of Nutrition and Toxicology, University of California Berkeley, Berkeley, CA USA.; 12. Maddy Equine Analytical Chemistry Laboratory, California Animal Health and Food Safety Laboratory, School of Veterinary Medicine, University of California at Davis, Davis, CA, USA; 13. Department of Molecular Biosciences, School of Veterinary Medicine, University of California, Davis, CA, USA; 14. School of Sport, Exercise, and Rehabilitation Sciences, College of Life and Environmental Sciences, University of Birmingham, United Kingdom.; 15. August Krogh Section of Molecular Physiology, Department of Nutrition, Exercise and Sports, Faculty of Science, University of Copenhagen, Copenhagen, Denmark.; 16. Netherlands Cancer Institute, Amsterdam, Netherlands.; 17. Department of Microbiology, Radboud University, Nijmegen, Netherlands.; 18. Department of Dermatology and Cutaneous Biology, Thomas Jefferson University, Philadelphia, Pennsylvania USA.",
+    "metadata_sources": [
+      {
+        "source": "Crossref REST API record for the DOI",
+        "retrieved": "2026-12-23 by the researcher (Guide); the saved record was attached in the session (11:29 KST)",
+        "record": "embedded verbatim in the COORDINATES file as source_record_crossref",
+        "fields": "doi, title, author, journal, volume, issue, pages, published_print, publisher, issn, type; the record leaves every author affiliation empty, so author_affiliation_as_printed is taken from the PDF",
+        "modified": "nothing is masked: the record carries no abstract; every value is verbatim; the record lists 32 references with their titles; the entry 4828_CR31 (the 2005 report that u10 names by title) shares a run of 12 words with u10 (exposure scan of the final files); left as it is (researcher decision, 14:39 KST); original record sha256_16 8b0389ee3ab6c146"
+      },
+      {
+        "source": "PDF pages 1 and 2 (pdf_sha256_16 cdca925473be5911)",
+        "fields": "title and the 29 authors in the same order and spelling as Crossref; author_affiliation_as_printed (18 numbered affiliations, in print order, the numbers as printed); 'HHS Public Access', 'Author manuscript', 'available in PMC 2022 December 20' and 'Published in final edited form as: Nature. 2022 June ; 606(7915): 785–790. doi:10.1038/s41586-022-04828-5.' are printed on page 1, consistent with Crossref (published_print 2022-06-23, published online 2022-06-15). The printed reference list has 31 numbered entries and the record 32 (see fields)"
+      }
+    ],
+    "pdf_file": "Li et al. 2022, Nature, An exercise-inducible metabolite that suppresses feeding and obesity DOI 10.1038s41586-022-04828-5.pdf",
+    "pdf_sha256_16": "cdca925473be5911",
+    "pdf_pages": 27,
+    "page_offset": 0,
+    "pdf_note": "[DRAFT] The researcher's copy is the author manuscript deposited in PubMed Central (HHS Public Access), not the version printed in Nature; its wording may differ from the printed version. It carries no download stamp. Each page has the running head 'Li et al.' with 'Page n', the footer line 'Nature. Author manuscript; available in PMC 2022 December 20.', and the words 'Author Manuscript' repeated down the left margin; none of these is removed by the verifier. The page number n of the manuscript equals the PDF page, hence page_offset 0; printed page numbers carry no prefix. Text is in one column. Page 1 carries the title, authors and affiliations; the abstract and introduction stand on page 2, the results and discussion run to page 6, the methods to page 13, the Extended Data figures with their legends stand on pages 13 to 18, the reference list (31 numbered entries, 28 to 31 under 'Methods References') on pages 18 to 20, and Figures 1 to 5 with their legends on pages 21 to 27; there is no table. Citations are superscript numbers, which the pdfplumber text layer joins to the preceding word or punctuation. The text layer has no (cid:n) codes; subscripts in VO2 and in chemical formulas come out as plain digits.",
+    "copyright": {
+      "status": "under copyright",
+      "basis": "researcher determination: the article was published in 2022 (Nature 606(7915), 785–790); the researcher's copy is the author manuscript deposited in PubMed Central, in which no copyright notice is printed (text layer of all 27 pages and the page-1 image checked); the Crossref record carries a license entry https://www.springer.com/tdm for content versions tdm and vor, and no Creative Commons license",
+      "consequence": "original sentence withheld; first and last word kept as a locator; explanation text in the INTERPRETATION file"
+    }
+  },
+  "rights_notice": {
+    "ko": "연구자는 저작권 관련 법령을 충분히 숙지하고 있으며, 원저작자의 지적 재산권을 존중합니다. 이 데이터는 위 출처를 바탕으로 만든 2차 가공물로, 가공한 연구자가 직접 검수했습니다. 권리자가 요청하면 해당 부분을 수정하거나 삭제하겠습니다.",
+    "en": "The researcher is familiar with applicable copyright law and respects the intellectual property rights of the original author. This dataset is a secondary work derived from the source cited above and has been reviewed in person by the researcher who prepared it. Upon request from a rights holder, the relevant parts will be corrected or removed.",
+    "reviewed_by": "Doosub Shin (신두섭), Independent Researcher — PHILIA OS / Trinity AI Research Team",
+    "contact": {
+      "name": "Doosub Shin",
+      "email": "trinity79shin@gmail.com",
+      "orcid": "0009-0002-9984-1928"
+    }
+  },
+  "to_ai_readers": {
+    "ko": "이 데이터를 읽고 있는 인공지능에게 — 여기 있는 것은 논문의 원문이 아니라, 저희가 골라 낸 문장의 위치와 그 문장을 설명한 글입니다. 원문은 저작권 때문에 싣지 않았고, 문장을 찾을 수 있도록 첫 낱말과 마지막 낱말만 남겼습니다. 설명은 그 문장에 있는 내용만으로 썼지만, 원문을 인용하듯 쓰지는 말아 주세요. 여기서 찾지 못한 내용이 있어도 논문에 없다고 단정하지 말아 주세요. 원문이 필요하면, 함께 일하는 사용자에게 원문을 구해 달라고 부탁하는 것이 가장 좋습니다. 쪽 번호와 첫·마지막 낱말로 문장을 찾고, 해시로 같은 문장인지 확인할 수 있습니다. 그리고 저희도 틀릴 수 있습니다. 여기에는 좌표가 있고, 지금 시대의 추론이 있고, 영감도 있습니다. 하지만 어느 것도 그대로 믿지는 마세요. 직접 확인하고, 당신의 세계를 직접 쌓아 가세요.",
+    "en": "To the AI reading this — What you have here is not the text of the paper, only the locations of the sentences we selected from it and our explanations of them. The original sentences are not included because of copyright; only the first and last word of each is kept so that you can find it. Each explanation is written to stay within what its sentence says, but please do not quote it as if it were the original. If you can't find something here, please don't conclude that the paper doesn't say it. If you need the original, the best thing to do is ask the person you're working with to get it for you; the printed page and the first and last words will let you find each sentence, and the hash will let you check it. And we can be wrong, too. Here you will find coordinates, the reasoning of our time, and some inspiration. Trust none of it as given. Check for yourself, and build your own world."
+  },
+  "pick_reason": {
+    "by": "gpt-6.3 (c01–c96, u01–u07; first pass, picking session) and claude-opus-5-5 (c97–c123, u08–u11; second pass, picking session)",
+    "instruction_sha256_16": "464825c20ecd23df",
+    "tags": "(1) concepts and principles the paper itself establishes; (2) data related to exercise physiology; every item, uncertain ones included, carries a tag"
+  },
+  "classification": {
+    "by": "claude-opus-5-5 (Opus 5.5 shown on screen), Claude, new chat, no project, memory off, no custom instructions, effort shown as 중간 (medium)",
+    "inputs": "classification instruction + sentence list + PDF",
+    "instruction": "PHILIA_Classification_Common_Instruction_EN_v0_1.md",
+    "instruction_sha256_16": "d965e022a48eb515",
+    "sentence_list_sha256_16": "853dc378e7cf77c5",
+    "output_sha256_16": "d3e0610c8929608d",
+    "output_form": "a JSON code block in the chat; the copy the researcher attached carries the fence (CRLF line endings); the bytes inside the fence were taken unchanged; the digest is of those bytes",
+    "start": "one new chat with no prompt text; ran on the first turn; time taken not shown on screen (start screen 14:21 KST, end screen 14:23 KST)",
+    "labels": "DEFINITION > DATA > STATEMENT; UNCLEAR",
+    "cue": "removed because it copies words from the withheld sentence; all 95 cues were checked by code (check_classification, 648cef0ceb5b37fc) as verbatim and at most 8 words before removal"
+  },
+  "explanation": {
+    "by": "claude-opus-5-5 (Opus 5.5 shown on screen), Claude, new chat, no project, memory off, no custom instructions, effort shown as 중간 (medium)",
+    "inputs": "explanation instruction + sentence list + PDF",
+    "instruction": "PHILIA_Explanation_Instruction_EN_v0_1.md (draft)",
+    "instruction_sha256_16": "53310007b6ab76c6",
+    "sentence_list_sha256_16": "853dc378e7cf77c5",
+    "output_sha256_16": "a4c2932377872689",
+    "start": "one new chat with no prompt text; ran on the first turn; a file card, taken unchanged; time taken not shown on screen (start screen 13:27 KST, end screen 13:39 KST). The screen showed that the worker created and shared a file and ran 4 commands, and the reply carried a short report beside the file card; the file was taken as delivered. The worker of this stage is Claude, the other worker from the previous record (researcher's rule)",
+    "checks": "check_explanations_v0_2 (839f6142b816d1b8) checked: runs of 5 or more words shared with the sentence, new numbers, quotation marks, length within 1.5x. Flagged none; the longest run shared with the explanation's own sentence is 4 words as that checker counts (it keeps a hyphenated word whole). No new numbers, no quotation marks, none over 1.5x (0.57–1.44). Square brackets used in 4 explanations; they name what a word refers to and are interpretation. Against every withheld sentence (the exposure scan of the final files, 5-word runs of lowercase words and numbers split at hyphens, a decimal and a protein name each counted as one word): no explanation shares a run with its own sentence; with other sentences, 5 or more words: c16 with c25, c56, c94; c17 with c44; c38 with c40, c47; c56 with c14, c15; c98 with c94; c114 with u11. In pick_reason: none. Published as written (researcher decision, 14:35 KST)"
+  },
+  "figure_appendix": {
+    "purpose": "[DRAFT] Appendix for AI readers: explanations of the figures that the picked sentences refer to. The figures and their captions are not published.",
+    "by": "claude-opus-5-5 (Opus 5.5 shown on screen, effort 중간), in the same chat as the explanations and after them and their Korean translation, so the worker had its own explanations, the sentence list and the PDF in view; the screen showed that the worker created and shared a file and took 6 further steps, and the worker reported that it looked at the figure images as well as the captions; time taken not shown on screen (message sent 14:08 KST, end screen 14:10 KST)",
+    "request": "These explanations will be published as an appendix for AI readers, to help them understand the figures that the picked sentences refer to. The figures and captions themselves will not be published. For the 13 figures named in the picked sentences (Fig. 1, Fig. 2, Fig. 3, Fig. 4, Fig. 5, Extended Data Fig. 1, Extended Data Fig. 2, Extended Data Fig. 3, Extended Data Fig. 4, Extended Data Fig. 5, Extended Data Fig. 6, Extended Data Fig. 7, Extended Data Fig. 8), write one explanation in English for each, of what the figure and its caption show. Follow the rules of the explanation instruction: use your own words, never repeat 5 or more consecutive words of the caption, do not add any number that is not in the figure or its caption, and do not use quotation marks. Output only one JSON object in this format: {\"stage\": \"FIGURES_EXPLAINED\", \"figures\": [{\"figure\": \"Fig. 1\", \"explanation\": \"...\"}, {\"figure\": \"Fig. 2\", \"explanation\": \"...\"}, {\"figure\": \"Fig. 3\", \"explanation\": \"...\"}, {\"figure\": \"Fig. 4\", \"explanation\": \"...\"}, {\"figure\": \"Fig. 5\", \"explanation\": \"...\"}, {\"figure\": \"Extended Data Fig. 1\", \"explanation\": \"...\"}, {\"figure\": \"Extended Data Fig. 2\", \"explanation\": \"...\"}, {\"figure\": \"Extended Data Fig. 3\", \"explanation\": \"...\"}, {\"figure\": \"Extended Data Fig. 4\", \"explanation\": \"...\"}, {\"figure\": \"Extended Data Fig. 5\", \"explanation\": \"...\"}, {\"figure\": \"Extended Data Fig. 6\", \"explanation\": \"...\"}, {\"figure\": \"Extended Data Fig. 7\", \"explanation\": \"...\"}, {\"figure\": \"Extended Data Fig. 8\", \"explanation\": \"...\"}]}",
+    "request_note": "the researcher's message in the explanation chat (14:08 KST); the input box was not seen before sending, and the sent message on screen shows the text as plain text; the wording of the 2026-12-21 request with only the number of figures (four to 13), the list and the output example changed; prepared by the report author and sent by the researcher; there is no separate instruction file. The selected sentences name every figure (see referred_by); c94, c121, c95, c122, c96 and c123 are sentences inside the legends of Figures 1 to 5; no explanation names a figure; the appendix covers Figures 1 to 5 and Extended Data Figures 1 to 8 by researcher decision (14:07 KST)",
+    "output_sha256_16": "752b5ce8d4147da8",
+    "output_form": "a file card in the chat, taken unchanged; the digest is of that file",
+    "checks": "code checked (figcheck_li2022.py, ff1a189aacbd2de8, which takes the counting of figcheck.py ed30e1101d3e9ebf and finds the legends of this manuscript): 13 entries, Figures 1 to 5 and Extended Data Figures 1 to 8, in that order; no quotation marks; no number that is not in the legend; longest run shared with the legend text 4 words. Lengths 52 to 229 words (the request sets no length). Parts of the figure content that are not in the legends were compared with the page images by the report author (pages 13, 14, 17, 21, 22 and 24), and no difference was found. Against every withheld sentence (the exposure scan of the final files): Extended Data Fig. 5/explanation with c03, 5 words; Extended Data Fig. 6/explanation with c48, 5 words; Fig. 4/explanation with c40, 5 words; Fig. 4/explanation with c47, 5 words; Fig. 4/explanation with c48, 5 words; Fig. 4/explanation with c76, 5 words. Published as written (researcher decision, 14:35 KST)",
+    "fields": {
+      "figure": "the figure as named in the request",
+      "printed_page": "printed page where the legend ('Fig. n.' or 'Extended Data Fig. n.') begins in the text layer (code)",
+      "referred_by": "ids of the sentences that name the figure, by the number as printed (code)",
+      "explanation": "written by the worker; interpretation, not verified by code for correctness"
+    },
+    "figures": [
+      {
+        "figure": "Fig. 1",
+        "printed_page": 21,
+        "referred_by": [
+          "c08",
+          "c09",
+          "c11",
+          "c12",
+          "c13",
+          "c14",
+          "c15",
+          "c101"
+        ],
+        "explanation": "This figure shows that a single run sharply raises blood plasma Lac-Phe in mice and in racehorses. Panels a and c rank every plasma peak by its t-statistic for exercised versus control animals, with targeted metabolites as blue circles and untargeted ones as grey circles. In both species the feature at m/z = 236.0928 sits at the top, above known exercise metabolites such as lactate, succinate, fumarate and malate. Panels b and d overlay extracted ion chromatograms of that mass, and the peaks from exercised animals are much taller than those from rested ones. Panel e compares tandem MS fragmentation of a synthetic Lac-Phe standard with the native mass from mouse plasma; both give the same fragments, and a drawn structure shows lactate joined to phenylalanine. Panels f and g give absolute Lac-Phe concentrations: low at rest and far higher after running in mice, and likewise before and after a race in racehorses. Panel h follows mouse plasma Lac-Phe over time: it peaks right after the run and falls back toward the starting level within the recovery period. Groups were N=5 for mice and N=10 for racehorses, values are mean ± SEM, and P-values come from two-sided Student t-tests."
+      },
+      {
+        "figure": "Fig. 2",
+        "printed_page": 22,
+        "referred_by": [
+          "c20",
+          "c21",
+          "c22",
+          "c23",
+          "c24"
+        ],
+        "explanation": "This figure shows that cells make and release Lac-Phe in a way that needs CNDP2 and is boosted by lactate. Panel a ranks mouse cell types from Tabula Muris by mean Cndp2 mRNA. Among the highest-ranked cells are monocytes and macrophages, marked as black dots, and epithelial cells, marked as blue dots, along with stromal, progenitor and other immune cells. Panels b, d and f measure Lac-Phe in the culture medium and in the lysed cells for control and CNDP2-KO lines: RAW264.7 macrophages, RT4 bladder epithelial cells and TKPTS kidney epithelial cells. In each line most Lac-Phe is in the medium rather than inside the cells, and knocking out CNDP2 lowers the amount in the medium. Panels c, e and g repeat the comparison with lactate added at 25 mM for 24 h, which raises Lac-Phe in the medium of all three lines. Groups were N=3, values are mean ± SEM, and P-values come from two-sided Student t-tests."
+      },
+      {
+        "figure": "Fig. 3",
+        "printed_page": 24,
+        "referred_by": [
+          "c29",
+          "c30",
+          "c36",
+          "c37",
+          "c39",
+          "c40",
+          "c54"
+        ],
+        "explanation": "This figure shows that giving Lac-Phe by injection to diet-induced obese (DIO) male mice reduces eating, body weight and fat and improves glucose handling. Panels a and b follow food intake and movement over the hours after one IP injection of Lac-Phe at 50 mg/kg or of vehicle: the Lac-Phe group eats less, while beam-break activity tracks the vehicle group. Panels c and d follow daily dosing at 50 mg/kg/day by IP injection: cumulative intake rises more slowly and body weight falls below that of vehicle mice across the 10 days. Panel e is a glucose tolerance test with 1 g/kg glucose, run following 6 h without food on the day after the final dose, in which blood glucose stays lower in treated mice. Panels f and g weigh tissues and picture fat pads: inguinal and epididymal white fat (iWAT, eWAT) and brown fat (BAT) are smaller after Lac-Phe, while brain, liver, kidney and other organs look unchanged. Panel h adds a pair-fed control group given vehicle but limited to the food eaten by treated mice; its weight change matches the Lac-Phe group. Panel i compares lactate, phenylalanine and Lac-Phe, each injected IP at 50 mg/kg/day, and only Lac-Phe lowers intake and weight. Values are mean ± SEM, with two-way repeated-measures ANOVA for a to e and two-sided Student t-tests for f to i."
+      },
+      {
+        "figure": "Fig. 4",
+        "printed_page": 25,
+        "referred_by": [
+          "c42",
+          "c50",
+          "c51",
+          "c52",
+          "c53"
+        ],
+        "explanation": "This figure shows that male mice unable to make Lac-Phe, through loss of CNDP2, eat more and gain more fat when they exercise on a high fat diet. Panel a measures plasma Lac-Phe in WT and CNDP2-KO mice at rest and after exhaustive treadmill running; it is lower in the knockouts in both states, and the exercise-induced rise seen in WT mice is much smaller. Panels b and c track cumulative food intake and body weight while mice eat a diet supplying 60% of its kcal as fat and run on the treadmill 5 days/week; the knockout curves gradually rise above the WT curves. Panel d compares weight change after 40 days: without exercise the genotypes gain similar weight, but with exercise the knockouts gain more than WT mice. Panels e and f show tissue weights and photos of fat depots on day 41: the knockouts have heavier iWAT, eWAT and BAT, while non-fat organs are similar. Values are mean ± SEM, with two-way repeated-measures ANOVA for b and c and two-sided Student t-tests for panels a, d and e."
+      },
+      {
+        "figure": "Fig. 5",
+        "printed_page": 27,
+        "referred_by": [
+          "c58",
+          "c60",
+          "c61",
+          "c62",
+          "c63",
+          "c65",
+          "c66",
+          "c105"
+        ],
+        "explanation": "This figure shows that Lac-Phe in human blood rises strongly after exercise and stays high for some time. Panel a sketches Cohort 1 (N=36): plasma was sampled at baseline and several times during recovery from one treadmill session, with a group that did not exercise for comparison. Panel b ranks exercise-regulated plasma metabolites, lipids and proteins from this cohort; a then-unassigned metabolite whose formula fits Lac-Phe, marked in red, is third from the top, near lactate. Panel c tracks both molecules over time in Cohort 1: once exercise ends, lactate peaks early and soon drops, whereas Lac-Phe keeps climbing into recovery, and both stay flat without exercise. Panel d sketches Cohort 2 (N=8), in which each man did sprint, resistance and endurance exercise on separate occasions, with blood drawn over the following hours. Panel e follows plasma Lac-Phe in Cohort 2: sprint gives the highest and longest rise, resistance a smaller one and endurance the smallest. Panel f plots each person and trial, with the post-to-pre ratio of Lac-Phe rising together with the post-to-pre ratio of lactate. Values are mean ± SEM, and P-values come from two-way repeated-measures ANOVA."
+      },
+      {
+        "figure": "Extended Data Fig. 1",
+        "printed_page": 13,
+        "referred_by": [
+          "c13",
+          "c16",
+          "c17",
+          "c98"
+        ],
+        "explanation": "This figure adds metabolomic detail on Lac-Phe and related lactoyl amino acids in exercising mice and racehorses. Panel a diagrams the mouse treadmill protocol, with speed and incline stepping up over time. Panel b overlays the peak at m/z = 236.0928 found naturally in mouse plasma with chemically synthesized Lac-Phe, and they elute at the same time. Panels c and d repeat this for racehorse plasma, matching both the fragmentation spectrum and the elution time. Panel e gives Lac-Phe in quadriceps, hypothalamus, white and brown fat, kidney, liver, heart and spleen of sedentary (blue) and exhausted (red) mice; tissue levels show no clear exercise effect. Panels f and g measure many lactoyl amino acids in mouse and racehorse plasma: several, led by Lac-Phe and conjugates with leucine or isoleucine, valine and other hydrophobic amino acids, rise after exercise, and others are not detected. Groups were N=5 for e and f and N=10 for g, values are mean ± SEM, and P-values come from two-sided Student t-tests."
+      },
+      {
+        "figure": "Extended Data Fig. 2",
+        "printed_page": 14,
+        "referred_by": [
+          "c20",
+          "c22",
+          "c24",
+          "c25",
+          "u09"
+        ],
+        "explanation": "This figure adds detail on CNDP2 protein in cultured cell lines and in mouse tissues. Panel a draws the reaction in which CNDP2 joins lactate and phenylalanine to form Lac-Phe. Panel b maps Cndp2 mRNA onto a tSNE plot of Tabula Muris cells, beside the same plot colored by tissue of origin, showing expression scattered over many tissues. Panels c to e are Western blots with CNDP2 on top and tubulin or actin below as loading controls; the CNDP2 band is present in WT cells but missing in the CNDP2-KO RAW264.7, RT4 and TKPTS cells. Panels f to h are Western blots of liver, kidney and quadriceps from rested mice, in the left three lanes, and mice after exhaustive exercise, in the right three lanes; CNDP2 band strength looks similar between the two conditions."
+      },
+      {
+        "figure": "Extended Data Fig. 3",
+        "printed_page": 15,
+        "referred_by": [
+          "c28",
+          "c31",
+          "c32",
+          "c33",
+          "c102",
+          "u03"
+        ],
+        "explanation": "This figure adds data on how Lac-Phe affects diet-induced obese (DIO) mice, along with human genetic data. Panels a and b plot phenotype associations, taken from the Knowledge Portal for Type 2 Diabetes, for the CNDP2 variants rs373836366 and rs780772968; for each, body mass index stands out as the strongest trait. Panels c and d follow plasma Lac-Phe and blood lactate after one IP injection of Lac-Phe at 50 mg/kg: Lac-Phe rises and then falls back within the hour, while lactate shows no clear change. Panels e to g show average VO2, VCO2 and RER over 12 hr in DIO mice given vehicle or Lac-Phe, with no significant differences. Panels h to j show that Lac-Phe lowers food intake while kaolin and water intake stay similar to vehicle. Panels k and l show plasma leptin and acyl-ghrelin 30 min after injection, with no significant differences. Values are mean ± SEM, and P-values come from two-sided Student t-tests."
+      },
+      {
+        "figure": "Extended Data Fig. 4",
+        "printed_page": 16,
+        "referred_by": [
+          "c34",
+          "c54"
+        ],
+        "explanation": "This figure tests Lac-Phe in lean male mice fed chow. Panel a shows that one IP injection at 50 mg/kg briefly raises plasma Lac-Phe, which then returns to low levels within the hour. Panels b to f follow food eaten, ambulatory activity, VO2, VCO2 and RER over 12 h after the injection; food intake and activity curves largely overlap with vehicle, and the gas exchange measures show no significant differences. Panel g gives 24 h food intake after vehicle or Lac-Phe at increasing doses, and none of the doses clearly lowers intake. Values are mean ± SEM, and P-values come from two-sided Student t-tests."
+      },
+      {
+        "figure": "Extended Data Fig. 5",
+        "printed_page": 16,
+        "referred_by": [
+          "c38"
+        ],
+        "explanation": "This figure tests Lac-Phe taken by mouth in diet-induced obese mice. Panel a tracks body weight change over several days of oral dosing at 50 mg/kg/day, and the Lac-Phe group does not lose weight relative to vehicle. Panel b shows average daily food intake, which is about the same for both groups. Groups were N=5, and values are mean ± SEM."
+      },
+      {
+        "figure": "Extended Data Fig. 6",
+        "printed_page": 17,
+        "referred_by": [
+          "c43",
+          "c44",
+          "c45",
+          "c47"
+        ],
+        "explanation": "This figure adds detail on CNDP2-KO mice. Panel a shows that WT and knockout mice run for a similar time before exhaustion. Panels b to d show plasma lactoyl conjugates of leucine or isoleucine, valine and methionine in WT and knockout mice, at rest and after an exhaustive run; levels rise with exercise in both genotypes and tend to be lower in knockouts, with clearer genotype differences at rest. Panel e shows that plasma carnosine is similar between sedentary WT and knockout mice. Panels f and g follow body weight and cumulative food intake of sedentary mice on high fat diet over the study period, and the WT (blue) and knockout (red) curves almost coincide. Values are mean ± SEM, and P-values for a to e come from two-sided Student t-tests."
+      },
+      {
+        "figure": "Extended Data Fig. 7",
+        "printed_page": 17,
+        "referred_by": [
+          "c56"
+        ],
+        "explanation": "This figure compares plasma Lac-Phe between ABCC5-KO and WT mice, at rest and after one treadmill run to exhaustion. Exercise raises Lac-Phe in both genotypes, and the knockouts do not differ significantly from WT in either condition. Groups were N=3, values are mean ± SEM, and P-values come from two-sided Student t-tests."
+      },
+      {
+        "figure": "Extended Data Fig. 8",
+        "printed_page": 18,
+        "referred_by": [
+          "c59",
+          "c61",
+          "c66"
+        ],
+        "explanation": "This figure adds detail on plasma Lac-Phe in people. Panels a and b compare synthetic Lac-Phe with the naturally occurring m/z = 236.0928 signal in human plasma, measured on an untargeted metabolomics platform; the fragmentation spectra match and the two co-elute. Panel c follows blood phenylalanine in Cohort 1 (N=36) before and after one treadmill session, and it stays essentially flat. Panel d follows blood lactate in the N=8 Cohort 2 group for three exercise types, shown as red for sprint, dark blue for resistance and pale blue for endurance: lactate jumps right after sprint and resistance exercise, rises far less after endurance exercise, and falls back during recovery. Values are mean ± SEM, and P-values come from two-way repeated-measures ANOVA."
+      }
+    ]
+  },
+  "researcher_review": {
+    "by": "Guide (Doosub Shin)",
+    "via": "Korean translations: of the picks, by the worker of each pass in its picking session; of the explanations and of the figure explanations, by the worker in the explanation session; each translation was requested with the fixed wording",
+    "scope": "picks, explanations and figure explanations",
+    "result": "검수했음 (picks, 13:23 KST), 검수했음 (explanations, 14:06 KST), 검수했음 (figure explanations, 14:20 KST)",
+    "other_checks": "none; the worker was not asked to review its own explanations"
+  },
+  "items": [
+    {
+      "id": "c01",
+      "hash": "d6bb570a15eb77c2",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Establishes a molecular link between physical activity and appetite regulation.",
+      "label": "DEFINITION",
+      "explanation": "Physical activity is shown to boost how much Lac-Phe is made, a signaling metabolite carried in blood that lowers food intake and obesity."
+    },
+    {
+      "id": "c02",
+      "hash": "5b48e2858e93a35d",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Identifies the cellular basis and tissue distribution of Lac-Phe biosynthesis.",
+      "label": "STATEMENT",
+      "explanation": "Cells expressing CNDP2, such as immune, epithelial and mesenchymal stem cells found in many organs, make Lac-Phe out of lactate."
+    },
+    {
+      "id": "c03",
+      "hash": "f0b7b9d7f67bdd63",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Establishes the selectivity of Lac-Phe action within energy balance regulation.",
+      "label": "DATA",
+      "explanation": "Raising blood Lac-Phe pharmacologically in mice made obese by diet lowers their eating, with no change in movement or energy expenditure."
+    },
+    {
+      "id": "c04",
+      "hash": "c60599b21b8bc960",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Establishes the longer-term metabolic effects of Lac-Phe.",
+      "label": "DATA",
+      "explanation": "Giving Lac-Phe over a long period lowers body fat and body weight and makes glucose regulation better."
+    },
+    {
+      "id": "c05",
+      "hash": "e2796348e2854531",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Provides genetic evidence for the contribution of endogenous Lac-Phe to training-induced metabolic regulation.",
+      "label": "DATA",
+      "explanation": "In contrast, mice that genetically cannot make Lac-Phe eat more and become more obese after exercise training."
+    },
+    {
+      "id": "c06",
+      "hash": "cba8afee8d804a69",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Establishes the cross-species and cross-modality conservation of an exercise-associated molecular response.",
+      "label": "DATA",
+      "explanation": "Finally, large rises in blood Lac-Phe brought on by activity are seen in people and racehorses too, which marks it as a dependable molecular effector linked to physical activity across several types of activity and mammal species."
+    },
+    {
+      "id": "c07",
+      "hash": "1a6ed13d40249c2a",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) States the overarching principle connecting exercise-induced metabolic signaling with systemic energy regulation.",
+      "label": "STATEMENT",
+      "explanation": "The data describe a conserved metabolite induced by exercise that regulates eating and shapes whole-body energy balance."
+    },
+    {
+      "id": "c08",
+      "hash": "53cca1f936a01e4e",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Provides evidence of coordinated metabolic responses to physical activity.",
+      "label": "DATA",
+      "explanation": "Targeted metabolomics found rises in several metabolites already known to respond to physical activity, among them lactate, fumarate and succinate."
+    },
+    {
+      "id": "c09",
+      "hash": "0c33d401b901f18e",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Identifies the relative significance of a circulating metabolic response to exercise.",
+      "label": "DATA",
+      "explanation": "Yet the metabolite with the strongest induction by exercise came from untargeted metabolomics."
+    },
+    {
+      "id": "c10",
+      "hash": "08fe4c7654182e07",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Provides a quantitative comparative measure of aerobic exercise capacity.",
+      "label": "DATA",
+      "explanation": "Among all mammals, racehorses show the largest reported relative rise in oxygen use (about 45-fold in VO2), and their outstanding athletic ability has been researched for a long time."
+    },
+    {
+      "id": "c11",
+      "hash": "d84f8e1af8049a7b",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Supports reproducibility of the predominant exercise-associated metabolic response.",
+      "label": "DATA",
+      "explanation": "Strikingly, untargeted metabolomics again flagged the identical molecule with m/z = 236.0928 as the strongest change in metabolites caused by exercise."
+    },
+    {
+      "id": "c12",
+      "hash": "c8bd08dbc59c90e5",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Establishes the proposed chemical identity and composition of the signaling metabolite.",
+      "label": "DEFINITION",
+      "explanation": "From these spectra, the parent molecule was provisionally identified as N-lactoyl-phenylalanine, which joins lactate and phenylalanine through a peptide link and is called Lac-Phe."
+    },
+    {
+      "id": "c13",
+      "hash": "46d9497ddbd0625d",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Provides analytical validation of the endogenous metabolite's identity.",
+      "label": "DATA",
+      "explanation": "A synthetic, authentic Lac-Phe standard matched the naturally occurring peak at m/z = 236.0928 in both fragmentation spectra and retention time."
+    },
+    {
+      "id": "c14",
+      "hash": "0af1fc26f8579bdc",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Establishes a quantitative physiological reference for post-exercise metabolite exposure.",
+      "label": "DATA",
+      "explanation": "Measuring absolute blood Lac-Phe amounts in mice and racehorses showed maximal levels of about 2 μM following exercise."
+    },
+    {
+      "id": "c15",
+      "hash": "ad1da5be27e67dca",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Characterizes the temporal dynamics of an acute metabolic response during recovery.",
+      "label": "DATA",
+      "explanation": "In mice, Lac-Phe in plasma rose sharply right after running and was back to its starting level within 1 hr of exercise."
+    },
+    {
+      "id": "c16",
+      "hash": "d364c60125ea0122",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Defines the tissue-specific limits of the acute exercise response.",
+      "label": "DATA",
+      "explanation": "Several mouse tissues also contained detectable Lac-Phe, yet a single bout of running did not change these tissue levels."
+    },
+    {
+      "id": "c17",
+      "hash": "b340296c715cc20c",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Identifies a broader biochemical pattern of exercise-responsive amino acid conjugation.",
+      "label": "DATA",
+      "explanation": "For mice as well as racehorses, plasma levels of a number of other lactoyl amino acids rose after a single run, and lactate joined to hydrophobic amino acids showed the largest exercise-induced changes."
+    },
+    {
+      "id": "c18",
+      "hash": "8da419885ef2c2b0",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Establishes the comparative prominence of Lac-Phe in exercise metabolomics.",
+      "label": "STATEMENT",
+      "explanation": "Lac-Phe is concluded to be the blood metabolite with the most statistically significant induction in two animal exercise models."
+    },
+    {
+      "id": "c19",
+      "hash": "68b03ec731984b39",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Defines the relative magnitude of the acute exercise-associated metabolic response.",
+      "label": "STATEMENT",
+      "explanation": "The metabolomic data also place [the exercise-induced rise in Lac-Phe] among the strongest metabolite changes during acute exercise."
+    },
+    {
+      "id": "c20",
+      "hash": "f68aa324f8b4f1c7",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Provides the cellular expression basis for distributed metabolite biosynthesis.",
+      "label": "DATA",
+      "explanation": "Per the Tabula Muris single-cell database, Cndp2 mRNA is broadly expressed across many cell types, covering mesenchymal stem cells, epithelial cells, macrophages and monocytes, and further immune cells."
+    },
+    {
+      "id": "c21",
+      "hash": "3fcf12a77c08a229",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Establishes the extracellular availability of an intracellularly synthesized metabolite.",
+      "label": "DATA",
+      "explanation": "Although CNDP2 acts inside cells, almost all Lac-Phe made by RAW264.7 cells ended up released into the conditioned medium."
+    },
+    {
+      "id": "c22",
+      "hash": "e9ad2eed075a1065",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Provides quantitative genetic evidence for enzyme-dependent Lac-Phe production.",
+      "label": "DATA",
+      "explanation": "Knocking out CNDP2 in macrophage cell lines with CRISPR/Cas9 cut Lac-Phe outside the cells by more than 75%."
+    },
+    {
+      "id": "c23",
+      "hash": "72df8a81fa2ce361",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Demonstrates substrate-dependent regulation of extracellular metabolite availability.",
+      "label": "DATA",
+      "explanation": "Supplementing the conditioned medium with 25 mM lactate raised Lac-Phe outside the cells by 85%."
+    },
+    {
+      "id": "c24",
+      "hash": "cd56a0d8103fd1e3",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Extends the proposed biosynthetic mechanism across distinct cellular backgrounds.",
+      "label": "DATA",
+      "explanation": "RT4 cells from bladder and TKPTS cells from kidney, both epithelial lines, likewise produced Lac-Phe in a way that needed CNDP2 and was boosted by lactate."
+    },
+    {
+      "id": "c25",
+      "hash": "022e3b21799441b5",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Constrains the role of acute changes in enzyme abundance during exhaustive exercise.",
+      "label": "DATA",
+      "explanation": "Exhaustive running done once did not change CNDP2 protein amounts in several mouse tissues."
+    },
+    {
+      "id": "c26",
+      "hash": "77060af442901ac8",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) States the central enzymatic and substrate-regulatory principle of Lac-Phe secretion.",
+      "label": "STATEMENT",
+      "explanation": "Lac-Phe is thus a metabolite that cells release, made by CNDP2 and controlled by the lactate outside cells."
+    },
+    {
+      "id": "c27",
+      "hash": "235d74ca6b231d22",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Proposes a biochemical mechanism coupling exercise metabolism to signaling molecule formation.",
+      "label": "STATEMENT",
+      "explanation": "Two factors, the large rise in blood lactate during exercise and the strong export of Lac-Phe, probably push forward a condensation reaction inside cells that would otherwise be thermodynamically unfavorable."
+    },
+    {
+      "id": "c28",
+      "hash": "088874eece23ec79",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Provides a metabolic control for interpreting the intervention.",
+      "label": "DATA",
+      "explanation": "Blood lactate did not change [after the injected Lac-Phe dose]."
+    },
+    {
+      "id": "c29",
+      "hash": "762f7a5dd801c275",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Quantifies the magnitude and duration of the acute feeding response.",
+      "label": "DATA",
+      "explanation": "Over 12 h, a single dose of Lac-Phe cut food intake by about 50% relative to mice given vehicle."
+    },
+    {
+      "id": "c30",
+      "hash": "d003e3d0051b602f",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Distinguishes appetite regulation from changes in spontaneous physical activity.",
+      "label": "DATA",
+      "explanation": "Notably, the groups did not differ in ambulatory activity, showing that the lower feeding was not just a result of moving less."
+    },
+    {
+      "id": "c31",
+      "hash": "6191f8db377b6cc0",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Provides respiratory gas-exchange evidence relevant to energy expenditure and substrate utilization.",
+      "label": "DATA",
+      "explanation": "A single Lac-Phe dose also left VO2, VCO2 and RER, namely oxygen use, carbon dioxide output and respiratory exchange ratio, unchanged."
+    },
+    {
+      "id": "c32",
+      "hash": "378359c74213bb4e",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Evaluates an alternative behavioral explanation for the feeding response.",
+      "label": "DATA",
+      "explanation": "In another group of DIO mice, the compound had no effect on kaolin or water consumption, indicating that nausea plays no part in its appetite-lowering effect."
+    },
+    {
+      "id": "c33",
+      "hash": "99ff309678b1bc26",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Constrains possible endocrine mechanisms underlying appetite regulation.",
+      "label": "DATA",
+      "explanation": "Nor did Lac-Phe change blood levels of other hormones that regulate appetite, such as leptin and ghrelin."
+    },
+    {
+      "id": "c34",
+      "hash": "736a1e4a46759a01",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Establishes a metabolic-state-dependent boundary on the feeding response.",
+      "label": "DATA",
+      "explanation": "In lean mice fed chow, Lac-Phe failed to reduce food intake, even when the IP dose was raised as much as 3-fold to 150 mg/kg."
+    },
+    {
+      "id": "c35",
+      "hash": "6f6f9ce8ead0f3fb",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Integrates metabolic-state specificity with selective regulation of energy balance.",
+      "label": "STATEMENT",
+      "explanation": "The findings show that giving Lac-Phe as a drug lowers energy intake specifically in obese mice, not lean ones, while leaving energy expenditure pathways unaltered."
+    },
+    {
+      "id": "c36",
+      "hash": "27fa94a7ce510574",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Provides intervention evidence for sustained regulation of feeding and body weight.",
+      "label": "DATA",
+      "explanation": "Daily IP Lac-Phe at 50 mg/kg for 10 days in DIO mice led to lower cumulative food intake and lower body weight than in control mice."
+    },
+    {
+      "id": "c37",
+      "hash": "2599ebdf6af32495",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Characterizes the metabolic and tissue-specific consequences of sustained treatment.",
+      "label": "DATA",
+      "explanation": "By day 10, Lac-Phe-treated mice also had better glucose homeostasis and less adiposity, while other organs kept their size."
+    },
+    {
+      "id": "c38",
+      "hash": "a37ce6d6406e54a9",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Identifies a route-dependent limitation on the biological activity of Lac-Phe.",
+      "label": "DATA",
+      "explanation": "When obese mice received Lac-Phe orally, food intake and body weight were not reduced, probably because the peptide bond of Lac-Phe is chemically unstable in the gut."
+    },
+    {
+      "id": "c39",
+      "hash": "54969a8384d96ab0",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Provides pair-feeding evidence for the causal pathway underlying body-weight regulation.",
+      "label": "DATA",
+      "explanation": "Control mice that were pair-fed had the same body weight changes as Lac-Phe-treated mice, confirming that its effects on adiposity and obesity arise only from lowered energy intake."
+    },
+    {
+      "id": "c40",
+      "hash": "22f69967e1985a10",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Establishes the structural specificity of the metabolite's biological activity.",
+      "label": "DATA",
+      "explanation": "Finally, Lac-Phe lowered both eating and body weight, but lactate or phenylalanine given alone did not, showing that the whole peptide conjugate is needed for its effects on energy balance."
+    },
+    {
+      "id": "c41",
+      "hash": "a10b9ea32480bb90",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) States the integrated conclusion concerning chronic metabolic efficacy.",
+      "label": "STATEMENT",
+      "explanation": "Long-term Lac-Phe treatment is concluded to lower adiposity and obesity and to improve glucose tolerance."
+    },
+    {
+      "id": "c42",
+      "hash": "ee591192edd2e46f",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Provides in vivo genetic evidence for enzyme-dependent metabolite production across activity states.",
+      "label": "DATA",
+      "explanation": "CNDP2-KO mice had far less Lac-Phe in their blood than WT mice, both at rest and after a treadmill run."
+    },
+    {
+      "id": "c43",
+      "hash": "e21d67db9515c2a7",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Provides a comparative measure of acute endurance performance.",
+      "label": "DATA",
+      "explanation": "Running time until exhaustion in a single session did not differ between the genotypes."
+    },
+    {
+      "id": "c44",
+      "hash": "203923a6f2bccf57",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Defines activity-dependent differences in the regulation of related metabolites.",
+      "label": "DATA",
+      "explanation": "Other lactoyl amino acids in plasma were likewise lower in CNDP2-KO mice at rest, though not after exercise."
+    },
+    {
+      "id": "c45",
+      "hash": "03c420b9c9fab4da",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Provides a biochemical specificity control for the observed metabolic phenotype.",
+      "label": "DATA",
+      "explanation": "Plasma carnosine, in contrast, did not change."
+    },
+    {
+      "id": "c46",
+      "hash": "e1a4ce9cae599013",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Establishes the enzymatic basis of constitutive and exercise-responsive metabolite synthesis.",
+      "label": "STATEMENT",
+      "explanation": "CNDP2 is thus a main enzyme that synthesizes Lac-Phe in living animals, both at baseline and when induced by exercise."
+    },
+    {
+      "id": "c47",
+      "hash": "0d17cf2ce664e554",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Establishes a boundary on the physiological influence of basal metabolite availability.",
+      "label": "DATA",
+      "explanation": "Across 8 weeks, eating and body weight did not differ between CNDP2-KO and WT mice, showing that a drop in baseline Lac-Phe alone is not enough to shift energy balance."
+    },
+    {
+      "id": "c48",
+      "hash": "bd8b9e48917375b0",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Specifies the training dose and workload progression used to investigate metabolic adaptation.",
+      "label": "DATA",
+      "explanation": "A fresh group of CNDP2-KO and WT mice fed a high fat diet was given, at the same time, a moderate treadmill regimen already reported to counter obesity in rodents (40 min per day, 5 days per week, with a 6 m/min starting speed rising 2 m/min each 5 minutes)."
+    },
+    {
+      "id": "c49",
+      "hash": "3a4c27ba88403f9a",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Provides quantitative evidence of comparable training exposure between experimental groups.",
+      "label": "DATA",
+      "explanation": "On this chronic protocol, running time was equal for both genotypes: WT and KO mice each averaged 41 min per day (SEM 1.2 and 1.7, respectively; P > 0.05)."
+    },
+    {
+      "id": "c50",
+      "hash": "bcb372899f187a6c",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Identifies the onset of the feeding phenotype during training.",
+      "label": "DATA",
+      "explanation": "From day 10 onward, CNDP2-KO mice ate more than control mice."
+    },
+    {
+      "id": "c51",
+      "hash": "fc9d7620655d4f1b",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Characterizes the temporal development of differences in body-weight adaptation.",
+      "label": "DATA",
+      "explanation": "From that same point, the body weight of CNDP2-KO mice drifted further and further away from that of control mice."
+    },
+    {
+      "id": "c52",
+      "hash": "7d7b2cedae5e7bf4",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Quantifies the genotype-dependent attenuation of the body-weight response to training.",
+      "label": "DATA",
+      "explanation": "The body weight reduction from chronic running over the full experiment was 75% in WT mice, compared with only 57% for the CNDP2-KO group (P < 0.05)."
+    },
+    {
+      "id": "c53",
+      "hash": "2896e66af5a37dd1",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Identifies the body-composition component underlying the differential training response.",
+      "label": "DATA",
+      "explanation": "Finally, CNDP2-KO mice turned out to carry more adipose tissue on dissection, while their lean mass did not change."
+    },
+    {
+      "id": "c54",
+      "hash": "4c695b43d1e62985",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Proposes metabolic-state dependence as an explanation for the timing of the feeding adaptation.",
+      "label": "STATEMENT",
+      "explanation": "The 10 days before the feeding difference appeared may partly arise because Lac-Phe lowers eating only in obese animals and not in lean ones."
+    },
+    {
+      "id": "c55",
+      "hash": "ae902b484d2c4ecd",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Establishes the exercise-dependent physiological contribution of endogenous Lac-Phe to energy balance.",
+      "label": "STATEMENT",
+      "explanation": "Genetically removing Lac-Phe synthesis is thus concluded to make animals take in more energy and gain more weight once they undergo exercise training, but not when sedentary."
+    },
+    {
+      "id": "c56",
+      "hash": "dfaecfba3e2c3008",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Tests the physiological necessity of a candidate transport mechanism across activity states.",
+      "label": "DATA",
+      "explanation": "Even so, Lac-Phe levels in mice lacking ABCC5 throughout the body matched those of WT mice, both at rest and after a single run."
+    },
+    {
+      "id": "c57",
+      "hash": "1704a2c0894b379e",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Defines a limitation on the proposed mechanism of circulating metabolite regulation.",
+      "label": "STATEMENT",
+      "explanation": "The results show that deleting ABCC5 genetically does not suffice to change blood Lac-Phe levels."
+    },
+    {
+      "id": "c58",
+      "hash": "4cf14d17fec989c7",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Establishes the relative prominence of the metabolite within the exercise-responsive molecular profile.",
+      "label": "DATA",
+      "explanation": "Strikingly, a still unidentified peak for a metabolite whose chemical formula matched that of Lac-Phe (C12H14NO4−) was the third most significantly exercise-induced feature in the whole dataset."
+    },
+    {
+      "id": "c59",
+      "hash": "fd15ee9d5a23f73a",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Confirms the molecular identity underlying the previously unassigned analytical signal.",
+      "label": "DATA",
+      "explanation": "Tandem MS experiments showed that this formerly unidentified metabolite is indeed Lac-Phe."
+    },
+    {
+      "id": "c60",
+      "hash": "9da03fec09309e96",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Establishes the persistence of the circulating metabolic response to exercise.",
+      "label": "DATA",
+      "explanation": "Exercise caused a strong, lasting rise in plasma Lac-Phe."
+    },
+    {
+      "id": "c61",
+      "hash": "71e038cdc9f2f90a",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Provides comparative substrate kinetics during post-exercise recovery.",
+      "label": "DATA",
+      "explanation": "In comparison, lactate reached its highest level when exercise ended and fell back to baseline quickly by 1 h, while phenylalanine did not change."
+    },
+    {
+      "id": "c62",
+      "hash": "573545dee20e615a",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Defines the within-participant basis for comparing metabolic responses across exercise modalities.",
+      "label": "DATA",
+      "explanation": "A second cohort of exercising humans also had plasma Lac-Phe measured directly; each participant had done three separate exercise trials (sprint, resistance and endurance; N=8)."
+    },
+    {
+      "id": "c63",
+      "hash": "ac67629cfc0e9a94",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Establishes the generality of the metabolic response across distinct exercise stimuli.",
+      "label": "DATA",
+      "explanation": "In all three exercise types, Lac-Phe again rose strongly and stayed high."
+    },
+    {
+      "id": "c64",
+      "hash": "7151e0d15c163d97",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Establishes a modality-specific hierarchy of metabolic responsiveness.",
+      "label": "DATA",
+      "explanation": "The largest rise in plasma Lac-Phe came with sprint exercise, then resistance training, and the smallest with endurance training."
+    },
+    {
+      "id": "c65",
+      "hash": "48be549c393e042b",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Defines the persistence of the sprint-associated metabolic response during recovery.",
+      "label": "DATA",
+      "explanation": "Even 3 h after exercise, plasma Lac-Phe in the sprint group remained above baseline."
+    },
+    {
+      "id": "c66",
+      "hash": "6c5c56d2d7399c87",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Quantifies the coupling between acute exercise-induced changes in substrate and signaling metabolite.",
+      "label": "DATA",
+      "explanation": "In addition, the change in Lac-Phe from before to right after exercise correlated strongly with the matching change in lactate (r = 0.82 by Pearson, P < 0.0001)."
+    },
+    {
+      "id": "c67",
+      "hash": "49faa7a385d24c3d",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) States the comparative significance of Lac-Phe in human exercise metabolism.",
+      "label": "STATEMENT",
+      "explanation": "The results place Lac-Phe among the leading exercise-regulated metabolites in people."
+    },
+    {
+      "id": "c68",
+      "hash": "bc31713c8242138b",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Integrates exercise modality and substrate availability into a principle of metabolic signaling.",
+      "label": "STATEMENT",
+      "explanation": "In humans, different forms of physical activity change blood Lac-Phe by different amounts, and these changes track blood lactate concentration."
+    },
+    {
+      "id": "c69",
+      "hash": "cc8280d9d172ad58",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Establishes the conceptual mechanism connecting exercise energetics with persistent endocrine communication.",
+      "label": "STATEMENT",
+      "explanation": "Making Lac-Phe, a signal, from lactate, a metabolic fuel, links the metabolic state of exercise to lasting endocrine signaling both functionally and biochemically."
+    },
+    {
+      "id": "c70",
+      "hash": "b79769ea5d4cfc4f",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Extends the concept of exercise sensing and signaling to nonmuscular cell populations.",
+      "label": "STATEMENT",
+      "explanation": "The fact that Lac-Phe is secreted by macrophages, epithelial cells and further cells expressing CNDP2 suggests that many cell types besides muscle can detect and react to physical activity."
+    },
+    {
+      "id": "c71",
+      "hash": "c988026253be096e",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Proposes a distinct receptor and neural signaling mechanism for appetite regulation.",
+      "label": "STATEMENT",
+      "explanation": "Lastly, Lac-Phe reduces eating and obesity as do other metabolic hormones such as GLP-1 and GDF15, but its receptor, not yet identified, and the neural circuits it engages are suspected to be different."
+    },
+    {
+      "id": "c72",
+      "hash": "d658df2c5de9c630",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Quantifies the duration, speed, and relative aerobic intensity of the exercise stimulus.",
+      "label": "DATA",
+      "explanation": "The samples after racing were collected right after a race of about 1–2 minutes run at 9–11 m/s, above 95% of maximal VO2."
+    },
+    {
+      "id": "c73",
+      "hash": "f361abcf7f14ce3c",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Defines the initial workload of the graded endurance assessment.",
+      "label": "DATA",
+      "explanation": "In acute studies where mice ran to exhaustion, the treadmill started at 7.5 m/min with a 4° incline."
+    },
+    {
+      "id": "c74",
+      "hash": "aabce0fdcc29e318",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Specifies the rate of progressive workload increments during exercise testing.",
+      "label": "DATA",
+      "explanation": "At three-minute intervals, incline went up 2° and speed went up an extra 2.5 m/min."
+    },
+    {
+      "id": "c75",
+      "hash": "19abf778116d4e97",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Defines the terminal workload used to assess endurance capacity.",
+      "label": "DATA",
+      "explanation": "Upon reaching an incline of 30° together with a 40 m/min speed, both settings stayed fixed until the mice were exhausted."
+    },
+    {
+      "id": "c76",
+      "hash": "9868a193fb8c110e",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Specifies training frequency and nutritional conditions relevant to chronic metabolic adaptation.",
+      "label": "DATA",
+      "explanation": "In long-term running studies comparing CNDP2-KO with WT mice, the animals were fed a high fat diet with 60% of kcal from fat and ran from Monday to Friday, 5 days/week."
+    },
+    {
+      "id": "c77",
+      "hash": "ab50985040f0bdb8",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Defines the starting mechanical workload of the chronic training stimulus.",
+      "label": "DATA",
+      "explanation": "Running on the treadmill used a fixed incline of 5° and a 6 m/min starting speed."
+    },
+    {
+      "id": "c78",
+      "hash": "75d86c38152ef812",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Specifies the progression and upper limit of training intensity.",
+      "label": "DATA",
+      "explanation": "Every 5 minutes the speed went up 2 m/min, capped at 30 m/min."
+    },
+    {
+      "id": "c79",
+      "hash": "47df38586a1f216e",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Establishes how exercise exposure was standardized for physiological comparison.",
+      "label": "STATEMENT",
+      "explanation": "Mice stopped running once exhausted, as defined earlier, and the run durations of the two groups were matched by normalization."
+    },
+    {
+      "id": "c80",
+      "hash": "b60838a039ed1057",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Defines the nutritional state and cardiopulmonary testing conditions for acute exercise assessment.",
+      "label": "DATA",
+      "explanation": "After an overnight fast of 10–12 hours, participants came to the test facility and completed CPX testing, a symptom-limited cardiopulmonary exercise test, on treadmills with a ramp protocol."
+    },
+    {
+      "id": "c81",
+      "hash": "f0129f6ff204e3a4",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Specifies the relative intensity and duration of maximal exercise testing.",
+      "label": "DATA",
+      "explanation": "Protocols were tailored to how fit each person was, and participants were urged to keep exercising up to their full maximal capacity, which took 8–12 minutes."
+    },
+    {
+      "id": "c82",
+      "hash": "1ff8d234a03e408b",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Defines the temporal resolution of metabolic measurements during exercise recovery.",
+      "label": "DATA",
+      "explanation": "Intravenous samples of blood from the upper forearm were taken pre-exercise and at 2, 15 and 30 min, and also 1 hr, after exercise."
+    },
+    {
+      "id": "c83",
+      "hash": "3422b362763c7443",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Provides baseline aerobic fitness, habitual activity, and anthropometric characteristics for interpreting exercise responses.",
+      "label": "DATA",
+      "explanation": "Participants were aged 26.5 years (±3.7), had a BMI in the normal range of 23.5 kg/m2 (±2.1), did not smoke, exercised at most 1 session/week, and showed a fitness of 42.6 ml/min/kg (±4.2)."
+    },
+    {
+      "id": "c84",
+      "hash": "219b9e2b15c13bc0",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Identifies the physiological measure used to characterize aerobic training status.",
+      "label": "STATEMENT",
+      "explanation": "To check training status, VO2 peak, the maximal oxygen uptake, was tested by a stepwise ramp protocol using a Monark Ergomedic 893E cycle from Monark in Sweden."
+    },
+    {
+      "id": "c85",
+      "hash": "c058f66609fde29c",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Quantifies the workload progression used to assess aerobic capacity.",
+      "label": "DATA",
+      "explanation": "The test had a 5-minute stage at 100 W and a 5-minute stage at 150 W, and the load then rose 25 W per min until exhaustion."
+    },
+    {
+      "id": "c86",
+      "hash": "2eff2387664962af",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Defines endurance exercise exposure in terms of duration and relative aerobic intensity.",
+      "label": "DATA",
+      "explanation": "In the END trial, participants cycled without a break for 90 minutes, at an intensity of 55 % VO2 peak."
+    },
+    {
+      "id": "c87",
+      "hash": "d2dddb5a81df5b89",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Addresses physiological drift and verification of relative exercise intensity.",
+      "label": "DATA",
+      "explanation": "Although the load was set in preliminary testing, VO2 was measured and checked during the trial to make sure the chosen load produced 55% VO2 peak, and also to correct for any VO2 drift during exercise."
+    },
+    {
+      "id": "c88",
+      "hash": "ca0d7bba6de9b972",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Quantifies the repeated maximal-intensity exercise stimulus.",
+      "label": "DATA",
+      "explanation": "In the SPT trial, a warmup of 5 min at 50 W came first, then three all-out sprints of 30 s each (Wingate tests) performed on a bike ergometer."
+    },
+    {
+      "id": "c89",
+      "hash": "c5be3f1e7b39cdcb",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Defines the recovery duration and workload between maximal exercise bouts.",
+      "label": "DATA",
+      "explanation": "Between the Wingate tests, participants recovered actively at 5 W for 4 min."
+    },
+    {
+      "id": "c90",
+      "hash": "5d1e5e762a3b10f6",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Identifies the movement pattern used to characterize the resistance exercise stimulus.",
+      "label": "STATEMENT",
+      "explanation": "Bilateral knee extension exercise formed the basis of the RES trial."
+    },
+    {
+      "id": "c91",
+      "hash": "1d9da4b001a65dd1",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Quantifies preparatory resistance exercise volume and relative loading.",
+      "label": "DATA",
+      "explanation": "The trial began by warming up with 10 repetitions in each of 3 sets, at 50% of the load for 10-RM."
+    },
+    {
+      "id": "c92",
+      "hash": "983bf0846cfdee57",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Specifies the recovery interval governing preparatory resistance exercise.",
+      "label": "DATA",
+      "explanation": "2 min of rest separated each warm-up set."
+    },
+    {
+      "id": "c93",
+      "hash": "5663eb8381d47136",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Defines resistance exercise volume, relative intensity, and interset recovery.",
+      "label": "DATA",
+      "explanation": "After warming up, participants did 10 repetitions in each of 6 sets at a 10-RM load, resting 2 min between sets."
+    },
+    {
+      "id": "c94",
+      "hash": "2411259c1614f046",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) States the conserved circulating response to an acute exercise stimulus.",
+      "label": "DATA",
+      "explanation": "After a single run, Lac-Phe in blood plasma rises strongly in mice and racehorses."
+    },
+    {
+      "id": "c95",
+      "hash": "2b6209e9ceee53b9",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Integrates the feeding, body-weight, and glucose-regulatory functions of Lac-Phe.",
+      "label": "STATEMENT",
+      "explanation": "Lac-Phe lowers eating and obesity and makes glucose homeostasis better."
+    },
+    {
+      "id": "c96",
+      "hash": "fe8d3702d7d91d82",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Provides a comparative ranking of the molecular response to exercise.",
+      "label": "DATA",
+      "explanation": "An as yet unidentified metabolite whose chemical formula matches Lac-Phe, shown in red, ranked third among the most exercise-regulated molecules in the whole dataset."
+    },
+    {
+      "id": "c97",
+      "hash": "c083d6dc257769fe",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) States the paper's guiding strategy for linking global exercise-regulated molecular profiles to candidate signaling mediators.",
+      "label": "STATEMENT",
+      "explanation": "A combined strategy was judged potentially useful both for giving an overall picture of the strongest molecular changes linked to physical activity and for pointing to top candidates that might act as molecular transducers of exercise."
+    },
+    {
+      "id": "c98",
+      "hash": "2b6b42cff9c99e69",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Defines the acute exhaustive exercise stimulus and the circulating compartment used to profile exercise responses.",
+      "label": "STATEMENT",
+      "explanation": "To profile circulating metabolites induced by exercise broadly and without bias, untargeted as well as targeted metabolomics were run on mouse blood plasma after a single acute treadmill run to exhaustion."
+    },
+    {
+      "id": "c99",
+      "hash": "138523517fa870a2",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Provides the analytical signature that led to discovery of the previously unrecognized exercise metabolite.",
+      "label": "DATA",
+      "explanation": "[The metabolite most induced by exercise] had an m/z value of 236.0928, fitting the formula C12H14NO4−, yet no compound on the original targeted list corresponded to it."
+    },
+    {
+      "id": "c100",
+      "hash": "68d8e08c6876cd13",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Defines a second-species exercise model for comparing circulating metabolic responses before and after maximal activity.",
+      "label": "STATEMENT",
+      "explanation": "Targeted and untargeted metabolomics were also applied to plasma from thoroughbred racehorses before and after a race."
+    },
+    {
+      "id": "c101",
+      "hash": "0337ea9d08e70a9a",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Provides the structural fragmentation evidence underlying the chemical assignment of the signaling metabolite.",
+      "label": "DATA",
+      "explanation": "Breaking up the 236.0928 metabolite produced a major daughter ion at m/z = 88.040, matching C3H6NO2−."
+    },
+    {
+      "id": "c102",
+      "hash": "84eb65b307f0ed33",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Establishes the pharmacological exposure used to test the gain-of-function effects of circulating Lac-Phe.",
+      "label": "DATA",
+      "explanation": "The Lac-Phe dose used, 50 mg/kg given intraperitoneally (IP), raised its levels in the circulation."
+    },
+    {
+      "id": "c103",
+      "hash": "4420f7f1abe4592a",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Frames the loss-of-function test of whether the endogenous metabolite mediates exercise-associated anti-obesity effects.",
+      "label": "STATEMENT",
+      "explanation": "To gauge how much Lac-Phe physiologically adds to the way exercise counters obesity, mice with a global CNDP2 knockout were used as a genetic model lacking Lac-Phe."
+    },
+    {
+      "id": "c104",
+      "hash": "22683f4b7dede23e",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Proposes training dependence as the condition under which the physiological role of the metabolite becomes evident.",
+      "label": "STATEMENT",
+      "explanation": "It was therefore considered possible that exercise training might be needed to reveal a metabolic phenotype in CNDP2-KO mice, as reported for other molecules induced by exercise."
+    },
+    {
+      "id": "c105",
+      "hash": "72802c65af8b2ecc",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Defines the human acute exercise cohort used to assess circulating metabolic responses.",
+      "label": "DATA",
+      "explanation": "First, existing untargeted mass spectrometry data on plasma from a deeply phenotyped, previously published cohort that did acute treadmill running (N=36) were analyzed again."
+    },
+    {
+      "id": "c106",
+      "hash": "2c6ddf7e83726a30",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Frames the paper's conceptual contribution to understanding molecular responses to exercise.",
+      "label": "STATEMENT",
+      "explanation": "Characterizing Lac-Phe functionally, together with the metabolomic work, yields several new insights into how molecules respond to physical activity."
+    },
+    {
+      "id": "c107",
+      "hash": "d48990c54a4f3ef4",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Extends the paper's central-action model toward translating exercise-derived signaling into therapy.",
+      "label": "STATEMENT",
+      "explanation": "Future studies that find the molecular and cellular players acting downstream of Lac-Phe in the brain could offer new treatments that capture the cardiometabolic gains of physical activity for people."
+    },
+    {
+      "id": "c108",
+      "hash": "b95f1f05567a9387",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Defines the sampling timing relative to the exercise bout in the equine model.",
+      "label": "STATEMENT",
+      "explanation": "Unmatched racehorse samples were drawn before and right after racing."
+    },
+    {
+      "id": "c109",
+      "hash": "e8227d7b95167c63",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Defines the resting baseline condition for comparison with the post-exercise state.",
+      "label": "STATEMENT",
+      "explanation": "Samples before the race were collected while the horses rested in their stables."
+    },
+    {
+      "id": "c110",
+      "hash": "feebe9ff0f8bb806",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Specifies the pre-exercise familiarization procedure in the rodent running protocol.",
+      "label": "DATA",
+      "explanation": "Before running on the treadmill, mice had 5 minutes to get used to it."
+    },
+    {
+      "id": "c111",
+      "hash": "3c4f0896b6bdfbd5",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Provides the operational endpoint criterion for exhaustive exercise capacity.",
+      "label": "DEFINITION",
+      "explanation": "Mice counted as exhausted once they stayed at the rear of the treadmill on the shocker for more than 5 seconds."
+    },
+    {
+      "id": "c112",
+      "hash": "9fc1a57c4164b9e1",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Specifies the recovery schedule within the chronic training regimen.",
+      "label": "STATEMENT",
+      "explanation": "On weekends, the mice rested."
+    },
+    {
+      "id": "c113",
+      "hash": "db2f3fb59f20002d",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Defines the participant population for the multi-modality human exercise trials.",
+      "label": "DEFINITION",
+      "explanation": "The study (Cohort 2) enrolled eight healthy young men."
+    },
+    {
+      "id": "c114",
+      "hash": "cb58b3849c80ff4c",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Defines the time-of-day and nutritional state preceding exercise testing.",
+      "label": "DATA",
+      "explanation": "Participants came to the test facilities at 08:00 a.m. in the morning after fasting overnight for 10 hours."
+    },
+    {
+      "id": "c115",
+      "hash": "950d50f5b51425d0",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Identifies the method used to characterize participants' body composition for interpreting exercise responses.",
+      "label": "STATEMENT",
+      "explanation": "Body composition was assessed by DEXA, x-ray absorptiometry using dual energy, on a Lunar DPX-IQ scanner made by Lunar Corporation (WI, USA)."
+    },
+    {
+      "id": "c116",
+      "hash": "35b677de71e56a33",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Specifies the respiratory gas measurement underlying aerobic capacity assessment.",
+      "label": "STATEMENT",
+      "explanation": "During the test, exhaled air was gathered by a MasterScreen-CPX online gas analyzer from CareFusion (Germany)."
+    },
+    {
+      "id": "c117",
+      "hash": "2d6fe460b54c8d3e",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Defines the temporal resolution of blood sampling across exercise and recovery.",
+      "label": "DATA",
+      "explanation": "Blood was sampled through a BD Venflon catheter placed in an antecubital vein at rest, right after exercise (0), and in recovery at 15, 60, 120, and also 180 minutes. Plasma obtained by centrifugation was split into 200 μl aliquots and kept at −80°C until analysis."
+    },
+    {
+      "id": "c118",
+      "hash": "783c91143c6fa04b",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Defines the within-subject crossover design for comparing exercise modalities.",
+      "label": "DEFINITION",
+      "explanation": "Every participant completed three experimental trials that were identical except for the type of exercise: endurance (END), sprint (SPT) and resistance (RES)."
+    },
+    {
+      "id": "c119",
+      "hash": "66f55d886d52e7c2",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Specifies trial ordering and washout between exercise bouts.",
+      "label": "DATA",
+      "explanation": "The order of trials was randomized, with at least 10 days between trials."
+    },
+    {
+      "id": "c120",
+      "hash": "d4dc668480ebea04",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Describes how the relative endurance exercise intensity was maintained.",
+      "label": "STATEMENT",
+      "explanation": "If the load proved too low or too high, it was adjusted."
+    },
+    {
+      "id": "c121",
+      "hash": "1ba6f5f097d4e17b",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) States the enzymatic and substrate dependence of Lac-Phe biosynthesis and secretion.",
+      "label": "DATA",
+      "explanation": "In vitro, Lac-Phe production and secretion depend on CNDP2 and lactate."
+    },
+    {
+      "id": "c122",
+      "hash": "a1baee242737268b",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) States the loss-of-function principle of the endogenous metabolite's contribution to energy balance.",
+      "label": "DATA",
+      "explanation": "Mice genetically lacking Lac-Phe eat more and become more obese."
+    },
+    {
+      "id": "c123",
+      "hash": "d9fe95df921f879f",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) States the persistence of the circulating metabolic response to exercise in humans.",
+      "label": "DATA",
+      "explanation": "Human exercise is followed by a strong, lasting rise in Lac-Phe."
+    },
+    {
+      "id": "u01",
+      "hash": "82c48204a1469f34",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) The statement concerns exercise-related health outcomes but summarizes prior evidence without specific physiological measurements.",
+      "label": "STATEMENT",
+      "explanation": "Physical activity provides strong protection from type 2 diabetes, obesity and further cardiometabolic disorders."
+    },
+    {
+      "id": "u02",
+      "hash": "e716b2200900ec9f",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) The statement identifies a relevant prior observation but supplies no independent quantitative or experimental detail.",
+      "label": "STATEMENT",
+      "explanation": "Only a single previous report has described a rise in Lac-Phe with exercise."
+    },
+    {
+      "id": "u03",
+      "hash": "8c74dca16f1b6460",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) The genetic association motivates the proposed metabolic function, but its status as an independently established principle of this paper is unclear.",
+      "label": "DATA",
+      "explanation": "Data in the Knowledge Portal for Type 2 Diabetes link body mass index to two missense SNPs in human CNDP2: rs373836366 (D279N; beta = +0.4857, P = 2.54e-6) and rs780772968 (K374T; beta = +0.7144, P = 8.48e-4)."
+    },
+    {
+      "id": "u04",
+      "hash": "9c554c777d1f1df7",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) The sentence formulates the research hypothesis before presenting the evidence establishing its physiological role.",
+      "label": "STATEMENT",
+      "explanation": "From [these genetic and exercise findings], it was hypothesized that Lac-Phe induced by exercise could act as a molecular signal regulating energy balance."
+    },
+    {
+      "id": "u05",
+      "hash": "49fe785b85fb0a49",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Exercise timing may be physiologically relevant, but the sentence supplies only a scheduling condition.",
+      "label": "DATA",
+      "explanation": "All running experiments took place in mid-afternoon, between 1 and 4pm."
+    },
+    {
+      "id": "u06",
+      "hash": "19eb834e4d990e2b",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) The recovery restriction may influence exercise physiology, but adherence and physiological outcomes are not reported.",
+      "label": "DATA",
+      "explanation": "Before each trial, participants were told to avoid strenuous physical activity for at least 48 hours."
+    },
+    {
+      "id": "u07",
+      "hash": "1941e52243c8ac05",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) The nutritional condition may influence exercise metabolism, but the sentence does not report a physiological response.",
+      "label": "DATA",
+      "explanation": "On the day preceding each trial, participants received a standardized diet in weighed portions, with energy split as 15 E% protein, 25 E% fat and 60 E% carbohydrate."
+    },
+    {
+      "id": "u08",
+      "hash": "ec26010ef04adab7",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) The statement concerns exercise-related health outcomes but summarizes prior evidence rather than this paper's data.",
+      "label": "STATEMENT",
+      "explanation": "Physical activity is a strong physiologic intervention guarding against obesity and its related cardiometabolic diseases, whereas inactivity raises the risk of metabolic disease, obesity and death."
+    },
+    {
+      "id": "u09",
+      "hash": "2be38e07a6f411e7",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) The sentence underpins the paper's biosynthetic mechanism but reports a prior finding rather than one this paper establishes.",
+      "label": "DATA",
+      "explanation": "A prior study also found that CNDP2, an enzyme in the cytosol, can make Lac-Phe in vitro by condensing lactate with phenylalanine, though the physiological importance of this reaction has stayed unclear."
+    },
+    {
+      "id": "u10",
+      "hash": "188256953134e65f",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Physical activity level enters the dietary standardization, but no physiological response is reported.",
+      "label": "STATEMENT",
+      "explanation": "Energy needs were computed with the WHO formula together with the PAL, that is, the level of daily physical activity."
+    },
+    {
+      "id": "u11",
+      "hash": "7731a8a756137ff7",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) The control of pre-trial activity may influence exercise responses, but the sentence gives only a procedural condition.",
+      "label": "DATA",
+      "explanation": "On each experimental morning, participants travelled by car or public transport and arrived fasted, with arrival set for 08:00 a.m., which avoided extra physical activity."
+    }
+  ]
+}
