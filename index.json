@@ -905,6 +905,34 @@
           "bytes": 83050
         }
       }
+    },
+    {
+      "doi": "10.1038/s41586-022-04828-5",
+      "title": "An exercise-inducible metabolite that suppresses feeding and obesity",
+      "author": "Veronica L. Li, Yang He, Kévin Contrepois, Hailan Liu, Joon T. Kim, Amanda L. Wiggenhorn, Julia T. Tanzo, Alan Sheng-Hwa Tung, Xuchao Lyu, Peter-James H. Zushin, Robert S. Jansen, Basil Michael, Kang Yong Loh, Andrew C. Yang, Christian S. Carl, Christian T. Voldstedlund, Wei Wei, Stephanie M. Terrell, Benjamin C. Moeller, Rick M. Arthur, Gareth A. Wallis, Koen van de Wetering, Andreas Stahl, Bente Kiens, Erik A. Richter, Steven M. Banik, Michael P. Snyder, Yong Xu, Jonathan Z. Long",
+      "published_print": "2022-06-23",
+      "worker": "gpt-6.3 + claude-opus-5-5",
+      "run_date": "2026-12-23",
+      "items": 134,
+      "pdf_sha256_16": "cdca925473be5911",
+      "copyright": "under copyright: sentence text withheld (first and last word kept); explanations in the interpretation file",
+      "floor": 3,
+      "connects": [
+        "10.1152/physiol.00024.2024",
+        "10.1152/japplphysiol.00497.2022"
+      ],
+      "files": {
+        "coordinates": {
+          "path": "data/li2022-exercise-inducible-metabolite__10.1038-s41586-022-04828-5__coordinates__gpt-6.3-opus5.5-20261223.json",
+          "sha256": "659d3b3cf835aa7f9ce8ac68c8a5f23c046bda12c1eedc38c3cf9f0e5f0adfbc",
+          "bytes": 89286
+        },
+        "interpretation": {
+          "path": "data/li2022-exercise-inducible-metabolite__10.1038-s41586-022-04828-5__interpretation__gpt-6.3-opus5.5-20261223.json",
+          "sha256": "a5dfb283848731b64e19facdcf8e65039fcce447525ee44555f3dc5d24cd309c",
+          "bytes": 85641
+        }
+      }
     }
   ],
   "file_naming": "<author+year>-<keyword>__<DOI with / as ->__<layer>__<worker>-<run date>.json; for a source with no DOI, pmid-<PMID> stands in place of the DOI",
