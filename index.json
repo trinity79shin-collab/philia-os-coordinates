@@ -933,6 +933,34 @@
           "bytes": 85641
         }
       }
+    },
+    {
+      "doi": "10.1002/advs.202412747",
+      "title": "Histone Lactylation Antagonizes Senescence and Skeletal Muscle Aging by Modulating Aging‐Related Pathways",
+      "author": "Fanju Meng, Jianuo He, Xuebin Zhang, Wencong Lyu, Ran Wei, Shiyi Wang, Zhehao Du, Haochen Wang, Jinlong Bi, Xueyang Hua, Chao Zhang, Yiting Guan, Guoliang Lyu, Xiao‐Li Tian, Lijun Zhang, Wenbing Xie, Wei Tao",
+      "published_print": "2025-06",
+      "worker": "gpt-6.3 + claude-opus-5-5",
+      "run_date": "2026-12-25",
+      "items": 166,
+      "pdf_sha256_16": "3432043f545fa7d8",
+      "copyright": "under copyright: sentence text withheld (first and last word kept); explanations in the interpretation file",
+      "floor": 3,
+      "connects": [
+        "10.1152/ajpheart.00414.2009",
+        "10.1152/japplphysiol.00497.2022"
+      ],
+      "files": {
+        "coordinates": {
+          "path": "data/meng2025-histone-lactylation-muscle-aging__10.1002-advs.202412747__coordinates__gpt-6.3-opus5.5-20261225.json",
+          "sha256": "e33109dc950903f630ab6ba37574b84ec742228a72003dbe735b76a8e39769a8",
+          "bytes": 93979
+        },
+        "interpretation": {
+          "path": "data/meng2025-histone-lactylation-muscle-aging__10.1002-advs.202412747__interpretation__gpt-6.3-opus5.5-20261225.json",
+          "sha256": "802ccbadfee6dd6cb15918f33e9e9bac7a75cdc848b9690ae254e8f98c76d8ba",
+          "bytes": 87050
+        }
+      }
     }
   ],
   "file_naming": "<author+year>-<keyword>__<DOI with / as ->__<layer>__<worker>-<run date>.json; for a source with no DOI, pmid-<PMID> stands in place of the DOI",
