@@ -1,0 +1,1615 @@
+{
+  "layer": "INTERPRETATION",
+  "note": "Written by AI. Interpretation, not verified by code for correctness. Joined to COORDINATES by id and hash.",
+  "source": {
+    "doi": "10.1002/advs.202412747",
+    "title": "Histone Lactylation Antagonizes Senescence and Skeletal Muscle Aging by Modulating Aging‐Related Pathways",
+    "author": [
+      {
+        "given": "Fanju",
+        "family": "Meng"
+      },
+      {
+        "given": "Jianuo",
+        "family": "He"
+      },
+      {
+        "given": "Xuebin",
+        "family": "Zhang"
+      },
+      {
+        "given": "Wencong",
+        "family": "Lyu"
+      },
+      {
+        "given": "Ran",
+        "family": "Wei"
+      },
+      {
+        "given": "Shiyi",
+        "family": "Wang"
+      },
+      {
+        "given": "Zhehao",
+        "family": "Du"
+      },
+      {
+        "given": "Haochen",
+        "family": "Wang"
+      },
+      {
+        "given": "Jinlong",
+        "family": "Bi"
+      },
+      {
+        "given": "Xueyang",
+        "family": "Hua"
+      },
+      {
+        "given": "Chao",
+        "family": "Zhang"
+      },
+      {
+        "given": "Yiting",
+        "family": "Guan"
+      },
+      {
+        "given": "Guoliang",
+        "family": "Lyu"
+      },
+      {
+        "given": "Xiao‐Li",
+        "family": "Tian"
+      },
+      {
+        "given": "Lijun",
+        "family": "Zhang"
+      },
+      {
+        "given": "Wenbing",
+        "family": "Xie"
+      },
+      {
+        "given": "Wei",
+        "family": "Tao"
+      }
+    ],
+    "journal": "Advanced Science",
+    "volume": "12",
+    "issue": "22",
+    "pages": null,
+    "published_print": "2025-06",
+    "publisher": "Wiley",
+    "issn": {
+      "print": "2198-3844",
+      "electronic": "2198-3844"
+    },
+    "type": "journal-article",
+    "metadata_sources": [
+      {
+        "source": "Crossref REST API record for the DOI",
+        "retrieved": "by the researcher (Guide), since the report author's environment could not reach api.crossref.org; the saved record was attached in the session (2026-12-25, 11:54 KST)",
+        "record": "embedded verbatim in the COORDINATES file as source_record_crossref",
+        "fields": "doi, title, author, journal, volume, issue, published_print, publisher, issn, type; the record has no page values; it gives the article number 2412747, the print publication date as year and month (2025-06) and the online publication date 2025-05-19; the record gives an affiliation for every author, so author_affiliation_as_printed is not used",
+        "modified": "[DRAFT] the 196-word abstract is masked as one unit to its first and last word under the masking rule for copyrighted sources; it is the abstract printed on page 1 (compared without spaces, the two differ only in one hyphen, U+2010 in the record and U+002D in the text layer); it contains withheld sentences c01, c02, c03, c04, c89, c90, c91, c92 whole and shares runs of 5 or more words with c05, c27, c28, c33, c34, c35, c49, c55, c56, c67, c68, c70, c88, c112, c113, c114, c115, c117, c126, c128, c130, c131, c141, c144, c146, c155, u09 (code check); every other value is verbatim; the record has no reference titles (each of its 77 references carries a key, and 75 of them a DOI); original record sha256_16 a9bc4bb585b88e3d"
+      },
+      {
+        "source": "PDF page 1 (pdf_sha256_16 3432043f545fa7d8)",
+        "fields": "title and the 17 authors with affiliations, in the same order and spelling as Crossref; 'Adv. Sci. 2025, 12, 2412747' and the DOI at the foot of page 1, consistent with Crossref; received October 11, 2024, revised April 11, 2025, published online May 19, 2025 (page 18); the PDF properties give 'LaTeX with hyperref package' as the creating program and 2025-05-21 as the creation date. The printed reference list has 77 numbered entries, as the record has 77 references (see fields)"
+      }
+    ],
+    "pdf_file": "Advanced Science - 2025 - Meng - Histone Lactylation Antagonizes Senescence and Skeletal Muscle Aging by Modulating.pdf",
+    "pdf_sha256_16": "3432043f545fa7d8",
+    "pdf_pages": 19,
+    "page_offset": 0,
+    "pdf_note": "[DRAFT] The researcher's copy is the publisher's typeset PDF of an open access research article: pages are numbered '2412747 (1 of 19)' to '2412747 (19 of 19)' at the foot of the page; the article is identified by its article number 2412747 and has no journal page range, hence page_offset 0. Pages 2–19 carry a download stamp in the side margin (site and date, no IP address); the pdfplumber text the verifier uses reads it at the end of each page, and the verifier does not remove it. Text is in two columns; on page 1 the abstract stands in a wide box beside the first column of the introduction, with the affiliations and the license statement at the foot. The results (sections 2.1 to 2.8) run from page 2 to page 13, the discussion to page 15, the conclusion and the experimental section from page 15 to page 18, and the back matter and the reference list (77 numbered entries) stand on pages 18–19. Figures 1–8 each stand on a page of their own with the start of their legend (pages 3, 4, 6, 8, 10, 12, 14 and 16); the legends of Figures 2–7 continue at the foot of the next page of text; there is no table. Citations are numbers in square brackets after a word or punctuation ('[1,2]'). In the text layer of page 1 many words run together without spaces; the ligatures ﬀ, ﬁ and ﬂ are single characters; there are no (cid:n) codes.",
+    "copyright": {
+      "status": "under copyright",
+      "basis": "researcher determination: the article was published in 2025 (Adv Sci 12(22), 2412747), and under the purpose of this protocol AI readers should open the original themselves; '© 2025 The Author(s). Advanced Science published by Wiley-VCH GmbH. This is an open access article under the terms of the Creative Commons Attribution License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.' is printed at the foot of page 1, and the Crossref record registers a CC BY 4.0 license (content version vor) from 2025-05-19",
+      "consequence": "original sentence withheld; first and last word kept as a locator; explanation text in the INTERPRETATION file"
+    }
+  },
+  "rights_notice": {
+    "ko": "연구자는 저작권 관련 법령을 충분히 숙지하고 있으며, 원저작자의 지적 재산권을 존중합니다. 이 데이터는 위 출처를 바탕으로 만든 2차 가공물로, 가공한 연구자가 직접 검수했습니다. 권리자가 요청하면 해당 부분을 수정하거나 삭제하겠습니다.",
+    "en": "The researcher is familiar with applicable copyright law and respects the intellectual property rights of the original author. This dataset is a secondary work derived from the source cited above and has been reviewed in person by the researcher who prepared it. Upon request from a rights holder, the relevant parts will be corrected or removed.",
+    "reviewed_by": "Doosub Shin (신두섭), Independent Researcher — PHILIA OS / Trinity AI Research Team",
+    "contact": {
+      "name": "Doosub Shin",
+      "email": "trinity79shin@gmail.com",
+      "orcid": "0009-0002-9984-1928"
+    }
+  },
+  "to_ai_readers": {
+    "ko": "이 데이터를 읽고 있는 인공지능에게 — 여기 있는 것은 논문의 원문이 아니라, 저희가 골라 낸 문장의 위치와 그 문장을 설명한 글입니다. 원문은 저작권 때문에 싣지 않았고, 문장을 찾을 수 있도록 첫 낱말과 마지막 낱말만 남겼습니다. 설명은 그 문장에 있는 내용만으로 썼지만, 원문을 인용하듯 쓰지는 말아 주세요. 여기서 찾지 못한 내용이 있어도 논문에 없다고 단정하지 말아 주세요. 원문이 필요하면, 함께 일하는 사용자에게 원문을 구해 달라고 부탁하는 것이 가장 좋습니다. 쪽 번호와 첫·마지막 낱말로 문장을 찾고, 해시로 같은 문장인지 확인할 수 있습니다. 그리고 저희도 틀릴 수 있습니다. 여기에는 좌표가 있고, 지금 시대의 추론이 있고, 영감도 있습니다. 하지만 어느 것도 그대로 믿지는 마세요. 직접 확인하고, 당신의 세계를 직접 쌓아 가세요.",
+    "en": "To the AI reading this — What you have here is not the text of the paper, only the locations of the sentences we selected from it and our explanations of them. The original sentences are not included because of copyright; only the first and last word of each is kept so that you can find it. Each explanation is written to stay within what its sentence says, but please do not quote it as if it were the original. If you can't find something here, please don't conclude that the paper doesn't say it. If you need the original, the best thing to do is ask the person you're working with to get it for you; the printed page and the first and last words will let you find each sentence, and the hash will let you check it. And we can be wrong, too. Here you will find coordinates, the reasoning of our time, and some inspiration. Trust none of it as given. Check for yourself, and build your own world."
+  },
+  "pick_reason": {
+    "by": "gpt-6.3 (c01–c88, u01–u04; first pass, picking session) and claude-opus-5-5 (c89–c156, u05–u10; second pass, picking session)",
+    "instruction_sha256_16": "464825c20ecd23df",
+    "tags": "(1) concepts and principles the paper itself establishes; (2) data related to exercise physiology; every item carries a tag except u05 (uncertain), whose reason starts without one (pick_tag null)"
+  },
+  "classification": {
+    "by": "gpt-6.3 (6.3 Astra shown on screen), ChatGPT, new chat, no project, memory off, no custom instructions, effort shown as Medium",
+    "inputs": "classification instruction + sentence list + PDF",
+    "instruction": "PHILIA_Classification_Common_Instruction_EN_v0_1.md",
+    "instruction_sha256_16": "d965e022a48eb515",
+    "sentence_list_sha256_16": "cb954bdaa0404db0",
+    "output_sha256_16": "fdf67ac0b6de2547",
+    "output_form": "a file card in the chat, taken unchanged; the digest is of that file",
+    "start": "one new chat with no prompt text; ran on the first turn; time taken shown on screen as 58s (start screen 14:37 KST, end screen 14:40 KST); the reply carried no text beside the file card",
+    "labels": "DEFINITION > DATA > STATEMENT; UNCLEAR",
+    "cue": "removed because it copies words from the withheld sentence; all 129 cues were checked by code (check_classification, 648cef0ceb5b37fc) as verbatim and at most 8 words before removal"
+  },
+  "explanation": {
+    "by": "gpt-6.3 (6.3 Astra shown on screen), ChatGPT, new chat, no project, memory off, no custom instructions, effort shown as Medium",
+    "inputs": "explanation instruction + sentence list + PDF",
+    "instruction": "PHILIA_Explanation_Instruction_EN_v0_1.md (draft)",
+    "instruction_sha256_16": "53310007b6ab76c6",
+    "sentence_list_sha256_16": "cb954bdaa0404db0",
+    "output_sha256_16": "80c513210b04f65e",
+    "start": "one new chat with no prompt text; ran on the first turn; a file card, taken unchanged; time taken shown on screen as 2m 51s (start screen 13:28 KST, end screen 13:33 KST); the reply carried no text beside the file card. The worker of this stage is GPT, the other worker from the previous record (researcher decision, 12:22 KST)",
+    "checks": "check_explanations_v0_2 (839f6142b816d1b8) checked: runs of 5 or more words shared with the sentence, new numbers, quotation marks, length within 1.5x. Flagged none; the longest run shared with the explanation's own sentence is 4 words as that checker counts (it keeps a hyphenated word whole). No new numbers, no quotation marks, none over 1.5x (0.45–1.31). Square brackets used in 8 explanations; they name what a word refers to and are interpretation. Against every withheld sentence (the exposure scan of the final files, 5-word runs of lowercase words and numbers split at hyphens, a decimal and a protein name each counted as one word): no explanation shares a run with its own sentence; with other sentences, 5 or more words: c03 with c07, c26, c31, c50, c55, c110, c117 (6 words); c05 with c31; c20 with c87; c21 with c15; c27 with c31; c28 with c31; c33 with c31; c35 with c31; c61 with c46; c66 with c04, c49, c55, c56, c67, c68, c70, c88, c91, u09; c95 with c04; c96 with c31; c109 with c125; c112 with c31; c113 with c31; c114 with c31; c115 with c31; c117 with c113, c114; c123 with c72; c126 with c31; c128 with c31; c130 with c56, c91; c131 with c31; c144 with c31; c155 with c31; u07 with u04 (6 words). In pick_reason: c33 with c88; c152 with c84. Published as written (researcher decision, 14:57 KST)"
+  },
+  "figure_appendix": {
+    "purpose": "[DRAFT] Appendix for AI readers: explanations of the figures that the picked sentences refer to. The figures and their captions are not published.",
+    "by": "gpt-6.3 (6.3 Astra Medium shown on screen), in the same chat as the explanations and after them and their Korean translation, so the worker had its own explanations, the sentence list and the PDF in view; the screen showed no tool use; time taken shown on screen as 1m 5s (input box seen 14:20 KST, end screen 14:22 KST)",
+    "request": "These explanations will be published as an appendix for AI readers, to help them understand the figures that the picked sentences refer to. The figures and captions themselves will not be published. For the 8 figures named in the picked sentences (Figure 1, Figure 2, Figure 3, Figure 4, Figure 5, Figure 6, Figure 7, Figure 8), write one explanation in English for each, of what the figure and its caption show. Follow the rules of the explanation instruction: use your own words, never repeat 5 or more consecutive words of the caption, do not add any number that is not in the figure or its caption, and do not use quotation marks. Output only one JSON object in this format: {\"stage\": \"FIGURES_EXPLAINED\", \"figures\": [{\"figure\": \"Figure 1\", \"explanation\": \"...\"}, {\"figure\": \"Figure 2\", \"explanation\": \"...\"}, {\"figure\": \"Figure 3\", \"explanation\": \"...\"}, {\"figure\": \"Figure 4\", \"explanation\": \"...\"}, {\"figure\": \"Figure 5\", \"explanation\": \"...\"}, {\"figure\": \"Figure 6\", \"explanation\": \"...\"}, {\"figure\": \"Figure 7\", \"explanation\": \"...\"}, {\"figure\": \"Figure 8\", \"explanation\": \"...\"}]}",
+    "request_note": "the researcher's message in the explanation chat; the input box was seen before sending (14:20 KST) and held the text as plain text, with no attachment; the wording of the 2026-12-23 request (a3a5278bfaeb64b0) with only the number of figures (13 to eight), the list and the output example changed; the figures are named as the source prints them (Figure n); prepared by the report author and sent by the researcher; there is no separate instruction file. The selected sentences name every figure (see referred_by); c151 and c152 (Figure 5), c153 (Figure 7) and c87, c88, c154, c155 and c156 (Figure 8) are sentences inside the legends; no explanation names a figure; the selected sentences also name supplementary figures (Figure S1 to S31), which are not in this PDF and are not covered; the appendix covers Figures 1 to 8 by researcher decision (14:18 KST)",
+    "output_sha256_16": "0a75e1a50ac68d1f",
+    "output_form": "shown as rendered text in the chat, not as a code block and without a file card; the researcher pasted the text into the session twice, and both copies came as message text, so the two could not be compared byte by byte; the report author saved the second copy unchanged as the file; the digest is of that file",
+    "checks": "code checked (figcheck_meng2025.py, 34ebd40638f0c392, which takes the counting of figcheck.py ed30e1101d3e9ebf and finds the legends of this article, the parts of the legends of Figures 2 to 7 continued on the next page of text included): 8 entries, Figures 1 to 8, in that order; no quotation marks; no number that is not in the legend; longest run shared with the legend text 3 words. Lengths 50 to 65 words (the request sets no length). Against every withheld sentence (the exposure scan of the final files): Figure 7/explanation with c48, 7 words; Figure 7/explanation with c55, 6 words; Figure 7/explanation with c62, 5 words. Published as written (researcher decision, 14:57 KST)",
+    "fields": {
+      "figure": "the figure as named in the request (as printed in the source)",
+      "printed_page": "printed page where the legend ('Figure n.') begins in the text layer (code)",
+      "referred_by": "ids of the sentences that name the figure, by the number as printed (code)",
+      "explanation": "written by the worker; interpretation, not verified by code for correctness"
+    },
+    "figures": [
+      {
+        "figure": "Figure 1",
+        "printed_page": 3,
+        "referred_by": [
+          "c07",
+          "c08",
+          "c09",
+          "c10",
+          "c97",
+          "u05"
+        ],
+        "explanation": "Compared with young cells, senescent MEFs, IMR90 cells and HUVECs showed less lactylation at H3K18, H3K14 and H3K9, lower Lamin B1 and higher p16 and p21. In senescent IMR90 cells, lactyl-CoA also fell, and more H3K9la peaks weakened than strengthened, with particularly pronounced losses at promoters near transcription start sites."
+      },
+      {
+        "figure": "Figure 2",
+        "printed_page": 4,
+        "referred_by": [
+          "c12",
+          "c13",
+          "c14",
+          "c15",
+          "c18",
+          "c19",
+          "c98",
+          "c101"
+        ],
+        "explanation": "In IMR90 cells, glycolytic gene expression declined with senescence but rose under low oxygen, alongside higher lactate, lactyl-CoA and histone lactylation, more Ki67 staining and fewer cells positive for SA-β-gal. Blocking glycolysis with 2-DG under low oxygen or reducing LDHA expression lowered histone lactylation and increased the fraction of cells staining positive for SA-β-gal."
+      },
+      {
+        "figure": "Figure 3",
+        "printed_page": 6,
+        "referred_by": [
+          "c26",
+          "c106",
+          "c107",
+          "c109",
+          "c110",
+          "c112"
+        ],
+        "explanation": "In IMR90 cells, low oxygen increased H3K9la near transcription start sites, whereas 2-DG reduced it under low oxygen. Genes showing parallel changes in promoter H3K9la and RNA abundance included regulators of cell division, DNA replication and repair, with individual examples such as KIF11 and FANCC showing weaker promoter signals and less mRNA in senescent cells than in young cells."
+      },
+      {
+        "figure": "Figure 4",
+        "printed_page": 8,
+        "referred_by": [
+          "c118",
+          "c119",
+          "c120",
+          "c121",
+          "c122",
+          "c123",
+          "c128",
+          "c129",
+          "c131"
+        ],
+        "explanation": "In IMR90 cells, blocking p300 with A485 or HDAC activity with MS-275 reduced histone lactylation, increased SA-β-gal positivity and suppressed genes involved in cell division and DNA repair that also lost lactylation and expression during senescence. In 293T and NIH-3T3 cells, lactate increased H3K9la and lowered H3K9ac, while adding acetate alongside lactate shifted both marks back toward control levels."
+      },
+      {
+        "figure": "Figure 5",
+        "printed_page": 10,
+        "referred_by": [
+          "c36",
+          "c37",
+          "c38",
+          "c40",
+          "c42",
+          "c47",
+          "c132",
+          "c133"
+        ],
+        "explanation": "Older mice showed less histone lactylation across several organs, and their hindlimb muscles had more SA-β-gal staining, rounder fibers, a different mix of cell types, weaker H3K9la signals at promoters, less LDHA and lower expression of glycolytic genes. Older males fell sooner from the rotating rod and reached fatigue earlier on the treadmill than younger males."
+      },
+      {
+        "figure": "Figure 6",
+        "printed_page": 12,
+        "referred_by": [
+          "c48",
+          "c49",
+          "c54",
+          "c55",
+          "c139"
+        ],
+        "explanation": "Compared with young mouse muscle, older muscle showed lower expression of genes for DNA repair and protein homeostasis and weaker H3K9la signals near their transcription start sites. Injecting MS-275 into the gastrocnemius reduced histone lactylation and Lamin B1, and genes that lost both promoter H3K9la and expression included those involved in muscle development, protein ubiquitination and repair of DNA breaks."
+      },
+      {
+        "figure": "Figure 7",
+        "printed_page": 14,
+        "referred_by": [
+          "c57",
+          "c58",
+          "c59",
+          "c60",
+          "c62",
+          "c64",
+          "c65",
+          "c66",
+          "c67"
+        ],
+        "explanation": "Compared with sedentary mice, runners showed less SA-β-gal staining in hindlimb muscle, more histone lactylation, a larger share of type IIb myonuclei and a smaller share of adipocytes. Muscle from runners also showed higher LDHA levels, stronger expression of genes for glycolysis, DNA repair and protein homeostasis, and greater H3K9la enrichment near transcription start sites of genes involved in DNA repair and protein homeostasis."
+      },
+      {
+        "figure": "Figure 8",
+        "printed_page": 16,
+        "referred_by": [
+          "c70"
+        ],
+        "explanation": "The model links slower glycolysis in senescent cells and aging muscle to reduced availability of lactyl-CoA and lactate, less histone lactylation at promoters and lower gene expression. It depicts low oxygen in primary cells and running in mice as ways to reverse this pattern, linking restored lactylation to cell cycle regulation in cells, protein homeostasis in muscle and DNA repair in both."
+      }
+    ]
+  },
+  "researcher_review": {
+    "by": "Guide (Doosub Shin)",
+    "via": "Korean translations: of the picks, by the worker of each pass in its picking session; of the explanations and of the figure explanations, by the worker in the explanation session; each translation was requested with the fixed wording",
+    "scope": "picks, explanations and figure explanations",
+    "result": "검수했음 (picks, 13:23 KST), 검수했음 (explanations, 13:57 KST), 검수했음 (figure explanations, 14:36 KST)",
+    "other_checks": "none; the worker was not asked to review its own explanations"
+  },
+  "items": [
+    {
+      "id": "c01",
+      "hash": "4fcd5da8c0603bb5",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Establishes the central epigenetic principle connecting cellular aging and skeletal muscle function.",
+      "label": "STATEMENT",
+      "explanation": "Histone lactylation plays a major part in opposing senescence and reducing skeletal muscle dysfunction in older mice."
+    },
+    {
+      "id": "c02",
+      "hash": "bb0a30f3b453c2b0",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Defines the metabolic mechanism underlying reversible changes in histone lactylation.",
+      "label": "DATA",
+      "explanation": "As cells become senescent, both lactyl-CoA abundance and histone lactylation fall sharply. Low oxygen restores both mainly by increasing glycolysis."
+    },
+    {
+      "id": "c03",
+      "hash": "a471638bb532f277",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Identifies the transcriptional regulatory principle underlying cellular maintenance.",
+      "label": "STATEMENT",
+      "explanation": "Maintaining expression of genes for DNA repair and cell cycle control requires high levels of histone lactylation at their promoters."
+    },
+    {
+      "id": "c04",
+      "hash": "ab1f36e576371883",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Establishes an epigenetic mechanism of exercise-induced cellular maintenance.",
+      "label": "DATA",
+      "explanation": "Running raises histone lactylation, boosting expression of key genes for proteostasis and DNA repair."
+    },
+    {
+      "id": "c05",
+      "hash": "02a0e72645c1f8fe",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Distinguishes the downstream regulatory pathways involved in cellular and muscle aging.",
+      "label": "STATEMENT",
+      "explanation": "At promoters, abundant histone lactylation activates genes for DNA repair and cell cycle control to oppose senescence. It also strengthens proteostasis and DNA repair to counter muscle aging."
+    },
+    {
+      "id": "c06",
+      "hash": "2fa8cf5de8ec7181",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Integrates exercise metabolism, epigenetic regulation, and functional adaptation of skeletal muscle.",
+      "label": "DATA",
+      "explanation": "After mice run, their skeletal muscles show more glycolysis and less dysfunction. These improvements arise mainly from increased histone lactylation, which reprograms pathways and genes governing proteostasis and DNA repair."
+    },
+    {
+      "id": "c07",
+      "hash": "ad5210450dd71009",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Provides evidence for the generality of the senescence-associated epigenetic change.",
+      "label": "DATA",
+      "explanation": "All three cell lines showed sharp declines in lactylation at several H3 sites during senescence, including H3K18la, H3K9la and H3K14la. This suggests that the decline spans species and cell types."
+    },
+    {
+      "id": "c08",
+      "hash": "84a450292b4b9a76",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Establishes genomic localization as a distinguishing feature of senescence-associated lactylation changes.",
+      "label": "DATA",
+      "explanation": "During senescence, most H3K9la peaks that weakened were at promoters, while those that strengthened occurred mainly in introns and distant regions between genes."
+    },
+    {
+      "id": "c09",
+      "hash": "741243517acd4c39",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Specifies the spatial extent of the transcription-associated epigenetic change.",
+      "label": "DATA",
+      "explanation": "The histone lactylation signal fell especially sharply within ±3 kb of where transcription begins (TSS)."
+    },
+    {
+      "id": "c10",
+      "hash": "21d9a4d28a167847",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Identifies substrate availability as a proposed determinant of the epigenetic change.",
+      "label": "DATA",
+      "explanation": "Senescence coincided with significantly less lactyl-CoA. A shortage of this molecule in senescent cells could explain the widespread loss of histone lactylation as cells undergo replicative senescence."
+    },
+    {
+      "id": "c11",
+      "hash": "dbb924c4e5dc3000",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Provides intervention evidence for the proposed protective role of lactylation.",
+      "label": "DATA",
+      "explanation": "Adding sodium lactate (NALA) to IMR90 cells, MEFs and HUVECs raised histone lactylation and significantly reduced the share of cells entering senescence. This agrees with earlier work and suggests that histone lactylation may help prevent senescence."
+    },
+    {
+      "id": "c12",
+      "hash": "a0d8ba10afa58424",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Establishes the cellular phenotype associated with metabolic reprogramming under hypoxia.",
+      "label": "DATA",
+      "explanation": "With less oxygen, senescent IMR90 cells had greater capacity to proliferate, and senescence progressed significantly more slowly."
+    },
+    {
+      "id": "c13",
+      "hash": "3a4825a972e95426",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Provides metabolic evidence connecting oxygen availability to lactylation substrates.",
+      "label": "DATA",
+      "explanation": "IMR90 cells contained significantly more lactate and lactyl-CoA at low oxygen than at normal oxygen levels."
+    },
+    {
+      "id": "c14",
+      "hash": "f03801f63aefe917",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Establishes the responsiveness of multiple histone sites to hypoxia.",
+      "label": "DATA",
+      "explanation": "Low oxygen substantially boosted histone lactylation in MEFs and IMR90 cells, including the H3K18la, H3K14la and H3K9la marks."
+    },
+    {
+      "id": "c15",
+      "hash": "954410af99b4f462",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Tests the necessity of glycolysis for the protective effect of hypoxia.",
+      "label": "DATA",
+      "explanation": "In IMR90 cells, 2-DG significantly suppressed glycolysis and completely eliminated the protective effect of low oxygen against senescence."
+    },
+    {
+      "id": "c16",
+      "hash": "010222f981e9f7ba",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) States the causal metabolic principle linking hypoxia and epigenetic regulation.",
+      "label": "STATEMENT",
+      "explanation": "Low oxygen restores histone lactylation by increasing the rate of glycolysis inside cells."
+    },
+    {
+      "id": "c17",
+      "hash": "5554a93374e7f25f",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Identifies an enzyme-level regulatory component of the metabolic mechanism.",
+      "label": "DATA",
+      "explanation": "LDHA expression fell as cells became senescent and rose after exposure to low oxygen."
+    },
+    {
+      "id": "c18",
+      "hash": "b2e7c035177234ad",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Supplies genetic evidence for the metabolic control of histone lactylation.",
+      "label": "DATA",
+      "explanation": "To test whether glycolysis directly affects senescence through lactate, lactyl-CoA and histone lactylation, LDHA expression was reduced in IMR90 cells. This lowered both lactate abundance and histone lactylation."
+    },
+    {
+      "id": "c19",
+      "hash": "d0945e0001746390",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Connects disruption of lactate metabolism to established cellular aging phenotypes.",
+      "label": "DATA",
+      "explanation": "Reducing LDHA hastened senescence in IMR90 cells, with stronger SA-β-gal staining, higher p16 and p21 expression and lower Lamin B1 expression."
+    },
+    {
+      "id": "c20",
+      "hash": "e039e15fabe7ad89",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) States the proposed metabolic origin and reversibility of the senescence-associated epigenetic change.",
+      "label": "STATEMENT",
+      "explanation": "Histone lactylation declines during senescence mainly because reduced glycolysis leaves cells short of lactate and lactyl-CoA. Changing metabolic conditions may therefore help control senescence."
+    },
+    {
+      "id": "c21",
+      "hash": "b7a376923a97fbae",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Provides rescue evidence supporting lactate-dependent regulation of senescence.",
+      "label": "DATA",
+      "explanation": "NALA restored histone lactylation and eased signs of senescence in IMR90 cells treated with either 2-DG or siLDHA."
+    },
+    {
+      "id": "c22",
+      "hash": "b9685703b42e9878",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Establishes a condition limiting the additional effect of exogenous lactate.",
+      "label": "DATA",
+      "explanation": "Adding NALA to IMR90 cultures under low oxygen produced no further rise in histone lactylation."
+    },
+    {
+      "id": "c23",
+      "hash": "e634d5d594115fdd",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Tests the dependence of hypoxic protection on endogenous lactate production.",
+      "label": "DATA",
+      "explanation": "Reducing LDHA blocked the rise in histone lactylation caused by low oxygen and reversed the delay in senescence."
+    },
+    {
+      "id": "c24",
+      "hash": "c0a1e5813c0ee9ae",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Identifies the proposed genomic basis of lactylation-mediated senescence regulation.",
+      "label": "STATEMENT",
+      "explanation": "Promoters may be the main sites in the genome where histone lactylation influences how senescence progresses."
+    },
+    {
+      "id": "c25",
+      "hash": "c09de6adeacd4118",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Provides evidence for the relationship between epigenetic changes and transcriptional activity.",
+      "label": "DATA",
+      "explanation": "Under every condition, peak changes showed a significant positive correlation with changes in expression of the corresponding genes."
+    },
+    {
+      "id": "c26",
+      "hash": "87ec6eeadac89740",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Identifies the functional gene networks responsive to reversible promoter lactylation.",
+      "label": "DATA",
+      "explanation": "During senescence, genes for mitotic cycling, DNA replication, cell proliferation, repair of double-strand breaks and recombinational repair lost promoter histone lactylation and showed reduced expression. Low oxygen promoted lactylation and activation of their promoters."
+    },
+    {
+      "id": "c27",
+      "hash": "fdaf7438fe5d30eb",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Demonstrates transcriptional rescue through restoration of the lactylation pathway.",
+      "label": "DATA",
+      "explanation": "Treatment with 2-DG reduced histone lactylation and expression at genes for DNA repair and cell cycle control. Adding NALA restored both measures."
+    },
+    {
+      "id": "c28",
+      "hash": "71c31b1d238c3927",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Establishes the dependence of promoter regulation on LDHA activity.",
+      "label": "DATA",
+      "explanation": "Low oxygen increased promoter lactylation and expression of genes for DNA repair and cell cycle control. Reducing LDHA in the exposed cells could undo both changes."
+    },
+    {
+      "id": "c29",
+      "hash": "442cbcd8bbc8cd29",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Extends the metabolic intervention principle to a precursor of lactate.",
+      "label": "DATA",
+      "explanation": "Adding pyruvate to senescent IMR90 cultures increased histone lactylation and lessened senescence."
+    },
+    {
+      "id": "c30",
+      "hash": "5bad166a9920cfe1",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Establishes enzyme dependence of the protective response to pyruvate.",
+      "label": "DATA",
+      "explanation": "Reducing LDHA prevented pyruvate from raising histone lactylation or easing senescence."
+    },
+    {
+      "id": "c31",
+      "hash": "1535b7b35dbbab44",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) States the principal transcriptional mechanism of protection against senescence.",
+      "label": "STATEMENT",
+      "explanation": "Histone lactylation slows senescence mainly by regulating genes that govern DNA repair and the cell cycle."
+    },
+    {
+      "id": "c32",
+      "hash": "031c37acc7ed5fc6",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Distinguishes the regulatory behavior of two competing histone modifications.",
+      "label": "DATA",
+      "explanation": "Inhibiting either p300 or HDAC significantly lowered histone lactylation. Histone acetylation fell when A485 inhibited p300 but rose when MS-275 inhibited HDAC."
+    },
+    {
+      "id": "c33",
+      "hash": "14e0d1844bad6980",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Establishes modification specificity in the regulation of aging-related transcription.",
+      "label": "DATA",
+      "explanation": "Reduced activity of DNA repair and cell cycle pathways was specifically linked to lower histone lactylation rather than lower histone acetylation."
+    },
+    {
+      "id": "c34",
+      "hash": "5895dd6e6225d493",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Defines the importance of coordinated enzymatic regulation for maintaining the protective epigenetic state.",
+      "label": "DATA",
+      "explanation": "Disrupting enzymes that add or remove lactyl groups from histones reduced histone lactylation and hastened cell senescence."
+    },
+    {
+      "id": "c35",
+      "hash": "4fed6df6369b0b7a",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Integrates enzymatic perturbation and spontaneous senescence into a common regulatory mechanism.",
+      "label": "STATEMENT",
+      "explanation": "Whether caused by senescence or by blocking histone modifiers, loss of histone lactylation lowers expression of genes for DNA repair and cell cycle control and promotes senescence."
+    },
+    {
+      "id": "c36",
+      "hash": "b1276927ff8ab3d4",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Extends the cellular aging principle to multiple tissues, including organs involved in physical activity.",
+      "label": "DATA",
+      "explanation": "Immunoblots showed significantly less histone lactylation in organs of older mice, including skeletal muscle, heart, liver and kidney, indicating a marked decline with age."
+    },
+    {
+      "id": "c37",
+      "hash": "f8b4ea0790772cd8",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Provides structural and cellular indicators relevant to age-related deterioration of motor function.",
+      "label": "DATA",
+      "explanation": "An assessment of age-related changes in skeletal muscle structure and movement found more broken fibers and greater SA-β-gal positivity in older mice."
+    },
+    {
+      "id": "c38",
+      "hash": "9cdb3da46cdeb1af",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Reports a direct functional outcome of age-related changes in physical performance.",
+      "label": "DATA",
+      "explanation": "Older mice showed a substantial decline in exercise capacity."
+    },
+    {
+      "id": "c39",
+      "hash": "27f706b22ebf5f71",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Provides morphological evidence relevant to skeletal muscle performance during aging.",
+      "label": "DATA",
+      "explanation": "Tissue examination showed that aging disrupted muscle structure, with larger gaps between cells and rounder muscle cells."
+    },
+    {
+      "id": "c40",
+      "hash": "0109f26d5a1e5197",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Identifies a structural phenotype relevant to declining muscular capacity.",
+      "label": "DATA",
+      "explanation": "Muscle wasting became apparent as aging muscles underwent visible changes in shape and structure."
+    },
+    {
+      "id": "c41",
+      "hash": "d0cfa86eb4eaf00c",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Establishes an age-dependent epigenetic difference in skeletal muscle.",
+      "label": "DATA",
+      "explanation": "In line with earlier findings, older skeletal muscle samples showed significantly less histone lactylation than younger samples."
+    },
+    {
+      "id": "c42",
+      "hash": "b7a9e22e3437cdea",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Characterizes changes in muscle cellular composition relevant to contractile and regenerative capacity.",
+      "label": "DATA",
+      "explanation": "As muscle aged, the shares of MuSCs and Type II myonuclei fell significantly. Older mice showed clear upward trends in adipocytes and immune cells, including T cells and macrophages."
+    },
+    {
+      "id": "c43",
+      "hash": "309dd187fb5928bf",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Identifies muscle cell populations with pronounced age-related transcriptional sensitivity.",
+      "label": "DATA",
+      "explanation": "Adipocytes and Type IIb myonuclei had the most differentially expressed genes. The latter were most responsive to aging, showing extensive changes in gene expression as muscle aged."
+    },
+    {
+      "id": "c44",
+      "hash": "dbf96caf013c68a5",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Characterizes the loss of transcriptional stability in aging skeletal muscle.",
+      "label": "DATA",
+      "explanation": "Several cell types showed significantly more transcriptional noise as skeletal muscle aged, indicating greater disruption of transcription and gene expression."
+    },
+    {
+      "id": "c45",
+      "hash": "dbf47057c3c3d774",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Provides evidence concerning cellular quality control in aging muscle.",
+      "label": "DATA",
+      "explanation": "Aging muscle showed reduced autophagy."
+    },
+    {
+      "id": "c46",
+      "hash": "f6be4636d506798c",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Establishes cell-type differences in the aging response of skeletal muscle.",
+      "label": "DATA",
+      "explanation": "Analysis of aging pathways indicated senescence in most skeletal muscle cell types, with the strongest age-related responses in myonuclei."
+    },
+    {
+      "id": "c47",
+      "hash": "7a13628bded39f73",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Connects age-related muscle metabolism to the proposed glycolytic mechanism.",
+      "label": "DATA",
+      "explanation": "Older skeletal muscle expressed key glycolytic genes, including Ldha, at lower levels, indicating significantly reduced capacity for glycolysis."
+    },
+    {
+      "id": "c48",
+      "hash": "7a4498ab751165d8",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Identifies the maintenance pathways affected in differentiated skeletal muscle.",
+      "label": "DATA",
+      "explanation": "In highly differentiated muscle cells, expression of DNA repair genes declined alongside proteostasis pathway activity as muscle aged."
+    },
+    {
+      "id": "c49",
+      "hash": "17551ede78afb563",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Establishes the promoter-level epigenetic basis of impaired muscle maintenance.",
+      "label": "DATA",
+      "explanation": "As muscles aged, promoters of genes for proteostasis and DNA repair showed less histone lactylation."
+    },
+    {
+      "id": "c50",
+      "hash": "966dc582bafc1620",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Specifies molecular targets of the proposed epigenetic mechanism in skeletal muscle.",
+      "label": "DATA",
+      "explanation": "Loss of promoter histone lactylation significantly reduced expression of key DNA repair genes (Exd2, Ino80, Rev3l, Epc1, Fam168a, Eya1, Park7 and Pds5b) and proteostasis genes (Fbxl17, Senp1, Btrc, Fbxo3, Ubc, Wwp1, Ecpas and Nedd4)."
+    },
+    {
+      "id": "c51",
+      "hash": "3cd7084fc6bb953a",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Provides evidence linking muscle epigenetic changes with a cellular aging marker.",
+      "label": "DATA",
+      "explanation": "Muscle tissue showed a significant rise in histone lactylation alongside an increase in Lamin B1."
+    },
+    {
+      "id": "c52",
+      "hash": "c9937a40a5388fd7",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Tests the responsiveness of muscle adaptation and maintenance pathways to lactate supplementation.",
+      "label": "DATA",
+      "explanation": "Transcriptome sequencing indicated that injecting NALA could increase expression of genes for proteostasis, DNA repair and muscle functions including adaptation, development and differentiation of muscle cells."
+    },
+    {
+      "id": "c53",
+      "hash": "45a918f9a9356a2e",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Identifies an inflammatory component of the muscle response to lactate intervention.",
+      "label": "DATA",
+      "explanation": "Injecting NALA dampens the increased inflammation seen in aging muscle, including signaling mediated by cytokines."
+    },
+    {
+      "id": "c54",
+      "hash": "39d7c4ca61bce371",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Extends the enzymatic regulation of lactylation and aging markers to muscle tissue.",
+      "label": "DATA",
+      "explanation": "As in cell experiments, blocking HDAC1 with MS-275 significantly lowered histone lactylation and caused muscle tissue to lose Lamin B1."
+    },
+    {
+      "id": "c55",
+      "hash": "846594cb10223998",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Provides intervention evidence for transcriptional control of muscle maintenance pathways.",
+      "label": "DATA",
+      "explanation": "After injection of MS-275, genes for proteostasis and DNA repair showed reduced promoter histone lactylation and significantly lower expression."
+    },
+    {
+      "id": "c56",
+      "hash": "e89a4d0e9bc0dae2",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) States the proposed functional mechanism connecting epigenetic deterioration and muscle aging.",
+      "label": "STATEMENT",
+      "explanation": "When muscle loses histone lactylation, proteostasis and DNA repair pathways become less active, impairing muscle function and speeding up muscle aging."
+    },
+    {
+      "id": "c57",
+      "hash": "f8aac30821bf568b",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Provides direct comparative evidence for the effect of training on muscle senescence.",
+      "label": "DATA",
+      "explanation": "Trained mice had a lower percentage of skeletal muscle cells positive for SA-β-gal than sedentary mice did."
+    },
+    {
+      "id": "c58",
+      "hash": "f8e66b86186a2d81",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Connects the metabolic response to exercise with site-specific epigenetic adaptation.",
+      "label": "DATA",
+      "explanation": "Exercise raised lactate levels and increased histone lactylation at H3K18, H3K14 and H3K9."
+    },
+    {
+      "id": "c59",
+      "hash": "67769004b4022e69",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Identifies the genomic distribution of exercise-responsive histone lactylation.",
+      "label": "DATA",
+      "explanation": "In line with earlier findings, mice that ran showed markedly more histone lactylation than sedentary controls, with most increases occurring at promoters."
+    },
+    {
+      "id": "c60",
+      "hash": "3ee533b2abcf999b",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Defines the cellular populations and sampling scope of the exercise comparison.",
+      "label": "DATA",
+      "explanation": "Quality checks left 32,039 nuclei for analysis across running and sedentary mice, revealing 19 cell types. Myonuclei included slow, hybrid IIa/IIx, Type IIx, Type IIa, Type IIb, Runx1+ Type IIb and Gm10801+ groups, alongside MuSCs, fibro-adipogenic progenitors, pericytes, Schwann cells, lymphatic endothelial cells, endothelial cells, neuromuscular and myotendinous junctions, macrophages, T cells, adipocytes and tenocytes."
+    },
+    {
+      "id": "c61",
+      "hash": "00af83a54d4dcc7d",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Establishes tissue remodeling as a measurable skeletal muscle adaptation to running.",
+      "label": "DATA",
+      "explanation": "The mix of cell types in skeletal muscle differed significantly between mice that ran and those that remained sedentary."
+    },
+    {
+      "id": "c62",
+      "hash": "7008e302df5e5b65",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Connects exercise-induced cellular remodeling to the authors’ interpretation of functional muscle adaptation.",
+      "label": "DATA",
+      "explanation": "Running significantly increased the shares of MuSCs and Type IIb myonuclei while sharply reducing the adipocyte share. These shifts indicated that trained mice gained youthful muscle functions, including endurance, strength and muscle fiber regeneration."
+    },
+    {
+      "id": "c63",
+      "hash": "14537db86c326d11",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Identifies cell-type-specific transcriptional sensitivity to running exercise.",
+      "label": "DATA",
+      "explanation": "Adipocytes responded most strongly to running and had the most differentially expressed genes, indicating extensive changes in their transcriptome after exercise."
+    },
+    {
+      "id": "c64",
+      "hash": "75404d44c99d1f49",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Provides gene-expression evidence for the metabolic adaptation underlying the proposed exercise mechanism.",
+      "label": "DATA",
+      "explanation": "Running significantly enhanced the capacity of skeletal muscle for glycolysis, as indicated by higher expression of important glycolytic genes including Ldha."
+    },
+    {
+      "id": "c65",
+      "hash": "efb346a96dcf6dd7",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Extends the proposed exercise-responsive epigenetic mechanism across muscle cell populations.",
+      "label": "DATA",
+      "explanation": "Most cell types showed [greater glycolytic capacity], suggesting that running might also change histone lactylation in those cells."
+    },
+    {
+      "id": "c66",
+      "hash": "762af935f98710eb",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Reports a significant pathway-level response to running exercise.",
+      "label": "DATA",
+      "explanation": "Running significantly increased activity in both [DNA repair and proteostasis] pathways."
+    },
+    {
+      "id": "c67",
+      "hash": "0b597e9d46b5bd48",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Establishes coordinated transcriptional and epigenetic adaptation of muscle maintenance pathways.",
+      "label": "DATA",
+      "explanation": "After running, expression rose in pathways for proteostasis and DNA repair. Promoters of key genes regulating these pathways also showed significantly more histone lactylation."
+    },
+    {
+      "id": "c68",
+      "hash": "76bda711ae920321",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) States the proposed mechanism linking running-induced epigenetic restoration to muscle function.",
+      "label": "STATEMENT",
+      "explanation": "Running can bring histone lactylation back to its previous level, which helps strengthen proteostasis and DNA repair and thereby improves skeletal muscle function."
+    },
+    {
+      "id": "c69",
+      "hash": "67fbc80cc3103fed",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Establishes a shared metabolic principle across cellular and skeletal muscle aging.",
+      "label": "DATA",
+      "explanation": "Suppression of glycolysis as cells become senescent and muscles age causes a significant drop in histone lactylation."
+    },
+    {
+      "id": "c70",
+      "hash": "b7ff25258ddb403f",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Integrates exercise-induced metabolic activity with the proposed epigenetic regulation of muscle maintenance.",
+      "label": "DATA",
+      "explanation": "Running boosts both glycolysis and histone lactylation. This highlights how histone lactylation helps regulate aging and preserve muscle function, especially by controlling pathways for proteostasis and DNA repair."
+    },
+    {
+      "id": "c71",
+      "hash": "0e770f69f498daed",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) States the proposed generality of the aging-related regulatory mechanism.",
+      "label": "STATEMENT",
+      "explanation": "Histone lactylation may play a similar part in aging across species and cell types."
+    },
+    {
+      "id": "c72",
+      "hash": "f874c0ea62a75d2c",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Defines the conditional nature of competition between histone modifications.",
+      "label": "DATA",
+      "explanation": "In agreement with recent work, histone acetylation and lactylation compete at particular genomic locations under some conditions."
+    },
+    {
+      "id": "c73",
+      "hash": "7ec68a98f404dfc0",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) States the substrate-responsive principle of histone lactylation.",
+      "label": "STATEMENT",
+      "explanation": "Histone lactylation responds strongly to lactate levels whether the lactate originates inside or outside cells."
+    },
+    {
+      "id": "c74",
+      "hash": "8280695ef343630f",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Delimits the relationship between histone modifications during aging.",
+      "label": "DATA",
+      "explanation": "As cells undergo replicative senescence and muscles age, changes in histone acetylation neither consistently parallel nor consistently oppose changes in lactylation."
+    },
+    {
+      "id": "c75",
+      "hash": "10e39361d0b413bf",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) States the authors’ interpretation of the relative regulatory importance of lactylation.",
+      "label": "STATEMENT",
+      "explanation": "Declining histone lactylation is the main influence on aging pathways, giving this modification a greater role in controlling aging."
+    },
+    {
+      "id": "c76",
+      "hash": "95cde63c3395938f",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Defines the study’s central contribution to the epigenetic explanation of exercise benefits.",
+      "label": "STATEMENT",
+      "explanation": "Newly identified mechanisms involving histone lactylation help explain how exercise slows senescence, reduces signs of aging and improves skeletal muscle function."
+    },
+    {
+      "id": "c77",
+      "hash": "ad281ad27d71ce43",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Defines the age comparison and performance assessments used to evaluate physical capacity.",
+      "label": "DATA",
+      "explanation": "To assess behavioral effects of muscle aging, young mice aged 3 months and older mice aged 20 months underwent rotarod performance and treadmill fatigue testing."
+    },
+    {
+      "id": "c78",
+      "hash": "8d563084f16468f1",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Specifies the starting age and training duration of the exercise intervention.",
+      "label": "DATA",
+      "explanation": "Middle-aged mice began a 2-month running program at 11 months of age."
+    },
+    {
+      "id": "c79",
+      "hash": "35069487e11c3a6e",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Quantifies the external workload and duration of individual training sessions.",
+      "label": "DATA",
+      "explanation": "Each session of long-term treadmill training involved running for 30 min at 9 m min−1."
+    },
+    {
+      "id": "c80",
+      "hash": "302c47fbbf0084f2",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Specifies the longitudinal training schedule and recovery interval.",
+      "label": "DATA",
+      "explanation": "The 2-month running program allowed 2–3 rest days between sessions."
+    },
+    {
+      "id": "c81",
+      "hash": "0de3838939ddd756",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Quantifies the treadmill familiarization workload and participant count.",
+      "label": "DATA",
+      "explanation": "Each time, five trained mice spent 2 min running at a speed of 6 m min−1 for treadmill familiarization."
+    },
+    {
+      "id": "c82",
+      "hash": "ae8cc7493fd1a1ee",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Specifies the progressive motor-performance testing workload.",
+      "label": "DATA",
+      "explanation": "The rotarod accelerated from 5 rpm to 32 rpm over 300 s during performance testing."
+    },
+    {
+      "id": "c83",
+      "hash": "0e39361455097c4e",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Defines the sampling schedule and quantitative motor-performance endpoint.",
+      "label": "DATA",
+      "explanation": "On three successive days, five mice per group were timed in seconds (s) until they fell."
+    },
+    {
+      "id": "c84",
+      "hash": "c70a10cdb6f41902",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Specifies the repeated-measurement design of the endurance assessment.",
+      "label": "DATA",
+      "explanation": "Five mice per group underwent treadmill fatigue testing on three days with one day between tests."
+    },
+    {
+      "id": "c85",
+      "hash": "c4e9a4294ac3f971",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Quantifies the graded treadmill workload used to assess fatigue.",
+      "label": "DATA",
+      "explanation": "At a 5° incline, treadmill speed started at 10 m/min for 2 min, then rose to 14, 16, 18 and 20 m/min for 5 min apiece."
+    },
+    {
+      "id": "c86",
+      "hash": "7093dd076d78297e",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Identifies the quantitative endurance endpoint.",
+      "label": "STATEMENT",
+      "explanation": "Time spent running until fatigue was measured."
+    },
+    {
+      "id": "c87",
+      "hash": "d13d3d726625ab58",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Summarizes the metabolic substrate limitation underlying the proposed model of muscle aging.",
+      "label": "DATA",
+      "explanation": "As cells become senescent and muscles age, a significant drop in histone lactylation accompanies suppressed glycolysis and the resulting shortage of lactyl-CoA and lactate."
+    },
+    {
+      "id": "c88",
+      "hash": "707e7fb6f6e7ab81",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) States the integrated mechanistic model of exercise-induced protection against muscle aging.",
+      "label": "DATA",
+      "explanation": "Exercise boosts glycolysis and thereby raises histone lactylation. This highlights how exercise helps control aging and preserve muscle function, particularly by regulating pathways for proteostasis and DNA repair."
+    },
+    {
+      "id": "c89",
+      "hash": "656ae74ef61b3c51",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Carries the enzyme-dependence principle of the lactylation–senescence mechanism.",
+      "label": "DATA",
+      "explanation": "Altering key enzymes responsible for histone lactylation reduces this modification and hastens senescence in cells."
+    },
+    {
+      "id": "c90",
+      "hash": "7214daaeb7d78eaf",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Extends the glycolysis–lactylation principle to skeletal muscle metabolism in aging.",
+      "label": "DATA",
+      "explanation": "Aging skeletal muscle also shows reduced glycolysis and a loss of histone lactylation."
+    },
+    {
+      "id": "c91",
+      "hash": "71ad5a30412d664d",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Carries the enzyme-dependent mechanism of muscle aging in skeletal muscle tissue.",
+      "label": "STATEMENT",
+      "explanation": "Altering [histone lactylation enzymes] can deplete lactylation on skeletal muscle histones, suppress pathways for proteostasis and DNA repair and hasten muscle aging."
+    },
+    {
+      "id": "c92",
+      "hash": "c82eb8f53b47463b",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) States the study's overall principle and its metabolic intervention implication for muscle aging.",
+      "label": "STATEMENT",
+      "explanation": "Histone lactylation helps regulate how cells become senescent and muscles age, suggesting that changing metabolism could offer a way to counter aging."
+    },
+    {
+      "id": "c93",
+      "hash": "14dc0ad61fc8d37b",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) States the core observational finding of the study.",
+      "label": "DATA",
+      "explanation": "Histone lactylation falls substantially as cells undergo replicative senescence and tissues age."
+    },
+    {
+      "id": "c94",
+      "hash": "e17aeff9670b5cd8",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Carries the hypoxia–lactylation protective principle.",
+      "label": "DATA",
+      "explanation": "Low oxygen delays the onset of cellular senescence and coincides with greater histone lactylation."
+    },
+    {
+      "id": "c95",
+      "hash": "d60eedab768ed532",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Carries the enzyme-dependence principle across cells and skeletal muscle.",
+      "label": "DATA",
+      "explanation": "Altering lactylation enzymes lowers histone lactylation, which in turn hastens both senescence and the aging of muscle."
+    },
+    {
+      "id": "c96",
+      "hash": "36044aac5369239e",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) States the central gene-regulatory principle of the study.",
+      "label": "STATEMENT",
+      "explanation": "Histone lactylation counters tissue aging and cellular senescence by regulating genes for proteostasis, DNA repair and cell cycle control."
+    },
+    {
+      "id": "c97",
+      "hash": "7d461d9ba403692f",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Genome-wide evidence for the direction of the senescence-associated lactylation change.",
+      "label": "DATA",
+      "explanation": "Across the genome of senescent cells, significantly more H3K9la peaks weakened than strengthened, as expected."
+    },
+    {
+      "id": "c98",
+      "hash": "f47381387b4344b0",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Metabolic evidence underlying the glycolysis–lactylation axis.",
+      "label": "DATA",
+      "explanation": "As anticipated, senescent IMR90 cells showed less glycolysis, whereas exposure to low oxygen significantly increased glycolysis."
+    },
+    {
+      "id": "c99",
+      "hash": "0b1b60adcd164bd7",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Baseline phenotype against which the hypoxia effect is established.",
+      "label": "DATA",
+      "explanation": "At normal oxygen levels, IMR90 cells quickly entered senescence and had little capacity to proliferate."
+    },
+    {
+      "id": "c100",
+      "hash": "6d7a2e57b25eb1fa",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Evidence for the cross-cell-type generality of the hypoxia effect.",
+      "label": "DATA",
+      "explanation": "MEFs likewise showed [greater proliferative capacity and delayed senescence under low oxygen]."
+    },
+    {
+      "id": "c101",
+      "hash": "e5d693292e001bd5",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Genome-wide evidence for glycolysis-dependent control of histone lactylation.",
+      "label": "DATA",
+      "explanation": "Across the genome, histone lactylation generally rose in response to low oxygen and fell after treatment with 2-DG."
+    },
+    {
+      "id": "c102",
+      "hash": "80e4bb62a79bdea1",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Pharmacological evidence for LDHA dependence of the lactylation–senescence mechanism.",
+      "label": "DATA",
+      "explanation": "Blocking LDHA with agents including oxamate and galloflavin lowered lactate in IMR90 cells, which reduced histone lactylation and encouraged senescence."
+    },
+    {
+      "id": "c103",
+      "hash": "3dfa8b0a15e13444",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Extends LDHA dependence of senescence to a second cell type.",
+      "label": "DATA",
+      "explanation": "Blocking LDHA can also cause MEFs to become senescent."
+    },
+    {
+      "id": "c104",
+      "hash": "c4bee6e702261529",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) States the lactate-dependent regulatory principle.",
+      "label": "STATEMENT",
+      "explanation": "Changing lactate abundance can influence senescence by altering histone lactylation."
+    },
+    {
+      "id": "c105",
+      "hash": "a3a251684a2c441e",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Evidence for metabolic control of global histone lactylation.",
+      "label": "DATA",
+      "explanation": "In IMR90 cells, low oxygen generally increased histone lactylation, while 2-DG lowered it overall."
+    },
+    {
+      "id": "c106",
+      "hash": "f2862b479e31cf1b",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Evidence for promoter localization of metabolically responsive lactylation.",
+      "label": "DATA",
+      "explanation": "Under low oxygen, most H3K9la peaks that strengthened lay in promoters. Peaks that weakened occurred mainly within introns and in distant regions between genes."
+    },
+    {
+      "id": "c107",
+      "hash": "baca7c6ed2b83700",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Evidence for promoter localization of glycolysis-dependent lactylation loss.",
+      "label": "DATA",
+      "explanation": "With 2-DG, weaker H3K9la peaks clustered chiefly at promoters, while stronger peaks occurred mostly within introns and in distant regions between genes."
+    },
+    {
+      "id": "c108",
+      "hash": "1ebcfa2517e1eec6",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Evidence for a shared lactylation-responsive gene set across conditions.",
+      "label": "DATA",
+      "explanation": "The genes showing weaker H3K9la peaks during senescence, stronger peaks under low oxygen and weaker peaks after exposure to 2-DG overlapped significantly across all three conditions."
+    },
+    {
+      "id": "c109",
+      "hash": "2f2c4f00fa83d3e4",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Evidence linking promoter lactylation changes to gene expression changes.",
+      "label": "DATA",
+      "explanation": "In each of three conditions, significant numbers of genes appeared in both [histone lactylation and gene expression] datasets."
+    },
+    {
+      "id": "c110",
+      "hash": "a0a8207ccea2287e",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Evidence for the coupling of promoter delactylation and gene repression in senescence.",
+      "label": "DATA",
+      "explanation": "As senescence progressed, more genes showed both reduced promoter histone lactylation and lower expression."
+    },
+    {
+      "id": "c111",
+      "hash": "25e685548febcff8",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Genome-wide evidence for the lactylation–transcription relationship.",
+      "label": "DATA",
+      "explanation": "Across three conditions, genome-wide analysis of every peak detected by CUT&Tag showed a significant positive correlation with expression of their corresponding genes."
+    },
+    {
+      "id": "c112",
+      "hash": "89333a02ce88de2e",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Evidence for glycolysis dependence of the target gene programs.",
+      "label": "DATA",
+      "explanation": "Treatment with 2-DG reduced promoter lactylation and suppressed these genes for DNA repair and cell cycle control."
+    },
+    {
+      "id": "c113",
+      "hash": "b71d0f216e186236",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Per-gene evidence for the causal lactylation–expression link.",
+      "label": "DATA",
+      "explanation": "To further assess whether histone lactylation drives expression of genes for DNA repair and cell cycle control, individual genes were examined under low oxygen. Each showed a rise in promoter histone lactylation alongside increased expression."
+    },
+    {
+      "id": "c114",
+      "hash": "3fac05d9b4356f0a",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Per-gene evidence for glycolysis-dependent control of target genes.",
+      "label": "DATA",
+      "explanation": "With 2-DG, genes for DNA repair and cell cycle control showed less histone lactylation and lower expression."
+    },
+    {
+      "id": "c115",
+      "hash": "feb1a089ad8bb082",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) States the gene-regulatory principle under metabolic perturbation.",
+      "label": "STATEMENT",
+      "explanation": "Histone lactylation plays a central part in regulating expression of genes for DNA repair and cell cycle control as metabolic conditions vary."
+    },
+    {
+      "id": "c116",
+      "hash": "6de9e50f61d20751",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Evidence for promoter-focused lactylation in response to a lactate precursor.",
+      "label": "DATA",
+      "explanation": "A subsequent CUT&Tag comparison of H3K9la showed markedly greater histone lactylation after pyruvate treatment than in controls, especially at promoters."
+    },
+    {
+      "id": "c117",
+      "hash": "2702e45a066c033b",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Evidence for the target gene program under pyruvate intervention.",
+      "label": "DATA",
+      "explanation": "Pyruvate increased both promoter histone lactylation and expression of genes governing DNA repair and the cell cycle."
+    },
+    {
+      "id": "c118",
+      "hash": "9906381372139fca",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Evidence for writer-enzyme dependence of senescence protection.",
+      "label": "DATA",
+      "explanation": "Treating IMR90 cells with A485 to inhibit p300 hastened senescence and strengthened SA-β-gal+ signals."
+    },
+    {
+      "id": "c119",
+      "hash": "ea245505abf4e755",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Evidence for p300 dependence of site-specific histone lactylation.",
+      "label": "DATA",
+      "explanation": "A485 reduced lactylation at several histone sites, including H3K18la, H3K14la and H3K9la."
+    },
+    {
+      "id": "c120",
+      "hash": "836d5f0eb37212bf",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Evidence bearing on the lactylation–acetylation distinction.",
+      "label": "DATA",
+      "explanation": "Histone acetylation also fell after exposure to A485."
+    },
+    {
+      "id": "c121",
+      "hash": "0f392c8dc8938c41",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Evidence for eraser-enzyme involvement in maintaining lactylation and delaying senescence.",
+      "label": "DATA",
+      "explanation": "In IMR90 cells, MS-275 was used to block class I HDAC activity. It also lowered lactylation at several lysines on histones, hastened senescence and strengthened SA-β-gal+ signals."
+    },
+    {
+      "id": "c122",
+      "hash": "e6f2fb0d3dc90e3b",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Evidence for opposing behavior of lactylation and acetylation under HDAC inhibition.",
+      "label": "DATA",
+      "explanation": "Histone acetylation rose alongside [the effects of HDAC inhibition]."
+    },
+    {
+      "id": "c123",
+      "hash": "e155801634958670",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Evidence for the competitive lactylation–acetylation principle.",
+      "label": "DATA",
+      "explanation": "When 293T and NIH-3T3 cells received lactate or acetate separately, both cell types showed competition between [histone lactylation and acetylation]."
+    },
+    {
+      "id": "c124",
+      "hash": "ed572862c74b9a06",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Evidence for a common lactylation-dependent gene set under writer and eraser inhibition.",
+      "label": "DATA",
+      "explanation": "Genes showing weaker H3K9la peaks after exposure to A485 overlapped significantly with those showing weaker peaks after exposure to MS-275."
+    },
+    {
+      "id": "c125",
+      "hash": "4f37ddf75c107eda",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Evidence for the lactylation–transcription relationship under enzyme inhibition.",
+      "label": "DATA",
+      "explanation": "In both groups, histone lactylation correlated significantly and positively with gene expression."
+    },
+    {
+      "id": "c126",
+      "hash": "d6eba5b542d529a4",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Evidence for modification specificity of target gene regulation.",
+      "label": "DATA",
+      "explanation": "After exposure to MS-275, genes for DNA repair and cell cycle control showed markedly lower expression and less histone lactylation despite a slight rise in promoter histone acetylation."
+    },
+    {
+      "id": "c127",
+      "hash": "60006f2e45cefa1b",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Genetic evidence for writer/eraser regulation and modification competition.",
+      "label": "DATA",
+      "explanation": "Reducing either p300 or Hdac1 significantly lowered histone lactylation. Histone acetylation declined with p300 knockdown but rose with Hdac1 knockdown, again suggesting competition between these modifications."
+    },
+    {
+      "id": "c128",
+      "hash": "f5903a91e7895359",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Transcriptomic evidence for target pathways under writer inhibition.",
+      "label": "DATA",
+      "explanation": "Bulk RNA sequencing of IMR90 cells exposed to A485 showed lower expression of genes for DNA repair and cell cycle control. These included genes involved in proliferation, promoting mitotic cycling, dampening responses to DNA damage and cellular responses to growth factor stimuli."
+    },
+    {
+      "id": "c129",
+      "hash": "a618feb77e3fa757",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Transcriptomic evidence for target pathways under eraser inhibition.",
+      "label": "DATA",
+      "explanation": "MS-275 also reduced expression of genes concentrated in pathways for DNA replication, DNA repair, mitotic cycling and promotion of cell cycle progression."
+    },
+    {
+      "id": "c130",
+      "hash": "872c56299f99edb2",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Links enzyme-inhibition results to the senescence mechanism.",
+      "label": "DATA",
+      "explanation": "These findings resemble earlier observations that loss of histone lactylation in senescent cells suppressed genes and pathways governing DNA repair and the cell cycle."
+    },
+    {
+      "id": "c131",
+      "hash": "385e320c8da41c35",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Evidence for a shared gene program between senescence and enzyme inhibition.",
+      "label": "DATA",
+      "explanation": "Genes associated with senescence overlapped significantly with those associated with inhibitor exposure. The shared genes were concentrated mainly in pathways for DNA repair and cell cycle control."
+    },
+    {
+      "id": "c132",
+      "hash": "7a7065d0e1582eeb",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Extends the promoter-localization principle to aging skeletal muscle.",
+      "label": "DATA",
+      "explanation": "As previously seen in senescent cells, most of the decline in histone lactylation occurred at promoters."
+    },
+    {
+      "id": "c133",
+      "hash": "3d5c9e671b1f3d75",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Defines the muscle fiber-type and cellular populations and sampling scope of the aging comparison.",
+      "label": "DATA",
+      "explanation": "Quality checks retained 32,652 nuclei representing 21 cell types. Myonuclei included slow, Gm10801+, Type IIx, Type IIa and Type IIb groups and hybrids I/IIa/IIb/IIx, IIa/Ib/IIx and IIa/IIx, alongside muscle stem cells (MuSC), fibro-adipogenic progenitors, pericytes, Schwann cells, lymphatic endothelial cells, endothelial cells, neuromuscular and myotendinous junctions, adipocytes, tenocytes, macrophages, B cells and T cells."
+    },
+    {
+      "id": "c134",
+      "hash": "8ab56a185b8cdf1b",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Connects cellular composition data to tissue-level phenotypes of skeletal muscle aging.",
+      "label": "STATEMENT",
+      "explanation": "These shifts match broader changes in aging skeletal muscle, including fewer stem cells, reduced muscle mass, more fat and a stronger immune response."
+    },
+    {
+      "id": "c135",
+      "hash": "0fdb464e1cb2c122",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Reports senescence-associated and inflammatory changes in aging skeletal muscle.",
+      "label": "DATA",
+      "explanation": "In keeping with earlier reports, both the SASP and inflammatory responses became active as muscle aged."
+    },
+    {
+      "id": "c136",
+      "hash": "5c88d8d941ad6a06",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Extends the glycolysis–lactylation principle across muscle cell types in aging.",
+      "label": "DATA",
+      "explanation": "Most cell types showed [reduced glycolytic capacity], raising the possibility that their histone lactylation also changes as muscle ages."
+    },
+    {
+      "id": "c137",
+      "hash": "5432e8591ef933ff",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) States the muscle-aging mechanism parallel to the cellular senescence principle.",
+      "label": "DATA",
+      "explanation": "As observed in senescent cells, declining histone lactylation in aging muscle suppresses expression of genes for proteostasis and DNA repair."
+    },
+    {
+      "id": "c138",
+      "hash": "7659286d56e3c13f",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Intervention evidence for lactylation loss driving aging programs in skeletal muscle.",
+      "label": "DATA",
+      "explanation": "RNA sequencing indicated that injected MS-275 sharply hastened muscle aging mainly by regulating genes linked to genomic instability (Polb, Ercc5, Ercc1, Cdkn1a), stem cell exhaustion (Ccna2, Bmi1), impaired proteostasis (Tpp2), senescence (Pdgfb), SASP (Ptges, Icam1, Ccl5, Irf5, Mmp13, Mmp9, Mmp8, Mmp3) and NF-κB (Plcg1, Tradd)."
+    },
+    {
+      "id": "c139",
+      "hash": "7f9fbae4ead9c552",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Extends the promoter-localization principle to manipulated skeletal muscle.",
+      "label": "DATA",
+      "explanation": "Injecting MS-275 into muscle reduced histone lactylation, with most weakened peaks occurring at promoters."
+    },
+    {
+      "id": "c140",
+      "hash": "b4b700d6e668255d",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Defines the exercise training intervention and its target population.",
+      "label": "STATEMENT",
+      "explanation": "Middle-aged mice underwent prolonged running training to test whether it could reverse functional decline associated with reduced histone lactylation in older skeletal muscle."
+    },
+    {
+      "id": "c141",
+      "hash": "117158c5ea992f5b",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Specifies the muscle sampled and the measurement applied in the exercise comparison.",
+      "label": "STATEMENT",
+      "explanation": "Subsequent snRNA-seq examined how histone lactylation might help improve gastrocnemius function while animals exercise."
+    },
+    {
+      "id": "c142",
+      "hash": "fa0906e999a7b07c",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) States the study's central contribution concerning skeletal muscle aging.",
+      "label": "STATEMENT",
+      "explanation": "The findings describe the features and significance of histone lactylation as skeletal muscle undergoes senescence and aging."
+    },
+    {
+      "id": "c143",
+      "hash": "c8f5e4b56f0aacec",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) States the principle linking lactylation restoration to cellular youthfulness.",
+      "label": "STATEMENT",
+      "explanation": "Reprogramming primary cells under low oxygen can restore histone lactylation, suggesting that higher lactylation accompanies a more youthful cell state."
+    },
+    {
+      "id": "c144",
+      "hash": "419693a150c7ae99",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) States the genomic-localization principle of histone lactylation.",
+      "label": "DATA",
+      "explanation": "Across the genome, histone lactylation occurred chiefly at promoters of genes crucial for DNA repair and cell cycle control."
+    },
+    {
+      "id": "c145",
+      "hash": "b5798ede2129ab6c",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) States the metabolic principle of lactylation loss in aging skeletal muscle.",
+      "label": "STATEMENT",
+      "explanation": "As muscle ages, slower glycolysis causes histone lactylation to fall."
+    },
+    {
+      "id": "c146",
+      "hash": "b5f468b20145c096",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) States the gene-regulatory principle of senescence control.",
+      "label": "STATEMENT",
+      "explanation": "Histone lactylation influences how senescence progresses by controlling genes for DNA repair and the cell cycle."
+    },
+    {
+      "id": "c147",
+      "hash": "fbcf9b2752e06fb4",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Summarizes the generality of the lactylation decline, including skeletal muscle.",
+      "label": "DATA",
+      "explanation": "Histone lactylation consistently declined during senescence in cell lines including IMR90, HUVECs and MEFs. It also fell with age in mouse tissues including skeletal muscle, kidney, liver and heart."
+    },
+    {
+      "id": "c148",
+      "hash": "d0ba084c7bfcc17e",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) States the study's overall conceptual contribution.",
+      "label": "STATEMENT",
+      "explanation": "The findings substantially clarify how histone lactylation affects senescence in cells and aging in tissues."
+    },
+    {
+      "id": "c149",
+      "hash": "1b3b307995a99c2d",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Defines the age groups underlying the muscle function and performance comparisons.",
+      "label": "DATA",
+      "explanation": "The aging model used mice aged 3 months for the younger group and 20 months for the older group."
+    },
+    {
+      "id": "c150",
+      "hash": "8df79f8be5f33066",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Specifies the skeletal muscle sampled for all muscle analyses.",
+      "label": "STATEMENT",
+      "explanation": "Every muscle sample came from the gastrocnemius of a mouse."
+    },
+    {
+      "id": "c151",
+      "hash": "d514dc5d0216e757",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Defines the motor-performance endpoint reported for the rotarod test.",
+      "label": "DEFINITION",
+      "explanation": "The vertical axis shows how long subjects stayed on the rotating rod before falling."
+    },
+    {
+      "id": "c152",
+      "hash": "4b66198474fcdf43",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Defines the endurance endpoint reported for the treadmill fatigue test.",
+      "label": "DEFINITION",
+      "explanation": "The vertical axis shows elapsed time until fatigue."
+    },
+    {
+      "id": "c153",
+      "hash": "3acbab66a4339952",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) Specifies the muscle and the post-training age of the exercise comparison.",
+      "label": "DATA",
+      "explanation": "Sections of hindleg skeletal muscle from female mice aged 13 months in running and sedentary groups were stained for SA-β-gal."
+    },
+    {
+      "id": "c154",
+      "hash": "4ba991ff6838457a",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) States the model's principle linking lactylation restoration to rejuvenation.",
+      "label": "STATEMENT",
+      "explanation": "Low oxygen can reprogram primary cells to restore histone lactylation, suggesting that greater lactylation is associated with cellular rejuvenation."
+    },
+    {
+      "id": "c155",
+      "hash": "2caa8e3182643013",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) States the model's genomic-localization principle.",
+      "label": "DATA",
+      "explanation": "Genome-wide patterns showed that promoters of key genes for DNA repair and cell cycle regulation were the main sites of histone lactylation."
+    },
+    {
+      "id": "c156",
+      "hash": "66d88574470a5f24",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) States the model's metabolic principle for aging skeletal muscle.",
+      "label": "STATEMENT",
+      "explanation": "In aging muscle, diminished glycolysis reduces histone lactylation."
+    },
+    {
+      "id": "u01",
+      "hash": "d188ea188fcbda7c",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Unclear whether the proposed biomarker and therapeutic applications constitute established study principles or prospective applications.",
+      "label": "STATEMENT",
+      "explanation": "Histone lactylation could help gauge senescence or aging and point to new treatments that slow tissue aging and extend the period of healthy life."
+    },
+    {
+      "id": "u02",
+      "hash": "9da5aaff524b1fb4",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Introduces a research hypothesis without independently providing evidence for the proposed functional relationship.",
+      "label": "STATEMENT",
+      "explanation": "Histone lactylation probably influences how much exercise mice can sustain."
+    },
+    {
+      "id": "u03",
+      "hash": "9d782493b52988eb",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) The observation may qualify as a tissue-specific regulatory principle, but its supporting data are undisclosed.",
+      "label": "DATA",
+      "explanation": "Brain and muscle show different age-related patterns of lactylation, suggesting that this epigenetic change is complex. The underlying data were undisclosed."
+    },
+    {
+      "id": "u04",
+      "hash": "ba4f81287881c8cc",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) Unclear whether the proposed substrate relationship was established by the study’s own measurements.",
+      "label": "STATEMENT",
+      "explanation": "Histone lactylation may reflect acetyl-CoA availability, while histone acetylation may reflect lactyl-CoA availability. Their balance indicates metabolic flow through pyruvate."
+    },
+    {
+      "id": "u05",
+      "hash": "876bd860da108036",
+      "pick_tag": null,
+      "pick_reason": "Unclear whether model validation counts as a concept or principle established by the paper.",
+      "label": "DATA",
+      "explanation": "Several markers confirmed senescence across all three cell lines. Expression of p16 and p21 and the proportion of SA-β-gal+ cells rose significantly, while expression of Ki-67 and Lamin B1 fell."
+    },
+    {
+      "id": "u06",
+      "hash": "22f97c37a19f04a0",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) A working hypothesis rather than an established principle of the paper.",
+      "label": "STATEMENT",
+      "explanation": "Because added lactate can raise histone lactylation and suppress senescence, changing the amount of lactate produced within cells may alone suffice to alter histone lactylation and the course of senescence."
+    },
+    {
+      "id": "u07",
+      "hash": "54c01fd1e6efae76",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) A hypothesis drawn partly from prior work rather than a stated finding.",
+      "label": "STATEMENT",
+      "explanation": "In line with recent findings, lactylation and acetylation of histones may compete with each other."
+    },
+    {
+      "id": "u08",
+      "hash": "e2a35da2eed0162b",
+      "pick_tag": "(2)",
+      "pick_reason": "(2) General background statement; unclear whether it counts as exercise physiology data of this paper.",
+      "label": "DEFINITION",
+      "explanation": "Skeletal muscle is the main organ responsible for movement."
+    },
+    {
+      "id": "u09",
+      "hash": "2391ec8f88bf1f40",
+      "pick_tag": "(1)(2)",
+      "pick_reason": "(1)(2) Frames a research question rather than stating a result.",
+      "label": "DATA",
+      "explanation": "Histone lactylation declined as muscle aged and rose after running. The question was whether this rise in running mice could reverse age-related declines in the pathways for proteostasis and DNA repair."
+    },
+    {
+      "id": "u10",
+      "hash": "a64bc76a6f152c4c",
+      "pick_tag": "(1)",
+      "pick_reason": "(1) A stated limitation; unclear whether it delimits an established principle.",
+      "label": "STATEMENT",
+      "explanation": "Lactylation may also vary with cell identity, organ, stage of aging or senescence and the particular histone site, including sites left unexamined."
+    }
+  ]
+}

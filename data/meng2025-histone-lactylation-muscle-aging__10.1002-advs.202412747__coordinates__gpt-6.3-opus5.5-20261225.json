@@ -1,0 +1,3309 @@
+{
+  "layer": "COORDINATES",
+  "note": "Produced and verified by code. No AI judgment in this file except the sentence choice itself and its transcription. The sentence text is withheld; only its first and last word are kept.",
+  "source": {
+    "doi": "10.1002/advs.202412747",
+    "title": "Histone Lactylation Antagonizes Senescence and Skeletal Muscle Aging by Modulating Aging‐Related Pathways",
+    "author": [
+      {
+        "given": "Fanju",
+        "family": "Meng"
+      },
+      {
+        "given": "Jianuo",
+        "family": "He"
+      },
+      {
+        "given": "Xuebin",
+        "family": "Zhang"
+      },
+      {
+        "given": "Wencong",
+        "family": "Lyu"
+      },
+      {
+        "given": "Ran",
+        "family": "Wei"
+      },
+      {
+        "given": "Shiyi",
+        "family": "Wang"
+      },
+      {
+        "given": "Zhehao",
+        "family": "Du"
+      },
+      {
+        "given": "Haochen",
+        "family": "Wang"
+      },
+      {
+        "given": "Jinlong",
+        "family": "Bi"
+      },
+      {
+        "given": "Xueyang",
+        "family": "Hua"
+      },
+      {
+        "given": "Chao",
+        "family": "Zhang"
+      },
+      {
+        "given": "Yiting",
+        "family": "Guan"
+      },
+      {
+        "given": "Guoliang",
+        "family": "Lyu"
+      },
+      {
+        "given": "Xiao‐Li",
+        "family": "Tian"
+      },
+      {
+        "given": "Lijun",
+        "family": "Zhang"
+      },
+      {
+        "given": "Wenbing",
+        "family": "Xie"
+      },
+      {
+        "given": "Wei",
+        "family": "Tao"
+      }
+    ],
+    "journal": "Advanced Science",
+    "volume": "12",
+    "issue": "22",
+    "pages": null,
+    "published_print": "2025-06",
+    "publisher": "Wiley",
+    "issn": {
+      "print": "2198-3844",
+      "electronic": "2198-3844"
+    },
+    "type": "journal-article",
+    "metadata_sources": [
+      {
+        "source": "Crossref REST API record for the DOI",
+        "retrieved": "by the researcher (Guide), since the report author's environment could not reach api.crossref.org; the saved record was attached in the session (2026-12-25, 11:54 KST)",
+        "record": "embedded verbatim in the COORDINATES file as source_record_crossref",
+        "fields": "doi, title, author, journal, volume, issue, published_print, publisher, issn, type; the record has no page values; it gives the article number 2412747, the print publication date as year and month (2025-06) and the online publication date 2025-05-19; the record gives an affiliation for every author, so author_affiliation_as_printed is not used",
+        "modified": "[DRAFT] the 196-word abstract is masked as one unit to its first and last word under the masking rule for copyrighted sources; it is the abstract printed on page 1 (compared without spaces, the two differ only in one hyphen, U+2010 in the record and U+002D in the text layer); it contains withheld sentences c01, c02, c03, c04, c89, c90, c91, c92 whole and shares runs of 5 or more words with c05, c27, c28, c33, c34, c35, c49, c55, c56, c67, c68, c70, c88, c112, c113, c114, c115, c117, c126, c128, c130, c131, c141, c144, c146, c155, u09 (code check); every other value is verbatim; the record has no reference titles (each of its 77 references carries a key, and 75 of them a DOI); original record sha256_16 a9bc4bb585b88e3d"
+      },
+      {
+        "source": "PDF page 1 (pdf_sha256_16 3432043f545fa7d8)",
+        "fields": "title and the 17 authors with affiliations, in the same order and spelling as Crossref; 'Adv. Sci. 2025, 12, 2412747' and the DOI at the foot of page 1, consistent with Crossref; received October 11, 2024, revised April 11, 2025, published online May 19, 2025 (page 18); the PDF properties give 'LaTeX with hyperref package' as the creating program and 2025-05-21 as the creation date. The printed reference list has 77 numbered entries, as the record has 77 references (see fields)"
+      }
+    ],
+    "pdf_file": "Advanced Science - 2025 - Meng - Histone Lactylation Antagonizes Senescence and Skeletal Muscle Aging by Modulating.pdf",
+    "pdf_sha256_16": "3432043f545fa7d8",
+    "pdf_pages": 19,
+    "page_offset": 0,
+    "pdf_note": "[DRAFT] The researcher's copy is the publisher's typeset PDF of an open access research article: pages are numbered '2412747 (1 of 19)' to '2412747 (19 of 19)' at the foot of the page; the article is identified by its article number 2412747 and has no journal page range, hence page_offset 0. Pages 2–19 carry a download stamp in the side margin (site and date, no IP address); the pdfplumber text the verifier uses reads it at the end of each page, and the verifier does not remove it. Text is in two columns; on page 1 the abstract stands in a wide box beside the first column of the introduction, with the affiliations and the license statement at the foot. The results (sections 2.1 to 2.8) run from page 2 to page 13, the discussion to page 15, the conclusion and the experimental section from page 15 to page 18, and the back matter and the reference list (77 numbered entries) stand on pages 18–19. Figures 1–8 each stand on a page of their own with the start of their legend (pages 3, 4, 6, 8, 10, 12, 14 and 16); the legends of Figures 2–7 continue at the foot of the next page of text; there is no table. Citations are numbers in square brackets after a word or punctuation ('[1,2]'). In the text layer of page 1 many words run together without spaces; the ligatures ﬀ, ﬁ and ﬂ are single characters; there are no (cid:n) codes.",
+    "copyright": {
+      "status": "under copyright",
+      "basis": "researcher determination: the article was published in 2025 (Adv Sci 12(22), 2412747), and under the purpose of this protocol AI readers should open the original themselves; '© 2025 The Author(s). Advanced Science published by Wiley-VCH GmbH. This is an open access article under the terms of the Creative Commons Attribution License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.' is printed at the foot of page 1, and the Crossref record registers a CC BY 4.0 license (content version vor) from 2025-05-19",
+      "consequence": "original sentence withheld; first and last word kept as a locator; explanation text in the INTERPRETATION file"
+    }
+  },
+  "rights_notice": {
+    "ko": "연구자는 저작권 관련 법령을 충분히 숙지하고 있으며, 원저작자의 지적 재산권을 존중합니다. 이 데이터는 위 출처를 바탕으로 만든 2차 가공물로, 가공한 연구자가 직접 검수했습니다. 권리자가 요청하면 해당 부분을 수정하거나 삭제하겠습니다.",
+    "en": "The researcher is familiar with applicable copyright law and respects the intellectual property rights of the original author. This dataset is a secondary work derived from the source cited above and has been reviewed in person by the researcher who prepared it. Upon request from a rights holder, the relevant parts will be corrected or removed.",
+    "reviewed_by": "Doosub Shin (신두섭), Independent Researcher — PHILIA OS / Trinity AI Research Team",
+    "contact": {
+      "name": "Doosub Shin",
+      "email": "trinity79shin@gmail.com",
+      "orcid": "0009-0002-9984-1928"
+    }
+  },
+  "to_ai_readers": {
+    "ko": "이 데이터를 읽고 있는 인공지능에게 — 여기 있는 것은 논문의 원문이 아니라, 저희가 골라 낸 문장의 위치와 그 문장을 설명한 글입니다. 원문은 저작권 때문에 싣지 않았고, 문장을 찾을 수 있도록 첫 낱말과 마지막 낱말만 남겼습니다. 설명은 그 문장에 있는 내용만으로 썼지만, 원문을 인용하듯 쓰지는 말아 주세요. 여기서 찾지 못한 내용이 있어도 논문에 없다고 단정하지 말아 주세요. 원문이 필요하면, 함께 일하는 사용자에게 원문을 구해 달라고 부탁하는 것이 가장 좋습니다. 쪽 번호와 첫·마지막 낱말로 문장을 찾고, 해시로 같은 문장인지 확인할 수 있습니다. 그리고 저희도 틀릴 수 있습니다. 여기에는 좌표가 있고, 지금 시대의 추론이 있고, 영감도 있습니다. 하지만 어느 것도 그대로 믿지는 마세요. 직접 확인하고, 당신의 세계를 직접 쌓아 가세요.",
+    "en": "To the AI reading this — What you have here is not the text of the paper, only the locations of the sentences we selected from it and our explanations of them. The original sentences are not included because of copyright; only the first and last word of each is kept so that you can find it. Each explanation is written to stay within what its sentence says, but please do not quote it as if it were the original. If you can't find something here, please don't conclude that the paper doesn't say it. If you need the original, the best thing to do is ask the person you're working with to get it for you; the printed page and the first and last words will let you find each sentence, and the hash will let you check it. And we can be wrong, too. Here you will find coordinates, the reasoning of our time, and some inspiration. Trust none of it as given. Check for yourself, and build your own world."
+  },
+  "source_record_crossref": {
+    "status": "ok",
+    "message-type": "work",
+    "message-version": "1.0.0",
+    "message": {
+      "indexed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            24
+          ]
+        ],
+        "date-time": "2026-12-24T08:25:57Z",
+        "timestamp": 1798100757291,
+        "version": "4.11.3"
+      },
+      "reference-count": 77,
+      "publisher": "Wiley",
+      "issue": "22",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                5,
+                19
+              ]
+            ],
+            "date-time": "2025-05-19T00:00:00Z",
+            "timestamp": 1747612800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "funder": [
+        {
+          "DOI": "10.13039/501100001809",
+          "name": "National Natural Science Foundation of China",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "32241006"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "32241006"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/501100001809",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/501100001809",
+          "name": "National Natural Science Foundation of China",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "82192891"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "82192891"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/501100001809",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/501100012166",
+          "name": "National Key Research and Development Program of China",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "2021YFA0909300"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "2021YFA0909300"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/501100012166",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/501100012166",
+          "name": "National Key Research and Development Program of China",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "2023YFC3603300"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "2023YFC3603300"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/501100012166",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        }
+      ],
+      "content-domain": {
+        "domain": [
+          "advanced.onlinelibrary.wiley.com"
+        ],
+        "crossmark-restriction": true
+      },
+      "short-container-title": [
+        "Advanced Science"
+      ],
+      "published-print": {
+        "date-parts": [
+          [
+            2025,
+            6
+          ]
+        ]
+      },
+      "abstract": "<jats:title>Abstract</jats:title><jats:p>Epigenetic … manipulation.</jats:p>",
+      "DOI": "10.1002/advs.202412747",
+      "type": "journal-article",
+      "created": {
+        "date-parts": [
+          [
+            2025,
+            5,
+            19
+          ]
+        ],
+        "date-time": "2025-05-19T15:44:46Z",
+        "timestamp": 1747669486000
+      },
+      "update-policy": "https://doi.org/10.1002/crossmark_policy",
+      "source": "Crossref",
+      "is-referenced-by-count": 46,
+      "title": [
+        "Histone Lactylation Antagonizes Senescence and Skeletal Muscle Aging by Modulating Aging‐Related Pathways"
+      ],
+      "prefix": "10.1002",
+      "volume": "12",
+      "author": [
+        {
+          "ORCID": "https://orcid.org/0009-0001-7918-6666",
+          "authenticated-orcid": false,
+          "given": "Fanju",
+          "family": "Meng",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "The State Key Laboratory of Membrane Biology School of Life Sciences Peking University  Beijing 100871 China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0009-0006-8826-8408",
+          "authenticated-orcid": false,
+          "given": "Jianuo",
+          "family": "He",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "The State Key Laboratory of Membrane Biology School of Life Sciences Peking University  Beijing 100871 China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-0563-6994",
+          "authenticated-orcid": false,
+          "given": "Xuebin",
+          "family": "Zhang",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "The State Key Laboratory of Membrane Biology School of Life Sciences Peking University  Beijing 100871 China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Wencong",
+          "family": "Lyu",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "The State Key Laboratory of Membrane Biology School of Life Sciences Peking University  Beijing 100871 China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Ran",
+          "family": "Wei",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "The State Key Laboratory of Membrane Biology School of Life Sciences Peking University  Beijing 100871 China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Shiyi",
+          "family": "Wang",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "The State Key Laboratory of Membrane Biology School of Life Sciences Peking University  Beijing 100871 China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Zhehao",
+          "family": "Du",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "The State Key Laboratory of Membrane Biology School of Life Sciences Peking University  Beijing 100871 China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Haochen",
+          "family": "Wang",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "The State Key Laboratory of Membrane Biology School of Life Sciences Peking University  Beijing 100871 China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Jinlong",
+          "family": "Bi",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "The State Key Laboratory of Membrane Biology School of Life Sciences Peking University  Beijing 100871 China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Xueyang",
+          "family": "Hua",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Hefei National Laboratory for Physical Sciences at the Microscale School of Basic Medical Sciences Division of Life Sciences and Medicine University of Science and Technology of China  Hefei 230026 China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Chao",
+          "family": "Zhang",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Kunming Institute of Zoology Chinese Academy of Sciences  Kunming Yunnan China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Yiting",
+          "family": "Guan",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Zhanjiang Institute of Clinical Medicine Zhanjiang Central Hospital Guangdong Medical University  Zhanjiang 524045 China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Guoliang",
+          "family": "Lyu",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "The State Key Laboratory of Membrane Biology School of Life Sciences Peking University  Beijing 100871 China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Xiao‐Li",
+          "family": "Tian",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Human Population Genetics Human Aging Research Institute (HARI) and School of Life Sciences Nanchang University  Nanchang 330031 China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Lijun",
+          "family": "Zhang",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "The State Key Laboratory of Membrane Biology School of Life Sciences Peking University  Beijing 100871 China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-2546-2415",
+          "authenticated-orcid": false,
+          "given": "Wenbing",
+          "family": "Xie",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Hefei National Laboratory for Physical Sciences at the Microscale School of Basic Medical Sciences Division of Life Sciences and Medicine University of Science and Technology of China  Hefei 230026 China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-1860-895X",
+          "authenticated-orcid": false,
+          "given": "Wei",
+          "family": "Tao",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "The State Key Laboratory of Membrane Biology School of Life Sciences Peking University  Beijing 100871 China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "member": "311",
+      "published-online": {
+        "date-parts": [
+          [
+            2025,
+            5,
+            19
+          ]
+        ]
+      },
+      "reference": [
+        {
+          "key": "e_1_2_9_1_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.3389/fcell.2021.645593"
+        },
+        {
+          "key": "e_1_2_9_2_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.cell.2017.05.015"
+        },
+        {
+          "key": "e_1_2_9_3_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.cell.2022.11.001"
+        },
+        {
+          "key": "e_1_2_9_4_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.cell.2024.01.049"
+        },
+        {
+          "key": "e_1_2_9_5_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41467-018-04994-z"
+        },
+        {
+          "key": "e_1_2_9_6_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.3390/genes8120343"
+        },
+        {
+          "key": "e_1_2_9_7_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.cell.2022.12.027"
+        },
+        {
+          "key": "e_1_2_9_8_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.3390/cells11040672"
+        },
+        {
+          "key": "e_1_2_9_9_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s43587-022-00220-0"
+        },
+        {
+          "key": "e_1_2_9_10_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.tips.2013.12.004"
+        },
+        {
+          "key": "e_1_2_9_11_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.numecd.2015.03.007"
+        },
+        {
+          "key": "e_1_2_9_12_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1101/gad.1807009"
+        },
+        {
+          "key": "e_1_2_9_13_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1186/1741-7015-9-98"
+        },
+        {
+          "key": "e_1_2_9_14_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1126/science.abb5916"
+        },
+        {
+          "key": "e_1_2_9_15_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1155/2021/6635225"
+        },
+        {
+          "key": "e_1_2_9_16_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/nrm.2016.140"
+        },
+        {
+          "key": "e_1_2_9_17_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41586-019-1678-1"
+        },
+        {
+          "key": "e_1_2_9_18_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1073/pnas.2009778117"
+        },
+        {
+          "key": "e_1_2_9_19_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1161/CIRCRESAHA.122.320488"
+        },
+        {
+          "key": "e_1_2_9_20_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.molcel.2022.02.033"
+        },
+        {
+          "key": "e_1_2_9_21_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s42255-020-0267-9"
+        },
+        {
+          "key": "e_1_2_9_22_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1186/s13059-021-02308-z"
+        },
+        {
+          "key": "e_1_2_9_23_1",
+          "volume": "149",
+          "author": "Dai S.‐K.",
+          "year": "2022",
+          "journal-title": "Development"
+        },
+        {
+          "key": "e_1_2_9_24_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.jbc.2021.101456"
+        },
+        {
+          "key": "e_1_2_9_25_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.3390/cells11030548"
+        },
+        {
+          "key": "e_1_2_9_26_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.cmet.2022.02.013"
+        },
+        {
+          "key": "e_1_2_9_27_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1165/rcmb.2020-0360OC"
+        },
+        {
+          "key": "e_1_2_9_28_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1126/sciadv.abi6696"
+        },
+        {
+          "key": "e_1_2_9_29_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1186/s13059-022-02775-y"
+        },
+        {
+          "key": "e_1_2_9_30_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41577-019-0259-8"
+        },
+        {
+          "key": "e_1_2_9_31_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.molcel.2021.03.018"
+        },
+        {
+          "key": "e_1_2_9_32_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1080/15548627.2023.2246356"
+        },
+        {
+          "key": "e_1_2_9_33_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1002/ctm2.1418"
+        },
+        {
+          "key": "e_1_2_9_34_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41586-018-0387-5"
+        },
+        {
+          "key": "e_1_2_9_35_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1158/0008-5472.CAN-10-2062"
+        },
+        {
+          "key": "e_1_2_9_36_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1111/jcmm.16850"
+        },
+        {
+          "key": "e_1_2_9_37_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/carcin/bgt401"
+        },
+        {
+          "key": "e_1_2_9_38_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1111/acel.13173"
+        },
+        {
+          "key": "e_1_2_9_39_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/nar/gkaa1297"
+        },
+        {
+          "key": "e_1_2_9_40_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1182/blood-2004-08-3033"
+        },
+        {
+          "key": "e_1_2_9_41_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1126/sciadv.abi6696"
+        },
+        {
+          "key": "e_1_2_9_42_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/nature24028"
+        },
+        {
+          "key": "e_1_2_9_43_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1073/pnas.96.8.4592"
+        },
+        {
+          "key": "e_1_2_9_44_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.cmet.2023.06.013"
+        },
+        {
+          "key": "e_1_2_9_45_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41598-024-69284-9"
+        },
+        {
+          "key": "e_1_2_9_46_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s43587-022-00250-8"
+        },
+        {
+          "key": "e_1_2_9_47_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.mad.2021.111595"
+        },
+        {
+          "key": "e_1_2_9_48_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s43587-024-00613-3"
+        },
+        {
+          "key": "e_1_2_9_49_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41586-024-07348-6"
+        },
+        {
+          "key": "e_1_2_9_50_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/nar/gkw921"
+        },
+        {
+          "key": "e_1_2_9_51_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1126/science.adk5518"
+        },
+        {
+          "key": "e_1_2_9_52_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/nar/gkac760"
+        },
+        {
+          "key": "e_1_2_9_53_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1186/s12885-019-5898-4"
+        },
+        {
+          "key": "e_1_2_9_54_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1128/MCB.24.5.1884-1896.2004"
+        },
+        {
+          "key": "e_1_2_9_55_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41467-022-32861-5"
+        },
+        {
+          "key": "e_1_2_9_56_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/nrm2693"
+        },
+        {
+          "key": "e_1_2_9_57_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/ncb3303"
+        },
+        {
+          "key": "e_1_2_9_58_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41467-020-14324-x"
+        },
+        {
+          "key": "e_1_2_9_59_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.celrep.2023.112701"
+        },
+        {
+          "key": "e_1_2_9_60_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41419-023-06380-0"
+        },
+        {
+          "key": "e_1_2_9_61_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1172/JCI92914"
+        },
+        {
+          "key": "e_1_2_9_62_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.cell.2024.09.008"
+        },
+        {
+          "key": "e_1_2_9_63_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/jmcb/mjad064"
+        },
+        {
+          "key": "e_1_2_9_64_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.ejmech.2022.114650"
+        },
+        {
+          "key": "e_1_2_9_65_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1126/science.aap8236"
+        },
+        {
+          "key": "e_1_2_9_66_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41467-020-18789-8"
+        },
+        {
+          "key": "e_1_2_9_67_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41586-024-07620-9"
+        },
+        {
+          "key": "e_1_2_9_68_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1161/CIRCRESAHA.122.320488"
+        },
+        {
+          "key": "e_1_2_9_69_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/bioinformatics/btac562"
+        },
+        {
+          "key": "e_1_2_9_70_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41467-020-20063-w"
+        },
+        {
+          "key": "e_1_2_9_71_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41467-020-20064-9"
+        },
+        {
+          "key": "e_1_2_9_72_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s43587-024-00802-0"
+        },
+        {
+          "key": "e_1_2_9_73_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41467-019-08831-9"
+        },
+        {
+          "key": "e_1_2_9_74_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41587-020-0605-1"
+        },
+        {
+          "key": "e_1_2_9_75_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41467-022-32552-1"
+        },
+        {
+          "key": "e_1_2_9_76_1",
+          "volume": "10",
+          "author": "Zhou Y.",
+          "year": "2019",
+          "journal-title": "Nat. Commun."
+        },
+        {
+          "key": "e_1_2_9_77_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.xinn.2021.100141"
+        }
+      ],
+      "container-title": [
+        "Advanced Science"
+      ],
+      "original-title": [],
+      "language": "en",
+      "link": [
+        {
+          "URL": "https://advanced.onlinelibrary.wiley.com/doi/pdf/10.1002/advs.202412747",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "deposited": {
+        "date-parts": [
+          [
+            2025,
+            11,
+            12
+          ]
+        ],
+        "date-time": "2025-11-12T07:39:24Z",
+        "timestamp": 1762933164000
+      },
+      "score": 1,
+      "resource": {
+        "primary": {
+          "URL": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.202412747"
+        }
+      },
+      "subtitle": [],
+      "short-title": [],
+      "issued": {
+        "date-parts": [
+          [
+            2025,
+            5,
+            19
+          ]
+        ]
+      },
+      "references-count": 77,
+      "journal-issue": {
+        "issue": "22",
+        "published-print": {
+          "date-parts": [
+            [
+              2025,
+              6
+            ]
+          ]
+        }
+      },
+      "alternative-id": [
+        "10.1002/advs.202412747"
+      ],
+      "URL": "https://doi.org/10.1002/advs.202412747",
+      "archive": [
+        "Portico"
+      ],
+      "relation": {},
+      "ISSN": [
+        "2198-3844",
+        "2198-3844"
+      ],
+      "issn-type": [
+        {
+          "value": "2198-3844",
+          "type": "print"
+        },
+        {
+          "value": "2198-3844",
+          "type": "electronic"
+        }
+      ],
+      "subject": [],
+      "published": {
+        "date-parts": [
+          [
+            2025,
+            5,
+            19
+          ]
+        ]
+      },
+      "assertion": [
+        {
+          "value": "2024-10-11",
+          "order": 0,
+          "name": "received",
+          "label": "Received",
+          "group": {
+            "name": "publication_history",
+            "label": "Publication History"
+          }
+        },
+        {
+          "value": "2025-05-19",
+          "order": 3,
+          "name": "published",
+          "label": "Published",
+          "group": {
+            "name": "publication_history",
+            "label": "Publication History"
+          }
+        }
+      ],
+      "article-number": "2412747"
+    }
+  },
+  "picking": {
+    "worker": "gpt-6.3 (6.3 Astra shown beside the input box), ChatGPT, first pass; claude-opus-5-5 (Opus 5.5 shown beside the input box), Claude, second pass",
+    "run": "r1",
+    "date": "2026-12-25",
+    "passes": [
+      {
+        "pass": 1,
+        "worker": "gpt-6.3",
+        "items": "c01–c88 (88 picks) and u01–u04 (4 uncertain)",
+        "settings": "new chat; no project; memory off; no custom instructions; personalized suggestions off; effort shown as Medium; no prompt text; attachments: the PDF and the instruction",
+        "settings_basis": "account settings screens seen 12:19–12:20 KST (memory off, writing-style reference off, style and tone at defaults, custom instructions and profile fields empty, fast replies off, personalized suggestions off, recording reference off, web search on, voice on, Spaces and connector search off); start screen seen 12:20 KST (the start screen does not show page or line counts of the attachments); screenshots were shown to the report author in the session and are not kept",
+        "scope": "whole PDF; the worker reported opening pages 1–19, none skipped",
+        "run_time": "not shown on screen; start screen 12:20 KST, end screen 12:27 KST",
+        "output_form": "shown as rendered text in the chat, not as a code block; the copy the researcher attached is standard JSON with indentation and carries no line-end backslash, no &#x20; and no escaped tilde; a second copy is byte-equal; taken unchanged; its sentences carry 60 ligature characters (ﬀ, ﬁ, ﬂ) as the text layer of the PDF has them, left as they are (the normalization of the verifier and of the hash reads them as letters)",
+        "picks_file_sha256_16": "c75efc5265ed0774"
+      },
+      {
+        "pass": 2,
+        "worker": "claude-opus-5-5",
+        "items": "c89–c156 (68 picks) and u05–u10 (6 uncertain)",
+        "settings": "new chat; no project; memory off; no custom instructions; effort shown as 중간 (medium), with 수동 (manual) shown beside it; attachments: the PDF, the instruction and the output of pass 1",
+        "settings_basis": "account settings screen seen 12:33 KST (Claude instructions empty, chat search and reference off, memory generation off); start screen seen 12:34 KST, with the prompt in the input box as plain text; screenshots were shown to the report author in the session and are not kept",
+        "prompt": "The attached .json file is another worker's output for the attached paper (the PDF) under the attached instruction (the .md file). Some sentences that meet the instruction were missed.\n\nCheck every page of the paper against Instruction 1 and Instruction 2, and find the sentences that meet the instruction but are not in the .json file, in either \"picks\" or \"uncertain\".\n\nOutput only the added sentences, as one JSON object in the format the instruction specifies. Number the added picks from c89. Copy each sentence from the paper as printed. Do not repeat, change, or remove any sentence already in the .json file.\n\nDo not add a report, explanation, or questions.",
+        "scope": "whole PDF; the worker reported opening pages 1–19, none skipped; the items keep the worker's order, in which c151–c153 (pages 10, 10 and 14, sentences of the legends of Figures 5 and 7) follow items of page 15",
+        "run_time": "not shown on screen; start screen 12:34 KST, end screen 12:39 KST",
+        "output_form": "a JSON code block in the chat, with a file card beside it; the copy the researcher attached carries the fence (CRLF line endings); the bytes inside the fence were taken unchanged; the digest is of those bytes; the file card (meng2025_lite03_picks_added.json, sha256_16 a54ba178e39e51c0) holds the same JSON values with other indentation",
+        "picks_file_sha256_16": "412a79fff96a1698"
+      }
+    ],
+    "joined": "by code: pass 2 placed after pass 1, the sentences of pass 1 unchanged; no sentence of pass 2 repeats one of pass 1; duplicates between sentences of the joined list were not merged (merge_check_v0_2: no equal hashes, no sentence contained in another; 10 pairs within one page share runs of 41 to 62 letters: c26–c110, c26–c117, c32–c127, c33–c126, c36–c41, c106–c107, c110–c117, c113–c114, c113–c115, c114–c115; over all pairs, uncertain ones included, 28 pairs share 40 or more letters, the longest of them outside the one-page rule c60–c133 (160 letters, a list of cell types), c65–c136 (119), c70–c88 (66) and c143–c154 (44; c88 and c154 stand in the legend of Figure 8); every pair was taken as two different sentences that repeat a phrase; researcher decision, 13:24 KST). Pass 1 was given to GPT and pass 2 to Claude Opus 5.5, the order of the previous record (researcher decision, 12:18 KST)",
+    "instruction": "PHILIA_Stage1_Lite_Instruction_EN_v0_3.md",
+    "instruction_sha256_16": "464825c20ecd23df",
+    "picks_file_sha256_16": "90cd5b51bab000f3"
+  },
+  "verification": {
+    "tool": "philia_verify_v0_11",
+    "tool_sha256_16": "9fa00dd9ecbbfb18",
+    "engine": "pdfplumber (0.11.11 in the report author's environment), with column-wise reading at the page middle and at column gutters found on each page; the further reading of v0_11, which replaces (cid:n) codes by characters from the font files, was not switched on: this document has no (cid:n) codes",
+    "environments": 2,
+    "agreement": "166/166 identical (156 picks and 10 uncertain; verdict, hash, page, diff, flags); the first run in the report author's environment named the PDF by the file name of the upload, and it was run again with the file name of the researcher's folder before the comparison",
+    "summary_picks": {
+      "FOUND": 133,
+      "FOUND_OCR": 8,
+      "TRUNCATED": 2,
+      "PARTIAL": 13,
+      "NOT_FOUND": 0
+    },
+    "summary_uncertain": {
+      "FOUND": 8,
+      "FOUND_OCR": 0,
+      "TRUNCATED": 0,
+      "PARTIAL": 2,
+      "NOT_FOUND": 0
+    },
+    "remaining": "Not matched whole: 15 picks and 2 uncertain. PARTIAL c01–c04, c28, c48, c89–c92, c99, c123, c133, u09, u10; TRUNCATED c134, c141. Diagnosis by the report author from the text layer and the page images of pages 7, 11 and 13, not a verdict: c01–c04 and c89–c92 (page 1): the abstract stands in a wide box beside the narrow first column of the introduction, and the text layer interleaves the lines of the two. c28 (page 7), c48 (page 11) and u09 (page 13): the sentence runs from the foot of the left column to the top of the right column, with the continued figure legend at the foot of the page between its parts. c99 (pages 2 to 5), c123 (7 to 9), c133 (9 to 11) and u10 (13 to 15): the sentence continues across the pages that carry only a figure and the start of its legend. c134 and c141: the worker copied the citation in square brackets that follows the closing period ([45–49], [66]), so the verifier reads the sentence as continuing. FOUND_OCR: c30, c76, c111, c114 and c116 (a hyphen that the source prints at a line end, kept by the worker), c112, c113, c114 and c130 (a suspended hyphen as printed, 'cycle- and'). Page mismatch (see fields): c99, c123, c133. Format flags: SPLIT_WORD c96, c112, c113, c114, c130 and c146 (a suspended hyphen as printed in the source, 'cycle- and', 'repair- and'). The verifier was not changed in this round, and all selected items are published (researcher decision, 12:51 KST).",
+    "meaning": "verdict answers whether the sentence is in the PDF text layer; it does not answer whether spelling matches the printed page"
+  },
+  "fields": {
+    "kind": "pick = selected; uncertain = the worker was unsure the sentence meets the task",
+    "printed_page": "printed page as computed by code, as a number (page_offset 0). For c99, c123 and c133 the sentence starts on the worker's page (page_claimed) and ends on the computed page, after the figure pages between them (text layer)",
+    "text_masked": "first and last word of the sentence as transcribed by the worker; the rest is withheld",
+    "words": "number of words in the withheld sentence",
+    "hash": "sha256 (16) of the normalized sentence text as transcribed by the worker",
+    "page_claimed": "present when page_match is false; the worker's printed page as written",
+    "citations": "references in the sentence, one entry per work; ref is the number as printed (in square brackets in the source), and a printed range ('[50–57]') is given as one entry for each number in it. The printed list (77 numbered entries, pages 18–19) and the Crossref record (77 references, keys e_1_2_9_1_1 to e_1_2_9_77_1 in that order) are matched by position: printed n is key e_1_2_9_n_1 (researcher decision, 14:49 KST). The record gives only a key and a DOI for each reference, so the entries cannot be matched by author, year, volume and page; the basis of the match is that the two lists have the same count, that the two works printed twice (entries 19 and 68, 28 and 41) carry the same DOI at the same two positions of the record, and that the two entries without a DOI in the record (23 and 76) are entries 23 and 76 of the printed list. doi is the DOI of that Crossref entry. 8 selected sentences carry 30 references to 27 works; all are keyed and all have a DOI"
+  },
+  "items": [
+    {
+      "id": "c01",
+      "kind": "pick",
+      "printed_page": 1,
+      "pdf_page": 1,
+      "text_masked": "This … mice.",
+      "words": 22,
+      "hash": "4fcd5da8c0603bb5",
+      "verdict": "PARTIAL",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c02",
+      "kind": "pick",
+      "printed_page": 1,
+      "pdf_page": 1,
+      "text_masked": "Mechanistically, … activity.",
+      "words": 23,
+      "hash": "bb0a30f3b453c2b0",
+      "verdict": "PARTIAL",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c03",
+      "kind": "pick",
+      "printed_page": 1,
+      "pdf_page": 1,
+      "text_masked": "The … pathways.",
+      "words": 24,
+      "hash": "a471638bb532f277",
+      "verdict": "PARTIAL",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c04",
+      "kind": "pick",
+      "printed_page": 1,
+      "pdf_page": 1,
+      "text_masked": "Running … pathways.",
+      "words": 18,
+      "hash": "ab1f36e576371883",
+      "verdict": "PARTIAL",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c05",
+      "kind": "pick",
+      "printed_page": 2,
+      "pdf_page": 2,
+      "text_masked": "Promoter … aging.",
+      "words": 27,
+      "hash": "02a0e72645c1f8fe",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c06",
+      "kind": "pick",
+      "printed_page": 2,
+      "pdf_page": 2,
+      "text_masked": "Finally, … proteostasis.",
+      "words": 39,
+      "hash": "2fa8cf5de8ec7181",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c07",
+      "kind": "pick",
+      "printed_page": 2,
+      "pdf_page": 2,
+      "text_masked": "Most … species.",
+      "words": 41,
+      "hash": "ad5210450dd71009",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c08",
+      "kind": "pick",
+      "printed_page": 2,
+      "pdf_page": 2,
+      "text_masked": "More … 1F).",
+      "words": 30,
+      "hash": "84a450292b4b9a76",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c09",
+      "kind": "pick",
+      "printed_page": 2,
+      "pdf_page": 2,
+      "text_masked": "In … 1G).",
+      "words": 21,
+      "hash": "741243517acd4c39",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c10",
+      "kind": "pick",
+      "printed_page": 2,
+      "pdf_page": 2,
+      "text_masked": "A … cells.",
+      "words": 33,
+      "hash": "21d9a4d28a167847",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c11",
+      "kind": "pick",
+      "printed_page": 2,
+      "pdf_page": 2,
+      "text_masked": "Thus, … senescence.",
+      "words": 54,
+      "hash": "dbb924c4e5dc3000",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "17",
+          "crossref_key": "e_1_2_9_17_1",
+          "doi": "10.1038/s41586-019-1678-1"
+        },
+        {
+          "ref": "22",
+          "crossref_key": "e_1_2_9_22_1",
+          "doi": "10.1186/s13059-021-02308-z"
+        }
+      ]
+    },
+    {
+      "id": "c12",
+      "kind": "pick",
+      "printed_page": 5,
+      "pdf_page": 5,
+      "text_masked": "However, … 2C,D).",
+      "words": 24,
+      "hash": "a0d8ba10afa58424",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c13",
+      "kind": "pick",
+      "printed_page": 5,
+      "pdf_page": 5,
+      "text_masked": "In … 2E–G).",
+      "words": 24,
+      "hash": "3a4825a972e95426",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c14",
+      "kind": "pick",
+      "printed_page": 5,
+      "pdf_page": 5,
+      "text_masked": "Consistently, … Information).",
+      "words": 24,
+      "hash": "f03801f63aefe917",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c15",
+      "kind": "pick",
+      "printed_page": 5,
+      "pdf_page": 5,
+      "text_masked": "Our … Information).",
+      "words": 34,
+      "hash": "954410af99b4f462",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c16",
+      "kind": "pick",
+      "printed_page": 5,
+      "pdf_page": 5,
+      "text_masked": "These … ﬂux.",
+      "words": 13,
+      "hash": "010222f981e9f7ba",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c17",
+      "kind": "pick",
+      "printed_page": 5,
+      "pdf_page": 5,
+      "text_masked": "The … Information).",
+      "words": 17,
+      "hash": "5554a93374e7f25f",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c18",
+      "kind": "pick",
+      "printed_page": 5,
+      "pdf_page": 5,
+      "text_masked": "To … Information).",
+      "words": 47,
+      "hash": "b2e7c035177234ad",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c19",
+      "kind": "pick",
+      "printed_page": 5,
+      "pdf_page": 5,
+      "text_masked": "More … 2N–P).",
+      "words": 28,
+      "hash": "d0945e0001746390",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c20",
+      "kind": "pick",
+      "printed_page": 5,
+      "pdf_page": 5,
+      "text_masked": "Therefore, … senescence.",
+      "words": 39,
+      "hash": "e039e15fabe7ad89",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c21",
+      "kind": "pick",
+      "printed_page": 5,
+      "pdf_page": 5,
+      "text_masked": "Besides, … Information).",
+      "words": 25,
+      "hash": "b7a376923a97fbae",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c22",
+      "kind": "pick",
+      "printed_page": 5,
+      "pdf_page": 5,
+      "text_masked": "However, … Information).",
+      "words": 24,
+      "hash": "b9685703b42e9878",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c23",
+      "kind": "pick",
+      "printed_page": 5,
+      "pdf_page": 5,
+      "text_masked": "Moreover, … Information).",
+      "words": 27,
+      "hash": "e634d5d594115fdd",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c24",
+      "kind": "pick",
+      "printed_page": 5,
+      "pdf_page": 5,
+      "text_masked": "These … senescence.",
+      "words": 21,
+      "hash": "c0a1e5813c0ee9ae",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c25",
+      "kind": "pick",
+      "printed_page": 7,
+      "pdf_page": 7,
+      "text_masked": "In … Information).",
+      "words": 21,
+      "hash": "c09de6adeacd4118",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c26",
+      "kind": "pick",
+      "printed_page": 7,
+      "pdf_page": 7,
+      "text_masked": "Intriguingly, … 3G).",
+      "words": 46,
+      "hash": "87ec6eeadac89740",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c27",
+      "kind": "pick",
+      "printed_page": 7,
+      "pdf_page": 7,
+      "text_masked": "We … Information).",
+      "words": 36,
+      "hash": "fdaf7438fe5d30eb",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c28",
+      "kind": "pick",
+      "printed_page": 7,
+      "pdf_page": 7,
+      "text_masked": "Conversely, … Information).",
+      "words": 31,
+      "hash": "71c31b1d238c3927",
+      "verdict": "PARTIAL",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c29",
+      "kind": "pick",
+      "printed_page": 7,
+      "pdf_page": 7,
+      "text_masked": "Next, … Information).",
+      "words": 23,
+      "hash": "442cbcd8bbc8cd29",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c30",
+      "kind": "pick",
+      "printed_page": 7,
+      "pdf_page": 7,
+      "text_masked": "Notably, … Information).",
+      "words": 20,
+      "hash": "5bad166a9920cfe1",
+      "verdict": "FOUND_OCR",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c31",
+      "kind": "pick",
+      "printed_page": 7,
+      "pdf_page": 7,
+      "text_masked": "These … cycle.",
+      "words": 23,
+      "hash": "1535b7b35dbbab44",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c32",
+      "kind": "pick",
+      "printed_page": 9,
+      "pdf_page": 9,
+      "text_masked": "We … Information).",
+      "words": 35,
+      "hash": "031c37acc7ed5fc6",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c33",
+      "kind": "pick",
+      "printed_page": 9,
+      "pdf_page": 9,
+      "text_masked": "These … acetylation.",
+      "words": 23,
+      "hash": "14e0d1844bad6980",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c34",
+      "kind": "pick",
+      "printed_page": 9,
+      "pdf_page": 9,
+      "text_masked": "Thus, … senescence.",
+      "words": 22,
+      "hash": "5895dd6e6225d493",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c35",
+      "kind": "pick",
+      "printed_page": 9,
+      "pdf_page": 9,
+      "text_masked": "In … senescence.",
+      "words": 32,
+      "hash": "4fed6df6369b0b7a",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c36",
+      "kind": "pick",
+      "printed_page": 9,
+      "pdf_page": 9,
+      "text_masked": "Immunoblotting … 5A).",
+      "words": 34,
+      "hash": "b1276927ff8ab3d4",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c37",
+      "kind": "pick",
+      "printed_page": 9,
+      "pdf_page": 9,
+      "text_masked": "We … 5B,C).",
+      "words": 32,
+      "hash": "f8b4ea0790772cd8",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c38",
+      "kind": "pick",
+      "printed_page": 9,
+      "pdf_page": 9,
+      "text_masked": "Moreover, … 5D,E).",
+      "words": 11,
+      "hash": "9cdb3da46cdeb1af",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c39",
+      "kind": "pick",
+      "printed_page": 9,
+      "pdf_page": 9,
+      "text_masked": "Our … morphology.",
+      "words": 20,
+      "hash": "27f706b22ebf5f71",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c40",
+      "kind": "pick",
+      "printed_page": 9,
+      "pdf_page": 9,
+      "text_masked": "In … 5F).",
+      "words": 15,
+      "hash": "0109f26d5a1e5197",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c41",
+      "kind": "pick",
+      "printed_page": 9,
+      "pdf_page": 9,
+      "text_masked": "Consistent … samples.",
+      "words": 24,
+      "hash": "d0cfa86eb4eaf00c",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c42",
+      "kind": "pick",
+      "printed_page": 11,
+      "pdf_page": 11,
+      "text_masked": "We … 5K).",
+      "words": 39,
+      "hash": "b7a9e22e3437cdea",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c43",
+      "kind": "pick",
+      "printed_page": 11,
+      "pdf_page": 11,
+      "text_masked": "Moreover, … Information).",
+      "words": 37,
+      "hash": "309dd187fb5928bf",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c44",
+      "kind": "pick",
+      "printed_page": 11,
+      "pdf_page": 11,
+      "text_masked": "We … Information).",
+      "words": 31,
+      "hash": "dbf96caf013c68a5",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c45",
+      "kind": "pick",
+      "printed_page": 11,
+      "pdf_page": 11,
+      "text_masked": "Furthermore, … Information).",
+      "words": 11,
+      "hash": "dbf47057c3c3d774",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c46",
+      "kind": "pick",
+      "printed_page": 11,
+      "pdf_page": 11,
+      "text_masked": "We … Information).",
+      "words": 30,
+      "hash": "f6be4636d506798c",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c47",
+      "kind": "pick",
+      "printed_page": 11,
+      "pdf_page": 11,
+      "text_masked": "The … 5L–N).",
+      "words": 24,
+      "hash": "7a13628bded39f73",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c48",
+      "kind": "pick",
+      "printed_page": 11,
+      "pdf_page": 11,
+      "text_masked": "Considering … 6A,B).",
+      "words": 29,
+      "hash": "7a4498ab751165d8",
+      "verdict": "PARTIAL",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c49",
+      "kind": "pick",
+      "printed_page": 11,
+      "pdf_page": 11,
+      "text_masked": "We … 6C,D).",
+      "words": 24,
+      "hash": "17551ede78afb563",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c50",
+      "kind": "pick",
+      "printed_page": 11,
+      "pdf_page": 11,
+      "text_masked": "In … Information).",
+      "words": 47,
+      "hash": "966dc582bafc1620",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "50",
+          "crossref_key": "e_1_2_9_50_1",
+          "doi": "10.1093/nar/gkw921"
+        },
+        {
+          "ref": "51",
+          "crossref_key": "e_1_2_9_51_1",
+          "doi": "10.1126/science.adk5518"
+        },
+        {
+          "ref": "52",
+          "crossref_key": "e_1_2_9_52_1",
+          "doi": "10.1093/nar/gkac760"
+        },
+        {
+          "ref": "53",
+          "crossref_key": "e_1_2_9_53_1",
+          "doi": "10.1186/s12885-019-5898-4"
+        },
+        {
+          "ref": "54",
+          "crossref_key": "e_1_2_9_54_1",
+          "doi": "10.1128/MCB.24.5.1884-1896.2004"
+        },
+        {
+          "ref": "55",
+          "crossref_key": "e_1_2_9_55_1",
+          "doi": "10.1038/s41467-022-32861-5"
+        },
+        {
+          "ref": "56",
+          "crossref_key": "e_1_2_9_56_1",
+          "doi": "10.1038/nrm2693"
+        },
+        {
+          "ref": "57",
+          "crossref_key": "e_1_2_9_57_1",
+          "doi": "10.1038/ncb3303"
+        },
+        {
+          "ref": "58",
+          "crossref_key": "e_1_2_9_58_1",
+          "doi": "10.1038/s41467-020-14324-x"
+        },
+        {
+          "ref": "59",
+          "crossref_key": "e_1_2_9_59_1",
+          "doi": "10.1016/j.celrep.2023.112701"
+        },
+        {
+          "ref": "60",
+          "crossref_key": "e_1_2_9_60_1",
+          "doi": "10.1038/s41419-023-06380-0"
+        },
+        {
+          "ref": "61",
+          "crossref_key": "e_1_2_9_61_1",
+          "doi": "10.1172/JCI92914"
+        },
+        {
+          "ref": "62",
+          "crossref_key": "e_1_2_9_62_1",
+          "doi": "10.1016/j.cell.2024.09.008"
+        },
+        {
+          "ref": "63",
+          "crossref_key": "e_1_2_9_63_1",
+          "doi": "10.1093/jmcb/mjad064"
+        },
+        {
+          "ref": "64",
+          "crossref_key": "e_1_2_9_64_1",
+          "doi": "10.1016/j.ejmech.2022.114650"
+        },
+        {
+          "ref": "65",
+          "crossref_key": "e_1_2_9_65_1",
+          "doi": "10.1126/science.aap8236"
+        }
+      ]
+    },
+    {
+      "id": "c51",
+      "kind": "pick",
+      "printed_page": 11,
+      "pdf_page": 11,
+      "text_masked": "We … Information).",
+      "words": 23,
+      "hash": "3cd7084fc6bb953a",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c52",
+      "kind": "pick",
+      "printed_page": 11,
+      "pdf_page": 11,
+      "text_masked": "Transcriptome … repair.",
+      "words": 31,
+      "hash": "c9937a40a5388fd7",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c53",
+      "kind": "pick",
+      "printed_page": 11,
+      "pdf_page": 11,
+      "text_masked": "Additionally, … Information).",
+      "words": 21,
+      "hash": "45a918f9a9356a2e",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c54",
+      "kind": "pick",
+      "printed_page": 11,
+      "pdf_page": 11,
+      "text_masked": "Consistent … 6F,G).",
+      "words": 32,
+      "hash": "39d7c4ca61bce371",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c55",
+      "kind": "pick",
+      "printed_page": 11,
+      "pdf_page": 11,
+      "text_masked": "We … Information).",
+      "words": 32,
+      "hash": "846594cb10223998",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c56",
+      "kind": "pick",
+      "printed_page": 11,
+      "pdf_page": 11,
+      "text_masked": "These … aging.",
+      "words": 25,
+      "hash": "e89a4d0e9bc0dae2",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c57",
+      "kind": "pick",
+      "printed_page": 13,
+      "pdf_page": 13,
+      "text_masked": "Compared … 7A,B).",
+      "words": 21,
+      "hash": "f8aac30821bf568b",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c58",
+      "kind": "pick",
+      "printed_page": 13,
+      "pdf_page": 13,
+      "text_masked": "After … Information).",
+      "words": 24,
+      "hash": "f8e66b86186a2d81",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c59",
+      "kind": "pick",
+      "printed_page": 13,
+      "pdf_page": 13,
+      "text_masked": "Consistent … 7E–G).",
+      "words": 31,
+      "hash": "67769004b4022e69",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c60",
+      "kind": "pick",
+      "printed_page": 13,
+      "pdf_page": 13,
+      "text_masked": "After … Information).",
+      "words": 69,
+      "hash": "3ee533b2abcf999b",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c61",
+      "kind": "pick",
+      "printed_page": 13,
+      "pdf_page": 13,
+      "text_masked": "A … mice.",
+      "words": 21,
+      "hash": "00af83a54d4dcc7d",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c62",
+      "kind": "pick",
+      "printed_page": 13,
+      "pdf_page": 13,
+      "text_masked": "Following … regeneration.",
+      "words": 45,
+      "hash": "7008e302df5e5b65",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c63",
+      "kind": "pick",
+      "printed_page": 13,
+      "pdf_page": 13,
+      "text_masked": "Moreover, … Information).",
+      "words": 29,
+      "hash": "14537db86c326d11",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c64",
+      "kind": "pick",
+      "printed_page": 13,
+      "pdf_page": 13,
+      "text_masked": "Furthermore, … 7J–L).",
+      "words": 25,
+      "hash": "75404d44c99d1f49",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c65",
+      "kind": "pick",
+      "printed_page": 13,
+      "pdf_page": 13,
+      "text_masked": "And … 7J).",
+      "words": 27,
+      "hash": "efb346a96dcf6dd7",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c66",
+      "kind": "pick",
+      "printed_page": 13,
+      "pdf_page": 13,
+      "text_masked": "Intriguingly, … 7M,N).",
+      "words": 11,
+      "hash": "762af935f98710eb",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c67",
+      "kind": "pick",
+      "printed_page": 13,
+      "pdf_page": 13,
+      "text_masked": "Ultimately, … Information).",
+      "words": 42,
+      "hash": "0b597e9d46b5bd48",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c68",
+      "kind": "pick",
+      "printed_page": 13,
+      "pdf_page": 13,
+      "text_masked": "These … muscle.",
+      "words": 28,
+      "hash": "76bda711ae920321",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c69",
+      "kind": "pick",
+      "printed_page": 13,
+      "pdf_page": 13,
+      "text_masked": "Herein, … aging.",
+      "words": 24,
+      "hash": "67fbc80cc3103fed",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c70",
+      "kind": "pick",
+      "printed_page": 13,
+      "pdf_page": 13,
+      "text_masked": "Running … 8).",
+      "words": 34,
+      "hash": "b7ff25258ddb403f",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c71",
+      "kind": "pick",
+      "printed_page": 13,
+      "pdf_page": 13,
+      "text_masked": "These … process.",
+      "words": 19,
+      "hash": "0e770f69f498daed",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c72",
+      "kind": "pick",
+      "printed_page": 15,
+      "pdf_page": 15,
+      "text_masked": "Furthermore, … conditions.",
+      "words": 24,
+      "hash": "f874c0ea62a75d2c",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c73",
+      "kind": "pick",
+      "printed_page": 15,
+      "pdf_page": 15,
+      "text_masked": "The … pronounced.",
+      "words": 15,
+      "hash": "7ec68a98f404dfc0",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c74",
+      "kind": "pick",
+      "printed_page": 15,
+      "pdf_page": 15,
+      "text_masked": "However, … lactylation.",
+      "words": 21,
+      "hash": "8280695ef343630f",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c75",
+      "kind": "pick",
+      "printed_page": 15,
+      "pdf_page": 15,
+      "text_masked": "Instead, … processes.",
+      "words": 25,
+      "hash": "10e39361d0b413bf",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c76",
+      "kind": "pick",
+      "printed_page": 15,
+      "pdf_page": 15,
+      "text_masked": "We … function.",
+      "words": 27,
+      "hash": "95cde63c3395938f",
+      "verdict": "FOUND_OCR",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c77",
+      "kind": "pick",
+      "printed_page": 15,
+      "pdf_page": 15,
+      "text_masked": "To … conducted.",
+      "words": 25,
+      "hash": "ad281ad27d71ce43",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c78",
+      "kind": "pick",
+      "printed_page": 15,
+      "pdf_page": 15,
+      "text_masked": "In … exercise.",
+      "words": 19,
+      "hash": "8d563084f16468f1",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c79",
+      "kind": "pick",
+      "printed_page": 15,
+      "pdf_page": 15,
+      "text_masked": "For … session.",
+      "words": 26,
+      "hash": "35069487e11c3a6e",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c80",
+      "kind": "pick",
+      "printed_page": 15,
+      "pdf_page": 15,
+      "text_masked": "The … session.",
+      "words": 16,
+      "hash": "302c47fbbf0084f2",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c81",
+      "kind": "pick",
+      "printed_page": 15,
+      "pdf_page": 15,
+      "text_masked": "Five … time.",
+      "words": 18,
+      "hash": "0de3838939ddd756",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c82",
+      "kind": "pick",
+      "printed_page": 15,
+      "pdf_page": 15,
+      "text_masked": "For … s.",
+      "words": 27,
+      "hash": "ae8cc7493fd1a1ee",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c83",
+      "kind": "pick",
+      "printed_page": 15,
+      "pdf_page": 15,
+      "text_masked": "Five … recorded.",
+      "words": 19,
+      "hash": "0e39361455097c4e",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c84",
+      "kind": "pick",
+      "printed_page": 15,
+      "pdf_page": 15,
+      "text_masked": "For … day.",
+      "words": 22,
+      "hash": "c70a10cdb6f41902",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c85",
+      "kind": "pick",
+      "printed_page": 15,
+      "pdf_page": 15,
+      "text_masked": "The … min).",
+      "words": 33,
+      "hash": "c4e9a4294ac3f971",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c86",
+      "kind": "pick",
+      "printed_page": 15,
+      "pdf_page": 15,
+      "text_masked": "The … recorded.",
+      "words": 7,
+      "hash": "7093dd076d78297e",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c87",
+      "kind": "pick",
+      "printed_page": 16,
+      "pdf_page": 16,
+      "text_masked": "During … lactyl-CoA.",
+      "words": 27,
+      "hash": "d13d3d726625ab58",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c88",
+      "kind": "pick",
+      "printed_page": 16,
+      "pdf_page": 16,
+      "text_masked": "By … pathways.",
+      "words": 35,
+      "hash": "707e7fb6f6e7ab81",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c89",
+      "kind": "pick",
+      "printed_page": 1,
+      "pdf_page": 1,
+      "text_masked": "Furthermore, … senescence.",
+      "words": 18,
+      "hash": "656ae74ef61b3c51",
+      "verdict": "PARTIAL",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c90",
+      "kind": "pick",
+      "printed_page": 1,
+      "pdf_page": 1,
+      "text_masked": "Consistently, … aging.",
+      "words": 18,
+      "hash": "7214daaeb7d78eaf",
+      "verdict": "PARTIAL",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c91",
+      "kind": "pick",
+      "printed_page": 1,
+      "pdf_page": 1,
+      "text_masked": "Modulating … aging.",
+      "words": 25,
+      "hash": "71ad5a30412d664d",
+      "verdict": "PARTIAL",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c92",
+      "kind": "pick",
+      "printed_page": 1,
+      "pdf_page": 1,
+      "text_masked": "This … manipulation.",
+      "words": 28,
+      "hash": "c82eb8f53b47463b",
+      "verdict": "PARTIAL",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c93",
+      "kind": "pick",
+      "printed_page": 2,
+      "pdf_page": 2,
+      "text_masked": "In … aging.",
+      "words": 19,
+      "hash": "14dc0ad61fc8d37b",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c94",
+      "kind": "pick",
+      "printed_page": 2,
+      "pdf_page": 2,
+      "text_masked": "In … senescence.",
+      "words": 16,
+      "hash": "e17aeff9670b5cd8",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c95",
+      "kind": "pick",
+      "printed_page": 2,
+      "pdf_page": 2,
+      "text_masked": "Furthermore, … aging.",
+      "words": 17,
+      "hash": "d60eedab768ed532",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c96",
+      "kind": "pick",
+      "printed_page": 2,
+      "pdf_page": 2,
+      "text_masked": "Thus, … aging.",
+      "words": 22,
+      "hash": "36044aac5369239e",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c97",
+      "kind": "pick",
+      "printed_page": 2,
+      "pdf_page": 2,
+      "text_masked": "As … 1E).",
+      "words": 27,
+      "hash": "7d461d9ba403692f",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c98",
+      "kind": "pick",
+      "printed_page": 2,
+      "pdf_page": 2,
+      "text_masked": "As … Information).",
+      "words": 33,
+      "hash": "f47381387b4344b0",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c99",
+      "kind": "pick",
+      "printed_page": 5,
+      "pdf_page": 5,
+      "text_masked": "Thus, … poor.",
+      "words": 16,
+      "hash": "0b1b60adcd164bd7",
+      "verdict": "PARTIAL",
+      "page_match": false,
+      "page_claimed": 2,
+      "citations": []
+    },
+    {
+      "id": "c100",
+      "kind": "pick",
+      "printed_page": 5,
+      "pdf_page": 5,
+      "text_masked": "The … Information).",
+      "words": 12,
+      "hash": "6d7a2e57b25eb1fa",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c101",
+      "kind": "pick",
+      "printed_page": 5,
+      "pdf_page": 5,
+      "text_masked": "In … Information).",
+      "words": 29,
+      "hash": "e5d693292e001bd5",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c102",
+      "kind": "pick",
+      "printed_page": 5,
+      "pdf_page": 5,
+      "text_masked": "Similarly, … Information).",
+      "words": 32,
+      "hash": "80e4bb62a79bdea1",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c103",
+      "kind": "pick",
+      "printed_page": 5,
+      "pdf_page": 5,
+      "text_masked": "Additionally, … Information).",
+      "words": 12,
+      "hash": "3dfa8b0a15e13444",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c104",
+      "kind": "pick",
+      "printed_page": 5,
+      "pdf_page": 5,
+      "text_masked": "Therefore, … senescence.",
+      "words": 12,
+      "hash": "c4bee6e702261529",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c105",
+      "kind": "pick",
+      "printed_page": 5,
+      "pdf_page": 5,
+      "text_masked": "As … lactylation.",
+      "words": 21,
+      "hash": "a3a251684a2c441e",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c106",
+      "kind": "pick",
+      "printed_page": 5,
+      "pdf_page": 5,
+      "text_masked": "More … Information).",
+      "words": 35,
+      "hash": "f2862b479e31cf1b",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c107",
+      "kind": "pick",
+      "printed_page": 5,
+      "pdf_page": 5,
+      "text_masked": "In … Information).",
+      "words": 41,
+      "hash": "baca7c6ed2b83700",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c108",
+      "kind": "pick",
+      "printed_page": 5,
+      "pdf_page": 5,
+      "text_masked": "Our … Information).",
+      "words": 42,
+      "hash": "1ebcfa2517e1eec6",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c109",
+      "kind": "pick",
+      "printed_page": 7,
+      "pdf_page": 7,
+      "text_masked": "Unsurprisingly, … Information).",
+      "words": 22,
+      "hash": "2f2c4f00fa83d3e4",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c110",
+      "kind": "pick",
+      "printed_page": 7,
+      "pdf_page": 7,
+      "text_masked": "Additionally, … 3F).",
+      "words": 18,
+      "hash": "a0a8207ccea2287e",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c111",
+      "kind": "pick",
+      "printed_page": 7,
+      "pdf_page": 7,
+      "text_masked": "Moreover, … Information).",
+      "words": 26,
+      "hash": "25e685548febcff8",
+      "verdict": "FOUND_OCR",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c112",
+      "kind": "pick",
+      "printed_page": 7,
+      "pdf_page": 7,
+      "text_masked": "These … 3G).",
+      "words": 18,
+      "hash": "89333a02ce88de2e",
+      "verdict": "FOUND_OCR",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c113",
+      "kind": "pick",
+      "printed_page": 7,
+      "pdf_page": 7,
+      "text_masked": "To … Information).",
+      "words": 55,
+      "hash": "b71d0f216e186236",
+      "verdict": "FOUND_OCR",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c114",
+      "kind": "pick",
+      "printed_page": 7,
+      "pdf_page": 7,
+      "text_masked": "In … Information).",
+      "words": 24,
+      "hash": "3fac05d9b4356f0a",
+      "verdict": "FOUND_OCR",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c115",
+      "kind": "pick",
+      "printed_page": 7,
+      "pdf_page": 7,
+      "text_masked": "Thus, … conditions.",
+      "words": 26,
+      "hash": "feb1a089ad8bb082",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c116",
+      "kind": "pick",
+      "printed_page": 7,
+      "pdf_page": 7,
+      "text_masked": "Subsequent … Information).",
+      "words": 30,
+      "hash": "6de9e50f61d20751",
+      "verdict": "FOUND_OCR",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c117",
+      "kind": "pick",
+      "printed_page": 7,
+      "pdf_page": 7,
+      "text_masked": "Moreover, … Information).",
+      "words": 30,
+      "hash": "2702e45a066c033b",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c118",
+      "kind": "pick",
+      "printed_page": 7,
+      "pdf_page": 7,
+      "text_masked": "The … 4B,C).",
+      "words": 24,
+      "hash": "9906381372139fca",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "42",
+          "crossref_key": "e_1_2_9_42_1",
+          "doi": "10.1038/nature24028"
+        }
+      ]
+    },
+    {
+      "id": "c119",
+      "kind": "pick",
+      "printed_page": 7,
+      "pdf_page": 7,
+      "text_masked": "Notably, … 4B,C).",
+      "words": 16,
+      "hash": "ea245505abf4e755",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c120",
+      "kind": "pick",
+      "printed_page": 7,
+      "pdf_page": 7,
+      "text_masked": "Intriguingly, … 4B,C).",
+      "words": 16,
+      "hash": "836d5f0eb37212bf",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c121",
+      "kind": "pick",
+      "printed_page": 7,
+      "pdf_page": 7,
+      "text_masked": "We … 4D–F).",
+      "words": 42,
+      "hash": "0f392c8dc8938c41",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "43",
+          "crossref_key": "e_1_2_9_43_1",
+          "doi": "10.1073/pnas.96.8.4592"
+        }
+      ]
+    },
+    {
+      "id": "c122",
+      "kind": "pick",
+      "printed_page": 7,
+      "pdf_page": 7,
+      "text_masked": "Notably, … 4E,F).",
+      "words": 14,
+      "hash": "e6f2fb0d3dc90e3b",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c123",
+      "kind": "pick",
+      "printed_page": 9,
+      "pdf_page": 9,
+      "text_masked": "Therefore, … 4G–J).",
+      "words": 28,
+      "hash": "e155801634958670",
+      "verdict": "PARTIAL",
+      "page_match": false,
+      "page_claimed": 7,
+      "citations": []
+    },
+    {
+      "id": "c124",
+      "kind": "pick",
+      "printed_page": 9,
+      "pdf_page": 9,
+      "text_masked": "Our … Information).",
+      "words": 33,
+      "hash": "ed572862c74b9a06",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c125",
+      "kind": "pick",
+      "printed_page": 9,
+      "pdf_page": 9,
+      "text_masked": "And … Information).",
+      "words": 19,
+      "hash": "4f37ddf75c107eda",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c126",
+      "kind": "pick",
+      "printed_page": 9,
+      "pdf_page": 9,
+      "text_masked": "Moreover, … Information).",
+      "words": 34,
+      "hash": "d6eba5b542d529a4",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c127",
+      "kind": "pick",
+      "printed_page": 9,
+      "pdf_page": 9,
+      "text_masked": "Similarly, … Information).",
+      "words": 44,
+      "hash": "60006f2e45cefa1b",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c128",
+      "kind": "pick",
+      "printed_page": 9,
+      "pdf_page": 9,
+      "text_masked": "Bulk … 4K).",
+      "words": 54,
+      "hash": "f5903a91e7895359",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c129",
+      "kind": "pick",
+      "printed_page": 9,
+      "pdf_page": 9,
+      "text_masked": "MS-275 … 4L).",
+      "words": 32,
+      "hash": "a618feb77e3fa757",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c130",
+      "kind": "pick",
+      "printed_page": 9,
+      "pdf_page": 9,
+      "text_masked": "These … pathways.",
+      "words": 31,
+      "hash": "872c56299f99edb2",
+      "verdict": "FOUND_OCR",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c131",
+      "kind": "pick",
+      "printed_page": 9,
+      "pdf_page": 9,
+      "text_masked": "Indeed, … Information).",
+      "words": 36,
+      "hash": "385e320c8da41c35",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c132",
+      "kind": "pick",
+      "printed_page": 9,
+      "pdf_page": 9,
+      "text_masked": "Echoing … 5G–I).",
+      "words": 20,
+      "hash": "7a7065d0e1582eeb",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c133",
+      "kind": "pick",
+      "printed_page": 11,
+      "pdf_page": 11,
+      "text_masked": "After … Information).",
+      "words": 70,
+      "hash": "3d5c9e671b1f3d75",
+      "verdict": "PARTIAL",
+      "page_match": false,
+      "page_claimed": 9,
+      "citations": []
+    },
+    {
+      "id": "c134",
+      "kind": "pick",
+      "printed_page": 11,
+      "pdf_page": 11,
+      "text_masked": "These … response.[45–49]",
+      "words": 24,
+      "hash": "8ab56a185b8cdf1b",
+      "verdict": "TRUNCATED",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "45",
+          "crossref_key": "e_1_2_9_45_1",
+          "doi": "10.1038/s41598-024-69284-9"
+        },
+        {
+          "ref": "46",
+          "crossref_key": "e_1_2_9_46_1",
+          "doi": "10.1038/s43587-022-00250-8"
+        },
+        {
+          "ref": "47",
+          "crossref_key": "e_1_2_9_47_1",
+          "doi": "10.1016/j.mad.2021.111595"
+        },
+        {
+          "ref": "48",
+          "crossref_key": "e_1_2_9_48_1",
+          "doi": "10.1038/s43587-024-00613-3"
+        },
+        {
+          "ref": "49",
+          "crossref_key": "e_1_2_9_49_1",
+          "doi": "10.1038/s41586-024-07348-6"
+        }
+      ]
+    },
+    {
+      "id": "c135",
+      "kind": "pick",
+      "printed_page": 11,
+      "pdf_page": 11,
+      "text_masked": "Consistent … Information).",
+      "words": 31,
+      "hash": "0fdb464e1cb2c122",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "45",
+          "crossref_key": "e_1_2_9_45_1",
+          "doi": "10.1038/s41598-024-69284-9"
+        },
+        {
+          "ref": "46",
+          "crossref_key": "e_1_2_9_46_1",
+          "doi": "10.1038/s43587-022-00250-8"
+        },
+        {
+          "ref": "47",
+          "crossref_key": "e_1_2_9_47_1",
+          "doi": "10.1016/j.mad.2021.111595"
+        }
+      ]
+    },
+    {
+      "id": "c136",
+      "kind": "pick",
+      "printed_page": 11,
+      "pdf_page": 11,
+      "text_masked": "And … aging.",
+      "words": 25,
+      "hash": "5c88d8d941ad6a06",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c137",
+      "kind": "pick",
+      "printed_page": 11,
+      "pdf_page": 11,
+      "text_masked": "Therefore, … proteostasis.",
+      "words": 29,
+      "hash": "5432e8591ef933ff",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c138",
+      "kind": "pick",
+      "printed_page": 11,
+      "pdf_page": 11,
+      "text_masked": "Additionally, … Information).",
+      "words": 58,
+      "hash": "7659286d56e3c13f",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c139",
+      "kind": "pick",
+      "printed_page": 11,
+      "pdf_page": 11,
+      "text_masked": "Besides, … 6H–J).",
+      "words": 19,
+      "hash": "7f9fbae4ead9c552",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c140",
+      "kind": "pick",
+      "printed_page": 13,
+      "pdf_page": 13,
+      "text_masked": "To … exercise.",
+      "words": 27,
+      "hash": "b4b700d6e668255d",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c141",
+      "kind": "pick",
+      "printed_page": 13,
+      "pdf_page": 13,
+      "text_masked": "Subsequently, … exercise.[66]",
+      "words": 22,
+      "hash": "117158c5ea992f5b",
+      "verdict": "TRUNCATED",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "66",
+          "crossref_key": "e_1_2_9_66_1",
+          "doi": "10.1038/s41467-020-18789-8"
+        }
+      ]
+    },
+    {
+      "id": "c142",
+      "kind": "pick",
+      "printed_page": 13,
+      "pdf_page": 13,
+      "text_masked": "Our … muscle.",
+      "words": 19,
+      "hash": "fa0906e999a7b07c",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c143",
+      "kind": "pick",
+      "printed_page": 13,
+      "pdf_page": 13,
+      "text_masked": "Hypoxic … state.",
+      "words": 24,
+      "hash": "c8f5e4b56f0aacec",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c144",
+      "kind": "pick",
+      "printed_page": 13,
+      "pdf_page": 13,
+      "text_masked": "The … pathways.",
+      "words": 25,
+      "hash": "419693a150c7ae99",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c145",
+      "kind": "pick",
+      "printed_page": 13,
+      "pdf_page": 13,
+      "text_masked": "Moreover, … aging.",
+      "words": 15,
+      "hash": "b5798ede2129ab6c",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c146",
+      "kind": "pick",
+      "printed_page": 13,
+      "pdf_page": 13,
+      "text_masked": "We … genes.",
+      "words": 17,
+      "hash": "b5f468b20145c096",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c147",
+      "kind": "pick",
+      "printed_page": 13,
+      "pdf_page": 13,
+      "text_masked": "Our … aging.",
+      "words": 35,
+      "hash": "fbcf9b2752e06fb4",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c148",
+      "kind": "pick",
+      "printed_page": 15,
+      "pdf_page": 15,
+      "text_masked": "In … processes.",
+      "words": 21,
+      "hash": "d0ba084c7bfcc17e",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c149",
+      "kind": "pick",
+      "printed_page": 15,
+      "pdf_page": 15,
+      "text_masked": "In … selected.",
+      "words": 19,
+      "hash": "1b3b307995a99c2d",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c150",
+      "kind": "pick",
+      "printed_page": 15,
+      "pdf_page": 15,
+      "text_masked": "Besides, … muscle.",
+      "words": 15,
+      "hash": "8df79f8be5f33066",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c151",
+      "kind": "pick",
+      "printed_page": 10,
+      "pdf_page": 10,
+      "text_masked": "The … fall).",
+      "words": 14,
+      "hash": "d514dc5d0216e757",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c152",
+      "kind": "pick",
+      "printed_page": 10,
+      "pdf_page": 10,
+      "text_masked": "The … fatigue.",
+      "words": 9,
+      "hash": "4b66198474fcdf43",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c153",
+      "kind": "pick",
+      "printed_page": 14,
+      "pdf_page": 14,
+      "text_masked": "B) … mice.",
+      "words": 15,
+      "hash": "3acbab66a4339952",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c154",
+      "kind": "pick",
+      "printed_page": 16,
+      "pdf_page": 16,
+      "text_masked": "Hypoxic … state.",
+      "words": 21,
+      "hash": "4ba991ff6838457a",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c155",
+      "kind": "pick",
+      "printed_page": 16,
+      "pdf_page": 16,
+      "text_masked": "Genome-wide … pathways.",
+      "words": 22,
+      "hash": "2caa8e3182643013",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "c156",
+      "kind": "pick",
+      "printed_page": 16,
+      "pdf_page": 16,
+      "text_masked": "Furthermore, … aging.",
+      "words": 13,
+      "hash": "66d88574470a5f24",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "u01",
+      "kind": "uncertain",
+      "printed_page": 2,
+      "pdf_page": 2,
+      "text_masked": "These … lifespan.",
+      "words": 29,
+      "hash": "d188ea188fcbda7c",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "u02",
+      "kind": "uncertain",
+      "printed_page": 9,
+      "pdf_page": 9,
+      "text_masked": "Therefore, … mice.",
+      "words": 13,
+      "hash": "9da5aaff524b1fb4",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "u03",
+      "kind": "uncertain",
+      "printed_page": 15,
+      "pdf_page": 15,
+      "text_masked": "Notably, … disclosed).",
+      "words": 24,
+      "hash": "9d782493b52988eb",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "u04",
+      "kind": "uncertain",
+      "printed_page": 15,
+      "pdf_page": 15,
+      "text_masked": "The … pyruvate.",
+      "words": 25,
+      "hash": "ba4f81287881c8cc",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "u05",
+      "kind": "uncertain",
+      "printed_page": 2,
+      "pdf_page": 2,
+      "text_masked": "We … lines.",
+      "words": 48,
+      "hash": "876bd860da108036",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "u06",
+      "kind": "uncertain",
+      "printed_page": 2,
+      "pdf_page": 2,
+      "text_masked": "Considering … progression.",
+      "words": 42,
+      "hash": "22f97c37a19f04a0",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "u07",
+      "kind": "uncertain",
+      "printed_page": 7,
+      "pdf_page": 7,
+      "text_masked": "In … acetylation.",
+      "words": 20,
+      "hash": "54c01fd1e6efae76",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": [
+        {
+          "ref": "44",
+          "crossref_key": "e_1_2_9_44_1",
+          "doi": "10.1016/j.cmet.2023.06.013"
+        }
+      ]
+    },
+    {
+      "id": "u08",
+      "kind": "uncertain",
+      "printed_page": 9,
+      "pdf_page": 9,
+      "text_masked": "Skeletal … organ.",
+      "words": 7,
+      "hash": "e2a35da2eed0162b",
+      "verdict": "FOUND",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "u09",
+      "kind": "uncertain",
+      "printed_page": 13,
+      "pdf_page": 13,
+      "text_masked": "As … mice.",
+      "words": 40,
+      "hash": "2391ec8f88bf1f40",
+      "verdict": "PARTIAL",
+      "page_match": true,
+      "citations": []
+    },
+    {
+      "id": "u10",
+      "kind": "uncertain",
+      "printed_page": 13,
+      "pdf_page": 13,
+      "text_masked": "However, … study.",
+      "words": 31,
+      "hash": "a64bc76a6f152c4c",
+      "verdict": "PARTIAL",
+      "page_match": true,
+      "citations": []
+    }
+  ]
+}
